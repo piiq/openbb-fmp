@@ -1,10 +1,10 @@
 # Contributing
 
-Report bugs and propose features through [GitHub issues](https://github.com/piiq/openbb-fmp/issues). Report vulnerabilities through the channel in [SECURITY.md](SECURITY.md).
+Report bugs and request features through [GitHub issues](https://github.com/piiq/openbb-fmp/issues). See [SECURITY.md](SECURITY.md) for vulnerabilities.
 
 ## Development
 
-Fork the repository and create a branch from `main`. Python 3.13 is the development interpreter; supported versions start at Python 3.12.
+Fork the repository and create a branch from `main`. The development interpreter is Python 3.13.
 
 ```bash
 uv sync --locked --extra api --extra cli --extra routers
@@ -15,12 +15,12 @@ uv run pytest
 uv build
 ```
 
-Keep changes focused. Include tests for behavior changes and update the affected documentation. Use `uv add` or `uv lock --upgrade-package <name>` for dependency changes and include both `pyproject.toml` and `uv.lock` changes when needed.
+Include tests and documentation for behavior changes. Use `uv add` or `uv lock --upgrade-package <name>` for dependency changes and commit the resulting `pyproject.toml` and `uv.lock` changes.
 
-Tests replay recorded responses with a mock key. Add deterministic tests; keep personal credentials and live HTTP requests out of the test suite. Sanitize API keys from recorded request URLs, headers, and response bodies before adding recordings.
+Tests replay recorded responses with a mock key and do not make live HTTP requests. Keep tests deterministic and remove credentials from recordings.
 
 ## Pull requests
 
-Target `main` and describe the problem, the resulting behavior, and the checks you ran. CI tests Python 3.12, 3.13, and 3.14. Maintainers squash pull requests when merging and GitHub deletes the merged branches.
+Target `main` and describe the change and checks you ran. CI tests Python 3.12, 3.13, and 3.14. Pull requests are squash merged.
 
-Contributions are distributed under the repository's [AGPL-3.0-only license](LICENSE). Preserve the upstream copyright and attribution when changing extracted OpenBB code.
+Contributions are licensed under [AGPL-3.0-only](LICENSE). Preserve upstream copyright and attribution.
