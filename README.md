@@ -101,6 +101,12 @@ The development interpreter is Python 3.13. CI covers Python 3.12, 3.13, and 3.1
 
 Tests replay the upstream HTTP recordings with recording disabled and a mock API key. They also exercise installed entry points, every standalone command registration, the generated Python client, and the REST API. They do not require a personal API key or make live FMP requests. The inherited `calendar_events` endpoint emits a deprecation warning and recommends the earnings calendar.
 
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the development and pull request workflow. Report vulnerabilities through [private security reporting](SECURITY.md).
+
+Dependabot checks uv dependencies and GitHub Actions weekly and opens security update pull requests. CodeQL scans Python and workflow files on pushes, pull requests, and a weekly schedule. Dependency review checks dependency changes in pull requests.
+
 ## Origin and license
 
 Extracted from `openbb_platform/providers/fmp` in the OpenBB repository at commit [`90d427c5a520e134cf2549ea9783e3cfd2a8c9e6`](https://github.com/openbq-org/OpenBB/tree/90d427c5a520e134cf2549ea9783e3cfd2a8c9e6/openbb_platform/providers/fmp), immediately before removal in [`59c7c7eff4491c3430a318ef56dd3b76093c375f`](https://github.com/openbq-org/OpenBB/commit/59c7c7eff4491c3430a318ef56dd3b76093c375f). The extracted package version was 1.6.1.
