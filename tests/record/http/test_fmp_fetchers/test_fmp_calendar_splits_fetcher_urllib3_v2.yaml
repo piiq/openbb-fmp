@@ -12,20 +12,118 @@ interactions:
     uri: https://financialmodelingprep.com/stable/splits-calendar?apikey=MOCK_API_KEY&from=2023-01-01&to=2023-01-10
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA8XYTW/aMBgH8Hs/BeJcIsd5IdnNMSFJydtslxZNO3Qb3dDKi4AeqmnffbQb68W2
-        eBwLDr04qPrp//jlsT9d9Xq/Dn+9Xn/3svyyfup/6PVRPEROPulf//3w7WE/fx3GCHsD5A5cdPyy
-        el7Otw/79fbw2T3+er5aLxer42j4b3i3eVrsxcvm7T/t9uuvPwdvQ/3D59/XMkVSFnTicAFkYC+W
-        SxBCxpaGcOLcABMJXKwIRUHZLr7/2O8Gi93uea6xFAnzHE5gGJXEPJIDw788g5GbuuC5kzQwCJZD
-        zB1NXYARLgqGoBlyEoWIPFU5UHyWqlBSjy9NyMmscRLlmpUzfLnDN3dkOS9gBjkhMCewIquslAOb
-        G8IwijVnCgplCk8+KYwRhKWpQ2sYwvZOQWbiFiawXgxaiYvHMCJT9S4FiMHDxoSspKVmzz5PDkUy
-        4urFKSWE8iRC8wlR34sWZrA+JxmpCBdpCq9IYLki75KaX1bCJ6zWtJ1nQrRlmwrWgOtie6X8h0DL
-        YhsSYe39CAWnL5jIGEHKRHk1ggg6tFhkStVT4jwEOm6YDUKHjYvmmfISBCF0SCFLdBdlOQJHoaK9
-        6nL3KNqRuq8AhIGNBU2b2RGYh8A0B7q8FtYJIq3vYQbrhCl1HWAOr1MPSR1uGA2HxpTIDTzdhu1L
-        MRjBnm9OopBSqK+DUkcsRZgfHEme8BmMYLulyNSdv6IUEbAUm8VqsH581BCqVttpSh2KxxrjHIqK
-        O0S9TuVZWDY0SZlZEQTGBJ7SW0ZZOgIXxLccxrtE02OeRSLuyBQmsF4W5MZ+jJyJOgnvdIc5Iyk0
-        LR5AgLsRPl7YMCZVUc4oYalulcgtSH6GuB3OsTGrdFuX3IF9JcRckpOyBDoUCGOCaOtU3eoADF6H
-        HKb6pxOpAgeKLDpMVJbS2SDR3UewNBDX/iTl4g7sCBSva8FpjqvPfwAENdihUx0AAA==
+      string: "[\n  {\n    \"symbol\": \"0970.HK\",\n    \"date\": \"2023-01-10\",\n
+        \   \"numerator\": 1,\n    \"denominator\": 16,\n    \"splitType\": \"stock-split\"\n
+        \ },\n  {\n    \"symbol\": \"BLICK.ST\",\n    \"date\": \"2023-01-10\",\n
+        \   \"numerator\": 1239,\n    \"denominator\": 1000,\n    \"splitType\": \"stock-split\"\n
+        \ },\n  {\n    \"symbol\": \"OASA.JK\",\n    \"date\": \"2023-01-10\",\n    \"numerator\":
+        5121,\n    \"denominator\": 1000,\n    \"splitType\": \"rights-issue\"\n  },\n
+        \ {\n    \"symbol\": \"OIBR3.SA\",\n    \"date\": \"2023-01-10\",\n    \"numerator\":
+        1,\n    \"denominator\": 10,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"OIBR4.SA\",\n    \"date\": \"2023-01-10\",\n    \"numerator\":
+        1,\n    \"denominator\": 10,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"RAJNISH.BO\",\n    \"date\": \"2023-01-10\",\n    \"numerator\":
+        2,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"RONI.BO\",\n    \"date\": \"2023-01-10\",\n    \"numerator\":
+        1057,\n    \"denominator\": 1000,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"ATHE\",\n    \"date\": \"2023-01-09\",\n    \"numerator\":
+        1,\n    \"denominator\": 10,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"CANF\",\n    \"date\": \"2023-01-09\",\n    \"numerator\":
+        1,\n    \"denominator\": 10,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"CHAYO.BK\",\n    \"date\": \"2023-01-09\",\n    \"numerator\":
+        41,\n    \"denominator\": 40,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"GHSI\",\n    \"date\": \"2023-01-09\",\n    \"numerator\":
+        1,\n    \"denominator\": 50,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"RIGMF\",\n    \"date\": \"2023-01-09\",\n    \"numerator\":
+        1,\n    \"denominator\": 20,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"6689.HK\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        3,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"AREE.CN\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        2,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"AYTU\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        1,\n    \"denominator\": 20,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"CMT.CN\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        2,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"DAVE\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        1,\n    \"denominator\": 32,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"GLCL.BO\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        2,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"IBDSF\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        61,\n    \"denominator\": 60,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"NXTP\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        1,\n    \"denominator\": 20,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"RAMASTEEL.BO\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        5,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"RAMASTEEL.NS\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        5,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"SKRN.JK\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        5,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"SPLPETRO.BO\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        2,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"SPLPETRO.NS\",\n    \"date\": \"2023-01-06\",\n    \"numerator\":
+        2,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"8270.HK\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        1,\n    \"denominator\": 8,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"ALBT\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        1,\n    \"denominator\": 10,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"AVCO\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        1,\n    \"denominator\": 10,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"CFOR\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        1,\n    \"denominator\": 20,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"CHGA\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        1,\n    \"denominator\": 10,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"GBK.ST\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        2863,\n    \"denominator\": 1000,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"IPDN\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        1,\n    \"denominator\": 2,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"OPGN\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        1,\n    \"denominator\": 20,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"RSF\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        21,\n    \"denominator\": 20,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"TENX\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        1,\n    \"denominator\": 20,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"VC1.F\",\n    \"date\": \"2023-01-05\",\n    \"numerator\":
+        10000,\n    \"denominator\": 16877,\n    \"splitType\": \"stock-split\"\n
+        \ },\n  {\n    \"symbol\": \"8153.HK\",\n    \"date\": \"2023-01-04\",\n    \"numerator\":
+        1201,\n    \"denominator\": 1000,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"ALTI\",\n    \"date\": \"2023-01-04\",\n    \"numerator\":
+        9,\n    \"denominator\": 8,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"BHBSY\",\n    \"date\": \"2023-01-04\",\n    \"numerator\":
+        5,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"GE\",\n    \"date\": \"2023-01-04\",\n    \"numerator\":
+        1281,\n    \"denominator\": 1000,\n    \"splitType\": \"spin-off\"\n  },\n
+        \ {\n    \"symbol\": \"GMPL.BO\",\n    \"date\": \"2023-01-04\",\n    \"numerator\":
+        7,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"IMS.AX\",\n    \"date\": \"2023-01-04\",\n    \"numerator\":
+        1,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"OBLG\",\n    \"date\": \"2023-01-04\",\n    \"numerator\":
+        1,\n    \"denominator\": 15,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"SECURCRED.BO\",\n    \"date\": \"2023-01-04\",\n    \"numerator\":
+        4,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"SECURCRED.NS\",\n    \"date\": \"2023-01-04\",\n    \"numerator\":
+        4,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"TWAV\",\n    \"date\": \"2023-01-04\",\n    \"numerator\":
+        1,\n    \"denominator\": 15,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"019490.KS\",\n    \"date\": \"2023-01-03\",\n    \"numerator\":
+        1,\n    \"denominator\": 5,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"BIOR\",\n    \"date\": \"2023-01-03\",\n    \"numerator\":
+        1,\n    \"denominator\": 25,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"BIORQ\",\n    \"date\": \"2023-01-03\",\n    \"numerator\":
+        1,\n    \"denominator\": 25,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"FAMILYCARE.BO\",\n    \"date\": \"2023-01-03\",\n    \"numerator\":
+        109,\n    \"denominator\": 100,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"FRM.AX\",\n    \"date\": \"2023-01-03\",\n    \"numerator\":
+        1249,\n    \"denominator\": 1000,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"HALL\",\n    \"date\": \"2023-01-03\",\n    \"numerator\":
+        1,\n    \"denominator\": 10,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"TPNEF\",\n    \"date\": \"2023-01-03\",\n    \"numerator\":
+        1,\n    \"denominator\": 300,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"VEL.BO\",\n    \"date\": \"2023-01-03\",\n    \"numerator\":
+        251,\n    \"denominator\": 125,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"RECY-B.ST\",\n    \"date\": \"2023-01-02\",\n    \"numerator\":
+        119,\n    \"denominator\": 100,\n    \"splitType\": \"stock-split\"\n  },\n
+        \ {\n    \"symbol\": \"STW.ST\",\n    \"date\": \"2023-01-02\",\n    \"numerator\":
+        561,\n    \"denominator\": 500,\n    \"splitType\": \"stock-split\"\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -42,8 +140,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -58,6 +154,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '7507'
     status:
       code: 200
       message: OK

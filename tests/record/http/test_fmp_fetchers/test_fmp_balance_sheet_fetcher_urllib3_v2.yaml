@@ -12,21 +12,35 @@ interactions:
     uri: https://financialmodelingprep.com/stable/balance-sheet-statement?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA41Vy27bMBC85ysMn2uADz2o3IwkBQIYSZC4h6LogZY2NhGJdCkqtVH037uUJUeU
-        nTQCDAPc4XJnZ7j8cTGZ/MHfZDItpIPp5WTKCEtmJJuxZPrlEKn31cqUPjafPyz6VQtbYx0UV421
-        oPO9j397uu7DuXrxKwQ/zgjNeB94VqXS6+vhaZTOyDEu8xy2mPcUMSHiksSXNH5LVeey/A7S9sA+
-        sgWrTOFXv34/ViTrzVwXV/h386tRr7IE7WrE8ISTmLRfz3iD1JZgq1v9CrWrOiAjEU0DYJfz6Tw+
-        TlLGArwG9wg54OGrEjxE8JTyAIL8TYP7Q1zExeho4zZgQxDPRJYEIIX1aGesV4dGcUSD6BY1lKrw
-        W4OsB0ndvK6h5UGFEOFOZ5wsT2ApF3E6OsGgFG7/UErtfNe3vjd34Hx3GBFRgF4bU/xWZTmoR2kn
-        9VohweMxqHMqzu5DJW4/gy+NXp+qJQgbSeHkbpCFp1kQbVt1Z/S4DXGa8rALbbfOIBknSUZPkx4B
-        QYLjakRQSXF6woPcH22VxjystrPVEMNYHLqzPXyAiJlIx0lsA8XNbgu6biFJloUaHq/ONay8ypRm
-        JOxqLrcKq12ArOF+Vaq1dMroumvOkLXcDYrpVwt4BkQWj4DWbvyIyBIeun5o4oWSK5w4Th0YcRGN
-        NB44OcRS5EbDudAbp+OWCLTwZ7i9af8+kQ8xS7kbFHcWOrLjiHfEeaj1yJMj6miNTtYgfYj6D+mx
-        f8PNLGNRHHbXWczQ2P2TM/nLYDeOqUMXxoHcVJXR/SolkRjpZcFJpdGw0mp8dFpq/d18M3VRKF+w
-        v0AKB8jVgc7gHLR9UzUlPkjFfWstU2FNG7wD6hVuNZYBC1P77LMkYmfu1NLzb+vcmLIAW/tR6Pbj
-        Dp1FUMpIdsazHwEqpY3FKE5DsDjiPpACZ+YySPfedAmHJU6thJNTVHczBKE0HGz48nUxfMpId18x
-        9Pfi5z/LNTAXhQgAAA==
+      string: "[\n  {\n    \"date\": \"2026-09-26\",\n    \"symbol\": \"AAPL\",\n
+        \   \"reportedCurrency\": \"USD\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2026-11-03\",\n    \"acceptedDate\": \"2026-11-03 08:05:15\",\n    \"fiscalYear\":
+        \"2026\",\n    \"period\": \"FY\",\n    \"cashAndCashEquivalents\": 36305000000,\n
+        \   \"shortTermInvestments\": 20417000000,\n    \"cashAndShortTermInvestments\":
+        56722000000,\n    \"netReceivables\": 83713000000,\n    \"accountsReceivables\":
+        43817000000,\n    \"otherReceivables\": 39896000000,\n    \"inventory\": 14541000000,\n
+        \   \"prepaids\": 0,\n    \"otherCurrentAssets\": 18881000000,\n    \"totalCurrentAssets\":
+        173857000000,\n    \"propertyPlantEquipmentNet\": 52084000000,\n    \"goodwill\":
+        0,\n    \"intangibleAssets\": 20278000000,\n    \"goodwillAndIntangibleAssets\":
+        20278000000,\n    \"longTermInvestments\": 80213000000,\n    \"taxAssets\":
+        20379000000,\n    \"otherNonCurrentAssets\": 57737000000,\n    \"totalNonCurrentAssets\":
+        230691000000,\n    \"otherAssets\": 0,\n    \"totalAssets\": 404548000000,\n
+        \   \"totalPayables\": 87539000000,\n    \"accountPayables\": 82252000000,\n
+        \   \"otherPayables\": 5287000000,\n    \"accruedExpenses\": 6994000000,\n
+        \   \"shortTermDebt\": 11903000000,\n    \"capitalLeaseObligationsCurrent\":
+        0,\n    \"taxPayables\": 0,\n    \"deferredRevenue\": 9636000000,\n    \"otherCurrentLiabilities\":
+        53843000000,\n    \"totalCurrentLiabilities\": 169915000000,\n    \"longTermDebt\":
+        68208000000,\n    \"capitalLeaseObligationsNonCurrent\": 0,\n    \"deferredRevenueNonCurrent\":
+        0,\n    \"deferredTaxLiabilitiesNonCurrent\": 0,\n    \"otherNonCurrentLiabilities\":
+        54332000000,\n    \"totalNonCurrentLiabilities\": 122540000000,\n    \"otherLiabilities\":
+        0,\n    \"capitalLeaseObligations\": 0,\n    \"totalLiabilities\": 292455000000,\n
+        \   \"treasuryStock\": 0,\n    \"preferredStock\": 0,\n    \"commonStock\":
+        104815000000,\n    \"retainedEarnings\": 13700000000,\n    \"additionalPaidInCapital\":
+        0,\n    \"accumulatedOtherComprehensiveIncomeLoss\": -6422000000,\n    \"otherTotalStockholdersEquity\":
+        0,\n    \"totalStockholdersEquity\": 112093000000,\n    \"totalEquity\": 112093000000,\n
+        \   \"minorityInterest\": 0,\n    \"totalLiabilitiesAndTotalEquity\": 404548000000,\n
+        \   \"totalInvestments\": 100630000000,\n    \"totalDebt\": 80111000000,\n
+        \   \"netDebt\": 43806000000\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -43,8 +57,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -59,6 +71,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '2181'
     status:
       code: 200
       message: OK

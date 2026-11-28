@@ -12,18 +12,24 @@ interactions:
     uri: https://financialmodelingprep.com/stable/institutional-ownership/extract-analytics/holder?apikey=MOCK_API_KEY&limit=1&page=0&quarter=2&symbol=AAPL&year=2025
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA32UXW+bMBSG7/srUK4H8ge28e4iknaVWoKStLuYduEGJ7FKILNNq2jaf68hdQp0
-        GxISOu/j4/ccH/PjKgh+uzcIJoWwcvI1mCCASAhoiMHky1nZqOdWAO6BAHHAvbBVpap2s8HCJITQ
-        66p6kcbWOhOHjnicZjcP0+UsuFkuHvLgNks9aU6Hp7psmek0v7tE5abRyp78+mme3837y+zpKBfb
-        1TvWIunifrw6bYw6dgVglmAMwaUwsxdamrVL0sqrbz5+bGwqynLVyp3SfQyKOsjKzpTZaGlVXbXQ
-        7DqbfTBFY6w+rZUtuwzzu3m6Xi6y2zRwDvOH9Xy58vCrVLu9dVQcMYDQe7QUxn73CokoItQfx15U
-        O3lbXdQQRBzh+K9yLvXGWRW71kYIaRTDGL+TB6GfpX0UZdOK7mAJoBxjzFjPw/0AwhBCwihFmMDR
-        fkMwRIASwFDC2dhYDxy6oxHF1O99PpusOTxJ7UQYQ8IxSkDc87YaMwAwDhLARzuOOeKycU7+Qw2M
-        wQgkvtpfjdBW6nlV5Fptur4BEkHvWrzsunguVNG2i0XUm1Emk68uthWlkZfYqi6LRWNH8fq1ktrs
-        u7HlEQEQ9qpeDEQcIzwqpA+ACJIk+RcwKpN+NGXvfLm77QBVt5Ukfi63Shs7LQpZnO88cHceh/hy
-        549Sb2t9ENXmPAaYERZDBBH4DAyP3/UKk/7458NUmMcJZQzBT6M+BN2AIo6p+1n5xiiT1k1lZXFd
-        6yFrdSMd8+fq5xteoxBVCgUAAA==
+      string: "[\n  {\n    \"date\": \"2025-06-30\",\n    \"cik\": \"0000102909\",\n
+        \   \"filingDate\": \"2025-08-11\",\n    \"investorName\": \"VANGUARD GROUP
+        INC\",\n    \"symbol\": \"AAPL\",\n    \"securityName\": \"APPLE INC\",\n
+        \   \"typeOfSecurity\": \"COM\",\n    \"securityCusip\": \"037833100\",\n
+        \   \"sharesType\": \"SH\",\n    \"putCallShare\": \"Share\",\n    \"investmentDiscretion\":
+        \"DFND\",\n    \"industryTitle\": \"ELECTRONIC COMPUTERS\",\n    \"weight\":
+        4.7022,\n    \"lastWeight\": 5.6256,\n    \"changeInWeight\": -0.9234,\n    \"changeInWeightPercentage\":
+        -16.4143,\n    \"marketValue\": 290506933377,\n    \"lastMarketValue\": 311157662351,\n
+        \   \"changeInMarketValue\": -20650728974,\n    \"changeInMarketValuePercentage\":
+        -6.6367,\n    \"sharesNumber\": 1415932804,\n    \"lastSharesNumber\": 1400790809,\n
+        \   \"changeInSharesNumber\": 15141995,\n    \"changeInSharesNumberPercentage\":
+        1.081,\n    \"quarterEndPrice\": 205.17,\n    \"avgPricePaid\": 37.69,\n    \"isNew\":
+        false,\n    \"isSoldOut\": false,\n    \"ownership\": 9.5011,\n    \"lastOwnership\":
+        9.3423,\n    \"changeInOwnership\": 0.1588,\n    \"changeInOwnershipPercentage\":
+        1.6995,\n    \"holdingPeriod\": 82,\n    \"firstAdded\": \"2005-03-31\",\n
+        \   \"performance\": -23757412120,\n    \"performancePercentage\": -7.6352,\n
+        \   \"lastPerformance\": -39486772134,\n    \"changeInPerformance\": 15729360013,\n
+        \   \"isCountedForPerformance\": true\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -40,8 +46,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -56,6 +60,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1290'
     status:
       code: 200
       message: OK

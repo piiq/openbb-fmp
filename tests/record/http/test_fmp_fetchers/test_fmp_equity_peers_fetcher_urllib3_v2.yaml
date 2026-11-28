@@ -12,15 +12,25 @@ interactions:
     uri: https://financialmodelingprep.com/stable/stock-peers?apikey=MOCK_API_KEY&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA32TQW8TMRCF7/0VVs6RNfbYYy+3KtC0IgoV20MBcTCbVbJK1l68G6SA+O84bZEg
-        W69kXzyWvvfmzXy5YuxXuozN+lP7LRxmb9gMQEolePl5Nn8uVaHtnD+tXVuf68tQx6Hesztf8b9f
-        uthU56JELuzLW7sfFq5Lj8agNSCUEipVfs9fhRJpA/x9mYGuluzdoa6GGHxT9a+yE8ACXMIlagAt
-        AYVM1SwfAaw2edPlzsX6mc7eusGxh7ra+XAI2xNbBD5nq2EzVoSWK3GpiFI/ZDoWp+UQ5eVc+30d
-        Uxd8+OGGJvierZq2GerNSIIQXOqRBABAJKEpnwgByiJJyCVye3TfG583T4bTCFyQICOFLFDkwdYC
-        ToDLXe1/psseovN9n9yz23DYNH7b59Voy2kchNKFOA9NPoj7xcebm4yQe+dd/zQR//BjF+JTJKMk
-        DLdoRh1RgrREIiHzHSk/rD/lmhH8iS1jOHZTbGl4YS7JghAESYKpvSjL9Srnv3Rtf/Tb/xYzPw6a
-        y9EqWIVgC9LaKJuV8Hh3vchJeGxcaJsp68i1HE0haEzbLhUWZ+rV1z8r3pR5CAUAAA==
+      string: "[\n  {\n    \"symbol\": \"002241.SZ\",\n    \"companyName\": \"Goertek
+        Inc.\",\n    \"price\": 23.18,\n    \"mktCap\": 77387014414\n  },\n  {\n    \"symbol\":
+        \"066570.KS\",\n    \"companyName\": \"LG Electronics Inc.\",\n    \"price\":
+        144800,\n    \"mktCap\": 23500520312800\n  },\n  {\n    \"symbol\": \"300857.SZ\",\n
+        \   \"companyName\": \"Sharetronic Data Technology Co., Ltd.\",\n    \"price\":
+        138.41,\n    \"mktCap\": 67732732830\n  },\n  {\n    \"symbol\": \"300866.SZ\",\n
+        \   \"companyName\": \"Anker Innovations Limited\",\n    \"price\": 111.25,\n
+        \   \"mktCap\": 60003361564\n  },\n  {\n    \"symbol\": \"603296.SS\",\n    \"companyName\":
+        \"Huaqin Co., Ltd.\",\n    \"price\": 67.65,\n    \"mktCap\": 96167212931\n
+        \ },\n  {\n    \"symbol\": \"688036.SS\",\n    \"companyName\": \"Shenzhen
+        Transsion Holdings Co., Ltd.\",\n    \"price\": 58.6,\n    \"mktCap\": 67459148000\n
+        \ },\n  {\n    \"symbol\": \"PCRFF\",\n    \"companyName\": \"Panasonic Holdings
+        Corporation\",\n    \"price\": 17.8375,\n    \"mktCap\": 41652366121\n  },\n
+        \ {\n    \"symbol\": \"SONY\",\n    \"companyName\": \"Sony Group Corporation\",\n
+        \   \"price\": 27.97,\n    \"mktCap\": 163016260800\n  },\n  {\n    \"symbol\":
+        \"SSNLF\",\n    \"companyName\": \"Samsung Electronics Co., Ltd.\",\n    \"price\":
+        65.21,\n    \"mktCap\": 843089655748\n  },\n  {\n    \"symbol\": \"XIACF\",\n
+        \   \"companyName\": \"Xiaomi Corporation\",\n    \"price\": 3.52,\n    \"mktCap\":
+        90538572439\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -37,8 +47,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -53,6 +61,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1288'
     status:
       code: 200
       message: OK

@@ -25,7 +25,7 @@ To refresh the HTTP recordings with live FMP requests:
 uv run pytest tests/test_fmp_fetchers.py --record-http
 ```
 
-Recording uses `FMP_API_KEY` or `credentials.fmp_api_key` in `~/.openbb_platform/user_settings.json`. Successful tests replace their cassettes; failed tests retain the previous recordings. The recorder replaces the API key in request URLs and echoed response content with `MOCK_API_KEY`. Run `uv run pytest` afterwards to verify replay without live requests.
+Recording uses `FMP_API_KEY` or `credentials.fmp_api_key` in `~/.openbb_platform/user_settings.json`. Successful tests replace their cassettes; failed tests retain the previous recordings. The recorder decompresses response bodies before replacing the API key in request URLs and echoed response content with `MOCK_API_KEY`. Run `uv run pytest` afterwards to verify replay without live requests.
 
 ## Pull requests
 

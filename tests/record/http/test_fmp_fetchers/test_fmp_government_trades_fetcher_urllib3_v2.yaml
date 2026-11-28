@@ -12,141 +12,1931 @@ interactions:
     uri: https://financialmodelingprep.com/stable/senate-latest?apikey=MOCK_API_KEY&limit=250&page=0
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA+2d23KjSJrH7+cpMjpmeqoijIuTEPQdOtly6bRCZZd7Yy8SSCSiEGgAuco9sRH7
-        DvuG+ySbKdlIshE6gQQmL7pLVoIE5E//75BfZv7n3wD4N/4PgN+C56nuOb/9AX7r3TfU365e3kUu
-        DFG7Qd4fsCwrscJrk2kHhuMFcx818CHkAJ7lJYbjGL7yekzoQzeARmh77tuD2Oggy/aDsAeni+Yh
-        dM3XBgeu3h/AufP6vmdZthG9ewXIOeCTRi7V8z+vXV/o20ZIjovO/Okin7yhIcd6fRMGAQobKDB8
-        e0audPkM2o22CuqeP/N8SN4FDP5rOsUvtNAzfmycPHqeLS5noyV8eXMw940JDFB0xtSbu4ur+jt3
-        xbIc/uC/cxX8in09wsDfg9yNC3ds9wf5exKGs+CPL1+QZQYI4g++XvbQ9dh7+rJ858uTjX5+mYX+
-        F0UxjSovKQxvKQojGrLOyCZrMFCACifwMrRk8ctv+Av+++qCHFQpB5QDzIFCOcg3B3EM1PAF89Xo
-        J5zAgLgPA1I8AzZ+YH4sBjVnTh7NBMbAsGrDSCw/4lAqZt58raNiuOjegtrcdkIQeqCDrwt0OnXC
-        xQy6z3+A2NZPPfQTPHr+jyvQe/wM1j7wDzCAfoi/O5jYs1ig+uEEX9kboDToIPCJnGpDJ7qxg7D6
-        5prId55tdwxU8n3As4A2n04haJNrPo06U6hwrGEwOsfpjFitVhkoQ5mxWFiRkSxLvMJekDqW4YtI
-        Xcub++DBds3gHXJvmlLnLUHAKmyEGssewNotMscI3HqOid8OKHIUub2RW2jaArnKIcRRdaOoHYra
-        serWgb7/3IUouiBKHaVub+oOEzj4Ct3ia0DfRRQ2ClvWsAndfwZU3ShwlwPuCpCnYYJw4nvz8QQM
-        UIjlr3MNutD5YbugBae28wwUCieFc284+ZXHVznI49tCH48/gQJIAdwbwCV1y5CD4Hc6gmUQwGhI
-        gvJ3In+HWefypvMocRcmriTpPDpEdhxwGQ2RlTGxR6XuIPLSlzoKHYXuBOgOEbpSJpMpa5dlrWy5
-        ZMpbarwdZFBpLpnCeU44V6k8fh88dyXySpJLpgDmFcASyB+3ZY4Kpe9w+g6yzaXNJFPiLk1cSTLJ
-        FLXLo1bCTB6FLj3ojsqulCaTR4fKjiMuo6GyUkexVPUOYzB11StZTpnylh5vB7l2NKdM4TwnnCmn
-        9Kg1pgAeBGDaBfIfXv5oVHIcg+eNSi6OoTbq9M6AYnRQUVDUQug7pAf7ruE53vj5CrRd4/rotXjO
-        i1U5zCsvF42qPAhcWiFvxGDZRs4odrnAroRjGpS8XJBHjS5lMKcMXjyeiANQxbclyPss3xndfQKA
-        QnTQBoCqA904+lR/iunx3PF7+KKmK0DOPhC8O8/G3ZPAHf5MHU4hGHmOA4YmqPnmGPwORnPXAeo8
-        nIAhekLuHIGa55pgiG/zS92bzwhjlWv2H7hnQ/yMgj+wsAg8uXOWiwWuO3dtw55BB2jImPt2+Jwq
-        fSfRJFtKVZcrClOtIB7TJCiMLCg8YwrVSlUUIYJK9aI0cfGRaf5oGqFfMAAPoY/V6ImwdAg+wmY2
-        Mj189krLUYJyQVDdczwfmh4O2KCD5acFjeBQIeIV8lyyIGnPBSg+OEvxRej5Y6nt4A7w7ABoIbhB
-        +Czc6X3dscfLFav3AokVMrFoVJIYNt5Hzx9G/YntEYRezdqBaiTiXwyfCURUjQhGUcyYc4zqnusi
-        fAvGPDxakAQZg5SJZdtr7JySVGCS+MomSgp1tylKJIV0h/wAPROSRuSOXGzmWubBVo4M5VOcSo7T
-        YGI70ETObGJDMFD3laY3Xnc1szwSNXLlQkmQskKJ+t7kwcYXb+UPpodaIxaBhCqY1tw5sgSm57kM
-        ebA+Il8P/Wew9gjJCE7LdpAPYABm0F+Ok0B/+Q0AGv+a24G9OBI3rF33xySIj9/mLH8EpZJLqmQi
-        RbuJ/NgMFUaFunYQeLh3CUO3P58DMs5GbmtRrUeK9cgA3P4ut8BmRhT1kwoDVc/zcaA2Qr/A6Ofz
-        oVGbwJF8EkWo3Ajd4k4LnmwHuz34419H3urQRwfzVCFZgCx4olmA4vB045MdZwc+tH0bLaSp7Zqz
-        EGjGBDTwJx8CFFYnPpO0Eg3gttfJ5Q+pk93vJUhZKFPZ3e8t+5vkkCHXtKELCUIt2z3CtGVUVEJN
-        G8PzRWHIhJNFMcAI/kqAR3yf0sZ+0aooND14qBkj+ESynnN8atDXySSQW+xsg9F34hehGcL/c5fe
-        0f5yRIjKxjGikRvDFcWkLettl8O2L1mkGO+o6+m2gyHYA6tlVUAWbhIVqu1rLeQPrLW6gKbhud7U
-        No6pfRN4WhWQHUxFqem+hb6PQ7e6iyWIZAPqcwcTgvu9aS7ruw8ASsiqmDL3QN1ocUjV8TWzShTG
-        n4QUDm/iHakRip0zV/fnf72HCR8M1lvW2Rl9f0fP7qlxN55jTjGVGjQmAbjxMRov6xx8Gk3Q56zW
-        OsgeCIu1qkiHLGNAVmFEXWYZjIDOSKIumdDSZaGCEoC4fazV4pBYTKUUIhdmOxJcVAtyuG99501i
-        VabmeX9NVwK0woKcAN60rqOhDg8XFlubQCwMoFZbqAbmzvNnno9fLqWkOWrtD8TlUjyspFf1Kicx
-        ummwjGiIVQaKEDKKJPEi4lCV5Y0EDroUgyUG3ZpWki6v41ulfU76vH5wp+8U/oy7nucUkeNkmTFY
-        0cRuACcwMpIsxlQqosLJSBEsM6HrR51b2vOk58llsuARP10cACOI7/X5CNUvOA1/jrZ7heIeqyms
-        1rw6nAZtghwHRT72OhBdz/MRqMOZHXrvqXg5EcQdtU7Hw/07OnZ7i396KMTBxsI/rONrCoB6kod4
-        fB3gSVxAWTFYQ9KxbcABj6hUKoyCAwhGgBXRgBXelKGQ5BNorREF4031leF7gWeFkZdIcmMXXCrt
-        onw0RyrlY5MPFEIwcGBoef40WK2kl4KGFBYTVR10KCabC6bMZrhLL73M4iWh2GZbHvClymw0kpsA
-        RXTM4aly0remF+uFPkzsEE3W+28TCXwaeH/MOhDD9hFAfCy7wvJ6xULYH0Uy4hgRWQKjS3qFkaAo
-        6SLPWrqQFJiq3ZseZWMlFtMxctMQi61e6O71+C+JQxwKXRKpijsHQdbnhiShED+BpAGfoo7ZMBwG
-        /pFO7dVjXmFATgHv2tcRGEQu0woB5FhJALT630H9Vh00O2QOmzpsqkCr34JGWxuBmz6oNTSgNYfX
-        gGe56puRj83ptfxJ5WvJEGWf6RagLsmKaWFTDxEjikaFkSvQYDirgkTdkEVJTIpys8doy2IkecGo
-        2+60+sMGqPd7PcLNsNlaZ4fnktgRuIWwUnbKyU6v+QAe+8OvAEtOoz/sAvXb6Jb8MWgONdDu1fvd
-        ZiI+ElkE6egx/B32K/Nio/zjEx/95AUfbaSOmlh4Op3mTTPWiCWZLZFMUTuanQuXE+UfnXwrz7de
-        +x5rTHv0GBmudaPFJ6oOf9LkRmq0dqETvw5EXtAZNHs97bFzr/baKrFVo8FXzFC321u8GjbvFyQl
-        8FPJrFCIKs9i5O2y+OyMvG80TIMLx8jEAbc/NwgYJuh5ISJ/47sZP4OuVm+Dptpqgg7upJfmWGAO
-        rR6gArOtOpESQh3fnJignBNCNWTbjOf8EEI8XDBoj0Za7dvw5hb0W2B0S6Kl7kMHB9nET9kRWRd1
-        Dk++2WGVbTsw5IedQR9jc9/GcTWJqm/72mCZmVm82kEOWW2xerx3S3MySfDkf1RhcNvuqI1mB/+r
-        LlIyhJtWfwjavUYHNDA7dRJ075CezMLrleHiSmq48s7PymL9DlSS2btt9h5BvYehwThpg/5wpOGm
-        5vfbdm1J1y5TdtryCjRdswuo6INyCVRD/Ya1qBcRdNMHvdEq0yfWdiSJM1pZgaZq8o/OfXPY7fdG
-        oIkt1+/gtqkSx7nWaeDgq9Xu3QD15nGX+IgKHeDMkqCcDzNoI3DX15qD26X8YB+orfZiPeroBUke
-        15pqvd97JU571EbN7kKxeJYT6rucJ/l4waLed7F5a6jDdrMXO6TFJmHDywSbjGSK+tw5p6apac3v
-        cdC8LfwSNqFRSDIjI62hti3v1Nw2u4NWu9lpLOKy16KLjtqrq9heDZcWL2kYlJTgH4/Px/Ot99xn
-        eH1Zu8OHMIZ0n+EXgA7eZ3h3PXPcRsPafDqFoH3yvsJIqlZlVreYioRERpQsloEyh5hKVYRVljPN
-        iqAkAKeNOrHV7ylCR4xB4Ta31kLoO6TD+q7hOd74+SqNmvikSRLHYdSBvv/chSjCmgB1DchjBPjJ
-        uGME/u9//hfMfPRk43t2noGPZp5PVp6AQXRz+N6C0A7nIYqWKem3P19fEsyMoaRKmBslvEUmpvTW
-        c0z8dlAOQeTjM1w5Zu/8ghj5attmje0H00cQwzNBGb+kLYUyA4n7CFSegcj4iQY5JjLvJjolUb0k
-        ducRQxqyUDE8hMqMiaTxSvpiuM8ARBzAAxQiH3SuQRc6P2wXtODUxqAq5RBG6iXuFsajrGwSVlQh
-        90KTuovpKmT6IF8SwPPoI3UcqT4ehWf2aFJ9zIU+5mToL2PeaMSSAW/7VNodoJ08/oQPjiGRvfh5
-        vTnG8E9zgK3SEwpC8lUBaM1dE7SvQGewgjHhGGx7HQ+oTuhdgbr6lknffsIPCDT/NScbLJHT0mHz
-        uGxQjsk8j79IhwLP6y++kvURXMYzEUozPjsJzUT8PgKiZ8CTRjUpe5lZyC1lMF8M3tQHZJ3xcOkM
-        asjwXBP6zxsu5qq9h8KfGL5EDLvItOHryfuDuGuSyF412wUD8jx2m2Yiqd0+GtEz4Fm47JDKtOtX
-        AIIA+TYKCAgqo41Af0Z6dO6+htPBpj1vuxgWDNSia3coaBDAMSFN86zwJ/Q3r+YkGU11qDsPGpo9
-        oMUz6h/JsYSvDArdfwYb0xuuAHkkJggnvjcfT3I73pgxoTTBTgmlhFJCEwiN7PjiW7C7iT44cYXM
-        pxdytOcQDKlQUqEsiFC+I/QDU0fFMo9iWUoUqQDmRQDJBY4mi5k5eWHvPNlyOsq9O1t+FFFdOHZt
-        y/7XHH2U3Ph5gKTDNxTIPYHMGEZqnTOwzseNPMau93NJ9M6jhdQ479bCFIGimrgXlHR8MGVNPMqc
-        504SH7q1OPhUfEuCvM8qoDs3lMfwbVkFVHVg7G7yqj/F5Hju+D14UdMVIGcfCN2dZ+OuSWDuwXYc
-        G06DF85sFEQSMUGf91RD0F9+XqwoXm6tWAnCimHoPGNZfJURFQ4yisCJDMZHV6AuVBVJTABFHYzu
-        t8qUEElQAimRAiXJVLSU6gYpd94klpSa5/01XUG04oScAN60rqOhDg+HQyUFhmCAdabvm7ZLChA1
-        rHwo2I5CPAMnBQknMVA1LROiSpVRRJZjRN3iGIWtKIxcMTlUQUiEchID3W9nICB+AlQuCOjaBtYe
-        MELGxD2Pn5RrHEad2zPwEO+45IIHe/n7B+ReWPCIny4Y+Qjie33GX+WaoDlqlYaG+2a0/nZ2NLDx
-        Oz/lgoZ7HIDMiSfcQE/I8WY46uhC/wcKA6wSJvq1HNphCBRlMxza4LFbbjhGPjR9wH8HHY+UzA4e
-        QdfDARQOUcukEc1WyTXi1WKs9rUtU/efw3/Mc+9T/3EDh7pW72cPRJ4Dijq+NQ9oz0GIpsGJMJyU
-        qzoJA0U0KlZVVxjD1A1GZHWRgUiHjIkUnjVhRa7IchIG3ZqWPQZ51oVXq0CexGEGobCdXvIf/hBB
-        JyQjEbg7EP7B+zPPh6SxbD/+76OHc6CQ4yQCSRTUHO/XL4D/70115I/B6Kf3kk6A/hiFoDF/oeOb
-        tsowlEMobto3sSMU6QKSZ+tw4zkm/jigQWMSANUwUBCslYyCGxxarjQEHZF5Kiwcd6V3He6gOw/A
-        LSJjjQEWiK7nh2M4RkwNGj+Q+br1HJkCXA4kvrfaZxinyjMScQalZT8halFeshC1khuUKAlVmmij
-        3YzustxdXsV3c/JAVWExOMuAZREwSGfAsrAcxEHQwpcpVqO+2w7Bqro4qR4+omkvCFooDJG/HYN3
-        7esgxOx73EAz4hEmw9Bodjqg3Rt1SA3al2a3Dur94eDNdsfX0saGx4KwuLv4DY83Q5D80MJWRE5H
-        osWIliIxoimLjGxKFmMKomLxnKzrPLwsLYdVPVFackzL3SB2pPsBX6nMRsWSCcDsZWPiU5vaBDmm
-        F8vMw8QO0WS95nYFzctp4P0x6+AM2+/A2V3EezcgEekYuqBOehP8Dure9ZE5zt2jXburyk8iQ9It
-        QZesKqMgTmdERYGMblYgoygsr/AG4lGVT6qgbERPkJLxm+pCxxuTWhn8XaeOfe1GI1vNOJGM2IRF
-        Sbm4twO4gIH2/sfrfeRYtO9L6y3s6H3qKyTHHHf4MgVuFxRktDOabrMVCpnhtoyO43/J9BfXQdG6
-        yOtk3M2DEIOA7fWqg1fRx7IRt10BsP5JB87T2UXKjY+Qq/s28sGtFyJnYwAduiZQ8SU5Nr7j15k8
-        z3+AQ076tIAbaHNnNpn7QJv5ZJGJK/Bw/2ZW2a0XzOwQOnYYv4p0z3OZwVx3bAMcxWn/CV/uC6JZ
-        YMpCRYA8azA8ZHHEo1QVRmYNyBgGb0kcr1QrfPVATPebt7gfpjh4LNy8xZ4XghYZkVV/wufNSYvv
-        m5JmLC73Hr7wwj7pLcanIN6yqoLAQAQNRjSQzMhV3mAEU9KrCieY8OCcXZqoyQxfuGUDGvA5ADUU
-        /sTKtknau5ZzTo3day5jHGxpbTZHUUsdtQ85GzvLFcMpg6kzmFO5y+VGhxS/1PErkwSevoht/gEs
-        3E6bHxLALNZwpOxR9vZhr0zBLSUuD8Qtczq3nmMuFI9iR7E7B3blSaxQ3lLmbfc42XnWuaPolQ69
-        Q6QOvpKX7k4EOaeOjo+lOD52nNJRjy7vwJVD5s62OxUllBKaQOiuzHJJRjcog+kymMdNoSmFZaPw
-        SB+R2mJKYFoEpmmLSwAgFz8bmwKYCOCusuQjMSzlWC8lMBsCjzPFJRrypeDlCbyy5QkpfZnQd2wc
-        XJoRYMpdrrgr3UAwHZJLb0juWOio2OUWtUKI3XHRbakqDyh7WbF3UHgBt8JHx4MpqJmCevQs31IP
-        yVEYM4Ex7TmYH14WaZhy+TCFxsYUuqOhozEKxe2cuNGwhLKZUzZpJEL5+0j8fXjxK+LqL3ldfOgg
-        uxyRl8NKrIdWnRk8xqHXxfclVKJdBBLQ22s13Hjd69qhMYkDr2vUPddFTgx3i3PAuwPWSfsa3dEB
-        rD3gDwuwGvhjb7EK7gI08u8RK+Gexk7DfrJN5JrAR3a04+BJlLC8DJGFKTEN1mREEXKMovAWA6FA
-        dozmJbmiJ1HSrcUhohJEZGE3IlwkPEnqFD2KDURUB8aulqz6U9zhnjt+T0jUdAXI2Qeq0s79fB5s
-        x7Hh9HWVWztaSP/TaII+70kM6C8/L1VwTmJEVxRFN1jECEhnsZJAhYE6W2VkJFs8YkVd5KwDzVe6
-        gGxZUTt/gDQdZJCPtw2g+mHwAkdT/bxxUqKALHOvrblz5FDp4nxzjkiG2Ij2fFl7uB8blS3rbOcP
-        FfUJOp5bg0tDM3cXm4a+yMm6kIBP6n3tM4boF5YHd4zMz+C+O/yKGbi3n6bQ/wGGKCBGg+TqozMn
-        i33HsOdRQy7Cd0Ta2i52f7FNAZ+GyED2E/6o/bF8/fqjmLwkcmexYFuGmfJH3aUs2E5EVMdZF6kA
-        uF5oWzZJXXmgZTs4cCMXhmYhIlusAu4KkId/SbLisPq6N1aRTiXZvfiNylR3PA/iuPpqxyJFDgfr
-        besMdZvvKNrtMTdV3Jkxxm5/Pdlh5jL2eJBUNSRUkRhD5hAjoqrI6IrEMrKoQFFiOamCkraL6I/a
-        J+yDvZEMOjxoz8XOlv3QDsCD5zvmT3ttN3TcuqeGpCoeJ7HASgJvVUSeqUKDZ0QJYRZMxWAkVkCC
-        VBUs1jATWNAGj7F7yqTMQnyIlAsWRj40fcB/Bx1stgB+HqDrueHEKcwG1ycS0L6LHlp2AGzxMHIB
-        wOs2t1gFENB+HwBtCh2HqcNZSQhQ77/F7ipWHgRwNOMSk/DtWrtedj8g3X8PHRyJlgOCltY5hw5E
-        vmX+IGiRKwKa50D/xA0mCwtB+/4MQpBnx/CdLaiw7GECsLv4MFsCJF6RFYXTGSTKFiPqHMcouq4z
-        pmUoIqwiThcStxjs3Z2BgBy7g+QzA/yT/x28vjpOAwrOwcOD9vg9exLy7BQ8oCD86Xkm+I/5Ysu+
-        pWNA/AJSC4B7bscB3xx84y+5zEO5uVRm4URq6s2bMzCTYx+i7rlBiBxnmUto4tPGzxvphU2XAjxM
-        kMu0g2CO4otLPqK0xBHSwpcpViMx2E4IGx2TREhUVLIXIS0Uhsjfzsi79nVKBuo7ShpohlwTJZMy
-        Gqo9ra721IYKBu1Bs9PuNTXQGTWA1hwuksOMCob4xr7UvfmMFINI1xxf+QfowhA/l+APfExlsavv
-        KsW/gU49Gj2reavSpcu7qJAVBQ47owzPSRwjIqXK6GTD26oIFUkyq5wiwAPpWeiLHHV6NvTg5xm7
-        xy1WkB+rIpwVOuR4sNm4zs3Kzzogcf0T6Wp7Ncq2rChaf/OTSjbVda/A6PubUqIRMiau53gLPVqc
-        GUvNflvQbjNP+8xtOAkeVOFEkcPIIBFHNaJFMt/IELEfYXGWwPGiJCVVDfXuG9HPNUOA4muG8gBQ
-        777daKsJFikWiiNIyNpRORWEVme7d1sKEFBoOfavExMdp1Z7XBKBbr1RagK6RsNzoWP+M0hh/KvQ
-        YqB2/+yVGgV1Cv/y3GvcHdnqwT7Tbi8KQqcXW1JcHhAc99mBUzCYQBzvGGge2gZ0gmypyLWVuCu3
-        kbhrbKiCOkX446CLQ4uZF9ghxN+YcoIr1zTEsfCAL1Nm+T1YiI5JqpmKsmQbLGgT5JhebPbiYWKH
-        aLLekSskXk4D749ZJ2PYfk8GcqwkLrTGn71HBmjQNb2/wI3vzWdAvQFqY7hxVn5BsGSTZQWDZQxI
-        SqgMQWEUU5IYSeBNnmc5mUXcEYFkujBsyXTmDYbUg8rTFjyiXJyLi53m46xk5FowOsN6bMKhpGB0
-        sJM5RMtnTPEgIehNbAiaMh7RQTnHQ52OkZtG0FFYIEZfe/04IPaeWM3uHkqtMnyq64u9TqZ+f8w6
-        EPXRMUB0BrcqGDXxU7lXQbtXB5/4A6b/EBjOjACcIf+Lwis8J5kVpmLqJiPyOOaQK7LBcEgRBNwm
-        Snw1CYJ2NMc6Kwa2Rp/5YwA/DaD1O99G7X5PIwyc3P+VVUKKoJC+Q5kKBGdQAhx3xnsO+aPgnRKc
-        TEHuVeAMAFQZIb4mrwAAlMMUnAGCAtmCDFQgy8RCcQjYslZBKQigEkBCAuoIlBmAInuC1BFID4JU
-        V1w7JwSnA0AdgYUrWNh44HQCqAQU3A4I1A6kBEF8OUIBIDgdAGoHFvEAtQNlloAiAwA+cdQOpAFB
-        sZ0BCkFaEMSv51YACCgAKQBQXVusnQJQTgDiC4goAGUBoMijxNQPSAWCco8SUwAKHhLSIaK0IKCV
-        AmUGoMjhIPUFUoKgyBXkFIBUAChuREABSAWA4uYEqDOYHgSFdQYpBClBUO5iAQpAwSMCqgJpQVDi
-        0lEKQMF9AVo4mBYEhc0L0ORQehDQgaKSA1Dg3ABVgVQgKMdMkgstp18UCIrtFJZBCehKM2sMpL/S
-        DL/aGaFS6nVmtixBlj8GTjAGBdWAuM6v40tmdy90LK+VBh+eGqpPfDt2Q/C657lRw6rXF8eDjcb1
-        7m40j+juh+vONbghu/79DtQg8AwbX3vwdquVxKM+9dBP6P+4Ag3kQPwKvdmBRTWfoGsgE0zxSb4N
-        nQC/cucWflZzf2178w3A9tuPJWmZu8wXXa/AqmQgXWJ4k8PYiQLLyJCrMlKF43VDF1leRwdi1yWa
-        I+7ch359L8kkzYnPRTTgU4TEOnVdo+75U3v1rFfkkVPAu/Z1+GK2g9oN340GutCFY8yGFvpzwgN+
-        2fNCRP7GdzN+jjaj7OAuemncX5ES3NPMt+zhK9WqUoGIQZzOMyKHGdErEs/IFhINHooWD5MWQswe
-        jy2jFhSP88gH5YPykQ4ff/uv/wcCm4nVNDgCAA==
+      string: "[\n  {\n    \"symbol\": \"NVDA\",\n    \"senateID\": \"P000603\",\n
+        \   \"disclosureDate\": \"2026-11-25\",\n    \"transactionDate\": \"2026-11-05\",\n
+        \   \"firstName\": \"Rand\",\n    \"lastName\": \"Paul\",\n    \"office\":
+        \"Paul, Rand (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Self\",\n
+        \   \"assetDescription\": \"NVIDIA Corporation - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/\"\n
+        \ },\n  {\n    \"symbol\": \"NVDA\",\n    \"senateID\": \"P000603\",\n    \"disclosureDate\":
+        \"2026-11-25\",\n    \"transactionDate\": \"2026-11-07\",\n    \"firstName\":
+        \"Rand\",\n    \"lastName\": \"Paul\",\n    \"office\": \"Paul, Rand (Senator)\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"NVIDIA Corporation - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/\"\n
+        \ },\n  {\n    \"symbol\": \"NVDA\",\n    \"senateID\": \"P000603\",\n    \"disclosureDate\":
+        \"2026-11-25\",\n    \"transactionDate\": \"2026-11-09\",\n    \"firstName\":
+        \"Rand\",\n    \"lastName\": \"Paul\",\n    \"office\": \"Paul, Rand (Senator)\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"NVIDIA Corporation - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-06\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"Underlying Asset of Summa I LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-26\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"comment\": \"Underlying
+        Asset of Hedge Holdings LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-26\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        Asset of Summa I LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-26\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"comment\": \"Underlying
+        Asset of LarryMae Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-26\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        asset of Other One LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-26\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        asset of 3M's Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-26\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-26\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-26\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        Asset of Hedge Holdings LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        Asset of Summa I LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-06\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"Underlying Asset of LarryMae Partners LLC\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        Asset of LarryMae Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"Underlying
+        asset of Other One LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"Underlying
+        asset of 3M's Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        Asset of Hedge Holdings LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        Asset of Summa I LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        Asset of LarryMae Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"Underlying
+        asset of Other One LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-06\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"Underlying
+        asset of 3M's Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Four Winds LLC Company: MH Four Winds LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-06\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-04\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 -
+        $15,000\",\n    \"comment\": \"Underlying Asset of Peter L. Malkin Family
+        2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-28\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Hedge Holdings LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-28\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of LarryMae Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-28\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-28\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-30\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Alabama Toll Rd Brdg & Tunl Auth Revenue Bond Rate/Coupon: 5.0% Matures:
+        2032-10-01\",\n    \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Texas Wtr Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2033-10-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Colorado Health Facs Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2029-11-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-13\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Illinois St General Obligation Bond Rate/Coupon: 5.0% Matures: 2029-03-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-08\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Ohio St Wtr Dev Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2040-12-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Connecticut St General Obligation Bond Rate/Coupon: 5.0% Matures: 2038-01-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$100,001 - $250,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Connecticut St General Obligation Bond Rate/Coupon: 5.25% Matures: 2039-10-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"New Jersey St Transntr Fd Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2041-06-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Philadelphia PA General Obligation Bond Rate/Coupon: 5.0% Matures: 2027-10-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$100,001 - $250,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Philadelphia PA General Obligation Bond Rate/Coupon: 5.0% Matures: 2036-10-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-06\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"WBD\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"Non-discretionary
+        transaction to Filer as part of Paramount acquisition of WBD\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Illinois St General Obligation Bond Rate/Coupon: 5.0% Matures: 2029-05-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-06\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Missouri St Hwys & Trans Commn St Rd Revenue Bond Rate/Coupon: 5.0% Matures:
+        2030-05-01\",\n    \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$100,001 - $250,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-06\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"North Tex Twy Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2031-01-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$100,001 - $250,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-06\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Huntsville Ala Health Care Auth Revenue Bond Rate/Coupon: 5.0% Matures:
+        2035-06-01\",\n    \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-06\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Grand Prairie Tex Indpt Sch Dist Revenue Bond Rate/Coupon: 5.0% Matures:
+        2031-02-15\",\n    \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-28\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Illinois St General Obligation Bond Rate/Coupon: 5.0% Matures: 2031-02-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-26\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Indiana St Fin Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2035-11-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-22\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Idaho St Tax Revenue Bond Rate/Coupon: 4.0% Matures: 2027-06-30\",\n    \"assetType\":
+        \"Municipal Security\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$500,001
+        - $1,000,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-21\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Barbers Hill TX Independent Sch Revenue Bond Rate/Coupon: 5.0% Matures:
+        2027-02-15\",\n    \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$100,001 - $250,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-16\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Texas Transn Commn General Obligation Mobility Bond Rate/Coupon: 5.0% Matures:
+        2039-10-01\",\n    \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"New Jersey Economic Dev Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2032-06-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Harris Cnty Tex Cultural Ed Facs Revenue Bond Rate/Coupon: 5.0% Matures:
+        2033-12-01\",\n    \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/\"\n
+        \ },\n  {\n    \"symbol\": \"GS\",\n    \"senateID\": \"C001098\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-11-11\",\n    \"firstName\":
+        \"Ted\",\n    \"lastName\": \"Cruz\",\n    \"office\": \"Ted Cruz\",\n    \"district\":
+        \"TX\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Goldman Sachs
+        Group, Inc. (The) Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/\"\n
+        \ },\n  {\n    \"symbol\": \"HYBB\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-11-17\",\n    \"transactionDate\": \"2026-10-21\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares BB Rated Corporate Bond ETF\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/\"\n
+        \ },\n  {\n    \"symbol\": \"MBB\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-11-17\",\n    \"transactionDate\": \"2026-10-21\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares MBS ETF\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/\"\n
+        \ },\n  {\n    \"symbol\": \"CMBS\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-11-17\",\n    \"transactionDate\": \"2026-10-21\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares CMBS ETF\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale
+        (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/\"\n
+        \ },\n  {\n    \"symbol\": \"TLH\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-11-17\",\n    \"transactionDate\": \"2026-10-21\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares 10-20 Year Treasury Bond ETF\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/\"\n
+        \ },\n  {\n    \"symbol\": \"ZTS\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2026-11-04\",\n    \"transactionDate\": \"2026-10-21\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Zoetis Inc. Class A Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2026-11-04\",\n    \"transactionDate\": \"2026-10-21\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Microsoft Corporation - Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/\"\n
+        \ },\n  {\n    \"symbol\": \"META\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2026-11-04\",\n    \"transactionDate\": \"2026-10-21\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Meta Platforms, Inc. - Class A Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2026-11-04\",\n    \"transactionDate\": \"2026-10-21\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-11-02\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Microsoft Corporation - Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/\"\n
+        \ },\n  {\n    \"symbol\": \"AMGN\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-11-02\",\n    \"transactionDate\": \"2026-10-15\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Amgen Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-19\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"FOX CHAPEL PA AREA SCH DIST GO BDS SER. 2017 Rate/Coupon: 5% Matures: 2042-02-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-08\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"MILFORD CONN GO REF BDS SER. 2021 Rate/Coupon: 5% Matures: 2031-11-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-08\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"NEW YORK ST DORM AUTH ST PERS INCOME Rate/Coupon: 5% Matures: 2036-03-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$100,001 - $250,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-01\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"STATE COLLEGE PA AREA SCH DIST GO Rate/Coupon: 5% Matures: 2044-05-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-08\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"UNIVERSITY CONN GO BDS SER. 2022 Rate/Coupon: 5% Matures: 2032-05-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"PENNSYLVANIA ST TPK COMMN TPK REV BDS Rate/Coupon: 5% Matures: 2053-12-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-20\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"GS Managed Structured Note Strategy MSCI EAFE Linked Note\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$250,001 - $500,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"GS Managed Structured Note Strategy MSCI EAFE Linked Note\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"GS Managed Structured Note Strategy MSCI EAFE Linked Note\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$250,001 - $500,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-06\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"UNIV PITTSBURGH OF THE COMWLTH REV Rate/Coupon: 5% Matures: 2036-02-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$100,001 - $250,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-09-30\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"POTTSVILLE PA HOSP AUTH HOSP REV Rate/Coupon: 5% Matures: 2041-07-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$100,001 - $250,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-19\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"PHILADELPHIA PA AUTH FOR INDL DEV CITY Rate/Coupon: 5% Matures: 2036-05-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$50,001 - $100,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-19\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"PITTSBURGH & ALLEGHENY CNTY PA SPORTS & EXHIB AUTH REV Rate/Coupon: 5% Matures:
+        2031-02-01\",\n    \"assetType\": \"Municipal Security\",\n    \"type\": \"Sale
+        (Full)\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-13\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"DAUPHIN CNTY PA GO NTS SER. 2024B Rate/Coupon: 5% Matures: 2044-11-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-13\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"VERMONT EDL & HEALTH BLDGS FING AGY REV Rate/Coupon: 5% Matures: 2049-11-01\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-08\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"ST JOSEPH CNTY INDIANA HOSP AUTH HOSP REV HOSP REV BDS BEACON HEALTH SYSTEM
+        SER.2013C Rate/Coupon: 5% Matures: 2036-08-15\",\n    \"assetType\": \"Municipal
+        Security\",\n    \"type\": \"Sale (Full)\",\n    \"amount\": \"$100,001 -
+        $250,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-08\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"DARIEN CONN GO BDS SER. 2020 Rate/Coupon: 5% Matures: 2028-08-01\",\n    \"assetType\":
+        \"Municipal Security\",\n    \"type\": \"Sale (Full)\",\n    \"amount\": \"$50,001
+        - $100,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-08\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"ESSEX CONN GO BDS SER. 2017 Rate/Coupon: 3% Matures: 2029-09-15\",\n    \"assetType\":
+        \"Municipal Security\",\n    \"type\": \"Sale (Full)\",\n    \"amount\": \"$250,001
+        - $500,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-10-29\",\n    \"transactionDate\": \"2026-10-08\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"HEMPFIELD PA SCH DIST LANCASTER CNTY Rate/Coupon: 5% Matures: 2051-04-15\",\n
+        \   \"assetType\": \"Municipal Security\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"Underlying Asset of Summa I LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-18\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 -
+        $50,000\",\n    \"comment\": \"Underlying Asset of LarryMae Partners LLC.
+        Name change \u2013 previously reported as Oncology Institute, Inc. (TOI).\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"Underlying Asset of Hedge Holdings LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 -
+        $15,000\",\n    \"comment\": \"Underlying Asset of Hedge Holdings LLC. Name
+        change \u2013 previously reported as Oncology Institute, Inc. (TOI).\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-22\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 -
+        $50,000\",\n    \"comment\": \"Underlying Asset of Hedge Holdings LLC. Name
+        change \u2013 previously reported as Oncology Institute, Inc. (TOI).\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-21\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Hedge Holdings LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-18\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 -
+        $50,000\",\n    \"comment\": \"Underlying Asset of Hedge Holdings LLC. Name
+        change \u2013 previously reported as Oncology Institute, Inc. (TOI).\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-22\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 -
+        $15,000\",\n    \"comment\": \"Underlying Asset of Peter L. Malkin Family
+        9 LLC. Name change \u2013 previously reported as Oncology Institute, Inc.
+        (TOI).\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-21\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-18\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 -
+        $15,000\",\n    \"comment\": \"Underlying Asset of Peter L. Malkin Family
+        9 LLC. Name change \u2013 previously reported as Oncology Institute, Inc.
+        (TOI).\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-21\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Summa I LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"ZdP Investments Fund I, LP Company: ZdP Investments
+        Fund I, LP (Palo Alto, CA) Description: Private Equity Fund\",\n    \"assetType\":
+        \"Other\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n
+        \   \"comment\": \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 -
+        $15,000\",\n    \"comment\": \"Underlying Asset of Peter L. Malkin Family
+        2000 LLC. Name change \u2013 previously reported as Oncology Institute, Inc.
+        (TOI).\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-22\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 -
+        $50,000\",\n    \"comment\": \"Underlying Asset of Peter L. Malkin Family
+        2000 LLC. Name change \u2013 previously reported as Oncology Institute, Inc.
+        (TOI).\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-21\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-21\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"GCP Captivate Secondary LP Company: Captivate
+        Network (New York, NY) Description: Media Company\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Full)\",\n    \"amount\": \"$500,001 - $1,000,000\",\n
+        \   \"comment\": \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-18\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 -
+        $50,000\",\n    \"comment\": \"Underlying Asset of Peter L. Malkin Family
+        2000 LLC. Name change \u2013 previously reported as Oncology Institute, Inc.
+        (TOI).\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-17\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"A-IC, a series of A-ST Opportunity Funds LLC Company:
+        Intercom, Inc (New York, NY) Description: Messaging Software\",\n    \"assetType\":
+        \"Other\",\n    \"type\": \"Sale (Full)\",\n    \"amount\": \"$50,001 - $100,000\",\n
+        \   \"comment\": \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-21\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family
+        9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family
+        9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Other One LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"ZdP Investments Fund I, LP Company: ZdP Investments
+        Fund I, LP (Palo Alto, CA) Description: Private Equity Fund\",\n    \"assetType\":
+        \"Other\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"Underlying asset of 3M's Partners LLC, owned through Peter
+        L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of 3M's Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"ZdP Investments Fund I, LP Company: ZdP Investments
+        Fund I, LP (Palo Alto, CA) Description: Private Equity Fund\",\n    \"assetType\":
+        \"Other\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"Underlying Asset of 3M's Partners LLC\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of New Things Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-22\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 -
+        $15,000\",\n    \"comment\": \"Underlying Asset of Magnifique LLC. Name change
+        \u2013 previously reported as Oncology Institute, Inc. (TOI).\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-18\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 -
+        $15,000\",\n    \"comment\": \"Underlying Asset of Magnifique LLC. Name change
+        \u2013 previously reported as Oncology Institute, Inc. (TOI).\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"Underlying Asset of LarryMae Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"STLN\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-22\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Starling Oncology, Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 -
+        $50,000\",\n    \"comment\": \"Underlying Asset of LarryMae Partners LLC.
+        Name change \u2013 previously reported as Oncology Institute, Inc. (TOI).\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-10-26\",\n    \"transactionDate\": \"2026-09-21\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of LarryMae Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/\"\n
+        \ },\n  {\n    \"symbol\": \"WMB\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-10-22\",\n    \"transactionDate\": \"2026-09-08\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Williams Companies, Inc. (The) Common Stock\",\n    \"assetType\": \"Stock
+        Option\",\n    \"type\": \"Sale (Full)\",\n    \"amount\": \"$250,001 - $500,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6aa5ccb2-ff27-491a-9314-778b9ab37964/\"\n
+        \ },\n  {\n    \"symbol\": \"APTV\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-25\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Aptiv PLC Ordinary Shares\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/\"\n
+        \ },\n  {\n    \"symbol\": \"MU\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-24\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Micron Technology, Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/\"\n
+        \ },\n  {\n    \"symbol\": \"TLH\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-21\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares 10-20 Year Treasury Bond ETF\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/\"\n
+        \ },\n  {\n    \"symbol\": \"VEA\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Vanguard Developed Markets Index Fund - ETF Shares\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 -
+        $15,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/\"\n
+        \ },\n  {\n    \"symbol\": \"SPYM\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Tradr 2X Long SPY Monthly ETF\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/\"\n
+        \ },\n  {\n    \"symbol\": \"EFA\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares MSCI EAFE ETF\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale
+        (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/\"\n
+        \ },\n  {\n    \"symbol\": \"MU\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Micron Technology, Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/\"\n
+        \ },\n  {\n    \"symbol\": \"CSCO\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-24\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Cisco Systems, Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/\"\n
+        \ },\n  {\n    \"symbol\": \"CMBS\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares CMBS ETF\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/\"\n
+        \ },\n  {\n    \"symbol\": \"O\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-24\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Realty Income Corporation Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/\"\n
+        \ },\n  {\n    \"symbol\": \"XTWO\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-21\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"BondBloxx Bloomberg Two Year Target Duration US Treasury ETF\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/\"\n
+        \ },\n  {\n    \"symbol\": \"GIGB\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Goldman Sachs Access Investment Grade Corporate Bond ETF\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/\"\n
+        \ },\n  {\n    \"symbol\": \"JMBS\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Janus Henderson Mortgage-Backed Securities ETF\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/\"\n
+        \ },\n  {\n    \"symbol\": \"XFIV\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"BondBloxx Bloomberg Five Year Target Duration US Treasury ETF\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/\"\n
+        \ },\n  {\n    \"symbol\": \"MBB\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares MBS ETF\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/\"\n
+        \ },\n  {\n    \"symbol\": \"IEF\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares 7-10 Year Treasury Bond ETF\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/\"\n
+        \ },\n  {\n    \"symbol\": \"TLH\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-10-21\",\n    \"transactionDate\": \"2026-09-09\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares 10-20 Year Treasury Bond ETF\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"F000479\",\n    \"disclosureDate\":
+        \"2026-10-07\",\n    \"transactionDate\": \"2026-09-16\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Fetterman\",\n    \"office\": \"John Fetterman\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"DELL INTL LLC/EMC CORP Rate/Coupon: 5.6% Matures: 2033-09-15\",\n    \"assetType\":
+        \"Corporate Bond\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001
+        - $15,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/0541be4f-4f96-4d84-8d6f-d349f218bb2a/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"F000479\",\n    \"disclosureDate\":
+        \"2026-10-07\",\n    \"transactionDate\": \"2026-09-15\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Fetterman\",\n    \"office\": \"John Fetterman\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"DELL INTL LLC/EMC CORP Rate/Coupon: 5.6% Matures: 2033-09-15\",\n    \"assetType\":
+        \"Corporate Bond\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001
+        - $15,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/0541be4f-4f96-4d84-8d6f-d349f218bb2a/\"\n
+        \ },\n  {\n    \"symbol\": \"JPM\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-10-01\",\n    \"transactionDate\": \"2026-09-04\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"JP Morgan Chase & Co. Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/\"\n
+        \ },\n  {\n    \"symbol\": \"ADI\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-10-01\",\n    \"transactionDate\": \"2026-09-04\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Analog Devices, Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/\"\n
+        \ },\n  {\n    \"symbol\": \"V\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-10-01\",\n    \"transactionDate\": \"2026-09-04\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Visa Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/\"\n
+        \ },\n  {\n    \"symbol\": \"V\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-10-01\",\n    \"transactionDate\": \"2026-09-04\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Visa Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/\"\n
+        \ },\n  {\n    \"symbol\": \"JPM\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-10-01\",\n    \"transactionDate\": \"2026-09-04\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"JP Morgan Chase & Co. Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"J000312\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-14\",\n    \"firstName\":
+        \"James Conley\",\n    \"lastName\": \"Justice, II\",\n    \"office\": \"Justice
+        II,  James Conley (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Self\",\n
+        \   \"assetDescription\": \"Greenbrier Hotel Corporation and Affiliates Company:
+        Greenbrier Hotel Corporation and Affiliates (White Sulphur Springs, WV) Description:
+        Hospitality\",\n    \"assetType\": \"Non-Public Stock\",\n    \"type\": \"Sale
+        (Partial)\",\n    \"amount\": \"Over $50,000,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/0a93a20c-2a0f-4979-80ca-cc2f61297527/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Not Fade Away LLC Company: Not Fade Away LLC (New
+        York, NY) Description: Hedge Fund\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"Underlying
+        Asset of Other One LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Days Between LLC Company: Days Between LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"comment\":
+        \"Underlying Asset of Summa I LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Days Between LLC Company: Days Between LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of New Things Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Other One LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Hedge Holdings LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Summa I LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"Underlying Asset of LarryMae Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying asset of 3M's Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Not Fade Away LLC Company: Not Fade Away LLC (New
+        York, NY) Description: Hedge Fund\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        Asset of Hedge Holdings LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family
+        9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"Underlying Asset of New Things Partners LLC\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n
+        \   \"comment\": \"Underlying Asset of Other One LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n
+        \   \"comment\": \"Underlying Asset of Hedge Holdings LLC\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$50,001 - $100,000\",\n
+        \   \"comment\": \"Underlying Asset of Summa I LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$50,001 - $100,000\",\n
+        \   \"comment\": \"Underlying Asset of LarryMae Partners LLC\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Not Fade Away LLC Company: Not Fade Away LLC (New
+        York, NY) Description: Hedge Fund\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"comment\": \"Underlying
+        Asset of Summa I LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"Underlying Asset of 3M's Partners LLC\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n
+        \   \"comment\": \"Underlying asset of 3M's Partners LLC, owned through Peter
+        L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$250,001 - $500,000\",\n
+        \   \"comment\": \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"MH Built to Last LLC Company: MH Built to Last
+        LLC (New York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$100,001 - $250,000\",\n
+        \   \"comment\": \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Not Fade Away LLC Company: Not Fade Away LLC (New
+        York, NY) Description: Hedge Fund\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"comment\": \"Underlying
+        Asset of LarryMae Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Not Fade Away LLC Company: Not Fade Away LLC (New
+        York, NY) Description: Hedge Fund\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"Underlying
+        Asset of 3M's Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Not Fade Away LLC Company: Not Fade Away LLC (New
+        York, NY) Description: Hedge Fund\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Not Fade Away LLC Company: Not Fade Away LLC (New
+        York, NY) Description: Hedge Fund\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 2000 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Not Fade Away LLC Company: Not Fade Away LLC (New
+        York, NY) Description: Hedge Fund\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"comment\":
+        \"Underlying Asset of Peter L. Malkin Family 9 LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Blumenthal,
+        Richard (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Days Between LLC Company: Days Between LLC (New
+        York, NY) Description: Partnership\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Underlying
+        Asset of New Things Partners LLC\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/\"\n
+        \ },\n  {\n    \"symbol\": \"WFC-PY\",\n    \"senateID\": \"M000355\",\n    \"disclosureDate\":
+        \"2026-09-21\",\n    \"transactionDate\": \"2026-09-01\",\n    \"firstName\":
+        \"Mitch\",\n    \"lastName\": \"McConnell\",\n    \"office\": \"Mitch McConnell\",\n
+        \   \"district\": \"KY\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Wells Fargo & Company Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"Dividend
+        reinvestment\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/028aef33-dc0d-44a1-992f-aa35ee42685b/\"\n
+        \ },\n  {\n    \"symbol\": \"WMB\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-09-17\",\n    \"transactionDate\": \"2026-08-20\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Williams Companies, Inc. (The) Common Stock\",\n    \"assetType\": \"Stock
+        Option\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b999bc0e-3eb0-4ca9-ab07-8e8f2e04b41f/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-09-17\",\n    \"transactionDate\": \"2026-08-04\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Electronic Arts Inc. (EA)\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"Sale due to corporate transaction\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b999bc0e-3eb0-4ca9-ab07-8e8f2e04b41f/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-09-17\",\n    \"transactionDate\": \"2026-08-14\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"AvalonBay Communities, Inc. Common Stock (AVB) (Exchanged) VMRK - Vivmark
+        Residential Common Shares of Beneficial Interest (Received)\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Exchange\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b999bc0e-3eb0-4ca9-ab07-8e8f2e04b41f/\"\n
+        \ },\n  {\n    \"symbol\": \"WMB\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-09-17\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Williams Companies, Inc. (The) Common Stock\",\n    \"assetType\": \"Stock
+        Option\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"All transactions notified to Filer on September 1, 2026\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b999bc0e-3eb0-4ca9-ab07-8e8f2e04b41f/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"K000383\",\n    \"disclosureDate\":
+        \"2026-09-14\",\n    \"transactionDate\": \"2026-08-05\",\n    \"firstName\":
+        \"Angus\",\n    \"lastName\": \"King\",\n    \"office\": \"Angus King\",\n
+        \   \"district\": \"ME\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"EA - Electronic Arts Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e67c6e56-c81e-4e74-b960-849a460165e2/\"\n
+        \ },\n  {\n    \"symbol\": \"OTIS\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-09-11\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Otis Worldwide Corporation Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/\"\n
+        \ },\n  {\n    \"symbol\": \"SPYM\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-09-11\",\n    \"transactionDate\": \"2026-08-20\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Tradr 2X Long SPY Monthly ETF\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/\"\n
+        \ },\n  {\n    \"symbol\": \"IJR\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-09-11\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares Core S&P Small-Cap ETF\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/\"\n
+        \ },\n  {\n    \"symbol\": \"AVUV\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-09-11\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Avantis U.S. Small Cap Value ETF\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/\"\n
+        \ },\n  {\n    \"symbol\": \"FSLR\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-09-11\",\n    \"transactionDate\": \"2026-08-13\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"First Solar, Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/\"\n
+        \ },\n  {\n    \"symbol\": \"IVV\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-09-11\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"iShares Core S&P 500 ETF\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/\"\n
+        \ },\n  {\n    \"symbol\": \"JNJ\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-09-11\",\n    \"transactionDate\": \"2026-08-20\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Johnson & Johnson Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/\"\n
+        \ },\n  {\n    \"symbol\": \"WWSYX\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-09-11\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Westwood Quality SmallCap Fund - Westwood Quality SmallCap Fund Ultra Shares\",\n
+        \   \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/\"\n
+        \ },\n  {\n    \"symbol\": \"CEG\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-09-11\",\n    \"transactionDate\": \"2026-08-13\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Constellation Energy Corporation - Common Stock When-Issued\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 -
+        $15,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"F000479\",\n    \"disclosureDate\":
+        \"2026-09-09\",\n    \"transactionDate\": \"2026-08-18\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Fetterman\",\n    \"office\": \"John Fetterman\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"TRANSCANADA PIPELINES LTD SER 2026-A Rate/Coupon: 6.125% Matures: 2056-10-17\",\n
+        \   \"assetType\": \"Corporate Bond\",\n    \"type\": \"Purchase\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a0431e36-2161-4e97-b99a-74a966d7193a/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"B001288\",\n    \"disclosureDate\":
+        \"2026-09-09\",\n    \"transactionDate\": \"2026-08-18\",\n    \"firstName\":
+        \"Cory\",\n    \"lastName\": \"Booker\",\n    \"office\": \"Cory Booker\",\n
+        \   \"district\": \"NJ\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"webAI, Inc. Company: webAI, Inc. (Austin, TX) Description: Technology Company\",\n
+        \   \"assetType\": \"Non-Public Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$50,001 - $100,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/\"\n
+        \ },\n  {\n    \"symbol\": \"NVDA\",\n    \"senateID\": \"B001288\",\n    \"disclosureDate\":
+        \"2026-09-09\",\n    \"transactionDate\": \"2026-08-11\",\n    \"firstName\":
+        \"Cory\",\n    \"lastName\": \"Booker\",\n    \"office\": \"Cory Booker\",\n
+        \   \"district\": \"NJ\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"NVIDIA Corporation - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/\"\n
+        \ },\n  {\n    \"symbol\": \"NFLX\",\n    \"senateID\": \"B001288\",\n    \"disclosureDate\":
+        \"2026-09-09\",\n    \"transactionDate\": \"2026-08-11\",\n    \"firstName\":
+        \"Cory\",\n    \"lastName\": \"Booker\",\n    \"office\": \"Cory Booker\",\n
+        \   \"district\": \"NJ\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Netflix, Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/\"\n
+        \ },\n  {\n    \"symbol\": \"MCD\",\n    \"senateID\": \"B001288\",\n    \"disclosureDate\":
+        \"2026-09-09\",\n    \"transactionDate\": \"2026-08-11\",\n    \"firstName\":
+        \"Cory\",\n    \"lastName\": \"Booker\",\n    \"office\": \"Cory Booker\",\n
+        \   \"district\": \"NJ\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"McDonald's Corporation Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/\"\n
+        \ },\n  {\n    \"symbol\": \"AMZN\",\n    \"senateID\": \"B001288\",\n    \"disclosureDate\":
+        \"2026-09-09\",\n    \"transactionDate\": \"2026-08-11\",\n    \"firstName\":
+        \"Cory\",\n    \"lastName\": \"Booker\",\n    \"office\": \"Cory Booker\",\n
+        \   \"district\": \"NJ\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Amazon.com, Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/\"\n
+        \ },\n  {\n    \"symbol\": \"ALNY\",\n    \"senateID\": \"B001288\",\n    \"disclosureDate\":
+        \"2026-09-09\",\n    \"transactionDate\": \"2026-08-11\",\n    \"firstName\":
+        \"Cory\",\n    \"lastName\": \"Booker\",\n    \"office\": \"Cory Booker\",\n
+        \   \"district\": \"NJ\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Alnylam Pharmaceuticals, Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/\"\n
+        \ },\n  {\n    \"symbol\": \"JD\",\n    \"senateID\": \"B001288\",\n    \"disclosureDate\":
+        \"2026-09-09\",\n    \"transactionDate\": \"2026-08-11\",\n    \"firstName\":
+        \"Cory\",\n    \"lastName\": \"Booker\",\n    \"office\": \"Cory Booker\",\n
+        \   \"district\": \"NJ\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"JD.com, Inc. - American Depositary Shares\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-09-02\",\n    \"transactionDate\": \"2026-08-06\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"SDZNY- Sandoz Group AG ADR\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/\"\n
+        \ },\n  {\n    \"symbol\": \"NVDA\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-09-02\",\n    \"transactionDate\": \"2026-08-13\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"NVIDIA Corporation - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/\"\n
+        \ },\n  {\n    \"symbol\": \"NVDA\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-09-02\",\n    \"transactionDate\": \"2026-08-13\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"NVIDIA Corporation - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/\"\n
+        \ },\n  {\n    \"symbol\": \"LRCX\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-09-02\",\n    \"transactionDate\": \"2026-08-13\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Lam Research Corporation - Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/\"\n
+        \ },\n  {\n    \"symbol\": \"AMGN\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-09-02\",\n    \"transactionDate\": \"2026-08-12\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Amgen Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-29\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (2)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TIC\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"TIC SOLUTIONS INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$500,001 - $1,000,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-03\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-30\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (2)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-04\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-23\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-03\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (2)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-10\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-03\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (3)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-06\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-20\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-20\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (1)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-03\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (1)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-05\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-28\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-22\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-30\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (1)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-20\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (2)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-05\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (1)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-29\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-30\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-22\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (2)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (2)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-06\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-05\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (2)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-07\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (3)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-29\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (1)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-21\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-22\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (1)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-10\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-07-24\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC (1)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TIC\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-11\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"TIC SOLUTIONS INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$250,001 - $500,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"TKNO\",\n    \"senateID\": \"B001277\",\n    \"disclosureDate\":
+        \"2026-09-01\",\n    \"transactionDate\": \"2026-08-12\",\n    \"firstName\":
+        \"Richard\",\n    \"lastName\": \"Blumenthal\",\n    \"office\": \"Richard
+        Blumenthal\",\n    \"district\": \"CT\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ALPHA TEKNOVA INC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/paper/929216d5-5dbd-429c-858c-1e9332924627/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"C001088\",\n    \"disclosureDate\":
+        \"2026-08-28\",\n    \"transactionDate\": \"2026-08-07\",\n    \"firstName\":
+        \"Chris\",\n    \"lastName\": \"Coons\",\n    \"office\": \"Chris Coons\",\n
+        \   \"district\": \"DE\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"W.L. Gore & Associates, Inc. Company: W.L. Gore & Associates, Inc. (Newark,
+        Delaware) Description: Advanced materials manufacturing\",\n    \"assetType\":
+        \"Non-Public Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\":
+        \"$100,001 - $250,000\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/5a76ceb6-2d1d-4430-8a17-6512bcb402be/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-08-27\",\n    \"transactionDate\": \"2026-08-19\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"GS Managed Structured Note Strategy S&P 500 Linked Note\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/257795ae-e1b2-411d-b562-8fe4c2a4f2a1/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-08-27\",\n    \"transactionDate\": \"2026-08-05\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"GS Managed Structured Note Strategy S&P 500 Linked Note\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/257795ae-e1b2-411d-b562-8fe4c2a4f2a1/\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"M001243\",\n    \"disclosureDate\":
+        \"2026-08-27\",\n    \"transactionDate\": \"2026-08-05\",\n    \"firstName\":
+        \"Dave\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Dave McCormick\",\n
+        \   \"district\": \"PA\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"GS Managed Structured Note Strategy S&P 500 Linked Note\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/257795ae-e1b2-411d-b562-8fe4c2a4f2a1/\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -163,8 +1953,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -179,6 +1967,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '145460'
     status:
       code: 200
       message: OK

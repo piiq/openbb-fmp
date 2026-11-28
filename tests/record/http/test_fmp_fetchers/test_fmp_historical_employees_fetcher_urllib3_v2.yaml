@@ -12,12 +12,11 @@ interactions:
     uri: https://financialmodelingprep.com/stable/historical-employee-count?apikey=MOCK_API_KEY&limit=1&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA12QS0vEMBSF9/MrQtaT5lGmOt0V3YiiIrMTFzG904ZpHqSZqUX87/Zhqxi4EL5z
-        bk7ufd0g9DkUQrjtzbtrcI5wUTw/4O1MlT6NiA0nFYzv00WQSoGP0io4aAOjRzCREc4JSxG7ztku
-        57vF7CFoVz4dX8C7EFcz2xORrUnOeGn7Rzm/VnjfALqzKlkMRxfMofeTyhm5X7lutK1uZfz3i0UH
-        4xvXA9y4sx2zeXY1TPMjtu4c1NRYx+jbnNKu65IWVFK5Cy2CqvUFWgplJQMtZZR0XgP93YjIxrvI
-        /iAyDjdBom0JH0kdDR4CvzZv3+M31EJyAQAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"acceptanceTime\":
+        \"2026-11-03 08:05:15\",\n    \"periodOfReport\": \"2026-09-26\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"filingDate\": \"2026-11-03\",\n
+        \   \"employeeCount\": 167000,\n    \"source\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.htm\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -34,8 +33,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -50,6 +47,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '370'
     status:
       code: 200
       message: OK

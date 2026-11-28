@@ -12,13 +12,13 @@ interactions:
     uri: https://financialmodelingprep.com/stable/price-target-news?apikey=MOCK_API_KEY&limit=1&page=0&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA3WQUUvDMBSF3/crQnGgxLVZ27mtb53CEIaUrSIoPmTtxUbSpDR3lCH+d9N2G0Xx
-        IS/3nnzn3PM2IuTLPkIccyz3WjoRceI42Ti3/bQ67KUwBeQPHKFd+sy/m0ynExambB4Fs4gxlzH2
-        ev6goDHP200rLRArE3le0zSuwRoAhTIih9rNdOnFisujQXqvyxIUGi+uKgl07C9a/7G/pElKt1wY
-        yClqOw+DBaMc6QpqZRCEojudrUHRda0PlefP/UUYzEK3wFIO06QCZRe9MyDXLf6GJCnp4QQ1ubJo
-        wpFc0KRHkw59hvE+8RMvO9ylolpkkPL6A9COLekszz+Tf1bdl5cCVKKtXd7ugqm7HIROTr3XrdOu
-        K++xL2942oobOJX9p+BfqW3NFVfHVrrWMi+5vZFnhXGs6nv0/gP8W8USCQIAAA==
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"publishedDate\": \"2026-11-04T07:35:00.000Z\",\n
+        \   \"newsURL\": \"https://www.streetinsider.com/Analyst+Comments/Apple+%28AAPL%29+PT+Raised+to+%24380+at+Bernstein+SocGen+Group/27284354.html\",\n
+        \   \"newsTitle\": \"Apple (AAPL) PT Raised to $380 at Bernstein SocGen Group\",\n
+        \   \"analystName\": \"\",\n    \"priceTarget\": 380,\n    \"adjPriceTarget\":
+        380,\n    \"priceWhenPosted\": 331.9,\n    \"newsPublisher\": \"StreetInsider\",\n
+        \   \"newsBaseURL\": \"streetinsider.com\",\n    \"analystCompany\": \"Goldman
+        Sachs\"\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -35,8 +35,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -51,6 +49,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '521'
     status:
       code: 200
       message: OK

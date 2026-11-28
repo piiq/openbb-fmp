@@ -12,11 +12,10 @@ interactions:
     uri: https://financialmodelingprep.com/stable/shares-float?apikey=MOCK_API_KEY&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA02PPwvCMBDFdz9FyGyb5BJL0q2Lk4PgKA6xjU2hNZJEi4jf3cQ/4MHB8d6Pu3f7
-        BUKP1AjhcJ+ObsQ1wk2z3eDlR+10NFkDClXBWAESUagpq/nqh5y8MevR6Zg4pUopqfg5Wd1Z7U1I
-        HhMrJiRTQqqv764xRH3uhnP/T3EAmutLBXf17TuEjfESakLmeS6Dacve3UjjWzvcTCCm67UnKa8m
-        HChTnOQdnxGqPENFtL6MRf6FKqhKGyecbjwXhxeA+SGWCAEAAA==
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-11-28 02:01:35\",\n
+        \   \"freeFloat\": 99.8804,\n    \"floatShares\": 14514819489,\n    \"outstandingShares\":
+        14532200000,\n    \"source\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -33,8 +32,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -49,6 +46,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '264'
     status:
       code: 200
       message: OK
@@ -65,11 +64,10 @@ interactions:
     uri: https://financialmodelingprep.com/stable/shares-float?apikey=MOCK_API_KEY&symbol=MSFT
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA02PPw/CIBDFdz8FYbblDgot3VzcnHQzDthia2LFANoY43eX+ifxklve++Xuve2M
-        kEdaQmi4D3t3ojWhq/VyQ+cftTXRThoHrjLEjFcEq5pDDfBDDt7a5cmZmDit80pKUD9rkte98TYk
-        syxQFlzJEr62u8YQzbk9nrs/iCvUkOYLBXf1zTtDH+Ml1IyN45gH2+Sdu7GFb/rjzQZm2854luIa
-        VlYaULN0AlEL5JKrQigUgg3hELOpCmgBeR8Hmn48Z7sXLJqTJgcBAAA=
+      string: "[\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2026-11-28 18:20:00\",\n
+        \   \"freeFloat\": 99.85506,\n    \"floatShares\": 7415426570,\n    \"outstandingShares\":
+        7426190000,\n    \"source\": \"https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -86,8 +84,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -102,6 +98,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '263'
     status:
       code: 200
       message: OK

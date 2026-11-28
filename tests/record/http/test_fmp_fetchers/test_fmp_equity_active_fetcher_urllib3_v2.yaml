@@ -12,41 +12,131 @@ interactions:
     uri: https://financialmodelingprep.com/stable/most-actives?apikey=MOCK_API_KEY
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA51Zy27jNhTdz1cQWRQtOiZEipTI7uRHHKOO7IlsJ9OiC8VmEzWyFEjyTNKiP9Zt
-        f6xXeTgzJE13FCBAIlv20dW555x79es7hP6CX4RO6sftdZmf/IROktnV9OT989H7KlsrOOgHmIcv
-        x4p02x46GWaVesjKAg3TLH9Eidpm67LY7NZNWaH+Ls+Rf4VGi9PXz1rfpsVNeybDnH91rJ6raq2K
-        Jn16mTBMPSlev0497E88ic5HVydw+O/3NuDxZHWqA/ewR3ypIY/V57EqJp9+R+Oq3N2jabbNGrUx
-        gPbgbM8XDqw9SjALhPQtYOMoGUYfHHBXw0iHS7iHmQF3NRlOIjQoq/uyShsouYGUYCIdMD0cytDj
-        HUCeDs4MMrRVkVwDeZo1haprNLhNt/c1OivzTVbc1O7aEuqqLSGYEia7wI7ihY5aEiyEBjoqmtuq
-        vM/WaN4fGBAl9lxFJR6WoeSyA7x+f6jDo1gH10+LdYn6VbpRNfyR4AgbED3shy6IHFMa+MwG8WMy
-        OgwwiYc/6wgFx36gYUzSYpPVd25uEhw6+51jGVBOOtQxmQ9jAyaWREOpK9V3c8Q9D/VVWiFi1yig
-        J2EO0D2COQtkYAHtFqn+6fTCJlJG1/fznTrN00q9R5Nibd765wZyEbRtIB86lVpAHqvscDb+xYTp
-        7z9rX9ry5qntv58UjaqKJwak+Q9OQkBpqVNVOTgA9wJbcY/hns6MxvcwDYQuV9Oy2dVooda3RZmX
-        N49PNUbRVsFJKRBF3Zd11qQVsOUW7kFtuQgvcBHEB/GSXFhb7xirZ1eJfhGcYsm0a3AbcEvuAwbc
-        k2676IEFh5Lwb7fg0aXBGt/HRGdN9lxUdJ4MJq3C/ZnlVqBw0YEDp8SCMN9GbzfKSbwYGAUOsV7f
-        ltL5E5PN7gNkvgMZSCUUsIukDQdXRijAxMxeN8BOALerKlWsH9GVzmULYQMRujATRrEvAi46oF58
-        +PBBh80ENtpuXpUvt36ZN1UK/6Ivztx/n/+WNm1IQ3ByRrvgHJwlhmFAJ+vlHcAH1tBYX4naa6ax
-        SYHHXTwVOJA86JJjLiZjg6iY6ElhUbVw1wqEa9psbLeeuAwYuCyonazOkBAvDaZS03zj3Rdh0I7O
-        OQ4wzJi066gT3eVoMTNvdSAMTl6qptxV6KK8LptsfTixtlUMiAMpldinntfFtsYXUV8HC4lQ5+W4
-        Sq+PR2vgo7PPMbDVngmPoFxdRitL9/hCzy6rrIaWuUw/qT1aV4oJqANuj/g4ZCHtMmKdx0NL2JKU
-        6Dn2vLzOctW7VWne3KJYNZ/L6g4lZb5rex+mmjyFkBOhWQUX40wFjASuaCMo5kHod9GC8fDMEIM2
-        hfi+djFjKLkq0JmC+hcvI+6xFvQ86uIM3ILQY11GnWRuMTTIBFznTHKfrhUaPdznL7nxzdEy8Au7
-        DQduZWNY0E5+Np+dGznGjDHzcrspn9LWoVaEKcGlGBLqKoSwJZhjCOOryJJ0ReDpKSZWD5B0o80n
-        GCfV5uuiHggKlDjtDO4e84OwC+pJf2Kgho8Tej++BsR+1qzLDKhQ7erm0KBGXSWG1wMS+F1IMLkY
-        GWEBxCjQHa59n0OMQ1ctYfYlrIsWx0uLslE9GcQ7iAboEgaFvJ3S4H5bez9wDugUs9CjtmHgGMj+
-        2LY8EqFt1kWtbLnXRc5e6nHMhG9dGx6DGa+MdQzDOiXBewuA9kJM+gAWUFYNard4LwPYAXp6oYQf
-        4apwj+DQk11oMLi4NCyZsTdV3CfaslKXrSE8+/De0AbldgtSmzTl+s6mXi4vA/EihHfx5cQ2LvC3
-        TjHHhd7bwPBcd9vY0AMlcS5tQkgSpFOdl6eG90Jb6EqwLLLe6U7l/2P/CbLkGsEZpE0SdJpxJoul
-        kSVDHOi1nTTpv/8gQHz9tGd8AXxozRi6iNDumfyQfvsEkcw/GkipwPuRfp8NmrRRQNJKqQYl8+HF
-        fodn6zmA40yU7cukw9rgfGkOPGC5OlhtLXO+fH4YQu27GCidc8nMgLJva75v4UGymBrPF6BBjNzV
-        qDxPiyarUYxX1jjgSoYBmA4j1jzrHh5XQ8MbwFx1AzNUd1oCSY+I7hHIcP8lk13iSzK7soRZZi4Q
-        XvPL1zs5G9bA/ZABbj8XvMtIuZgaSUsQTA8hpd6P6GO7M1xUKq13MOL0AfchT5Ou9UyvXVhJ1sWJ
-        Lb4QcPg6nbST4tPTQxF4/3M2fA+lrtpIS8wOC7HnimAU6EDsDD46kRlsCKW5nlmlxWh995xvzrNC
-        VbW1rBxTFxNCMHVJbULgVq0oMvuMYqFbV/S6+o6yKgeQ9cvgeGhEcPkswdKTfpftZzwxdjbU3CLC
-        uw7hIkfCNgutz2zcWjWfLg33B45zHdc8392geflZVYfgOXtdYMa9Ll2ziqYjizMZvb5Kc3XI4Jmr
-        cJCGhfSsJuQs3CKZmuSD5HPkSQacFh0xTc9p8PAVHpWdCDgznnuGbyl4T8DyLkvR7PEPW2e4I7Pw
-        +T6cWAv57rf/AE1c5bqWIQAA
+      string: "[\n  {\n    \"symbol\": \"SOXL\",\n    \"price\": 36.57,\n    \"name\":
+        \"Direxion Daily Semiconductor Bull 3X ETF\",\n    \"change\": 4.55,\n    \"changesPercentage\":
+        14.20987,\n    \"exchange\": \"AMEX\"\n  },\n  {\n    \"symbol\": \"NIVF\",\n
+        \   \"price\": 0.0139,\n    \"name\": \"NewGenIvf Group Limited\",\n    \"change\":
+        -0.0038,\n    \"changesPercentage\": -21.46893,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"NVDA\",\n    \"price\": 150.49,\n    \"name\":
+        \"NVIDIA Corporation\",\n    \"change\": 1.19,\n    \"changesPercentage\":
+        0.79705,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"FCHL\",\n
+        \   \"price\": 0.0095,\n    \"name\": \"Fitness Champs Holdings Limited\",\n
+        \   \"change\": -0.0012,\n    \"changesPercentage\": -11.21495,\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"ANT\",\n    \"price\": 91.88,\n    \"name\":
+        \"Anthropic PBC\",\n    \"change\": 9.09,\n    \"changesPercentage\": 10.97959,\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"BBD\",\n    \"price\":
+        2.8,\n    \"name\": \"Banco Bradesco S.A.\",\n    \"change\": 0.37,\n    \"changesPercentage\":
+        15.22634,\n    \"exchange\": \"NYSE\"\n  },\n  {\n    \"symbol\": \"SNDK\",\n
+        \   \"price\": 85.36,\n    \"name\": \"Sandisk Corporation\",\n    \"change\":
+        11.75,\n    \"changesPercentage\": 15.96251,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"SPDN\",\n    \"price\": 8.91,\n    \"name\":
+        \"Direxion Daily S&P 500 Bear 1X ETF\",\n    \"change\": -0.14,\n    \"changesPercentage\":
+        -1.54696,\n    \"exchange\": \"AMEX\"\n  },\n  {\n    \"symbol\": \"BFLR\",\n
+        \   \"price\": 0.0149,\n    \"name\": \"BlueFlare, Inc.\",\n    \"change\":
+        -0.0019,\n    \"changesPercentage\": -11.30952,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"DOGZ\",\n    \"price\": 0.352,\n    \"name\":
+        \"Dogness (International) Corporation\",\n    \"change\": 0.1238,\n    \"changesPercentage\":
+        54.25066,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"LOT\",\n
+        \   \"price\": 0.2685,\n    \"name\": \"Lotus Technology Inc. American Depositary
+        Shares\",\n    \"change\": 0.064,\n    \"changesPercentage\": 31.29584,\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"SOXS\",\n    \"price\":
+        52.94,\n    \"name\": \"Direxion Daily Semiconductor Bear 3X ETF\",\n    \"change\":
+        -9.19,\n    \"changesPercentage\": -14.79157,\n    \"exchange\": \"AMEX\"\n
+        \ },\n  {\n    \"symbol\": \"EWZ\",\n    \"price\": 33.12,\n    \"name\":
+        \"iShares MSCI Brazil ETF\",\n    \"change\": 2.96,\n    \"changesPercentage\":
+        9.81432,\n    \"exchange\": \"AMEX\"\n  },\n  {\n    \"symbol\": \"INTC\",\n
+        \   \"price\": 57.4,\n    \"name\": \"Intel Corp.\",\n    \"change\": 2.93,\n
+        \   \"changesPercentage\": 5.37911,\n    \"exchange\": \"NASDAQ\"\n  },\n
+        \ {\n    \"symbol\": \"DCX\",\n    \"price\": 1.17,\n    \"name\": \"Digital
+        Currency X Technology Inc.\",\n    \"change\": 0.6873,\n    \"changesPercentage\":
+        142.38658,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"TQQQ\",\n
+        \   \"price\": 48.85,\n    \"name\": \"ProShares UltraPro QQQ\",\n    \"change\":
+        3.57,\n    \"changesPercentage\": 7.88428,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"CHSN\",\n    \"price\": 0.07,\n    \"name\":
+        \"Chanson International Holding\",\n    \"change\": 0.0056,\n    \"changesPercentage\":
+        8.69565,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"RIG\",\n
+        \   \"price\": 5.18,\n    \"name\": \"Transocean Ltd.\",\n    \"change\":
+        0.15,\n    \"changesPercentage\": 2.98211,\n    \"exchange\": \"NYSE\"\n  },\n
+        \ {\n    \"symbol\": \"NU\",\n    \"price\": 12.91,\n    \"name\": \"Nu Holdings
+        Ltd.\",\n    \"change\": 0.55,\n    \"changesPercentage\": 4.44984,\n    \"exchange\":
+        \"NYSE\"\n  },\n  {\n    \"symbol\": \"WETO\",\n    \"price\": 0.6885,\n    \"name\":
+        \"Wetour Robotics Limited\",\n    \"change\": 0.1561,\n    \"changesPercentage\":
+        29.32006,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"GRAB\",\n
+        \   \"price\": 2.87,\n    \"name\": \"Grab Holdings Limited\",\n    \"change\":
+        0.03,\n    \"changesPercentage\": 1.05634,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"VWAV\",\n    \"price\": 0.0389,\n    \"name\":
+        \"VisionWave Holdings, Inc.\",\n    \"change\": -0.0062,\n    \"changesPercentage\":
+        -13.74723,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"MNDR\",\n
+        \   \"price\": 0.9216,\n    \"name\": \"Mobile-health Network Solutions Class
+        A Ordinary Shares\",\n    \"change\": 0.4168,\n    \"changesPercentage\":
+        82.56735,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"GDHG\",\n
+        \   \"price\": 0.0633,\n    \"name\": \"Golden Heaven Group Holdings Ltd.\",\n
+        \   \"change\": 0.0023,\n    \"changesPercentage\": 3.77049,\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"SPCX\",\n    \"price\": 133.59,\n
+        \   \"name\": \"Space Exploration Technologies Corp.\",\n    \"change\": 6.15,\n
+        \   \"changesPercentage\": 4.8258,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n
+        \   \"symbol\": \"POM\",\n    \"price\": 3.12,\n    \"name\": \"Pomdoctor
+        Limited\",\n    \"change\": 1.51,\n    \"changesPercentage\": 93.78882,\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"NXAT\",\n    \"price\":
+        0.8604,\n    \"name\": \"Nexus Advanced Technologies Inc.\",\n    \"change\":
+        0.2156,\n    \"changesPercentage\": 33.43672,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"IBIT\",\n    \"price\": 33.86,\n    \"name\":
+        \"iShares Bitcoin Trust ETF\",\n    \"change\": -0.21,\n    \"changesPercentage\":
+        -0.61638,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"IREN\",\n
+        \   \"price\": 13.61,\n    \"name\": \"IREN Limited\",\n    \"change\": 0.76,\n
+        \   \"changesPercentage\": 5.9144,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n
+        \   \"symbol\": \"NUR\",\n    \"price\": 0.28,\n    \"name\": \"Nuran Wireless
+        Inc\",\n    \"change\": 0.00675,\n    \"changesPercentage\": 2.47027,\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"BGL\",\n    \"price\": 0.0879,\n
+        \   \"name\": \"Blue Gold Limited\",\n    \"change\": -0.0051,\n    \"changesPercentage\":
+        -5.48387,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"NVD\",\n
+        \   \"price\": 4.6,\n    \"name\": \"GraniteShares 2x Short NVDA Daily ETF\",\n
+        \   \"change\": -0.07999985,\n    \"changesPercentage\": -1.7094,\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"CRWV\",\n    \"price\": 44.15,\n
+        \   \"name\": \"CoreWeave, Inc. Class A Common Stock\",\n    \"change\": 1.58,\n
+        \   \"changesPercentage\": 3.71153,\n    \"exchange\": \"NASDAQ\"\n  },\n
+        \ {\n    \"symbol\": \"SQQQ\",\n    \"price\": 45.76,\n    \"name\": \"ProShares
+        - UltraPro Short QQQ\",\n    \"change\": -3.84,\n    \"changesPercentage\":
+        -7.74194,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"UFG\",\n
+        \   \"price\": 2.41,\n    \"name\": \"Uni-Fuels Holdings Limited\",\n    \"change\":
+        0.69,\n    \"changesPercentage\": 40.11628,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"ITUB\",\n    \"price\": 7.66,\n    \"name\":
+        \"Ita\xFA Unibanco Holding S.A.\",\n    \"change\": 0.78,\n    \"changesPercentage\":
+        11.33721,\n    \"exchange\": \"NYSE\"\n  },\n  {\n    \"symbol\": \"SPY\",\n
+        \   \"price\": 728.32,\n    \"name\": \"State Street SPDR S&P 500 ETF\",\n
+        \   \"change\": 11.62,\n    \"changesPercentage\": 1.62132,\n    \"exchange\":
+        \"AMEX\"\n  },\n  {\n    \"symbol\": \"MUU\",\n    \"price\": 10.82,\n    \"name\":
+        \"Direxion Daily MU Bull 2X ETF\",\n    \"change\": 1.39,\n    \"changesPercentage\":
+        14.74019,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"STLA\",\n
+        \   \"price\": 3.89,\n    \"name\": \"Stellantis N.V.\",\n    \"change\":
+        0.23,\n    \"changesPercentage\": 6.28415,\n    \"exchange\": \"NYSE\"\n  },\n
+        \ {\n    \"symbol\": \"NVDL\",\n    \"price\": 13.8,\n    \"name\": \"GraniteShares
+        2x Long NVDA Daily ETF\",\n    \"change\": 0.23,\n    \"changesPercentage\":
+        1.69492,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"SOXX\",\n
+        \   \"price\": 134.07,\n    \"name\": \"iShares Semiconductor ETF\",\n    \"change\":
+        6.09,\n    \"changesPercentage\": 4.75856,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"TLT\",\n    \"price\": 81.27,\n    \"name\":
+        \"iShares 20+ Year Treasury Bond ETF\",\n    \"change\": -0.97,\n    \"changesPercentage\":
+        -1.17947,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"QQQ\",\n
+        \   \"price\": 650.99,\n    \"name\": \"Invesco QQQ Trust, Series 1\",\n    \"change\":
+        17.06,\n    \"changesPercentage\": 2.69115,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"GDX\",\n    \"price\": 79.18,\n    \"name\":
+        \"VanEck Gold Miners ETF\",\n    \"change\": 5.29,\n    \"changesPercentage\":
+        7.15929,\n    \"exchange\": \"AMEX\"\n  },\n  {\n    \"symbol\": \"AAL\",\n
+        \   \"price\": 12.81,\n    \"name\": \"American Airlines Group Inc.\",\n    \"change\":
+        0.24,\n    \"changesPercentage\": 1.90931,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"NIO\",\n    \"price\": 2.85,\n    \"name\": \"NIO
+        Inc.\",\n    \"change\": 0.16,\n    \"changesPercentage\": 5.94796,\n    \"exchange\":
+        \"NYSE\"\n  },\n  {\n    \"symbol\": \"PLUG\",\n    \"price\": 1.155,\n    \"name\":
+        \"Plug Power Inc.\",\n    \"change\": 0.09,\n    \"changesPercentage\": 8.4507,\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"VALE\",\n    \"price\":
+        10.27,\n    \"name\": \"Vale S.A.\",\n    \"change\": 0.46,\n    \"changesPercentage\":
+        4.68909,\n    \"exchange\": \"NYSE\"\n  },\n  {\n    \"symbol\": \"TSLL\",\n
+        \   \"price\": 10.64,\n    \"name\": \"Direxion Daily TSLA Bull 2X ETF\",\n
+        \   \"change\": 1.02,\n    \"changesPercentage\": 10.60291,\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"NOK\",\n    \"price\": 7.58,\n    \"name\":
+        \"Nokia Oyj\",\n    \"change\": 0.28,\n    \"changesPercentage\": 3.83562,\n
+        \   \"exchange\": \"NYSE\"\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -63,8 +153,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -79,6 +167,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '8598'
     status:
       code: 200
       message: OK

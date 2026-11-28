@@ -12,20 +12,30 @@ interactions:
     uri: https://financialmodelingprep.com/stable/cash-flow-statement?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA41UTW/bMAy971cEOS+AbPkj7i1NGyDA1gRth6EYdlBlOhFqS56kZM2G/fdRdrxG
-        joPVQA4hHx/JR5HfPoxGv/E3Go1zZmF8NRqHJEwmJJuEyfhj6zGH6lmVzjebrT91Vg210hby+U5r
-        kPzg/F8ebjo3Fy/OQvCjIQky2jkKUQq5uTnNFgQT8s/POIcaec8RIzK9IvFVEL9RGc7KJ2C6A3ae
-        GrRQubMunjqbBLuUXFWONaBhkMak+Y7uHGoNXDArlJzJfFZhd+JX87cJiELawxeAnect5yN7RVTn
-        M1bxl2tmUB1V1SDNG006zTwavmVyA0v5VekX1GXOamGZE3sSRNN46mFRGrWT1twDB7FnzyUYB6RZ
-        Fnk4IfcgrdJuJhPMFw+yrNmhowhQjcADKbsFPVRTcFTBA94pOWdmu7RQObo48etG5Z17rdVe5JBf
-        H1Y4H5REbmbcir2woq0iikmWnnVibIXdmKXEeIyzh3XJpMUR3f7Yidr5XGUZifwOGEe3EU54cwf2
-        ZDr1TqPqBsyqWL7xO5I4yiJfLMNQoc/M7nRTZT8iykjmBzR6tKB+f5OQ9oZ/JsyFwCANp6QfeQPP
-        dmnMjkkODWhKia9eqeTmEXR1NwAOaZb4nW7xwV9Ax1ngi4vpH9wbPwVNE5qdFYnvv1LyHVg+CBzw
-        3kM3v/xi1rU+LuclPiefcJrLHPdANExBnIZ+l23WdwDrLl8f672KhZBYxtlwUxL+Z10uBAZhGkX+
-        EKEogNtVsVAaXufNaTGrZjf95ufHq3P00N72czTP7K3MV8W6u6Q0ob1D0qKuYSOkxOJOsXFG/ZOk
-        uo13GRel+jm877w9NbeveDRzgVsHg7tdaIBTIpqQ2BdCdFcZ+qMQ0oLGJevMaP3z4ftfza9HxQkH
-        AAA=
+      string: "[\n  {\n    \"date\": \"2026-09-26\",\n    \"symbol\": \"AAPL\",\n
+        \   \"reportedCurrency\": \"USD\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2026-11-03\",\n    \"acceptedDate\": \"2026-11-03 08:05:15\",\n    \"fiscalYear\":
+        \"2026\",\n    \"period\": \"FY\",\n    \"netIncome\": 132175000000,\n    \"depreciationAndAmortization\":
+        13423000000,\n    \"deferredIncomeTax\": 0,\n    \"stockBasedCompensation\":
+        13789000000,\n    \"changeInWorkingCapital\": -14858000000,\n    \"accountsReceivables\":
+        -3994000000,\n    \"inventory\": -8905000000,\n    \"accountsPayables\": 12171000000,\n
+        \   \"otherWorkingCapital\": -14130000000,\n    \"otherNonCashItems\": 568000000,\n
+        \   \"netCashProvidedByOperatingActivities\": 145097000000,\n    \"investmentsInPropertyPlantAndEquipment\":
+        -9041000000,\n    \"acquisitionsNet\": 0,\n    \"purchasesOfInvestments\":
+        -54945000000,\n    \"salesMaturitiesOfInvestments\": 49095000000,\n    \"otherInvestingActivities\":
+        -2389000000,\n    \"netCashProvidedByInvestingActivities\": -17280000000,\n
+        \   \"netDebtIssuance\": -18307000000,\n    \"longTermNetDebtIssuance\": -12396000000,\n
+        \   \"shortTermNetDebtIssuance\": -5911000000,\n    \"netStockIssuance\":
+        -86390000000,\n    \"netCommonStockIssuance\": -86390000000,\n    \"commonStockIssuance\":
+        0,\n    \"commonStockRepurchased\": -86390000000,\n    \"netPreferredStockIssuance\":
+        0,\n    \"netDividendsPaid\": -15721000000,\n    \"commonDividendsPaid\":
+        -15721000000,\n    \"preferredDividendsPaid\": 0,\n    \"otherFinancingActivities\":
+        -7028000000,\n    \"netCashProvidedByFinancingActivities\": -127446000000,\n
+        \   \"effectOfForexChangesOnCash\": 0,\n    \"netChangeInCash\": 371000000,\n
+        \   \"cashAtEndOfPeriod\": 36305000000,\n    \"cashAtBeginningOfPeriod\":
+        35934000000,\n    \"operatingCashFlow\": 145097000000,\n    \"capitalExpenditure\":
+        -9041000000,\n    \"freeCashFlow\": 136056000000,\n    \"incomeTaxesPaid\":
+        0,\n    \"interestPaid\": 0\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -42,8 +52,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -58,6 +66,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1801'
     status:
       code: 200
       message: OK

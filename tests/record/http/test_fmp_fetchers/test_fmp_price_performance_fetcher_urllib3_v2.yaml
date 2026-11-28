@@ -12,14 +12,18 @@ interactions:
     uri: https://financialmodelingprep.com/stable/stock-price-change?apikey=MOCK_API_KEY&symbol=AAPL%2CSPY%2CBTCUSD
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA3WSPU/EMAyGd35FdfPV8mfisB3cCNJJB0OFGECMnBhg4IT47yRpE6kIhi5PFdvv
-        Yz9cDMNX/oZh834+Pb+9bi6HzW53uNlsZ0r7TBBcWHVBVpAAhsgN0W1GChydfUFSEDGQuqeFhcoU
-        IieShZ0/Xko5AnfF0OpNmbGDRcf2WApzB0F3bqNMtYlANPLYHmOl5AZmKG2g09NnKRoTa/4hyTTz
-        7+1fAo6HaZWfIDBJbzorybXdpGerCkaDkKxPvCARwTZcVTAKqHNo9mYFARy1N6kGQhag1o1WhIBJ
-        UxNVBViAGNhplZ8FS+Ouao5PZjGHl3+jX91d3x/3q/QjAdqv9ecExJRW+x85ApZDWcXPy/GUbBWf
-        EiijtRBz/lE47xapx5gq1Hx71rPJkjfLt6a0OhAQjbHfT1XgSHmimKR1nx3EaMoUhIpKqyouHn8A
-        cKgpnAkDAAA=
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"1D\": 0.83244,\n    \"5D\":
+        3.06724,\n    \"1M\": 4.27828,\n    \"3M\": 12.14889,\n    \"6M\": 14.72913,\n
+        \   \"ytd\": 31.88406,\n    \"1Y\": 28.57809,\n    \"3Y\": 88.30882,\n    \"5Y\":
+        123.75187,\n    \"10Y\": 1185.55038,\n    \"max\": 279245.53954\n  },\n  {\n
+        \   \"symbol\": \"SPY\",\n    \"1D\": 1.62132,\n    \"5D\": 0.55085389,\n
+        \   \"1M\": -5.6959,\n    \"3M\": -5.33307,\n    \"6M\": -3.48264,\n    \"ytd\":
+        6.80432,\n    \"1Y\": 6.57458,\n    \"3Y\": 60.09496,\n    \"5Y\": 56.76281,\n
+        \   \"10Y\": 230.33382,\n    \"max\": 1557.533\n  },\n  {\n    \"symbol\":
+        \"BTCUSD\",\n    \"1D\": -1.05244,\n    \"5D\": -3.12194,\n    \"1M\": -27.08324,\n
+        \   \"3M\": -23.8995,\n    \"6M\": -19.42056,\n    \"ytd\": -32.30011,\n    \"1Y\":
+        -34.83581,\n    \"3Y\": 56.55057,\n    \"5Y\": 3.34776,\n    \"10Y\": 8017.07935,\n
+        \   \"max\": 7754216310.0953\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -36,8 +40,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -52,6 +54,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '777'
     status:
       code: 200
       message: OK

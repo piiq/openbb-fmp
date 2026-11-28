@@ -12,102 +12,306 @@ interactions:
     uri: https://financialmodelingprep.com/stable/analyst-estimates?apikey=MOCK_API_KEY&limit=1000&period=annual&symbol=MSFT
   response:
     body:
-      string: !!binary |
-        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
+      string: "[\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2031-06-30\",\n
+        \   \"revenueLow\": 842937205670,\n    \"revenueHigh\": 945611051134,\n    \"revenueAvg\":
+        900712500000,\n    \"ebitdaLow\": 489007405010,\n    \"ebitdaHigh\": 550974746768,\n
+        \   \"ebitdaAvg\": 523876869545,\n    \"ebitLow\": 386084607719,\n    \"ebitHigh\":
+        448051949477,\n    \"ebitAvg\": 420954072254,\n    \"netIncomeLow\": 316333343280,\n
+        \   \"netIncomeHigh\": 367475083980,\n    \"netIncomeAvg\": 345111165000,\n
+        \   \"sgaExpenseLow\": 107045425819,\n    \"sgaExpenseHigh\": 120084078561,\n
+        \   \"sgaExpenseAvg\": 114382367339,\n    \"epsAvg\": 46.305,\n    \"epsHigh\":
+        49.30566,\n    \"epsLow\": 42.44376,\n    \"numAnalystsRevenue\": 28,\n    \"numAnalystsEps\":
+        15\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2030-06-30\",\n
+        \   \"revenueLow\": 638581085097,\n    \"revenueHigh\": 716363362598,\n    \"revenueAvg\":
+        682349719222,\n    \"ebitdaLow\": 368770788628,\n    \"ebitdaHigh\": 414515761404,\n
+        \   \"ebitdaAvg\": 394511812340,\n    \"ebitLow\": 285742558899,\n    \"ebitHigh\":
+        331487531675,\n    \"ebitAvg\": 311483582611,\n    \"netIncomeLow\": 233520898910,\n
+        \   \"netIncomeHigh\": 271274294000,\n    \"netIncomeAvg\": 254765004639,\n
+        \   \"sgaExpenseLow\": 81094040830,\n    \"sgaExpenseHigh\": 90971688845,\n
+        \   \"sgaExpenseAvg\": 86652262779,\n    \"epsAvg\": 34.18288,\n    \"epsHigh\":
+        36.398,\n    \"epsLow\": 31.33247,\n    \"numAnalystsRevenue\": 19,\n    \"numAnalystsEps\":
+        10\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2029-06-30\",\n
+        \   \"revenueLow\": 527491864454,\n    \"revenueHigh\": 650270938327,\n    \"revenueAvg\":
+        585909571150,\n    \"ebitdaLow\": 319851188062,\n    \"ebitdaHigh\": 370279088998,\n
+        \   \"ebitdaAvg\": 341582197349,\n    \"ebitLow\": 250630079869,\n    \"ebitHigh\":
+        301057980805,\n    \"ebitAvg\": 272361089156,\n    \"netIncomeLow\": 204542516960,\n
+        \   \"netIncomeHigh\": 246160739730,\n    \"netIncomeAvg\": 222477151730,\n
+        \   \"sgaExpenseLow\": 66986711307,\n    \"sgaExpenseHigh\": 82578546804,\n
+        \   \"sgaExpenseAvg\": 74405233407,\n    \"epsAvg\": 29.58991,\n    \"epsHigh\":
+        33.02841,\n    \"epsLow\": 27.44432,\n    \"numAnalystsRevenue\": 30,\n    \"numAnalystsEps\":
+        17\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2028-06-30\",\n
+        \   \"revenueLow\": 442790367664,\n    \"revenueHigh\": 500066582620,\n    \"revenueAvg\":
+        477706498704,\n    \"ebitdaLow\": 260696820609,\n    \"ebitdaHigh\": 284458328253,\n
+        \   \"ebitdaAvg\": 278365673688,\n    \"ebitLow\": 203849473412,\n    \"ebitHigh\":
+        227610981056,\n    \"ebitAvg\": 221518326491,\n    \"netIncomeLow\": 165934411830,\n
+        \   \"netIncomeHigh\": 185544819960,\n    \"netIncomeAvg\": 180516542950,\n
+        \   \"sgaExpenseLow\": 56230384821,\n    \"sgaExpenseHigh\": 63503947761,\n
+        \   \"sgaExpenseAvg\": 60664418685,\n    \"epsAvg\": 24.09584,\n    \"epsHigh\":
+        24.89532,\n    \"epsLow\": 22.26411,\n    \"numAnalystsRevenue\": 41,\n    \"numAnalystsEps\":
+        30\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2027-06-30\",\n
+        \   \"revenueLow\": 385769732231,\n    \"revenueHigh\": 399905739404,\n    \"revenueAvg\":
+        395667942782,\n    \"ebitdaLow\": 229289570046,\n    \"ebitdaHigh\": 233479967155,\n
+        \   \"ebitdaAvg\": 230626866424,\n    \"ebitLow\": 182428436477,\n    \"ebitHigh\":
+        186618833586,\n    \"ebitAvg\": 183765732855,\n    \"netIncomeLow\": 148255597710,\n
+        \   \"netIncomeHigh\": 151713938770,\n    \"netIncomeAvg\": 149359270430,\n
+        \   \"sgaExpenseLow\": 48989278177,\n    \"sgaExpenseHigh\": 50784423648,\n
+        \   \"sgaExpenseAvg\": 50246261682,\n    \"epsAvg\": 20.08373,\n    \"epsHigh\":
+        20.35609,\n    \"epsLow\": 19.89207,\n    \"numAnalystsRevenue\": 37,\n    \"numAnalystsEps\":
+        25\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2026-06-30\",\n
+        \   \"revenueLow\": 328936150192,\n    \"revenueHigh\": 330307009334,\n    \"revenueAvg\":
+        329466482561,\n    \"ebitdaLow\": 194169114826,\n    \"ebitdaHigh\": 195853599917,\n
+        \   \"ebitdaAvg\": 195011357371,\n    \"ebitLow\": 155635114826,\n    \"ebitHigh\":
+        157319599917,\n    \"ebitAvg\": 156477357371,\n    \"netIncomeLow\": 125927900310,\n
+        \   \"netIncomeHigh\": 127318108399,\n    \"netIncomeAvg\": 126623004354.5,\n
+        \   \"sgaExpenseLow\": 41771925628,\n    \"sgaExpenseHigh\": 41946012380,\n
+        \   \"sgaExpenseAvg\": 41839273058,\n    \"epsAvg\": 17.00426,\n    \"epsHigh\":
+        17.0828,\n    \"epsLow\": 16.89627,\n    \"numAnalystsRevenue\": 41,\n    \"numAnalystsEps\":
+        25\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2025-06-30\",\n
+        \   \"revenueLow\": 277950029061,\n    \"revenueHigh\": 281235848916,\n    \"revenueAvg\":
+        279234026359,\n    \"ebitdaLow\": 155682908683,\n    \"ebitdaHigh\": 160326070491,\n
+        \   \"ebitdaAvg\": 158004489587,\n    \"ebitLow\": 121529908683,\n    \"ebitHigh\":
+        126173070491,\n    \"ebitAvg\": 123851489587,\n    \"netIncomeLow\": 98330473000,\n
+        \   \"netIncomeHigh\": 102162481450,\n    \"netIncomeAvg\": 100246477225,\n
+        \   \"sgaExpenseLow\": 35297147898,\n    \"sgaExpenseHigh\": 35714417397,\n
+        \   \"sgaExpenseAvg\": 35460203979,\n    \"epsAvg\": 13.4186,\n    \"epsHigh\":
+        13.68553,\n    \"epsLow\": 13.1722,\n    \"numAnalystsRevenue\": 31,\n    \"numAnalystsEps\":
+        34\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2024-06-30\",\n
+        \   \"revenueLow\": 237819431735,\n    \"revenueHigh\": 268806852051,\n    \"revenueAvg\":
+        254190000000,\n    \"ebitdaLow\": 125995261846,\n    \"ebitdaHigh\": 143424936958,\n
+        \   \"ebitdaAvg\": 134893433948,\n    \"ebitLow\": 103708261846,\n    \"ebitHigh\":
+        121137936958,\n    \"ebitAvg\": 112606433948,\n    \"netIncomeLow\": 83168325131,\n
+        \   \"netIncomeHigh\": 97553062313,\n    \"netIncomeAvg\": 90512000000,\n
+        \   \"sgaExpenseLow\": 30200923825,\n    \"sgaExpenseHigh\": 34136046846,\n
+        \   \"sgaExpenseAvg\": 32279838410,\n    \"epsAvg\": 12.17869,\n    \"epsHigh\":
+        13.0891,\n    \"epsLow\": 11.15904,\n    \"numAnalystsRevenue\": 16,\n    \"numAnalystsEps\":
+        20\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2023-06-30\",\n
+        \   \"revenueLow\": 208167596529,\n    \"revenueHigh\": 214929198843,\n    \"revenueAvg\":
+        211548397686,\n    \"ebitdaLow\": 90561445391,\n    \"ebitdaHigh\": 127927668087,\n
+        \   \"ebitdaAvg\": 109244556740,\n    \"ebitLow\": 76700445391,\n    \"ebitHigh\":
+        114066668087,\n    \"ebitAvg\": 95383556740,\n    \"netIncomeLow\": 61676799999,\n
+        \   \"netIncomeHigh\": 92515199999,\n    \"netIncomeAvg\": 77096000000,\n
+        \   \"sgaExpenseLow\": 22317676718,\n    \"sgaExpenseHigh\": 33476515078,\n
+        \   \"sgaExpenseAvg\": 27897095899,\n    \"epsAvg\": 9.61733,\n    \"epsHigh\":
+        10.37918,\n    \"epsLow\": 8.8798,\n    \"numAnalystsRevenue\": 16,\n    \"numAnalystsEps\":
+        14\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2022-06-30\",\n
+        \   \"revenueLow\": 186983093490,\n    \"revenueHigh\": 210812936408,\n    \"revenueAvg\":
+        198704709367,\n    \"ebitdaLow\": 77789351085,\n    \"ebitdaHigh\": 108422526629,\n
+        \   \"ebitdaAvg\": 93105938858,\n    \"ebitLow\": 63329351085,\n    \"ebitHigh\":
+        93962526629,\n    \"ebitAvg\": 78645938858,\n    \"netIncomeLow\": 50563212040,\n
+        \   \"netIncomeHigh\": 75844818061,\n    \"netIncomeAvg\": 63204015051,\n
+        \   \"sgaExpenseLow\": 18675061359,\n    \"sgaExpenseHigh\": 28012592039,\n
+        \   \"sgaExpenseAvg\": 23343826699,\n    \"epsAvg\": 9.27199,\n    \"epsHigh\":
+        10.00648,\n    \"epsLow\": 8.56095,\n    \"numAnalystsRevenue\": 20,\n    \"numAnalystsEps\":
+        29\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2021-06-30\",\n
+        \   \"revenueLow\": 156421327517,\n    \"revenueHigh\": 176356261709,\n    \"revenueAvg\":
+        166227084187,\n    \"ebitdaLow\": 55625518802,\n    \"ebitdaHigh\": 76422278205,\n
+        \   \"ebitdaAvg\": 66023898504,\n    \"ebitLow\": 43939518802,\n    \"ebitHigh\":
+        64736278205,\n    \"ebitAvg\": 54337898504,\n    \"netIncomeLow\": 34327193858,\n
+        \   \"netIncomeHigh\": 51490790789,\n    \"netIncomeAvg\": 42908992324,\n
+        \   \"sgaExpenseLow\": 16761982512,\n    \"sgaExpenseHigh\": 25142973768,\n
+        \   \"sgaExpenseAvg\": 20952478141,\n    \"epsAvg\": 7.76866,\n    \"epsHigh\":
+        8.38407,\n    \"epsLow\": 7.1729,\n    \"numAnalystsRevenue\": 16,\n    \"numAnalystsEps\":
+        18\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2020-06-30\",\n
+        \   \"revenueLow\": 133148629102,\n    \"revenueHigh\": 150117601308,\n    \"revenueAvg\":
+        141495464401,\n    \"ebitdaLow\": 52763635823,\n    \"ebitdaHigh\": 71451953735,\n
+        \   \"ebitdaAvg\": 62107794780,\n    \"ebitLow\": 39967635823,\n    \"ebitHigh\":
+        58655953735,\n    \"ebitAvg\": 49311794780,\n    \"netIncomeLow\": 30846993970,\n
+        \   \"netIncomeHigh\": 46270490955,\n    \"netIncomeAvg\": 38558742463,\n
+        \   \"sgaExpenseLow\": 16401181540,\n    \"sgaExpenseHigh\": 24601772309,\n
+        \   \"sgaExpenseAvg\": 20501476925,\n    \"epsAvg\": 5.65572,\n    \"epsHigh\":
+        6.10375,\n    \"epsLow\": 5.222,\n    \"numAnalystsRevenue\": 21,\n    \"numAnalystsEps\":
+        14\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2019-06-30\",\n
+        \   \"revenueLow\": 117535523385,\n    \"revenueHigh\": 132514701488,\n    \"revenueAvg\":
+        124903602666,\n    \"ebitdaLow\": 43957238002,\n    \"ebitdaHigh\": 58751857005,\n
+        \   \"ebitdaAvg\": 51354547504,\n    \"ebitLow\": 32275238002,\n    \"ebitHigh\":
+        47069857005,\n    \"ebitAvg\": 39672547504,\n    \"netIncomeLow\": 24420042792,\n
+        \   \"netIncomeHigh\": 36630064189,\n    \"netIncomeAvg\": 30525053491,\n
+        \   \"sgaExpenseLow\": 16458703859,\n    \"sgaExpenseHigh\": 24688055789,\n
+        \   \"sgaExpenseAvg\": 20573379824,\n    \"epsAvg\": 4.58766,\n    \"epsHigh\":
+        4.95108,\n    \"epsLow\": 4.23585,\n    \"numAnalystsRevenue\": 3,\n    \"numAnalystsEps\":
+        4\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2018-06-30\",\n    \"revenueLow\":
+        103009588568,\n    \"revenueHigh\": 116137525799,\n    \"revenueAvg\": 109467064516,\n
+        \   \"ebitdaLow\": 18457569076,\n    \"ebitdaHigh\": 28035420054,\n    \"ebitdaAvg\":
+        23246494566,\n    \"ebitLow\": 8196569076,\n    \"ebitHigh\": 17774420054,\n
+        \   \"ebitAvg\": 12985494566,\n    \"netIncomeLow\": 4509091807,\n    \"netIncomeHigh\":
+        12413706678,\n    \"netIncomeAvg\": 8461399243,\n    \"sgaExpenseLow\": 14108105827,\n
+        \   \"sgaExpenseHigh\": 21162158742,\n    \"sgaExpenseAvg\": 17635132285,\n
+        \   \"epsAvg\": 3.83611,\n    \"epsHigh\": 4.13999,\n    \"epsLow\": 3.54193,\n
+        \   \"numAnalystsRevenue\": 3,\n    \"numAnalystsEps\": 2\n  },\n  {\n    \"symbol\":
+        \"MSFT\",\n    \"date\": \"2017-06-30\",\n    \"revenueLow\": 90576880070,\n
+        \   \"revenueHigh\": 102120345224,\n    \"revenueAvg\": 96254973077,\n    \"ebitdaLow\":
+        26003695521,\n    \"ebitdaHigh\": 33505543282,\n    \"ebitdaAvg\": 29754619402,\n
+        \   \"ebitLow\": 17225695521,\n    \"ebitHigh\": 24727543282,\n    \"ebitAvg\":
+        20976619402,\n    \"netIncomeLow\": 12382572564,\n    \"netIncomeHigh\": 18573858846,\n
+        \   \"netIncomeAvg\": 15478215705,\n    \"sgaExpenseLow\": 13964922168,\n
+        \   \"sgaExpenseHigh\": 20947383253,\n    \"sgaExpenseAvg\": 17456152711,\n
+        \   \"epsAvg\": 3.03344,\n    \"epsHigh\": 3.27374,\n    \"epsLow\": 2.80081,\n
+        \   \"numAnalystsRevenue\": 3,\n    \"numAnalystsEps\": 2\n  },\n  {\n    \"symbol\":
+        \"MSFT\",\n    \"date\": \"2016-06-30\",\n    \"revenueLow\": 86180691991,\n
+        \   \"revenueHigh\": 97163890067,\n    \"revenueAvg\": 91583196296,\n    \"ebitdaLow\":
+        15674188870,\n    \"ebitdaHigh\": 23173573428,\n    \"ebitdaAvg\": 19423881150,\n
+        \   \"ebitLow\": 9052188870,\n    \"ebitHigh\": 16551573428,\n    \"ebitAvg\":
+        12801881150,\n    \"netIncomeLow\": 6444935364,\n    \"netIncomeHigh\": 12634188761,\n
+        \   \"netIncomeAvg\": 9539562063,\n    \"sgaExpenseLow\": 13633089596,\n    \"sgaExpenseHigh\":
+        20449634394,\n    \"sgaExpenseAvg\": 17041361995,\n    \"epsAvg\": 2.66891,\n
+        \   \"epsHigh\": 2.88033,\n    \"epsLow\": 2.46424,\n    \"numAnalystsRevenue\":
+        5,\n    \"numAnalystsEps\": 6\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\":
+        \"2015-06-30\",\n    \"revenueLow\": 87952872052,\n    \"revenueHigh\": 99161923556,\n
+        \   \"revenueAvg\": 93466470968,\n    \"ebitdaLow\": 26267213448,\n    \"ebitdaHigh\":
+        36031820172,\n    \"ebitdaAvg\": 31149516810,\n    \"ebitLow\": 20310213448,\n
+        \   \"ebitHigh\": 30074820172,\n    \"ebitAvg\": 25192516810,\n    \"netIncomeLow\":
+        16117489341,\n    \"netIncomeHigh\": 24176234011,\n    \"netIncomeAvg\": 20146861676,\n
+        \   \"sgaExpenseLow\": 16576911109,\n    \"sgaExpenseHigh\": 24865366665,\n
+        \   \"sgaExpenseAvg\": 20721138887,\n    \"epsAvg\": 2.56908,\n    \"epsHigh\":
+        2.77259,\n    \"epsLow\": 2.37206,\n    \"numAnalystsRevenue\": 3,\n    \"numAnalystsEps\":
+        2\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2014-06-30\",\n    \"revenueLow\":
+        63578810305,\n    \"revenueHigh\": 95368215457,\n    \"revenueAvg\": 79473512881,\n
+        \   \"ebitdaLow\": 26475699502,\n    \"ebitdaHigh\": 36809049255,\n    \"ebitdaAvg\":
+        31642374379,\n    \"ebitLow\": 21263699502,\n    \"ebitHigh\": 31597049255,\n
+        \   \"ebitAvg\": 26430374379,\n    \"netIncomeLow\": 17056258298,\n    \"netIncomeHigh\":
+        25584387449,\n    \"netIncomeAvg\": 21320322874,\n    \"sgaExpenseLow\": 15681112050,\n
+        \   \"sgaExpenseHigh\": 23521668076,\n    \"sgaExpenseAvg\": 19601390063,\n
+        \   \"epsAvg\": 2.52,\n    \"epsHigh\": 3.03,\n    \"epsLow\": 2.01,\n    \"numAnalystsRevenue\":
+        7,\n    \"numAnalystsEps\": 7\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\":
+        \"2013-06-30\",\n    \"revenueLow\": 57068608680,\n    \"revenueHigh\": 85602913020,\n
+        \   \"revenueAvg\": 71335760850,\n    \"ebitdaLow\": 18877197266,\n    \"ebitdaHigh\":
+        26771865394,\n    \"ebitdaAvg\": 22824531330,\n    \"ebitLow\": 15122197266,\n
+        \   \"ebitHigh\": 23016865394,\n    \"ebitAvg\": 19069531330,\n    \"netIncomeLow\":
+        12126317885,\n    \"netIncomeHigh\": 18641799409,\n    \"netIncomeAvg\": 15384058647,\n
+        \   \"sgaExpenseLow\": 14821226722,\n    \"sgaExpenseHigh\": 22231840085,\n
+        \   \"sgaExpenseAvg\": 18526533404,\n    \"epsAvg\": 2.44,\n    \"epsHigh\":
+        2.93,\n    \"epsLow\": 1.95,\n    \"numAnalystsRevenue\": 9,\n    \"numAnalystsEps\":
+        9\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2012-06-30\",\n    \"revenueLow\":
+        53921022101,\n    \"revenueHigh\": 80881533153,\n    \"revenueAvg\": 67401277627,\n
+        \   \"ebitdaLow\": 24393860199,\n    \"ebitdaHigh\": 34917290299,\n    \"ebitdaAvg\":
+        29655575249,\n    \"ebitLow\": 21426860199,\n    \"ebitHigh\": 31950290299,\n
+        \   \"ebitAvg\": 26688575249,\n    \"netIncomeLow\": 17370005495,\n    \"netIncomeHigh\":
+        26055008243,\n    \"netIncomeAvg\": 21712506869,\n    \"sgaExpenseLow\": 13673372283,\n
+        \   \"sgaExpenseHigh\": 20510058424,\n    \"sgaExpenseAvg\": 17091715354,\n
+        \   \"epsAvg\": 2.4,\n    \"epsHigh\": 2.88,\n    \"epsLow\": 1.92,\n    \"numAnalystsRevenue\":
+        11,\n    \"numAnalystsEps\": 11\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\":
+        \"2011-06-30\",\n    \"revenueLow\": 47992036622,\n    \"revenueHigh\": 71988054933,\n
+        \   \"revenueAvg\": 59990045778,\n    \"ebitdaLow\": 20726490834,\n    \"ebitdaHigh\":
+        29559236253,\n    \"ebitdaAvg\": 25142863543,\n    \"ebitLow\": 17960490834,\n
+        \   \"ebitHigh\": 26793236253,\n    \"ebitAvg\": 22376863543,\n    \"netIncomeLow\":
+        14579356254,\n    \"netIncomeHigh\": 21869034382,\n    \"netIncomeAvg\": 18224195318,\n
+        \   \"sgaExpenseLow\": 12390163716,\n    \"sgaExpenseHigh\": 18585245573,\n
+        \   \"sgaExpenseAvg\": 15487704645,\n    \"epsAvg\": 1.87,\n    \"epsHigh\":
+        2.25,\n    \"epsLow\": 1.49,\n    \"numAnalystsRevenue\": 13,\n    \"numAnalystsEps\":
+        13\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2010-06-30\",\n
+        \   \"revenueLow\": 41799351351,\n    \"revenueHigh\": 62699027027,\n    \"revenueAvg\":
+        52249189189,\n    \"ebitdaLow\": 16075662357,\n    \"ebitdaHigh\": 22701493536,\n
+        \   \"ebitdaAvg\": 19388577947,\n    \"ebitLow\": 13402662357,\n    \"ebitHigh\":
+        20028493536,\n    \"ebitAvg\": 16715577947,\n    \"netIncomeLow\": 10936616949,\n
+        \   \"netIncomeHigh\": 16404925423,\n    \"netIncomeAvg\": 13670771186,\n
+        \   \"sgaExpenseLow\": 11771522033,\n    \"sgaExpenseHigh\": 17657283050,\n
+        \   \"sgaExpenseAvg\": 14714402542,\n    \"epsAvg\": 1.43,\n    \"epsHigh\":
+        1.72,\n    \"epsLow\": 1.14,\n    \"numAnalystsRevenue\": 13,\n    \"numAnalystsEps\":
+        13\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2009-06-30\",\n
+        \   \"revenueLow\": 49437226440,\n    \"revenueHigh\": 74155839661,\n    \"revenueAvg\":
+        61796533051,\n    \"ebitdaLow\": 19177280720,\n    \"ebitdaHigh\": 27465921083,\n
+        \   \"ebitdaAvg\": 23321600901,\n    \"ebitLow\": 16615280720,\n    \"ebitHigh\":
+        24903921083,\n    \"ebitAvg\": 20759600901,\n    \"netIncomeLow\": 13681254804,\n
+        \   \"netIncomeHigh\": 20521882208,\n    \"netIncomeAvg\": 17101568506,\n
+        \   \"sgaExpenseLow\": 14903081575,\n    \"sgaExpenseHigh\": 22354622364,\n
+        \   \"sgaExpenseAvg\": 18628851970,\n    \"epsAvg\": 1.86,\n    \"epsHigh\":
+        2.23,\n    \"epsLow\": 1.49,\n    \"numAnalystsRevenue\": 13,\n    \"numAnalystsEps\":
+        13\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2008-06-30\",\n
+        \   \"revenueLow\": 43097757169,\n    \"revenueHigh\": 64646635755,\n    \"revenueAvg\":
+        53872196462,\n    \"ebitdaLow\": 17145359168,\n    \"ebitdaHigh\": 24690038754,\n
+        \   \"ebitdaAvg\": 20917698961,\n    \"ebitLow\": 15089359168,\n    \"ebitHigh\":
+        22634038754,\n    \"ebitAvg\": 18861698961,\n    \"netIncomeLow\": 12453270901,\n
+        \   \"netIncomeHigh\": 18679906353,\n    \"netIncomeAvg\": 15566588627,\n
+        \   \"sgaExpenseLow\": 11800116386,\n    \"sgaExpenseHigh\": 17700174581,\n
+        \   \"sgaExpenseAvg\": 14750145484,\n    \"epsAvg\": 1.57,\n    \"epsHigh\":
+        1.89,\n    \"epsLow\": 1.25,\n    \"numAnalystsRevenue\": 14,\n    \"numAnalystsEps\":
+        14\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2007-06-30\",\n
+        \   \"revenueLow\": 34667323282,\n    \"revenueHigh\": 52000984922,\n    \"revenueAvg\":
+        43334154102,\n    \"ebitdaLow\": 12212935116,\n    \"ebitdaHigh\": 17599402678,\n
+        \   \"ebitdaAvg\": 14906168897,\n    \"ebitLow\": 10772935116,\n    \"ebitHigh\":
+        16159402678,\n    \"ebitAvg\": 13466168897,\n    \"netIncomeLow\": 8890919615,\n
+        \   \"netIncomeHigh\": 13336379425,\n    \"netIncomeAvg\": 11113649520,\n
+        \   \"sgaExpenseLow\": 10457782969,\n    \"sgaExpenseHigh\": 15686674454,\n
+        \   \"sgaExpenseAvg\": 13072228712,\n    \"epsAvg\": 1.1,\n    \"epsHigh\":
+        1.32,\n    \"epsLow\": 0.88,\n    \"numAnalystsRevenue\": 19,\n    \"numAnalystsEps\":
+        19\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2006-06-30\",\n
+        \   \"revenueLow\": 32581794354,\n    \"revenueHigh\": 48872691532,\n    \"revenueAvg\":
+        40727242943,\n    \"ebitdaLow\": 13342521810,\n    \"ebitdaHigh\": 19562282714,\n
+        \   \"ebitdaAvg\": 16452402262,\n    \"ebitLow\": 12439521810,\n    \"ebitHigh\":
+        18659282714,\n    \"ebitAvg\": 15549402262,\n    \"netIncomeLow\": 10266356129,\n
+        \   \"netIncomeHigh\": 15399534193,\n    \"netIncomeAvg\": 12832945161,\n
+        \   \"sgaExpenseLow\": 10802488601,\n    \"sgaExpenseHigh\": 16203732903,\n
+        \   \"sgaExpenseAvg\": 13503110752,\n    \"epsAvg\": 1.24,\n    \"epsHigh\":
+        1.49,\n    \"epsLow\": 0.99,\n    \"numAnalystsRevenue\": 8,\n    \"numAnalystsEps\":
+        8\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2005-06-30\",\n    \"revenueLow\":
+        29224446642,\n    \"revenueHigh\": 43836669962,\n    \"revenueAvg\": 36530558302,\n
+        \   \"ebitdaLow\": 10129563453,\n    \"ebitdaHigh\": 14766845184,\n    \"ebitdaAvg\":
+        12448204319,\n    \"ebitLow\": 9274563453,\n    \"ebitHigh\": 13911845184,\n
+        \   \"ebitAvg\": 11593204319,\n    \"netIncomeLow\": 7654311219,\n    \"netIncomeHigh\":
+        11481466832,\n    \"netIncomeAvg\": 9567889026,\n    \"sgaExpenseLow\": 9881992725,\n
+        \   \"sgaExpenseHigh\": 14822989089,\n    \"sgaExpenseAvg\": 12352490907,\n
+        \   \"epsAvg\": 1.14,\n    \"epsHigh\": 1.37,\n    \"epsLow\": 0.91,\n    \"numAnalystsRevenue\":
+        18,\n    \"numAnalystsEps\": 18\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\":
+        \"2004-06-30\",\n    \"revenueLow\": 25812145749,\n    \"revenueHigh\": 38718218626,\n
+        \   \"revenueAvg\": 32265182188,\n    \"ebitdaLow\": 9243293295,\n    \"ebitdaHigh\":
+        13271939941,\n    \"ebitdaAvg\": 11257616619,\n    \"ebitLow\": 8057293295,\n
+        \   \"ebitHigh\": 12085939941,\n    \"ebitAvg\": 10071616619,\n    \"netIncomeLow\":
+        6649696320,\n    \"netIncomeHigh\": 9974544479,\n    \"netIncomeAvg\": 8312120400,\n
+        \   \"sgaExpenseLow\": 7862102986,\n    \"sgaExpenseHigh\": 11793154479,\n
+        \   \"sgaExpenseAvg\": 9827628733,\n    \"epsAvg\": 1,\n    \"epsHigh\": 1.2,\n
+        \   \"epsLow\": 0.8,\n    \"numAnalystsRevenue\": 10,\n    \"numAnalystsEps\":
+        10\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2003-06-30\",\n
+        \   \"revenueLow\": 22066533333,\n    \"revenueHigh\": 33099800000,\n    \"revenueAvg\":
+        27583166667,\n    \"ebitdaLow\": 9330469784,\n    \"ebitdaHigh\": 13299204677,\n
+        \   \"ebitdaAvg\": 11314837231,\n    \"ebitLow\": 7937469784,\n    \"ebitHigh\":
+        11906204677,\n    \"ebitAvg\": 9921837231,\n    \"netIncomeLow\": 6550805796,\n
+        \   \"netIncomeHigh\": 9826208694,\n    \"netIncomeAvg\": 8188507245,\n    \"sgaExpenseLow\":
+        4806318839,\n    \"sgaExpenseHigh\": 7209478259,\n    \"sgaExpenseAvg\": 6007898549,\n
+        \   \"epsAvg\": 0.79,\n    \"epsHigh\": 0.95,\n    \"epsLow\": 0.63,\n    \"numAnalystsRevenue\":
+        15,\n    \"numAnalystsEps\": 15\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\":
+        \"2002-06-30\",\n    \"revenueLow\": 19316623374,\n    \"revenueHigh\": 28974935061,\n
+        \   \"revenueAvg\": 24145779218,\n    \"ebitdaLow\": 6317513588,\n    \"ebitdaHigh\":
+        8934270384,\n    \"ebitdaAvg\": 7625891986,\n    \"ebitLow\": 5233513588,\n
+        \   \"ebitHigh\": 7850270384,\n    \"ebitAvg\": 6541891986,\n    \"netIncomeLow\":
+        4319226665,\n    \"netIncomeHigh\": 6478839999,\n    \"netIncomeAvg\": 5399033332,\n
+        \   \"sgaExpenseLow\": 4766430475,\n    \"sgaExpenseHigh\": 7149645712,\n
+        \   \"sgaExpenseAvg\": 5958038094,\n    \"epsAvg\": 0.75,\n    \"epsHigh\":
+        0.9,\n    \"epsLow\": 0.6,\n    \"numAnalystsRevenue\": 9,\n    \"numAnalystsEps\":
+        9\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2001-06-30\",\n    \"revenueLow\":
+        17820571521,\n    \"revenueHigh\": 26730857282,\n    \"revenueAvg\": 22275714402,\n
+        \   \"ebitdaLow\": 10208324878,\n    \"ebitdaHigh\": 14544487318,\n    \"ebitdaAvg\":
+        12376406099,\n    \"ebitLow\": 8672324878,\n    \"ebitHigh\": 13008487318,\n
+        \   \"ebitAvg\": 10840406099,\n    \"netIncomeLow\": 7157282814,\n    \"netIncomeHigh\":
+        10735924222,\n    \"netIncomeAvg\": 8946603519,\n    \"sgaExpenseLow\": 3931535567,\n
+        \   \"sgaExpenseHigh\": 5897303353,\n    \"sgaExpenseAvg\": 4914419460,\n
+        \   \"epsAvg\": 0.79,\n    \"epsHigh\": 0.95,\n    \"epsLow\": 0.63,\n    \"numAnalystsRevenue\":
+        16,\n    \"numAnalystsEps\": 16\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\":
+        \"2000-06-30\",\n    \"revenueLow\": 15446706300,\n    \"revenueHigh\": 23170059452,\n
+        \   \"revenueAvg\": 19308382877,\n    \"ebitdaLow\": 8555093751,\n    \"ebitdaHigh\":
+        12207640627,\n    \"ebitdaAvg\": 10381367190,\n    \"ebitLow\": 7305093751,\n
+        \   \"ebitHigh\": 10957640627,\n    \"ebitAvg\": 9131367190,\n    \"netIncomeLow\":
+        6028904901,\n    \"netIncomeHigh\": 9043357352,\n    \"netIncomeAvg\": 7536131127,\n
+        \   \"sgaExpenseLow\": 3072419607,\n    \"sgaExpenseHigh\": 4608629410,\n
+        \   \"sgaExpenseAvg\": 3840524509,\n    \"epsAvg\": 0.62,\n    \"epsHigh\":
+        0.75,\n    \"epsLow\": 0.49,\n    \"numAnalystsRevenue\": 9,\n    \"numAnalystsEps\":
+        9\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"1999-06-30\",\n    \"revenueLow\":
+        11568215237,\n    \"revenueHigh\": 17352322856,\n    \"revenueAvg\": 14460269047,\n
+        \   \"ebitdaLow\": 6217060233,\n    \"ebitdaHigh\": 8862590349,\n    \"ebitdaAvg\":
+        7539825292,\n    \"ebitLow\": 5291060233,\n    \"ebitHigh\": 7936590349,\n
+        \   \"ebitAvg\": 6613825292,\n    \"netIncomeLow\": 4366719998,\n    \"netIncomeHigh\":
+        6550079997,\n    \"netIncomeAvg\": 5458399998,\n    \"sgaExpenseLow\": 2768293333,\n
+        \   \"sgaExpenseHigh\": 4152439999,\n    \"sgaExpenseAvg\": 3460366666,\n
+        \   \"epsAvg\": 0.44,\n    \"epsHigh\": 0.52,\n    \"epsLow\": 0.36,\n    \"numAnalystsRevenue\":
+        9,\n    \"numAnalystsEps\": 9\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\":
+        \"1998-06-30\",\n    \"revenueLow\": 9678320000,\n    \"revenueHigh\": 14517480000,\n
+        \   \"revenueAvg\": 12097900000,\n    \"ebitdaLow\": 4437249542,\n    \"ebitdaHigh\":
+        6143874313,\n    \"ebitdaAvg\": 5290561927,\n    \"ebitLow\": 3413249542,\n
+        \   \"ebitHigh\": 5119874313,\n    \"ebitAvg\": 4266561927,\n    \"netIncomeLow\":
+        2816960000,\n    \"netIncomeHigh\": 4225440000,\n    \"netIncomeAvg\": 3521200000,\n
+        \   \"sgaExpenseLow\": 2594440000,\n    \"sgaExpenseHigh\": 3891660000,\n
+        \   \"sgaExpenseAvg\": 3243050000,\n    \"epsAvg\": 0.34,\n    \"epsHigh\":
+        0.41,\n    \"epsLow\": 0.27,\n    \"numAnalystsRevenue\": 19,\n    \"numAnalystsEps\":
+        19\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -124,8 +328,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -140,6 +342,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '22143'
     status:
       code: 200
       message: OK
@@ -156,89 +360,263 @@ interactions:
     uri: https://financialmodelingprep.com/stable/analyst-estimates?apikey=MOCK_API_KEY&limit=1000&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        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
-        U2n79lOp9qemlz/74/8AdUsLQf9JAAA=
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2031-09-26\",\n
+        \   \"revenueLow\": 576878812583,\n    \"revenueHigh\": 700018419508,\n    \"revenueAvg\":
+        645206000000,\n    \"ebitdaLow\": 214303244805,\n    \"ebitdaHigh\": 271693216212,\n
+        \   \"ebitdaAvg\": 246147594185,\n    \"ebitLow\": 199465351299,\n    \"ebitHigh\":
+        256855322706,\n    \"ebitAvg\": 231309700679,\n    \"netIncomeLow\": 164511195794,\n
+        \   \"netIncomeHigh\": 211844192534,\n    \"netIncomeAvg\": 190775165760,\n
+        \   \"sgaExpenseLow\": 37373319258,\n    \"sgaExpenseHigh\": 45350966803,\n
+        \   \"sgaExpenseAvg\": 41799922790,\n    \"epsAvg\": 12.96,\n    \"epsHigh\":
+        14.39129,\n    \"epsLow\": 11.1758,\n    \"numAnalystsRevenue\": 9,\n    \"numAnalystsEps\":
+        11\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2030-09-26\",\n
+        \   \"revenueLow\": 542804057957,\n    \"revenueHigh\": 658670123542,\n    \"revenueAvg\":
+        607095333333,\n    \"ebitdaLow\": 199680639816,\n    \"ebitdaHigh\": 252996633424,\n
+        \   \"ebitdaAvg\": 229264365223,\n    \"ebitLow\": 185305842199,\n    \"ebitHigh\":
+        238621835807,\n    \"ebitAvg\": 214889567606,\n    \"netIncomeLow\": 152832988232,\n
+        \   \"netIncomeHigh\": 196805927925,\n    \"netIncomeAvg\": 177232484240,\n
+        \   \"sgaExpenseLow\": 35165772966,\n    \"sgaExpenseHigh\": 42672201294,\n
+        \   \"sgaExpenseAvg\": 39330908360,\n    \"epsAvg\": 12.04,\n    \"epsHigh\":
+        13.36969,\n    \"epsLow\": 10.38246,\n    \"numAnalystsRevenue\": 7,\n    \"numAnalystsEps\":
+        7\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2029-09-26\",\n    \"revenueLow\":
+        557448909934,\n    \"revenueHigh\": 633957771979,\n    \"revenueAvg\": 594031538244,\n
+        \   \"ebitdaLow\": 191167258595,\n    \"ebitdaHigh\": 246345687949,\n    \"ebitdaAvg\":
+        209272324447,\n    \"ebitLow\": 177124867855,\n    \"ebitHigh\": 232303297209,\n
+        \   \"ebitAvg\": 195229933707,\n    \"netIncomeLow\": 146085641571,\n    \"netIncomeHigh\":
+        191594645195,\n    \"netIncomeAvg\": 161017989540,\n    \"sgaExpenseLow\":
+        36114545423,\n    \"sgaExpenseHigh\": 41071201943,\n    \"sgaExpenseAvg\":
+        38484565291,\n    \"epsAvg\": 11.49186,\n    \"epsHigh\": 13.01567,\n    \"epsLow\":
+        9.92409,\n    \"numAnalystsRevenue\": 15,\n    \"numAnalystsEps\": 13\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2028-09-26\",\n    \"revenueLow\":
+        493303720840,\n    \"revenueHigh\": 618025301980,\n    \"revenueAvg\": 567250669221,\n
+        \   \"ebitdaLow\": 168185909793,\n    \"ebitdaHigh\": 212707851262,\n    \"ebitdaAvg\":
+        195075163643,\n    \"ebitLow\": 154474543639,\n    \"ebitHigh\": 198996485108,\n
+        \   \"ebitAvg\": 181363797489,\n    \"netIncomeLow\": 127404542836,\n    \"netIncomeHigh\":
+        164124493356,\n    \"netIncomeAvg\": 149581744420,\n    \"sgaExpenseLow\":
+        31958874286,\n    \"sgaExpenseHigh\": 40039010649,\n    \"sgaExpenseAvg\":
+        36749556228,\n    \"epsAvg\": 10.51328,\n    \"epsHigh\": 11.14953,\n    \"epsLow\":
+        8.65502,\n    \"numAnalystsRevenue\": 26,\n    \"numAnalystsEps\": 26\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2027-09-26\",\n    \"revenueLow\":
+        480965494212,\n    \"revenueHigh\": 575145883167,\n    \"revenueAvg\": 528135876335,\n
+        \   \"ebitdaLow\": 162157046468,\n    \"ebitdaHigh\": 200665649638,\n    \"ebitdaAvg\":
+        177894133777,\n    \"ebitLow\": 148686268251,\n    \"ebitHigh\": 187194871421,\n
+        \   \"ebitAvg\": 164423355560,\n    \"netIncomeLow\": 122630600397,\n    \"netIncomeHigh\":
+        154390985419,\n    \"netIncomeAvg\": 135609932570,\n    \"sgaExpenseLow\":
+        31159537454,\n    \"sgaExpenseHigh\": 37261050748,\n    \"sgaExpenseAvg\":
+        34215489089,\n    \"epsAvg\": 9.43947,\n    \"epsHigh\": 10.4883,\n    \"epsLow\":
+        8.33071,\n    \"numAnalystsRevenue\": 26,\n    \"numAnalystsEps\": 31\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-09-26\",\n    \"revenueLow\":
+        477376771460,\n    \"revenueHigh\": 477927055919,\n    \"revenueAvg\": 477586880072,\n
+        \   \"ebitdaLow\": 170600083367,\n    \"ebitdaHigh\": 171490161667,\n    \"ebitdaAvg\":
+        170909802925,\n    \"ebitLow\": 157177083367,\n    \"ebitHigh\": 158067161667,\n
+        \   \"ebitAvg\": 157486802925,\n    \"netIncomeLow\": 129633491570,\n    \"netIncomeHigh\":
+        130367593230,\n    \"netIncomeAvg\": 129888936110,\n    \"sgaExpenseLow\":
+        30927040648,\n    \"sgaExpenseHigh\": 30962691042,\n    \"sgaExpenseAvg\":
+        30940652617,\n    \"epsAvg\": 8.83636,\n    \"epsHigh\": 8.85631,\n    \"epsLow\":
+        8.80644,\n    \"numAnalystsRevenue\": 28,\n    \"numAnalystsEps\": 30\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2025-09-27\",\n    \"revenueLow\":
+        408476748243,\n    \"revenueHigh\": 417924195930,\n    \"revenueAvg\": 415406882375,\n
+        \   \"ebitdaLow\": 143078485431,\n    \"ebitdaHigh\": 146905156267,\n    \"ebitdaAvg\":
+        144991820849,\n    \"ebitLow\": 131380485431,\n    \"ebitHigh\": 135207156267,\n
+        \   \"ebitAvg\": 133293820849,\n    \"netIncomeLow\": 108357469714,\n    \"netIncomeHigh\":
+        111513557681,\n    \"netIncomeAvg\": 109935513697.5,\n    \"sgaExpenseLow\":
+        26463325725,\n    \"sgaExpenseHigh\": 27075382315,\n    \"sgaExpenseAvg\":
+        26912297172,\n    \"epsAvg\": 7.38183,\n    \"epsHigh\": 7.43191,\n    \"epsLow\":
+        7.22157,\n    \"numAnalystsRevenue\": 25,\n    \"numAnalystsEps\": 27\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2024-09-28\",\n    \"revenueLow\":
+        398249481830,\n    \"revenueHigh\": 402482518170,\n    \"revenueAvg\": 400366000000,\n
+        \   \"ebitdaLow\": 115014443376,\n    \"ebitdaHigh\": 144813375533,\n    \"ebitdaAvg\":
+        129411329255,\n    \"ebitLow\": 103569443376,\n    \"ebitHigh\": 133368375533,\n
+        \   \"ebitAvg\": 117966329255,\n    \"netIncomeLow\": 85420013384,\n    \"netIncomeHigh\":
+        109997003476,\n    \"netIncomeAvg\": 97294000000,\n    \"sgaExpenseLow\":
+        25800748275,\n    \"sgaExpenseHigh\": 26074987188,\n    \"sgaExpenseAvg\":
+        25937867731,\n    \"epsAvg\": 6.42891,\n    \"epsHigh\": 7.13891,\n    \"epsLow\":
+        5.54384,\n    \"numAnalystsRevenue\": 12,\n    \"numAnalystsEps\": 25\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2023-09-30\",\n    \"revenueLow\":
+        381843384216,\n    \"revenueHigh\": 384044960454,\n    \"revenueAvg\": 383094279806,\n
+        \   \"ebitdaLow\": 112827146071,\n    \"ebitdaHigh\": 161514719112,\n    \"ebitdaAvg\":
+        137170932592,\n    \"ebitLow\": 101308146071,\n    \"ebitHigh\": 149995719112,\n
+        \   \"ebitAvg\": 125651932592,\n    \"netIncomeLow\": 80311199998,\n    \"netIncomeHigh\":
+        120466800001,\n    \"netIncomeAvg\": 100389000000,\n    \"sgaExpenseLow\":
+        20384820993,\n    \"sgaExpenseHigh\": 30577231491,\n    \"sgaExpenseAvg\":
+        25481026242,\n    \"epsAvg\": 6.0576,\n    \"epsHigh\": 6.09752,\n    \"epsLow\":
+        5.91789,\n    \"numAnalystsRevenue\": 22,\n    \"numAnalystsEps\": 24\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2022-09-24\",\n    \"revenueLow\":
+        351162028822,\n    \"revenueHigh\": 426120500606,\n    \"revenueAvg\": 392776831583,\n
+        \   \"ebitdaLow\": 106457592062,\n    \"ebitdaHigh\": 152668888096,\n    \"ebitdaAvg\":
+        129563240079,\n    \"ebitLow\": 95353592062,\n    \"ebitHigh\": 141564888096,\n
+        \   \"ebitAvg\": 118459240079,\n    \"netIncomeLow\": 76226527763,\n    \"netIncomeHigh\":
+        114339791647,\n    \"netIncomeAvg\": 95283159705,\n    \"sgaExpenseLow\":
+        18531655449,\n    \"sgaExpenseHigh\": 27797483175,\n    \"sgaExpenseAvg\":
+        23164569312,\n    \"epsAvg\": 6.09835,\n    \"epsHigh\": 6.77136,\n    \"epsLow\":
+        5.25839,\n    \"numAnalystsRevenue\": 18,\n    \"numAnalystsEps\": 12\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2021-09-25\",\n    \"revenueLow\":
+        327597578128,\n    \"revenueHigh\": 397526020845,\n    \"revenueAvg\": 366419852406,\n
+        \   \"ebitdaLow\": 93255997966,\n    \"ebitdaHigh\": 132919496949,\n    \"ebitdaAvg\":
+        113087747458,\n    \"ebitLow\": 81971997966,\n    \"ebitHigh\": 121635496949,\n
+        \   \"ebitAvg\": 101803747458,\n    \"netIncomeLow\": 65425795554,\n    \"netIncomeHigh\":
+        98138693331,\n    \"netIncomeAvg\": 81782244443,\n    \"sgaExpenseLow\": 14849137776,\n
+        \   \"sgaExpenseHigh\": 22273706665,\n    \"sgaExpenseAvg\": 18561422221,\n
+        \   \"epsAvg\": 5.60786,\n    \"epsHigh\": 6.22674,\n    \"epsLow\": 4.83546,\n
+        \   \"numAnalystsRevenue\": 11,\n    \"numAnalystsEps\": 19\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"2020-09-26\",\n    \"revenueLow\": 244348656091,\n
+        \   \"revenueHigh\": 296506920196,\n    \"revenueAvg\": 273305434710,\n    \"ebitdaLow\":
+        65516842917,\n    \"ebitdaHigh\": 91310764376,\n    \"ebitdaAvg\": 78413803647,\n
+        \   \"ebitLow\": 54460842917,\n    \"ebitHigh\": 80254764376,\n    \"ebitAvg\":
+        67357803647,\n    \"netIncomeLow\": 42547628806,\n    \"netIncomeHigh\": 63821443210,\n
+        \   \"netIncomeAvg\": 53184536008,\n    \"sgaExpenseLow\": 13621276088,\n
+        \   \"sgaExpenseHigh\": 20431914134,\n    \"sgaExpenseAvg\": 17026595111,\n
+        \   \"epsAvg\": 3.24619,\n    \"epsHigh\": 3.60444,\n    \"epsLow\": 2.79907,\n
+        \   \"numAnalystsRevenue\": 19,\n    \"numAnalystsEps\": 11\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"2019-09-28\",\n    \"revenueLow\": 231611398203,\n
+        \   \"revenueHigh\": 281050788092,\n    \"revenueAvg\": 259058735507,\n    \"ebitdaLow\":
+        67969066548,\n    \"ebitdaHigh\": 93892099824,\n    \"ebitdaAvg\": 80930583186,\n
+        \   \"ebitLow\": 55422066548,\n    \"ebitHigh\": 81345099824,\n    \"ebitAvg\":
+        68383583186,\n    \"netIncomeLow\": 42760601526,\n    \"netIncomeHigh\": 64140902290,\n
+        \   \"netIncomeAvg\": 53450751908,\n    \"sgaExpenseLow\": 13953155108,\n
+        \   \"sgaExpenseHigh\": 20929732663,\n    \"sgaExpenseAvg\": 17441443886,\n
+        \   \"epsAvg\": 2.91939,\n    \"epsHigh\": 3.24157,\n    \"epsLow\": 2.51729,\n
+        \   \"numAnalystsRevenue\": 10,\n    \"numAnalystsEps\": 15\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"2018-09-29\",\n    \"revenueLow\": 236495610996,\n
+        \   \"revenueHigh\": 286977576952,\n    \"revenueAvg\": 264521756757,\n    \"ebitdaLow\":
+        69895054347,\n    \"ebitdaHigh\": 97771081524,\n    \"ebitdaAvg\": 83833067936,\n
+        \   \"ebitLow\": 58992054347,\n    \"ebitHigh\": 86868081524,\n    \"ebitAvg\":
+        72930067936,\n    \"netIncomeLow\": 45982107012,\n    \"netIncomeHigh\": 68973160521,\n
+        \   \"netIncomeAvg\": 57477633767,\n    \"sgaExpenseLow\": 13308448708,\n
+        \   \"sgaExpenseHigh\": 19962673062,\n    \"sgaExpenseAvg\": 16635560885,\n
+        \   \"epsAvg\": 2.93697,\n    \"epsHigh\": 3.26109,\n    \"epsLow\": 2.53245,\n
+        \   \"numAnalystsRevenue\": 6,\n    \"numAnalystsEps\": 5\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"2017-09-30\",\n    \"revenueLow\": 203362290478,\n
+        \   \"revenueHigh\": 246771672078,\n    \"revenueAvg\": 227461939394,\n    \"ebitdaLow\":
+        59263173077,\n    \"ebitdaHigh\": 82654759616,\n    \"ebitdaAvg\": 70958966347,\n
+        \   \"ebitLow\": 49106173077,\n    \"ebitHigh\": 72497759616,\n    \"ebitAvg\":
+        60801966347,\n    \"netIncomeLow\": 38584925632,\n    \"netIncomeHigh\": 57877388448,\n
+        \   \"netIncomeAvg\": 48231157040,\n    \"sgaExpenseLow\": 11773599361,\n
+        \   \"sgaExpenseHigh\": 17660399042,\n    \"sgaExpenseAvg\": 14716999202,\n
+        \   \"epsAvg\": 2.24805,\n    \"epsHigh\": 2.49614,\n    \"epsLow\": 1.93841,\n
+        \   \"numAnalystsRevenue\": 12,\n    \"numAnalystsEps\": 11\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"2016-09-24\",\n    \"revenueLow\": 192865153883,\n
+        \   \"revenueHigh\": 234033833891,\n    \"revenueAvg\": 215720829268,\n    \"ebitdaLow\":
+        55247733917,\n    \"ebitdaHigh\": 76891100875,\n    \"ebitdaAvg\": 66069417396,\n
+        \   \"ebitLow\": 44742733917,\n    \"ebitHigh\": 66386100875,\n    \"ebitAvg\":
+        55564417396,\n    \"netIncomeLow\": 35701199794,\n    \"netIncomeHigh\": 53551799691,\n
+        \   \"netIncomeAvg\": 44626499743,\n    \"sgaExpenseLow\": 11326433953,\n
+        \   \"sgaExpenseHigh\": 16989650929,\n    \"sgaExpenseAvg\": 14158042441,\n
+        \   \"epsAvg\": 2.06782,\n    \"epsHigh\": 2.29602,\n    \"epsLow\": 1.78301,\n
+        \   \"numAnalystsRevenue\": 5,\n    \"numAnalystsEps\": 6\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"2015-09-26\",\n    \"revenueLow\": 208523161255,\n
+        \   \"revenueHigh\": 253034173882,\n    \"revenueAvg\": 233234404255,\n    \"ebitdaLow\":
+        62108316104,\n    \"ebitdaHigh\": 87167474155,\n    \"ebitdaAvg\": 74637895130,\n
+        \   \"ebitLow\": 50851316104,\n    \"ebitHigh\": 75910474155,\n    \"ebitAvg\":
+        63380895130,\n    \"netIncomeLow\": 41335620747,\n    \"netIncomeHigh\": 62003431120,\n
+        \   \"netIncomeAvg\": 51669525934,\n    \"sgaExpenseLow\": 11206957292,\n
+        \   \"sgaExpenseHigh\": 16810435937,\n    \"sgaExpenseAvg\": 14008696615,\n
+        \   \"epsAvg\": 2.28249,\n    \"epsHigh\": 2.53439,\n    \"epsLow\": 1.96811,\n
+        \   \"numAnalystsRevenue\": 6,\n    \"numAnalystsEps\": 5\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"2014-09-27\",\n    \"revenueLow\": 142688813098,\n
+        \   \"revenueHigh\": 214033219648,\n    \"revenueAvg\": 178361016373,\n    \"ebitdaLow\":
+        46010549626,\n    \"ebitdaHigh\": 64850824441,\n    \"ebitdaAvg\": 55430687034,\n
+        \   \"ebitLow\": 38064549626,\n    \"ebitHigh\": 56904824441,\n    \"ebitAvg\":
+        47484687034,\n    \"netIncomeLow\": 31077438948,\n    \"netIncomeHigh\": 46616158423,\n
+        \   \"netIncomeAvg\": 38846798686,\n    \"sgaExpenseLow\": 8896323083,\n    \"sgaExpenseHigh\":
+        13344484625,\n    \"sgaExpenseAvg\": 11120403854,\n    \"epsAvg\": 1.445,\n
+        \   \"epsHigh\": 1.73,\n    \"epsLow\": 1.16,\n    \"numAnalystsRevenue\":
+        13,\n    \"numAnalystsEps\": 13\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\":
+        \"2013-09-28\",\n    \"revenueLow\": 136071463842,\n    \"revenueHigh\": 204107195765,\n
+        \   \"revenueAvg\": 170089329804,\n    \"ebitdaLow\": 41985863585,\n    \"ebitdaHigh\":
+        59532295380,\n    \"ebitdaAvg\": 50759079482,\n    \"ebitLow\": 35228863585,\n
+        \   \"ebitHigh\": 52775295380,\n    \"ebitAvg\": 44002079482,\n    \"netIncomeLow\":
+        28943217028,\n    \"netIncomeHigh\": 43414825544,\n    \"netIncomeAvg\": 36179021286,\n
+        \   \"sgaExpenseLow\": 8631207944,\n    \"sgaExpenseHigh\": 12946811914,\n
+        \   \"sgaExpenseAvg\": 10789009930,\n    \"epsAvg\": 1.375,\n    \"epsHigh\":
+        1.65,\n    \"epsLow\": 1.1,\n    \"numAnalystsRevenue\": 10,\n    \"numAnalystsEps\":
+        10\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2012-09-29\",\n
+        \   \"revenueLow\": 128156865993,\n    \"revenueHigh\": 192235298991,\n    \"revenueAvg\":
+        160196082492,\n    \"ebitdaLow\": 43834803999,\n    \"ebitdaHigh\": 64113706001,\n
+        \   \"ebitdaAvg\": 53974255001,\n    \"ebitLow\": 40557803999,\n    \"ebitHigh\":
+        60836706001,\n    \"ebitAvg\": 50697255001,\n    \"netIncomeLow\": 33450485467,\n
+        \   \"netIncomeHigh\": 50175728202,\n    \"netIncomeAvg\": 41813106835,\n
+        \   \"sgaExpenseLow\": 8294406322,\n    \"sgaExpenseHigh\": 12441609482,\n
+        \   \"sgaExpenseAvg\": 10368007903,\n    \"epsAvg\": 1.59,\n    \"epsHigh\":
+        1.91,\n    \"epsLow\": 1.27,\n    \"numAnalystsRevenue\": 16,\n    \"numAnalystsEps\":
+        16\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2011-09-24\",\n
+        \   \"revenueLow\": 84668972076,\n    \"revenueHigh\": 127003458115,\n    \"revenueAvg\":
+        105836215096,\n    \"ebitdaLow\": 26029888643,\n    \"ebitdaHigh\": 38137832967,\n
+        \   \"ebitdaAvg\": 32083860806,\n    \"ebitLow\": 24215888643,\n    \"ebitHigh\":
+        36323832967,\n    \"ebitAvg\": 30269860806,\n    \"netIncomeLow\": 19972314851,\n
+        \   \"netIncomeHigh\": 29958472278,\n    \"netIncomeAvg\": 24965393565,\n
+        \   \"sgaExpenseLow\": 5187821520,\n    \"sgaExpenseHigh\": 7781732282,\n
+        \   \"sgaExpenseAvg\": 6484776901,\n    \"epsAvg\": 0.8,\n    \"epsHigh\":
+        0.96,\n    \"epsLow\": 0.64,\n    \"numAnalystsRevenue\": 10,\n    \"numAnalystsEps\":
+        10\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2010-09-25\",\n
+        \   \"revenueLow\": 51133805598,\n    \"revenueHigh\": 76700708397,\n    \"revenueAvg\":
+        63917256998,\n    \"ebitdaLow\": 13917836647,\n    \"ebitdaHigh\": 20363254972,\n
+        \   \"ebitdaAvg\": 17140545810,\n    \"ebitLow\": 12890836647,\n    \"ebitHigh\":
+        19336254972,\n    \"ebitAvg\": 16113545810,\n    \"netIncomeLow\": 10631856299,\n
+        \   \"netIncomeHigh\": 15947784450,\n    \"netIncomeAvg\": 13289820375,\n
+        \   \"sgaExpenseLow\": 3911780741,\n    \"sgaExpenseHigh\": 5867671113,\n
+        \   \"sgaExpenseAvg\": 4889725927,\n    \"epsAvg\": 0.43,\n    \"epsHigh\":
+        0.52,\n    \"epsLow\": 0.34,\n    \"numAnalystsRevenue\": 12,\n    \"numAnalystsEps\":
+        12\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2009-09-26\",\n
+        \   \"revenueLow\": 33020178101,\n    \"revenueHigh\": 49530267154,\n    \"revenueAvg\":
+        41275222628,\n    \"ebitdaLow\": 7104524468,\n    \"ebitdaHigh\": 10292286703,\n
+        \   \"ebitdaAvg\": 8698405586,\n    \"ebitLow\": 6375524468,\n    \"ebitHigh\":
+        9563286703,\n    \"ebitAvg\": 7969405586,\n    \"netIncomeLow\": 5258282440,\n
+        \   \"netIncomeHigh\": 7887423661,\n    \"netIncomeAvg\": 6572853051,\n    \"sgaExpenseLow\":
+        2968463095,\n    \"sgaExpenseHigh\": 4452694642,\n    \"sgaExpenseAvg\": 3710578869,\n
+        \   \"epsAvg\": 0.185,\n    \"epsHigh\": 0.22,\n    \"epsLow\": 0.15,\n    \"numAnalystsRevenue\":
+        19,\n    \"numAnalystsEps\": 19\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\":
+        \"2008-09-27\",\n    \"revenueLow\": 26765317646,\n    \"revenueHigh\": 40147976469,\n
+        \   \"revenueAvg\": 33456647058,\n    \"ebitdaLow\": 4407421107,\n    \"ebitdaHigh\":
+        6363131659,\n    \"ebitdaAvg\": 5385276383,\n    \"ebitLow\": 3911421107,\n
+        \   \"ebitHigh\": 5867131659,\n    \"ebitAvg\": 4889276383,\n    \"netIncomeLow\":
+        3225986666,\n    \"netIncomeHigh\": 4838979998,\n    \"netIncomeAvg\": 4032483332,\n
+        \   \"sgaExpenseLow\": 2603286666,\n    \"sgaExpenseHigh\": 3904929998,\n
+        \   \"sgaExpenseAvg\": 3254108332,\n    \"epsAvg\": 0.145,\n    \"epsHigh\":
+        0.17,\n    \"epsLow\": 0.12,\n    \"numAnalystsRevenue\": 15,\n    \"numAnalystsEps\":
+        15\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2007-09-29\",\n
+        \   \"revenueLow\": 18693939340,\n    \"revenueHigh\": 28040909010,\n    \"revenueAvg\":
+        23367424175,\n    \"ebitdaLow\": 3501233335,\n    \"ebitdaHigh\": 5093350004,\n
+        \   \"ebitdaAvg\": 4297291670,\n    \"ebitLow\": 3184233335,\n    \"ebitHigh\":
+        4776350004,\n    \"ebitAvg\": 3980291670,\n    \"netIncomeLow\": 2626230723,\n
+        \   \"netIncomeHigh\": 3939346085,\n    \"netIncomeAvg\": 3282788404,\n    \"sgaExpenseLow\":
+        2030310723,\n    \"sgaExpenseHigh\": 3045466083,\n    \"sgaExpenseAvg\": 2537888404,\n
+        \   \"epsAvg\": 0.105,\n    \"epsHigh\": 0.13,\n    \"epsLow\": 0.08,\n    \"numAnalystsRevenue\":
+        10,\n    \"numAnalystsEps\": 10\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\":
+        \"2005-09-24\",\n    \"revenueLow\": 13626659998,\n    \"revenueHigh\": 20439989997,\n
+        \   \"revenueAvg\": 17033324998,\n    \"ebitdaLow\": 1598548464,\n    \"ebitdaHigh\":
+        2308322696,\n    \"ebitdaAvg\": 1953435581,\n    \"ebitLow\": 1419548464,\n
+        \   \"ebitHigh\": 2129322696,\n    \"ebitAvg\": 1774435581,\n    \"netIncomeLow\":
+        1170787878,\n    \"netIncomeHigh\": 1756181817,\n    \"netIncomeAvg\": 1463484848,\n
+        \   \"sgaExpenseLow\": 1446545454,\n    \"sgaExpenseHigh\": 2169818181,\n
+        \   \"sgaExpenseAvg\": 1808181818,\n    \"epsAvg\": 0.055,\n    \"epsHigh\":
+        0.07,\n    \"epsLow\": 0.04,\n    \"numAnalystsRevenue\": 7,\n    \"numAnalystsEps\":
+        7\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2004-09-25\",\n    \"revenueLow\":
+        7979799998,\n    \"revenueHigh\": 11969699998,\n    \"revenueAvg\": 9974749998,\n
+        \   \"ebitdaLow\": 595333593,\n    \"ebitdaHigh\": 816500390,\n    \"ebitdaAvg\":
+        705916992,\n    \"ebitLow\": 445333593,\n    \"ebitHigh\": 666500390,\n    \"ebitAvg\":
+        555916992,\n    \"netIncomeLow\": 364819393,\n    \"netIncomeHigh\": 547229090,\n
+        \   \"netIncomeAvg\": 456024242,\n    \"sgaExpenseLow\": 1188962424,\n    \"sgaExpenseHigh\":
+        1783443636,\n    \"sgaExpenseAvg\": 1486203030,\n    \"epsAvg\": 0.005,\n
+        \   \"epsHigh\": 0.0055518,\n    \"epsLow\": 0.00431132,\n    \"numAnalystsRevenue\":
+        19,\n    \"numAnalystsEps\": 19\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\":
+        \"1998-09-25\",\n    \"revenueLow\": 5646060000,\n    \"revenueHigh\": 8469090000,\n
+        \   \"revenueAvg\": 7057575000,\n    \"ebitdaLow\": 518021261,\n    \"ebitdaHigh\":
+        690531892,\n    \"ebitdaAvg\": 604276577,\n    \"ebitLow\": 407021261,\n    \"ebitHigh\":
+        579531892,\n    \"ebitAvg\": 493276577,\n    \"netIncomeLow\": 284560000,\n
+        \   \"netIncomeHigh\": 426840000,\n    \"netIncomeAvg\": 355700000,\n    \"sgaExpenseLow\":
+        679240000,\n    \"sgaExpenseHigh\": 1018860000,\n    \"sgaExpenseAvg\": 849050000,\n
+        \   \"epsAvg\": 0.005,\n    \"epsHigh\": 0.0055518,\n    \"epsLow\": 0.00431132,\n
+        \   \"numAnalystsRevenue\": 8,\n    \"numAnalystsEps\": 8\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"1996-09-27\",\n    \"revenueLow\": 9379790093,\n
+        \   \"revenueHigh\": 14069685139,\n    \"revenueAvg\": 11724737616,\n    \"ebitdaLow\":
+        -497919999,\n    \"ebitdaHigh\": -237280000,\n    \"ebitdaAvg\": -367600000,\n
+        \   \"ebitLow\": -613919999,\n    \"ebitHigh\": -353280000,\n    \"ebitAvg\":
+        -483600000,\n    \"netIncomeLow\": -673919999,\n    \"netIncomeHigh\": -413280000,\n
+        \   \"netIncomeAvg\": -543600000,\n    \"sgaExpenseLow\": 1390464000,\n    \"sgaExpenseHigh\":
+        2085695998,\n    \"sgaExpenseAvg\": 1738080000,\n    \"epsAvg\": -0.03,\n
+        \   \"epsHigh\": -0.02,\n    \"epsLow\": -0.04,\n    \"numAnalystsRevenue\":
+        16,\n    \"numAnalystsEps\": 16\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -255,8 +633,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -271,6 +647,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '18943'
     status:
       code: 200
       message: OK

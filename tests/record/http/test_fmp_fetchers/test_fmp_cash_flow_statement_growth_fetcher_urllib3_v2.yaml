@@ -12,23 +12,32 @@ interactions:
     uri: https://financialmodelingprep.com/stable/cash-flow-statement-growth?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA5VV227bOBR871cYed4YvF/2zbkYMNCtjabFoij6oEi0TdSmvBSdxrvYf9+hZaWV
-        7KDdXIxEPDOHHM4cfX4zGv2D39HoqjlsH+vN1e+jq8lk8fbqt/ZpVSSXnzHC1DWx10x1K0vflMXm
-        kytit96t7Fz0dZWfTj91z6Lb1TG56nYfowvlIa9+fLjrllex/pbW71yahbLe5o5kTA0hzEhljMYX
-        Pnq1d24XXemL5OswCdVkC3r/9/HfFi20UJQSIRTjhDI+QC8dNlK17T4UzxnTq3hIdfn1pmiw5Xq7
-        c6H5Tk00tcYKpgk32nIhesDbdRFWbhb+rONXH1a3xc6nYnMECoLT9IonZVnvQ2reu9L5p+Jx45q2
-        klNtmKLCGMqIErKHmoUnF1Ids4rXeswVdiQg1fFTXWywKA4dO2VjYTkXhlLJLP7qI+Zp7eKFzXMC
-        GblRBNdCtLHnoHd1uC2a9Sy5be6DjRnYggnIRQmlbHjXuXgR6ydfuermMIdtoHFYTcrkn3w6KYGm
-        khlhYQBBrGLnSjRpCzWaWQAXONJhsSlCgifu/9r7XV47EjFjrCREGmukkGRgiEmJ4sbnO26wtTM7
-        LPaxXMMNzXz5Q8+sPx0zSWEIwZQyxGjSP+dDAdX/KNI+gvwCHHbKJ2NKcBiKaGLYubItZqANoDAI
-        Nfbl56LCH2Hhaf0KBRtTrhlVAEvYiNO+Pe/cY3rvdsXhpCIOawlKlbLMUs6N7NsAUdnW4RidWdPs
-        XXWm4w8VID6JWrWxElpxoXHHDBctxWArPvskVHCyr07CUSskt9gIJVISKfS5clMfilCeK0dlbqYk
-        vsHAtHxNuu8GHVL5jgupRjIoE1bhDsDb47pfLl2Z5kvcgXtuh0MzPwblTJzc9jQ9Tutgt9wQzTEB
-        OYfDZD+suWyS7kM1Xy66qZuFIZwJYYCSSDmjFzA3buVDwGl6SIZsm5w4ZjDYELq+ol1EM8V0U3/7
-        hYSeRsj9M2Zo5RED9wtpnEbn+j1wEiEhMoYJ4doOZctGzY7DBbnWp1QijMQorShEGITqbR1WH1zc
-        XkBCcEYlTiGMEIwO07zGa+YV5E+yAcRLME6Qn3m+Dcv/d/4inl5vQ2jfbi8vP/dCTQcFyUVMjQ6N
-        tX/ffPkPaZoS6DQIAAA=
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-09-26\",\n
+        \   \"fiscalYear\": \"2026\",\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"growthNetIncome\": 0.18002856887777877,\n    \"growthDepreciationAndAmortization\":
+        0.14746110446230123,\n    \"growthDeferredIncomeTax\": 0,\n    \"growthStockBasedCompensation\":
+        0.07198942703879344,\n    \"growthChangeInWorkingCapital\": 0.40568,\n    \"growthAccountsReceivables\":
+        0.43178261488120645,\n    \"growthInventory\": -7.360714285714286,\n    \"growthAccountsPayables\":
+        12.493348115299336,\n    \"growthOtherWorkingCapital\": 0.3030138608000789,\n
+        \   \"growthOtherNonCashItems\": 7.382022471910112,\n    \"growthNetCashProvidedByOperatingActivites\":
+        0.30152849787409625,\n    \"growthInvestmentsInPropertyPlantAndEquipment\":
+        0.28895005898545023,\n    \"growthAcquisitionsNet\": 0,\n    \"growthPurchasesOfInvestments\":
+        -1.2511984266808702,\n    \"growthSalesMaturitiesOfInvestments\": -0.08740264327007082,\n
+        \   \"growthOtherInvestingActivites\": -0.6141891891891892,\n    \"growthNetCashUsedForInvestingActivites\":
+        -2.1372161895360318,\n    \"growthDebtRepayment\": -1.9089566929133859,\n
+        \   \"growthCommonStockIssued\": 0,\n    \"growthCommonStockRepurchased\":
+        0.04763479622096548,\n    \"growthDividendsPaid\": -0.019453991310550547,\n
+        \   \"growthOtherFinancingActivites\": -0.15763465656399275,\n    \"growthNetCashUsedProvidedByFinancingActivities\":
+        -0.05601312496892763,\n    \"growthEffectOfForexChangesOnCash\": 0,\n    \"growthNetChangeInCash\":
+        -0.9380737773326656,\n    \"growthCashAtEndOfPeriod\": 0.01032448377581121,\n
+        \   \"growthCashAtBeginningOfPeriod\": 0.20008015228934978,\n    \"growthOperatingCashFlow\":
+        0.30152849787409625,\n    \"growthCapitalExpenditure\": 0.28895005898545023,\n
+        \   \"growthFreeCashFlow\": 0.3775451314710379,\n    \"growthNetDebtIssuance\":
+        -1.1580808676175882,\n    \"growthLongTermNetDebtIssuance\": -0.921562548442102,\n
+        \   \"growthShortTermNetDebtIssuance\": -1.9089566929133859,\n    \"growthNetStockIssuance\":
+        0.04763479622096548,\n    \"growthCommonDividendsPaid\": -0.019453991310550547,\n
+        \   \"growthPreferredDividendsPaid\": 0,\n    \"growthIncomeTaxesPaid\": -1,\n
+        \   \"growthInterestPaid\": 0\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -45,8 +54,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -61,6 +68,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '2100'
     status:
       code: 200
       message: OK

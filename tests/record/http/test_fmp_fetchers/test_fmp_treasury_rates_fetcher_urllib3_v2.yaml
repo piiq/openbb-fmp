@@ -12,14 +12,31 @@ interactions:
     uri: https://financialmodelingprep.com/stable/treasury-rates?apikey=MOCK_API_KEY&from=2023-01-01&to=2023-01-10
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA42Uy2rDMBBF9/kK4XVi9BzJ/ZXSRaCBbtpCyaaU/ntdzRjuoDHOIptj+WZ0fKXn
-        k3M/68+56fV6v01Pboo+posPl+CnMz95//y4v4X1WZ5zQBY7o4gsdVYTMuqsFWHft+sXx9UMiNMi
-        ov+wNC+ISkc1AqodUcV4zyxgPrMFWWJW84p+z/sy/GLISBUZj1+aIcNwkWAITqNlcBEQiQt8kV0Q
-        jS5GFQVfFBVqClFBdKSCLBWqA6KiIGMVZLiouEvphfpuu73AbYoLzBIXSrXIwCpuMtQfiIx6JKNY
-        Mh50QcikF7hxcdFw1o4yjs9hAVexi1FFw1MjKrRqP4rdjkg7UpENFUYtsnFdaD1SC3We92qR1Kis
-        AlexCnX1sAvdOj+2Z3OBY4iLFo5cJMNFMK4LU4Zxd1oy8GNK2kO1wFXSC8NFHVzk2Ru9aL0Xp5c/
-        5fFi40oGAAA=
+      string: "[\n  {\n    \"date\": \"2023-01-10\",\n    \"month1\": 4.41,\n    \"month2\":
+        4.62,\n    \"month3\": 4.73,\n    \"month6\": 4.85,\n    \"year1\": 4.74,\n
+        \   \"year2\": 4.24,\n    \"year3\": 3.94,\n    \"year5\": 3.72,\n    \"year7\":
+        3.67,\n    \"year10\": 3.61,\n    \"year20\": 3.91,\n    \"year30\": 3.74\n
+        \ },\n  {\n    \"date\": \"2023-01-09\",\n    \"month1\": 4.37,\n    \"month2\":
+        4.58,\n    \"month3\": 4.7,\n    \"month6\": 4.83,\n    \"year1\": 4.69,\n
+        \   \"year2\": 4.19,\n    \"year3\": 3.93,\n    \"year5\": 3.66,\n    \"year7\":
+        3.6,\n    \"year10\": 3.53,\n    \"year20\": 3.83,\n    \"year30\": 3.66\n
+        \ },\n  {\n    \"date\": \"2023-01-06\",\n    \"month1\": 4.32,\n    \"month2\":
+        4.55,\n    \"month3\": 4.67,\n    \"month6\": 4.79,\n    \"year1\": 4.71,\n
+        \   \"year2\": 4.24,\n    \"year3\": 3.96,\n    \"year5\": 3.69,\n    \"year7\":
+        3.63,\n    \"year10\": 3.55,\n    \"year20\": 3.84,\n    \"year30\": 3.67\n
+        \ },\n  {\n    \"date\": \"2023-01-05\",\n    \"month1\": 4.3,\n    \"month2\":
+        4.55,\n    \"month3\": 4.66,\n    \"month6\": 4.81,\n    \"year1\": 4.78,\n
+        \   \"year2\": 4.45,\n    \"year3\": 4.18,\n    \"year5\": 3.9,\n    \"year7\":
+        3.82,\n    \"year10\": 3.71,\n    \"year20\": 3.96,\n    \"year30\": 3.78\n
+        \ },\n  {\n    \"date\": \"2023-01-04\",\n    \"month1\": 4.2,\n    \"month2\":
+        4.42,\n    \"month3\": 4.55,\n    \"month6\": 4.77,\n    \"year1\": 4.71,\n
+        \   \"year2\": 4.36,\n    \"year3\": 4.11,\n    \"year5\": 3.85,\n    \"year7\":
+        3.79,\n    \"year10\": 3.69,\n    \"year20\": 3.97,\n    \"year30\": 3.81\n
+        \ },\n  {\n    \"date\": \"2023-01-03\",\n    \"month1\": 4.17,\n    \"month2\":
+        4.42,\n    \"month3\": 4.53,\n    \"month6\": 4.77,\n    \"year1\": 4.72,\n
+        \   \"year2\": 4.4,\n    \"year3\": 4.18,\n    \"year5\": 3.94,\n    \"year7\":
+        3.89,\n    \"year10\": 3.79,\n    \"year20\": 4.06,\n    \"year30\": 3.88\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -36,8 +53,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -52,6 +67,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1610'
     status:
       code: 200
       message: OK

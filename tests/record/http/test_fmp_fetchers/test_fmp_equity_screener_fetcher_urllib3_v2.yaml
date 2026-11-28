@@ -12,14 +12,20 @@ interactions:
     uri: https://financialmodelingprep.com/stable/company-screener?apikey=MOCK_API_KEY&betaLowerThan=0.5&includeAllShareClasses=false&industry=Oil+%26+Gas+Midstream&isActivelyTrading=true&isEtf=false&isFund=false&limit=2&sector=Energy
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA9WRQU/CMBTH736KZgdPuHRdN8AbgUlMcC5BTYjxULbHaNg60nboYvzulrFCNHDz
-        4mGX/++97r33e71C6NN8CDmqKZdV4dwiJ0omTu8QplW5ZaKJWQktERrkVnIFKJFVVqdaoYRJLUAq
-        NHMT1/aVTG5Aj9nWdPUHhHohoYQOOqog1ZU8PAgyb2wXF1mttGz25JEX6BpNmUIPPDMhsNKWLUEz
-        U4JdGgy7yMyU7if0Q5fYvxRM6ZEQNSsmfMczEJkpIC4hHd9VRd2u5fmU9KnXxWyXv1jiUx/7fdoR
-        +EjXTOTtJWJ4R4tKbtBcV+kGRRb9Kp2vK6nt9eLFPDodthbdps/z4/4q0isTrVih4Jjd1e3kP8NR
-        qvkOiuZJsoyL3HAtazD0q3dO6SyeXlA6XoPgIAEdVPTQvUjPagwJGWJ/MPBC/Kcab7CLsXV29IgD
-        F9u7XxJp5Z9EkiAIw+CMSIJDSj1L/ofIq7dvgMWq3p4DAAA=
+      string: "[\n  {\n    \"symbol\": \"EPD\",\n    \"companyName\": \"Enterprise
+        Products Partners L.P.\",\n    \"marketCap\": 78241624248,\n    \"sector\":
+        \"Energy\",\n    \"industry\": \"Oil & Gas Midstream\",\n    \"beta\": 0.459,\n
+        \   \"price\": 36.28,\n    \"lastAnnualDividend\": 2.22,\n    \"volume\":
+        1342741,\n    \"avgVolume\": 3430374,\n    \"exchange\": \"New York Stock
+        Exchange\",\n    \"exchangeShortName\": \"NYSE\",\n    \"country\": \"US\",\n
+        \   \"isEtf\": false,\n    \"isFund\": false,\n    \"isActivelyTrading\":
+        true\n  },\n  {\n    \"symbol\": \"LNG\",\n    \"companyName\": \"Cheniere
+        Energy, Inc.\",\n    \"marketCap\": 62290388160,\n    \"sector\": \"Energy\",\n
+        \   \"industry\": \"Oil & Gas Midstream\",\n    \"beta\": -0.008,\n    \"price\":
+        305.04,\n    \"lastAnnualDividend\": 2.29,\n    \"volume\": 1255665,\n    \"avgVolume\":
+        2064415,\n    \"exchange\": \"New York Stock Exchange\",\n    \"exchangeShortName\":
+        \"NYSE\",\n    \"country\": \"US\",\n    \"isEtf\": false,\n    \"isFund\":
+        false,\n    \"isActivelyTrading\": true\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -36,8 +42,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -52,6 +56,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '926'
     status:
       code: 200
       message: OK

@@ -12,41 +12,121 @@ interactions:
     uri: https://financialmodelingprep.com/stable/dowjones-constituent/?apikey=MOCK_API_KEY
   response:
     body:
-      string: !!binary |
-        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
+      string: "[\n  {\n    \"symbol\": \"GOOGL\",\n    \"name\": \"Alphabet Inc.\",\n
+        \   \"sector\": \"Communication Services\",\n    \"subSector\": \"Internet
+        Content & Information\",\n    \"headQuarter\": \"Mountain View, California\",\n
+        \   \"dateFirstAdded\": \"2026-06-29\",\n    \"cik\": \"0001652044\",\n    \"founded\":
+        \"1998-09-04\"\n  },\n  {\n    \"symbol\": \"NVDA\",\n    \"name\": \"Nvidia\",\n
+        \   \"sector\": \"Technology\",\n    \"subSector\": \"Semiconductors\",\n
+        \   \"headQuarter\": \"Santa Clara, CA\",\n    \"dateFirstAdded\": \"2024-11-08\",\n
+        \   \"cik\": \"0001045810\",\n    \"founded\": \"1993-04-05\"\n  },\n  {\n
+        \   \"symbol\": \"SHW\",\n    \"name\": \"Sherwin-Williams\",\n    \"sector\":
+        \"Basic Materials\",\n    \"subSector\": \"Chemicals - Specialty\",\n    \"headQuarter\":
+        \"Cleveland, OH\",\n    \"dateFirstAdded\": \"2024-11-08\",\n    \"cik\":
+        \"0000089800\",\n    \"founded\": \"1866-01-01\"\n  },\n  {\n    \"symbol\":
+        \"AMZN\",\n    \"name\": \"Amazon.com, Inc.amazon.com\",\n    \"sector\":
+        \"Consumer Cyclical\",\n    \"subSector\": \"Specialty Retail\",\n    \"headQuarter\":
+        \"Seattle, WA\",\n    \"dateFirstAdded\": \"2024-02-26\",\n    \"cik\": \"0001018724\",\n
+        \   \"founded\": \"1994-07-05\"\n  },\n  {\n    \"symbol\": \"AMGN\",\n    \"name\":
+        \"Amgen Inc.\",\n    \"sector\": \"Healthcare\",\n    \"subSector\": \"Drug
+        Manufacturers - General\",\n    \"headQuarter\": \"Thousand Oaks, CA\",\n
+        \   \"dateFirstAdded\": \"2020-08-31\",\n    \"cik\": \"0000318154\",\n    \"founded\":
+        \"1980-04-08\"\n  },\n  {\n    \"symbol\": \"CRM\",\n    \"name\": \"Salesforce,
+        Inc.\",\n    \"sector\": \"Technology\",\n    \"subSector\": \"Software -
+        Application\",\n    \"headQuarter\": \"San Francisco, CA\",\n    \"dateFirstAdded\":
+        \"2020-08-31\",\n    \"cik\": \"0001108524\",\n    \"founded\": \"1999-02-03\"\n
+        \ },\n  {\n    \"symbol\": \"HON\",\n    \"name\": \"Honeywell International
+        Inc.\",\n    \"sector\": \"Industrials\",\n    \"subSector\": \"Conglomerates\",\n
+        \   \"headQuarter\": \"Charlotte, NC\",\n    \"dateFirstAdded\": \"2020-08-31\",\n
+        \   \"cik\": \"0000773840\",\n    \"founded\": \"1906-01-01\"\n  },\n  {\n
+        \   \"symbol\": \"GS\",\n    \"name\": \"The Goldman Sachs Group, Inc.\",\n
+        \   \"sector\": \"Financial Services\",\n    \"subSector\": \"Financial -
+        Capital Markets\",\n    \"headQuarter\": \"New York, NY\",\n    \"dateFirstAdded\":
+        \"2019-04-02\",\n    \"cik\": \"0000886982\",\n    \"founded\": \"1869-01-01\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"name\": \"Apple Inc.\",\n    \"sector\":
+        \"Technology\",\n    \"subSector\": \"Consumer Electronics\",\n    \"headQuarter\":
+        \"Cupertino, CA\",\n    \"dateFirstAdded\": \"2015-03-19\",\n    \"cik\":
+        \"0000320193\",\n    \"founded\": \"1976-04-01\"\n  },\n  {\n    \"symbol\":
+        \"NKE\",\n    \"name\": \"Nike, Inc.\",\n    \"sector\": \"Consumer Cyclical\",\n
+        \   \"subSector\": \"Apparel - Footwear & Accessories\",\n    \"headQuarter\":
+        \"Beaverton, OR\",\n    \"dateFirstAdded\": \"2013-09-20\",\n    \"cik\":
+        \"0000320187\",\n    \"founded\": \"1964-01-25\"\n  },\n  {\n    \"symbol\":
+        \"V\",\n    \"name\": \"Visa Inc.\",\n    \"sector\": \"Financial Services\",\n
+        \   \"subSector\": \"Financial - Credit Services\",\n    \"headQuarter\":
+        \"San Francisco, CA\",\n    \"dateFirstAdded\": \"2013-09-20\",\n    \"cik\":
+        \"0001403161\",\n    \"founded\": \"1958-09-18\"\n  },\n  {\n    \"symbol\":
+        \"UNH\",\n    \"name\": \"UnitedHealth Group Incorporated\",\n    \"sector\":
+        \"Healthcare\",\n    \"subSector\": \"Medical - Healthcare Plans\",\n    \"headQuarter\":
+        \"Minnetonka, MN\",\n    \"dateFirstAdded\": \"2012-09-24\",\n    \"cik\":
+        \"0000731766\",\n    \"founded\": \"1977-01-01\"\n  },\n  {\n    \"symbol\":
+        \"CSCO\",\n    \"name\": \"Cisco Systems, Inc.\",\n    \"sector\": \"Technology\",\n
+        \   \"subSector\": \"Communication Equipment\",\n    \"headQuarter\": \"San
+        Jose, CA\",\n    \"dateFirstAdded\": \"2009-06-08\",\n    \"cik\": \"0000858877\",\n
+        \   \"founded\": \"1984-12-10\"\n  },\n  {\n    \"symbol\": \"TRV\",\n    \"name\":
+        \"The Travelers Companies, Inc.\",\n    \"sector\": \"Financial Services\",\n
+        \   \"subSector\": \"Insurance - Property & Casualty\",\n    \"headQuarter\":
+        \"New York, NY\",\n    \"dateFirstAdded\": \"2009-06-08\",\n    \"cik\": \"0000086312\",\n
+        \   \"founded\": \"1853-01-01\"\n  },\n  {\n    \"symbol\": \"CVX\",\n    \"name\":
+        \"Chevron Corporation\",\n    \"sector\": \"Energy\",\n    \"subSector\":
+        \"Oil & Gas Integrated\",\n    \"headQuarter\": \"San Ramon, CA\",\n    \"dateFirstAdded\":
+        \"2008-02-19\",\n    \"cik\": \"0000093410\",\n    \"founded\": \"1879-09-10\"\n
+        \ },\n  {\n    \"symbol\": \"HD\",\n    \"name\": \"The Home Depot, Inc.\",\n
+        \   \"sector\": \"Consumer Cyclical\",\n    \"subSector\": \"Home Improvement\",\n
+        \   \"headQuarter\": \"Atlanta, GA\",\n    \"dateFirstAdded\": \"1999-11-01\",\n
+        \   \"cik\": \"0000354950\",\n    \"founded\": \"1978-02-06\"\n  },\n  {\n
+        \   \"symbol\": \"MSFT\",\n    \"name\": \"Microsoft Corporation\",\n    \"sector\":
+        \"Technology\",\n    \"subSector\": \"Software - Infrastructure\",\n    \"headQuarter\":
+        \"Redmond, WA\",\n    \"dateFirstAdded\": \"1999-11-01\",\n    \"cik\": \"0000789019\",\n
+        \   \"founded\": \"1975-04-04\"\n  },\n  {\n    \"symbol\": \"JNJ\",\n    \"name\":
+        \"Johnson & Johnson\",\n    \"sector\": \"Healthcare\",\n    \"subSector\":
+        \"Drug Manufacturers - General\",\n    \"headQuarter\": \"New Brunswick, NJ\",\n
+        \   \"dateFirstAdded\": \"1997-03-17\",\n    \"cik\": \"0000200406\",\n    \"founded\":
+        \"1886-01-01\"\n  },\n  {\n    \"symbol\": \"WMT\",\n    \"name\": \"Walmart
+        Inc.\",\n    \"sector\": \"Consumer Defensive\",\n    \"subSector\": \"Discount
+        Stores\",\n    \"headQuarter\": \"Bentonville, AR\",\n    \"dateFirstAdded\":
+        \"1997-03-17\",\n    \"cik\": \"0000104169\",\n    \"founded\": \"1962-07-02\"\n
+        \ },\n  {\n    \"symbol\": \"CAT\",\n    \"name\": \"Caterpillar Inc.\",\n
+        \   \"sector\": \"Industrials\",\n    \"subSector\": \"Agricultural - Machinery\",\n
+        \   \"headQuarter\": \"Deerfield, IL\",\n    \"dateFirstAdded\": \"1991-05-06\",\n
+        \   \"cik\": \"0000018230\",\n    \"founded\": \"1925-04-15\"\n  },\n  {\n
+        \   \"symbol\": \"DIS\",\n    \"name\": \"The Walt Disney Company\",\n    \"sector\":
+        \"Communication Services\",\n    \"subSector\": \"Entertainment\",\n    \"headQuarter\":
+        \"Burbank, CA\",\n    \"dateFirstAdded\": \"1991-05-06\",\n    \"cik\": \"0001744489\",\n
+        \   \"founded\": \"1923-10-16\"\n  },\n  {\n    \"symbol\": \"JPM\",\n    \"name\":
+        \"JPMorgan Chase & Co.\",\n    \"sector\": \"Financial Services\",\n    \"subSector\":
+        \"Banks - Diversified\",\n    \"headQuarter\": \"New York, NY\",\n    \"dateFirstAdded\":
+        \"1991-05-06\",\n    \"cik\": \"0000019617\",\n    \"founded\": \"2000-12-01\"\n
+        \ },\n  {\n    \"symbol\": \"BA\",\n    \"name\": \"The Boeing Company\",\n
+        \   \"sector\": \"Industrials\",\n    \"subSector\": \"Aerospace & Defense\",\n
+        \   \"headQuarter\": \"Arlington, VA\",\n    \"dateFirstAdded\": \"1987-03-12\",\n
+        \   \"cik\": \"0000012927\",\n    \"founded\": \"1916-07-15\"\n  },\n  {\n
+        \   \"symbol\": \"KO\",\n    \"name\": \"The Coca-Cola Company\",\n    \"sector\":
+        \"Consumer Defensive\",\n    \"subSector\": \"Beverages - Non-Alcoholic\",\n
+        \   \"headQuarter\": \"Atlanta, GA\",\n    \"dateFirstAdded\": \"1987-03-12\",\n
+        \   \"cik\": \"0000021344\",\n    \"founded\": \"1892-01-29\"\n  },\n  {\n
+        \   \"symbol\": \"MCD\",\n    \"name\": \"McDonald's Corporation\",\n    \"sector\":
+        \"Consumer Cyclical\",\n    \"subSector\": \"Restaurants\",\n    \"headQuarter\":
+        \"Chicago, IL\",\n    \"dateFirstAdded\": \"1985-10-30\",\n    \"cik\": \"0000063908\",\n
+        \   \"founded\": \"1940-05-15\"\n  },\n  {\n    \"symbol\": \"AXP\",\n    \"name\":
+        \"American Express Company\",\n    \"sector\": \"Financial Services\",\n    \"subSector\":
+        \"Financial - Credit Services\",\n    \"headQuarter\": \"New York, NY\",\n
+        \   \"dateFirstAdded\": \"1982-08-30\",\n    \"cik\": \"0000004962\",\n    \"founded\":
+        \"1850-03-18\"\n  },\n  {\n    \"symbol\": \"IBM\",\n    \"name\": \"International
+        Business Machines Corporation\",\n    \"sector\": \"Technology\",\n    \"subSector\":
+        \"Information Technology Services\",\n    \"headQuarter\": \"Armonk, NY\",\n
+        \   \"dateFirstAdded\": \"1979-06-29\",\n    \"cik\": \"0000051143\",\n    \"founded\":
+        \"1924-06-16\"\n  },\n  {\n    \"symbol\": \"MRK\",\n    \"name\": \"Merck
+        & Co., Inc.\",\n    \"sector\": \"Healthcare\",\n    \"subSector\": \"Drug
+        Manufacturers - General\",\n    \"headQuarter\": \"Kenilworth, NJ\",\n    \"dateFirstAdded\":
+        \"1979-06-29\",\n    \"cik\": \"0000310158\",\n    \"founded\": \"1891-01-01\"\n
+        \ },\n  {\n    \"symbol\": \"MMM\",\n    \"name\": \"3M Company\",\n    \"sector\":
+        \"Industrials\",\n    \"subSector\": \"Conglomerates\",\n    \"headQuarter\":
+        \"Saint Paul, MN\",\n    \"dateFirstAdded\": \"1976-08-09\",\n    \"cik\":
+        \"0000066740\",\n    \"founded\": \"1902-06-13\"\n  },\n  {\n    \"symbol\":
+        \"PG\",\n    \"name\": \"The Procter & Gamble Company\",\n    \"sector\":
+        \"Consumer Defensive\",\n    \"subSector\": \"Household & Personal Products\",\n
+        \   \"headQuarter\": \"Cincinnati, OH\",\n    \"dateFirstAdded\": \"1932-05-26\",\n
+        \   \"cik\": \"0000080424\",\n    \"founded\": \"1837-10-31\"\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -63,8 +143,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -79,6 +157,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '7996'
     status:
       code: 200
       message: OK

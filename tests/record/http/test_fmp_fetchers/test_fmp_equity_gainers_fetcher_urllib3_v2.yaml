@@ -12,40 +12,132 @@ interactions:
     uri: https://financialmodelingprep.com/stable/biggest-gainers?apikey=MOCK_API_KEY
   response:
     body:
-      string: !!binary |
-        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
-        fr3/c4YalQC+yfX9MyXgr3//H0DxVSWoIQAA
+      string: "[\n  {\n    \"symbol\": \"DCX\",\n    \"price\": 1.17,\n    \"name\":
+        \"Digital Currency X Technology Inc.\",\n    \"change\": 0.6873,\n    \"changesPercentage\":
+        142.38658,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"POM\",\n
+        \   \"price\": 3.12,\n    \"name\": \"Pomdoctor Limited\",\n    \"change\":
+        1.51,\n    \"changesPercentage\": 93.78882,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"MNDR\",\n    \"price\": 0.9216,\n    \"name\":
+        \"Mobile-health Network Solutions Class A Ordinary Shares\",\n    \"change\":
+        0.4168,\n    \"changesPercentage\": 82.56735,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"AEHL\",\n    \"price\": 12.9,\n    \"name\":
+        \"Antelope Enterprise Holdings Limited\",\n    \"change\": 5.76,\n    \"changesPercentage\":
+        80.67227,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"KIDZ\",\n
+        \   \"price\": 1.03,\n    \"name\": \"KIDZ AI Inc.\",\n    \"change\": 0.3813,\n
+        \   \"changesPercentage\": 58.7791,\n    \"exchange\": \"NASDAQ\"\n  },\n
+        \ {\n    \"symbol\": \"AMOD\",\n    \"price\": 1.02,\n    \"name\": \"Alpha
+        Modus Holdings, Inc.\",\n    \"change\": 0.3589,\n    \"changesPercentage\":
+        54.28831,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"DOGZ\",\n
+        \   \"price\": 0.352,\n    \"name\": \"Dogness (International) Corporation\",\n
+        \   \"change\": 0.1238,\n    \"changesPercentage\": 54.25066,\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"PDC\",\n    \"price\": 0.77,\n    \"name\":
+        \"Perpetuals.com Ltd\",\n    \"change\": 0.2515,\n    \"changesPercentage\":
+        48.5053,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"XCUR\",\n
+        \   \"price\": 1.4,\n    \"name\": \"Exicure, Inc.\",\n    \"change\": 0.4301,\n
+        \   \"changesPercentage\": 44.34478,\n    \"exchange\": \"NASDAQ\"\n  },\n
+        \ {\n    \"symbol\": \"RETO\",\n    \"price\": 5.48,\n    \"name\": \"ReTo
+        Eco-Solutions, Inc.\",\n    \"change\": 1.66,\n    \"changesPercentage\":
+        43.4555,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"MPU\",\n
+        \   \"price\": 7.18,\n    \"name\": \"Mega Matrix Corp.\",\n    \"change\":
+        2.15,\n    \"changesPercentage\": 42.74354,\n    \"exchange\": \"AMEX\"\n
+        \ },\n  {\n    \"symbol\": \"AIIO\",\n    \"price\": 7.33,\n    \"name\":
+        \"Robo.ai Inc.\",\n    \"change\": 2.16,\n    \"changesPercentage\": 41.7795,\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"SCLX\",\n    \"price\":
+        0.909,\n    \"name\": \"Scilex Holding Company\",\n    \"change\": 0.2641,\n
+        \   \"changesPercentage\": 40.95209,\n    \"exchange\": \"NASDAQ\"\n  },\n
+        \ {\n    \"symbol\": \"UFG\",\n    \"price\": 2.41,\n    \"name\": \"Uni-Fuels
+        Holdings Limited\",\n    \"change\": 0.69,\n    \"changesPercentage\": 40.11628,\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"SPRC\",\n    \"price\":
+        1.4,\n    \"name\": \"SciSparc Ltd.\",\n    \"change\": 0.396,\n    \"changesPercentage\":
+        39.44223,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"ECX\",\n
+        \   \"price\": 0.8069,\n    \"name\": \"ECARX Holdings, Inc.\",\n    \"change\":
+        0.222,\n    \"changesPercentage\": 37.95521,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"FOFO\",\n    \"price\": 2.56,\n    \"name\":
+        \"Hang Feng Technology Innovation Co., Ltd. Ordinary Shares\",\n    \"change\":
+        0.7,\n    \"changesPercentage\": 37.63441,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"BBCI\",\n    \"price\": 3.04,\n    \"name\":
+        \"Bradbury Capital Inc. Ordinary Shares\",\n    \"change\": 0.83,\n    \"changesPercentage\":
+        37.55656,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"FISN\",\n
+        \   \"price\": 3.8,\n    \"name\": \"Deep Fission, Inc.\",\n    \"change\":
+        0.97,\n    \"changesPercentage\": 34.27562,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"RAYA\",\n    \"price\": 0.8747,\n    \"name\":
+        \"Erayak Power Solution Group Inc.\",\n    \"change\": 0.2197,\n    \"changesPercentage\":
+        33.54198,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"NXAT\",\n
+        \   \"price\": 0.8604,\n    \"name\": \"Nexus Advanced Technologies Inc.\",\n
+        \   \"change\": 0.2156,\n    \"changesPercentage\": 33.43672,\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"WXM\",\n    \"price\": 1.43,\n    \"name\":
+        \"WF International Limited Ordinary Shares\",\n    \"change\": 0.35,\n    \"changesPercentage\":
+        32.40741,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"LOT\",\n
+        \   \"price\": 0.2685,\n    \"name\": \"Lotus Technology Inc. American Depositary
+        Shares\",\n    \"change\": 0.064,\n    \"changesPercentage\": 31.29584,\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"SIDU\",\n    \"price\":
+        1.07,\n    \"name\": \"Sidus Space, Inc.\",\n    \"change\": 0.248,\n    \"changesPercentage\":
+        30.17032,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"GOVX\",\n
+        \   \"price\": 2.29,\n    \"name\": \"GeoVax Labs, Inc.\",\n    \"change\":
+        0.53,\n    \"changesPercentage\": 30.11364,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"WETO\",\n    \"price\": 0.6885,\n    \"name\":
+        \"Wetour Robotics Limited\",\n    \"change\": 0.1561,\n    \"changesPercentage\":
+        29.32006,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"NA\",\n
+        \   \"price\": 1.28,\n    \"name\": \"Nano Labs Ltd\",\n    \"change\": 0.29,\n
+        \   \"changesPercentage\": 29.29293,\n    \"exchange\": \"NASDAQ\"\n  },\n
+        \ {\n    \"symbol\": \"VEEA\",\n    \"price\": 6.36,\n    \"name\": \"Veea
+        Inc.\",\n    \"change\": 1.44,\n    \"changesPercentage\": 29.26829,\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"SMXT\",\n    \"price\": 6.19,\n    \"name\":
+        \"Solarmax Technology Inc. Common Stock\",\n    \"change\": 1.4,\n    \"changesPercentage\":
+        29.22756,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"SEAT\",\n
+        \   \"price\": 2.66,\n    \"name\": \"Vivid Seats Inc.\",\n    \"change\":
+        0.6,\n    \"changesPercentage\": 29.12621,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"ESLA\",\n    \"price\": 0.3501,\n    \"name\":
+        \"Estrella Immunopharma, Inc.\",\n    \"change\": 0.0771,\n    \"changesPercentage\":
+        28.24176,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"GLE\",\n
+        \   \"price\": 2.73,\n    \"name\": \"Global Engine Group Holding Limited
+        Ordinary Shares\",\n    \"change\": 0.6001,\n    \"changesPercentage\": 28.17503,\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"LAES\",\n    \"price\":
+        1.37,\n    \"name\": \"SEALSQ Corp\",\n    \"change\": 0.3,\n    \"changesPercentage\":
+        28.03738,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"TGHL\",\n
+        \   \"price\": 0.2764,\n    \"name\": \"Growhub Ltd\",\n    \"change\": 0.0604,\n
+        \   \"changesPercentage\": 27.96296,\n    \"exchange\": \"NASDAQ\"\n  },\n
+        \ {\n    \"symbol\": \"GYGY\",\n    \"price\": 0.339,\n    \"name\": \"Game
+        Your Game Inc.\",\n    \"change\": 0.072,\n    \"changesPercentage\": 26.96629,\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"CCTG\",\n    \"price\":
+        5.07,\n    \"name\": \"CCSC Technology International Holdings Limited\",\n
+        \   \"change\": 1.07,\n    \"changesPercentage\": 26.75,\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"AREC\",\n    \"price\": 0.9382,\n
+        \   \"name\": \"American Resources Corporation\",\n    \"change\": 0.1957,\n
+        \   \"changesPercentage\": 26.3569,\n    \"exchange\": \"NASDAQ\"\n  },\n
+        \ {\n    \"symbol\": \"ARAY\",\n    \"price\": 2.45,\n    \"name\": \"Accuray
+        Incorporated\",\n    \"change\": 0.51,\n    \"changesPercentage\": 26.28866,\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"PUSA\",\n    \"price\":
+        1.375,\n    \"name\": \"Powerus Corp.\",\n    \"change\": 0.28,\n    \"changesPercentage\":
+        25.57078,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"XLAB\",\n
+        \   \"price\": 1.92,\n    \"name\": \"Exascale Labs Holdings Inc.\",\n    \"change\":
+        0.39,\n    \"changesPercentage\": 25.4902,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"NORD\",\n    \"price\": 3.14,\n    \"name\":
+        \"Nordicus Partners Corporation\",\n    \"change\": 0.62,\n    \"changesPercentage\":
+        24.60317,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"ICON\",\n
+        \   \"price\": 1.12,\n    \"name\": \"Icon Energy Corp.\",\n    \"change\":
+        0.22,\n    \"changesPercentage\": 24.44444,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"ARQQ\",\n    \"price\": 13.765,\n    \"name\":
+        \"Arqit Quantum Inc.\",\n    \"change\": 2.675,\n    \"changesPercentage\":
+        24.12083,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"CSAI\",\n
+        \   \"price\": 0.4879,\n    \"name\": \"Cloudastructure Inc. Cl A\",\n    \"change\":
+        0.0945,\n    \"changesPercentage\": 24.02135,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"GUNN\",\n    \"price\": 6.38,\n    \"name\":
+        \"Gunnison Copper Corp. Spon Ads Each Rep 30 Com\",\n    \"change\": 1.23,\n
+        \   \"changesPercentage\": 23.8835,\n    \"exchange\": \"AMEX\"\n  },\n  {\n
+        \   \"symbol\": \"ALGS\",\n    \"price\": 2.79,\n    \"name\": \"Aligos Therapeutics,
+        Inc.\",\n    \"change\": 0.53,\n    \"changesPercentage\": 23.45133,\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"STEM\",\n    \"price\": 0.7159,\n
+        \   \"name\": \"Stem, Inc.\",\n    \"change\": 0.1359,\n    \"changesPercentage\":
+        23.43103,\n    \"exchange\": \"NYSE\"\n  },\n  {\n    \"symbol\": \"KYNB\",\n
+        \   \"price\": 2.29,\n    \"name\": \"Kyntra Bio, Inc.\",\n    \"change\":
+        0.43,\n    \"changesPercentage\": 23.11828,\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"PIII\",\n    \"price\": 2.03,\n    \"name\":
+        \"P3 Health Partners Inc.\",\n    \"change\": 0.3799,\n    \"changesPercentage\":
+        23.02285,\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"RML\",\n
+        \   \"price\": 2.95,\n    \"name\": \"Resolution Minerals Ltd. Sponsored ADR\",\n
+        \   \"change\": 0.55,\n    \"changesPercentage\": 22.91667,\n    \"exchange\":
+        \"NASDAQ\"\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -62,8 +154,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -78,6 +168,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '8616'
     status:
       code: 200
       message: OK

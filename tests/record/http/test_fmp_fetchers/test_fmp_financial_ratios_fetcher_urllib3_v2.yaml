@@ -12,29 +12,43 @@ interactions:
     uri: https://financialmodelingprep.com/stable/ratios-ttm?apikey=MOCK_API_KEY&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA5VWy27cRhC8+ysEnQOiZ3qeuUmyFASQYCFeBAiCHKjd2RUhiqMMuXogyL+nuLvD
-        kCvKiS3rYldx+lFd3b9/Ojn5C78nJ6ft2+NdrE9/PDk9O7u9Pv1h/6+bFNv2NsV11d2UaVM1i8UN
-        MFQoZ53WXhhjlGQS9kAId8dIZqm10JaFN1obo0fIVXmENaSdklpqR1IaoQ7Y+BRS2VXNZi4UZiLv
-        rVPgWmvEgfOUQle+zhPmI1rGBm9s47b9sn8vNrO5S2uItRCuT904m6NsQvc98LvYdfHxumrC97BS
-        WIbqubyrQ7vYpiY+h7Sn6MIK75X1wkrnHMtch/JtBi0L74SyqAIq4aXJ/aua59B0Mb1N4cIUCGT0
-        lw/4dfUaVmdtG7opwRfCs/JaSJZGIoUDvnwPFYVwbCRi8UjAeZsjX25TQjC/9J3IUJLcg1hLgTw5
-        t+7PbbV8GAGp8GyNFFZL0lJ54w/ANtZIcPk2wapePVazJDyvdS71smzvJzgpGGrBD6NsnnR+/SlV
-        y7CIl2VqoNF2xGFfWM8a2ZEThJg/oPyU4kt3P8nUK60Mk9FWesU5pnVML2Va3f4HXReOSTqGGpxx
-        8oNXP1f1tgurabzeChJKeYmCDG2eJ85F3ZfFoDuWvZBuSj+PcdwkZQpDSrCDh7BktlP01xKqHX+c
-        CueAJm1dP7daTPFXKYQLtOyqji/jlFwhvXYCeiR2whyxvmRrmaOagoiVQyEID3MW0SrcdYu4U/04
-        QILm4VsanSOoznlnJoRLqLSbKs8KZRwz0vdaeq8n+IvyqerKeipVYRwhFd87JWuVGXVsNouQHj9/
-        yGQLSZBlUkpjhHyObV01ZbOsyvo6YCTLTRgXAA3yqJqHxbMVMtfuJaaHXcl2z+RxHhGl0DAY6TSm
-        GRWULs90/Ea50V/Nnp1lRRC9cO4j0rE0kB1B70KTUeThEIM9jTTxrU7v/cKhA14wWdjnqBNfQ3qG
-        Vi7iu/oIWcDfCPamsK56bxhstAsptN0Mh7IT3cfU9S17F9f8Q6KPDg6CwsArP6znHLmA+vvdYMgq
-        h0/kui73/bt8fQrNquq2aTZHDAG2Pf54ImPVYM+r6rlagXhbVquzZgUxhNcZPqxIe0w4EULvdfSO
-        /ha3Y5PHGCFXSAAbCseA/FfkmfJbFepVBhNJ7xTnz4a+8pjtNvxa1ttwiAEfEQ7u7ohy/RPk3mzD
-        bUhf78t0ALLEnoMGPUlIkGi02n9ulvHxCO4LsqL3BtolOPhdbn8/jVOGxrJxErbscYNYMSywftcc
-        hVI4OJbAPaRxXjlDue53cNFdblO8LYzHKeSERums1rkgXdlsKhwA5/M0U/SPGJwM6I1DRIM8AbmP
-        9Sqkdm9c/++5d4I8rhi8WDlMa5+RHlxo2atnCqXCYHkLZow1LojhRBnP9PHHsUSgNY+VC7eT2a/H
-        3bs8Xwxuw71NE6bCKDvIet+yS1yneXrgmkpaCAg/rI922lVZpZHSPtppe0fHifcQOkzKIF6hGTeK
-        w7pl2J7WQxTrdVh21XNYlK+YjaEkwuxuPAZey0FvR6K/2dZd9VRnIWFrwNOwlaA4q/h4mqY1RLoW
-        ///3pz/+AXMlvjAdDAAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"grossProfitMarginTTM\": 0.48785591666423017,\n
+        \   \"ebitMarginTTM\": 0.33255157319655665,\n    \"ebitdaMarginTTM\": 0.36058425258022614,\n
+        \   \"operatingProfitMarginTTM\": 0.3300997840587761,\n    \"pretaxProfitMarginTTM\":
+        0.33255157319655665,\n    \"continuousOperationsProfitMarginTTM\": 0.27603511864236874,\n
+        \   \"netProfitMarginTTM\": 0.27603511864236874,\n    \"bottomLineProfitMarginTTM\":
+        0.27603511864236874,\n    \"receivablesTurnoverTTM\": 5.719947917288832,\n
+        \   \"payablesTurnoverTTM\": 2.981471575159267,\n    \"inventoryTurnoverTTM\":
+        16.864864864864863,\n    \"fixedAssetTurnoverTTM\": 9.193495123262423,\n    \"assetTurnoverTTM\":
+        1.1836271591998972,\n    \"currentRatioTTM\": 1.0231998352117235,\n    \"quickRatioTTM\":
+        0.9376217520524969,\n    \"solvencyRatioTTM\": 0.4978475320989554,\n    \"cashRatioTTM\":
+        0.21366565635759055,\n    \"priceToEarningsRatioTTM\": 39.793562708102115,\n
+        \   \"priceToEarningsGrowthRatioTTM\": 1.945463065729434,\n    \"forwardPriceToEarningsGrowthRatioTTM\":
+        5.83028379186825,\n    \"priceToEarningsDilutedRatioTTM\": 39.97101449275363,\n
+        \   \"priceToEarningsDilutedGrowthRatioTTM\": 1.990556521739128,\n    \"priceToBookRatioTTM\":
+        46.60413866432337,\n    \"priceToSalesRatioTTM\": 10.881380578655651,\n    \"priceToFreeCashFlowRatioTTM\":
+        38.29581193038161,\n    \"priceToOperatingCashFlowRatioTTM\": 36.00348536013839,\n
+        \   \"debtToAssetsRatioTTM\": 0.19802594500528986,\n    \"debtToEquityRatioTTM\":
+        0.7146833432952995,\n    \"debtToCapitalRatioTTM\": 0.41680193960583545,\n
+        \   \"longTermDebtToCapitalRatioTTM\": 0.37830073044519996,\n    \"financialLeverageRatioTTM\":
+        3.609038923037121,\n    \"workingCapitalTurnoverRatioTTM\": 215.98285972034282,\n
+        \   \"operatingCashFlowRatioTTM\": 0.8539387340729188,\n    \"operatingCashFlowSalesRatioTTM\":
+        0.3030215064093193,\n    \"freeCashFlowOperatingCashFlowRatioTTM\": 0.9376899591307883,\n
+        \   \"debtServiceCoverageRatioTTM\": 12.232042342266656,\n    \"interestCoverageRatioTTM\":
+        0,\n    \"shortTermOperatingCashFlowCoverageRatioTTM\": 12.189952112912712,\n
+        \   \"operatingCashFlowCoverageRatioTTM\": 1.8111994607482118,\n    \"capitalExpenditureCoverageRatioTTM\":
+        16.048777790067472,\n    \"dividendPaidAndCapexCoverageRatioTTM\": 5.859664001292303,\n
+        \   \"dividendPayoutRatioTTM\": 0.11894079818422545,\n    \"dividendYieldTTM\":
+        0.00298433,\n    \"enterpriseValueTTM\": 5254180988000,\n    \"revenuePerShareTTM\":
+        32.86393902072004,\n    \"netIncomePerShareTTM\": 9.071601306640028,\n    \"interestDebtPerShareTTM\":
+        5.498279192557135,\n    \"cashPerShareTTM\": 3.8930158450178602,\n    \"bookValuePerShareTTM\":
+        7.693308154077553,\n    \"tangibleBookValuePerShareTTM\": 6.301562882308713,\n
+        \   \"shareholdersEquityPerShareTTM\": 7.693308154077553,\n    \"operatingCashFlowPerShareTTM\":
+        9.958480308602596,\n    \"capexPerShareTTM\": 0.620513315024267,\n    \"freeCashFlowPerShareTTM\":
+        9.337966993578329,\n    \"netIncomePerEBTTTM\": 0.830052060764772,\n    \"ebtPerEbitTTM\":
+        1.007427418181358,\n    \"priceToFairValueTTM\": 46.60413866432337,\n    \"debtToMarketCapTTM\":
+        0.015375284923734552,\n    \"effectiveTaxRateTTM\": 0.169947939235228,\n    \"enterpriseValueMultipleTTM\":
+        30.43079455577435,\n    \"dividendPerShareTTM\": 1.07\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -51,8 +65,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -67,6 +79,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '3101'
     status:
       code: 200
       message: OK
@@ -83,30 +97,44 @@ interactions:
     uri: https://financialmodelingprep.com/stable/ratios?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA51WXU/lNhB931+BeC6R7fFn34Blq0q7WrTQSqjqg0kMRISYOrkXUNX/vsf34pD7
-        wWpVPl6SM/HMmTNn/NeHg4N/8X9wcDi8PFzH7vDXg8Pj4/PPh7+snzZ+DPmZYEIfMXckdHlz0w61
-        766CT+V9efMYUhub/PTTVXmWwmNMY2hOFymFvn7Jb/+4+Fhe36Y4DOcp3rTjF59u2x7vWSWtsUo5
-        rrWWghg3r+hwvQEjEkpxZYg7rZTWagZr/ByombJSKKEsE0Jz+QqMyNiPbX+7kwERY84ZKxFojOal
-        whRG/7wHvT+ROvb4+iIuhq/rk2K/W6wwmpHi3OZatTUluT6MP429juMYHz63ffjpkBTq0C79dReG
-        y0Xq4zLkfqrKcOekcdwIay2JUrh/2YaKylkuDcpG6U7o0qS2X4Z+jOllhuW6wvmzP5rE9Bya42EI
-        4wztKu5IOsUFCS2Q9ivYb+F4xS1pgRQckrbOlGzrldjGb5nxFY4JyghSgqMwKv35Z9HW9wXFKkdG
-        C26UYEpIp90raojdMkv3DSizMowiwXCqUoXS2g93byDBCUrAL4Ehx1Q59DG1dbiMZz71UN5QAshU
-        VkkI1TkiyQzth/+W4tN491aZ1YoI4nOMk9N84jWmJ5+a8/8VvHXkx7ZbYIJniaLxTDuGznAt9A+j
-        do9EbQzSAsWCya3gkxinfkhZaS5AM8tGADlsEXjhocfpw2iKJNAsOeMS1NtN8KcUwina86mLT1Mh
-        ujJKMWUgeE7S6K1kvhZ32AmUlYSIpbUC+nOuCKUJ1+NlXKl5SoxByzAd5aRikJV1Vm+gz6DBcSYt
-        w6W2EAAJp4RzagN86h/b0XczIXJtGYbFZYMjJQu8i/3tZUgPH/eHkbHwN0NMSjTfuZLSTdv7vm59
-        9zlgwvxtmCquNHOMrIMbk+Gi+OFTTPcrglYHlNEsUUfaVYZcNtBsvKB623e3mWWYAXJkTZ4A4bi1
-        70VsdB8VMWKCKwZ1OYz6NAaztr/bzvXgW5DtODED15uRfhHSEmo4jZuEcFHBnPIESCyUPOeT+40h
-        hWHcDmDFTO6wDnNrdtLZcwTPScGywARcTrzHxU5kZTnPNq6ZkRbxhcV63aez58fQN+24SLt16Yph
-        ++LHMaaNnCy1aZdtg6hz3zbHfYOOh+ftYIXuOYwqY8g4K2Un9iUuJlfGZKA+9BluguUs3tRb8Fdt
-        6JoVkjHikiBYDB23mFS1F3seUg3fR0prUWzGlBYliLtfBIAv7nzKUBIVFAqkkbhtTN6BDfx7X8eH
-        OdRV8BdcC7iAUrWbdlPpe564GVzBKSDnvAPIQtk0dWK4mycAX4QZGywnqSH+Ut01/PBP320kayqN
-        qTUs0wbdibJ3R9/fttjRJ3tidIVFyomsxeXHQrZlZQ0ZcBe7JqRhbUU/cdKOADf4sdgkMEUu4PLa
-        vu1GCGaGYzB3rTFuimucwCbgfGQ3viuMgzdwDYuHPAtD8x6dnVyuPYSy1TKoX0szKXjdmDPcDVcj
-        Av+TwkiO2jip7XXh27Ti8PAHe2jtybhq3YcR87AWKvLLhu8EbhsQX1kN4eYm1GO7DJf++dv6ag39
-        69VVi6AiJURJIWQlIY8hrDL4sujG9rHLEQIkIAUMt8Z4CkGlIdOAvfGFAg0Q+CwDaaQNkP99+Ps7
-        bVBWjfgLAAA=
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-09-26\",\n
+        \   \"fiscalYear\": \"2026\",\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"grossProfitMargin\": 0.48785591666423017,\n    \"ebitMargin\":
+        0.33255157319655665,\n    \"ebitdaMargin\": 0.36058425258022614,\n    \"operatingProfitMargin\":
+        0.3300997840587761,\n    \"pretaxProfitMargin\": 0.33255157319655665,\n    \"continuousOperationsProfitMargin\":
+        0.27603511864236874,\n    \"netProfitMargin\": 0.27603511864236874,\n    \"bottomLineProfitMargin\":
+        0.27603511864236874,\n    \"receivablesTurnover\": 5.719947917288832,\n    \"payablesTurnover\":
+        2.981471575159267,\n    \"inventoryTurnover\": 16.864864864864863,\n    \"fixedAssetTurnover\":
+        9.193495123262423,\n    \"assetTurnover\": 1.1836271591998972,\n    \"currentRatio\":
+        1.0231998352117235,\n    \"quickRatio\": 0.9376217520524969,\n    \"solvencyRatio\":
+        0.4978475320989554,\n    \"cashRatio\": 0.21366565635759055,\n    \"priceToEarningsRatio\":
+        37.85460599334073,\n    \"priceToEarningsGrowthRatio\": 1.8653355190139613,\n
+        \   \"forwardPriceToEarningsGrowthRatio\": 1.8653355190139613,\n    \"priceToEarningsDilutedRatio\":
+        37.98106904231626,\n    \"priceToEarningsDilutedGrowthRatio\": 1.8640708885242046,\n
+        \   \"priceToBookRatio\": 44.612475091664955,\n    \"priceToSalesRatio\":
+        10.443590410142138,\n    \"priceToFreeCashFlowRatio\": 36.755057994134766,\n
+        \   \"priceToOperatingCashFlowRatio\": 34.46484882836999,\n    \"debtToAssetsRatio\":
+        0.19802594500528986,\n    \"debtToEquityRatio\": 0.7146833432952995,\n    \"debtToCapitalRatio\":
+        0.41680193960583545,\n    \"longTermDebtToCapitalRatio\": 0.37830073044519996,\n
+        \   \"financialLeverageRatio\": 3.609038923037121,\n    \"workingCapitalTurnoverRatio\":
+        -69.73987765802505,\n    \"operatingCashFlowRatio\": 0.8539387340729188,\n
+        \   \"operatingCashFlowSalesRatio\": 0.3030215064093193,\n    \"freeCashFlowOperatingCashFlowRatio\":
+        0.9376899591307883,\n    \"debtServiceCoverageRatio\": 12.232042342266656,\n
+        \   \"interestCoverageRatio\": 0,\n    \"shortTermOperatingCashFlowCoverageRatio\":
+        12.189952112912712,\n    \"operatingCashFlowCoverageRatio\": 1.8111994607482118,\n
+        \   \"capitalExpenditureCoverageRatio\": 16.048777790067472,\n    \"dividendPaidAndCapexCoverageRatio\":
+        5.859664001292303,\n    \"dividendPayoutRatio\": 0.11894079818422545,\n    \"dividendYield\":
+        0.0031437308481876655,\n    \"dividendYieldPercentage\": 0.3143730848187666,\n
+        \   \"revenuePerShare\": 32.6583087430138,\n    \"netIncomePerShare\": 9.014840128536923,\n
+        \   \"interestDebtPerShare\": 5.463876357383933,\n    \"cashPerShare\": 3.868657172467345,\n
+        \   \"bookValuePerShare\": 7.645170981865627,\n    \"tangibleBookValuePerShare\":
+        6.2621338861480424,\n    \"shareholdersEquityPerShare\": 7.645170981865627,\n
+        \   \"operatingCashFlowPerShare\": 9.896169912088684,\n    \"capexPerShare\":
+        0.6166307516709084,\n    \"freeCashFlowPerShare\": 9.279539160417775,\n    \"netIncomePerEBT\":
+        0.830052060764772,\n    \"ebtPerEbit\": 1.007427418181358,\n    \"priceToFairValue\":
+        44.612475091664955,\n    \"debtToMarketCap\": 0.01601980929833739,\n    \"effectiveTaxRate\":
+        0.169947939235228,\n    \"enterpriseValueMultiple\": 29.216681167902237,\n
+        \   \"dividendPerShare\": 1.072232280391367\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -123,8 +151,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -139,6 +165,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '3064'
     status:
       code: 200
       message: OK

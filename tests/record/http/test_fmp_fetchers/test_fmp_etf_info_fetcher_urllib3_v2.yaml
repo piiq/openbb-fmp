@@ -12,24 +12,36 @@ interactions:
     uri: https://financialmodelingprep.com/stable/etf/info?apikey=MOCK_API_KEY&symbol=IOO
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA5VVS2/bRhC+51cMfEgvFkVS1Mu3VLZbozVcxHYPCXJYkSNyG3KX2V1KFor+9367
-        FGWjgBL1IIicxzePb2b4+R3R3/gRXdh9s9b1xRVd3D08XFz2QiUa9iL5WAnDln6p9VrUlMQx3Tzd
-        DlYF29zI1kmtDv5kmb9acpoKruWWDeWiHe1YlpXjgvil1bYz7A08lt6Qq5h22tTFT5ZqYUq2jpqu
-        dlIJj4uguW5aoSSy2BjdkHSWWiSlHElV8MtlgHh8/8cxyTSOL0moAniqsGS/dTCv9zAPpg2XYoS0
-        yAi8GshErwjhg6bQjZAqoidINx2QxFZLQDWygNqSqJ0u2XtHdId8NjrvLGl1xLZ9Aj7X4CpUzr5a
-        btiUUpXUCPOVodWds7Jg+k0bFpdI0RlddDmKtbphtDN32gSsknVpRFvJnJysne2zCy1AWOHbakMZ
-        LZuNNs0Qcl13KKqS7ZtGQtyIvwAsm1YbF0zRBkeV2DKVfR8HsiK6heWrM7hbM96VT9yA1YM92gvO
-        4BAY2YNFUAkLjAEJst3aIpCTsPQxwa1Pw/CWVcehQmGtb0lgOYxAW/s4HXqCuG/rlRaOiOkTL8jz
-        69iAYUQAMtoLVLOne2HyKhqmVVoZxvT5MZtl6WI+nafpoAuhVzX+vMXNt066/aADB53B+6qzsvXq
-        o/txD3Qjc1lzjz5Id7y20gVh5Vxrr8bj3W4XSRtWKkJDx50dt4FvZ8fpZDmfzMcH9ahv6ghbMmK3
-        GTDxuApE7MPC9dt5VL60rCx/9IsDdRxlb6uzz2iduRdKlJhC5WCxmC6ydLqcp/PBcFv+qesu7H6y
-        XMbJZOgdGh32/Fr0FWHH4lGSjuLp68nYeq9JFh29IFp1Bqua7/vWXA/Gla4L8GRXnl3vFqdHlj7k
-        DiNT75+M8DbQOtPxQd21BTIoPrg+iXQ2SpJRuniK51fx4iqJI4g+vWEO22N/l9abfw7C4e4dyiow
-        pCZk98R5pXSty4H4YDEsASyyWbQ4KP65/D7Wr4wLUeUg5wQWEk2yM8FucQpV7vfmkc1W5kfC/wu6
-        jGbLMzExRE2nZB5u7I9wF9EkPRtXWYyPodU+rwFfn4CcR7P/DXnNG4w3RuME5ixKkzMxbxTO8Eme
-        o9nkTJy7/hncnOpdFp2L9bOwOO33mO7v4SXnJ/eMz4R08iStuA/njuBHzDPd4Lq6U82Po/RsQoWt
-        6D09+M/n6TKzNIkX02yeTLHlcZzx6HVhwv+Xd/7py78dMhtzyggAAA==
+      string: "[\n  {\n    \"symbol\": \"IOO\",\n    \"name\": \"iShares Global 100
+        ETF\",\n    \"description\": \"IOO seeks to deliver cap-weighted exposure
+        to 100 of the world's largest multinational companies from its parent index,
+        the S&P Global 1200, and lands squarely in the mega-cap rather than the large-cap
+        domain. The fund avoids midcaps altogether. Its focus on mega-caps, and its
+        avoidance of emerging markets outside Korea, introduces some sector and geographic
+        tilts. The index measures the performance of blue-chip companies of major
+        importance that have global exposure. For companies to be considered global
+        in nature, they must derive a substantial portion of revenue and assets from
+        multiple countries. The index is rebalanced quarterly starting every March.\",\n
+        \   \"isin\": \"US4642875722\",\n    \"assetClass\": \"Equity\",\n    \"securityCusip\":
+        \"464287572\",\n    \"domicile\": \"US\",\n    \"website\": \"https://www.ishares.com/us/products/239737/ishares-global-100-etf\",\n
+        \   \"etfCompany\": \"IShares\",\n    \"expenseRatio\": 0.4,\n    \"assetsUnderManagement\":
+        8584259727,\n    \"avgVolume\": 199013,\n    \"inceptionDate\": \"2000-12-05\",\n
+        \   \"nav\": 134.13,\n    \"navCurrency\": \"USD\",\n    \"holdingsCount\":
+        102,\n    \"isActivelyTrading\": true,\n    \"updatedAt\": \"2026-11-28T07:08:10.026Z\",\n
+        \   \"sectorsList\": [\n      {\n        \"industry\": \"Technology\",\n        \"exposure\":
+        46.8\n      },\n      {\n        \"industry\": \"Healthcare\",\n        \"exposure\":
+        10.14\n      },\n      {\n        \"industry\": \"Financial Services\",\n
+        \       \"exposure\": 9.69\n      },\n      {\n        \"industry\": \"Communication
+        Services\",\n        \"exposure\": 8.32\n      },\n      {\n        \"industry\":
+        \"Consumer Cyclical\",\n        \"exposure\": 7.62\n      },\n      {\n        \"industry\":
+        \"Consumer Defensive\",\n        \"exposure\": 6.21\n      },\n      {\n        \"industry\":
+        \"Energy\",\n        \"exposure\": 4.63\n      },\n      {\n        \"industry\":
+        \"Industrials\",\n        \"exposure\": 4.3\n      },\n      {\n        \"industry\":
+        \"Basic Materials\",\n        \"exposure\": 1.63\n      },\n      {\n        \"industry\":
+        \"Utilities\",\n        \"exposure\": 0.44\n      },\n      {\n        \"industry\":
+        \"Real Estate\",\n        \"exposure\": 0.22\n      },\n      {\n        \"industry\":
+        \"Cash & Others\",\n        \"exposure\": 1.4210854715202004e-14\n      }\n
+        \   ]\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -46,8 +58,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -62,6 +72,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '2250'
     status:
       code: 200
       message: OK

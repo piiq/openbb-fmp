@@ -12,18 +12,24 @@ interactions:
     uri: https://financialmodelingprep.com/stable/income-statement?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA4VU0W6bMBR971egPC+VMQFD3lhpp0ldUq3dQzXtgcBN4hVsZJus3bR/3zWEBCdd
-        ixQF7jn33OODzfcLz/uDP8+blLmBydybUEKjKUmmNJp86BH9Uq9kZbE0vbsdqgoaqQyUV61SIIoX
-        i3+7zwa44E+2QvAKKPGTYADWvOJik42n+f6UHPC8KKBB3XOGR+I5Ced+eJTSRV49Qq4G4oA0oLgs
-        bfXm8Wh4B6K1mjMWx8GMdNdgV2qzXH89UOgspOh7TNkoqfWdkmtuLCEIIuISFGi0UmxTUWYoVMmm
-        BmGunxsQGrSdG7IodDVBgMor7EjLmguujcoN38GoKY72ToceDZVNEHu+5OoJDN6P6NT3T5a25396
-        fxRNGHN7pdmCGjEOdQw4P5nMwjBIzkLFeSMORsqY75AEmM/CAIaH/4WsYTSGvwfspUdICY2CgqM5
-        Kexaa9yk/Hf3iCzMhgbOeFhxU+YWYjSKyBlmkTChAXNNS7EcIujNXT8XVVt2j701bMRte5qn29SJ
-        xyRyLRlp8mppkx+k+/wW0Lk51eQd6SOspYKH/Pl1wz0J4WNilJHI3cDdq7C8GyXrKynQaIte9yuV
-        QncJUp+F/2/L8Ez2nVA6jc6WSsufrTb2eOgHuYDzFyxGtbdGZlC2xemIlTRG1rdcwOJtGWhsW3JJ
-        /GMh41WLnx978i6TeF//BXyzxWq6wxVt4H6rl233MmZRhN+28Cj5KhM1OzKjJCB2kyH378WPf9QO
-        Qjt+BQAA
+      string: "[\n  {\n    \"date\": \"2026-09-26\",\n    \"symbol\": \"AAPL\",\n
+        \   \"reportedCurrency\": \"USD\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2026-11-03\",\n    \"acceptedDate\": \"2026-11-03 08:05:15\",\n    \"fiscalYear\":
+        \"2026\",\n    \"period\": \"FY\",\n    \"revenue\": 478834000000,\n    \"costOfRevenue\":
+        245232000000,\n    \"grossProfit\": 233602000000,\n    \"researchAndDevelopmentExpenses\":
+        45765000000,\n    \"generalAndAdministrativeExpenses\": 8640000000,\n    \"sellingAndMarketingExpenses\":
+        21134000000,\n    \"sellingGeneralAndAdministrativeExpenses\": 29774000000,\n
+        \   \"otherExpenses\": 0,\n    \"operatingExpenses\": 75539000000,\n    \"costAndExpenses\":
+        320771000000,\n    \"netInterestIncome\": 0,\n    \"interestIncome\": 0,\n
+        \   \"interestExpense\": 0,\n    \"depreciationAndAmortization\": 13423000000,\n
+        \   \"ebitda\": 172660000000,\n    \"ebit\": 159237000000,\n    \"nonOperatingIncomeExcludingInterest\":
+        -1174000000,\n    \"operatingIncome\": 158063000000,\n    \"totalOtherIncomeExpensesNet\":
+        1174000000,\n    \"incomeBeforeTax\": 159237000000,\n    \"incomeTaxExpense\":
+        27062000000,\n    \"netIncomeFromContinuingOperations\": 132175000000,\n    \"netIncomeFromDiscontinuedOperations\":
+        0,\n    \"otherAdjustmentsToNetIncome\": 0,\n    \"netIncome\": 132175000000,\n
+        \   \"netIncomeDeductions\": 0,\n    \"bottomLineNetIncome\": 132175000000,\n
+        \   \"eps\": 9.01,\n    \"epsDiluted\": 8.98,\n    \"weightedAverageShsOut\":
+        14661935000,\n    \"weightedAverageShsOutDil\": 14720306000\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -40,8 +46,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -56,6 +60,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1406'
     status:
       code: 200
       message: OK

@@ -74,6 +74,31 @@ def redact_response(value, secret):
     return value
 
 
+def recording_vcr(config, secret):
+    """Decode compressed responses before filtering echoed credentials."""
+    config = config.copy()
+    original_filter = config.pop("before_record_response", lambda response: response)
+
+    def filter_response(response):
+        response = original_filter(response)
+        if response is None:
+            return None
+        response = redact_response(response, secret)
+        body = response["body"]["string"]
+        length = len(body.encode() if isinstance(body, str) else body)
+        for header in response["headers"]:
+            if header.lower() == "content-length":
+                response["headers"][header] = [str(length)]
+        return response
+
+    return vcr.VCR(
+        record_mode="all",
+        decode_compressed_response=True,
+        before_record_response=filter_response,
+        **config,
+    )
+
+
 @pytest.fixture(autouse=True)
 def replay_http(request, monkeypatch):
     """Refresh successful recordings; replay by default."""
@@ -93,15 +118,12 @@ def replay_http(request, monkeypatch):
             request.module.test_credentials, "fmp_api_key", _recording_key
         )
         target = request.getfixturevalue("tmp_path") / cassette.name
-        original_filter = config.get(
-            "before_record_response", lambda response: response
-        )
-        config["before_record_response"] = lambda response: redact_response(
-            original_filter(response), _recording_key
-        )
-    with vcr.VCR(record_mode="all" if recording else "none", **config).use_cassette(
-        str(target)
-    ):
+    recorder = (
+        recording_vcr(config, _recording_key)
+        if recording
+        else vcr.VCR(record_mode="none", **config)
+    )
+    with recorder.use_cassette(str(target)):
         yield
     if recording and getattr(request.node, "call_passed", False):
         cassette.write_bytes(target.read_bytes())

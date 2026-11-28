@@ -12,12 +12,15 @@ interactions:
     uri: https://financialmodelingprep.com/stable/sec-filings-search/symbol?apikey=MOCK_API_KEY&from=2024-09-20&limit=2&page=0&symbol=AAPL&to=2024-10-20
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA72RO2vDMBSF9/wKoTm2rh6xHW2G0ilDhw6FUopqq7aIX9gidij975XtOumQQoa0
-        QgJx7uHec/meVwh9uIcQ7o7lW11giXAcP+zwelYTsx8lcIczoFu+FN5NYarsTlk91hkw4VHwaIgA
-        5HQXo0oS3VidXrDSSHKQNDr1rNvy8dhMNrGIbswUIbe26SQhfd/7nU78rD6QuE1yc9Ad0WmmWpIq
-        q8gck5wTM+G+lAY/JM9FmEXPVKke/NyW58UqVexuNnToinsuNk+wIf3eGzcUrzRkWwaCUeoPZYHd
-        3M/1jUFAdDUIZ/0Gwf8FhLgEQvwxCPEbiEiwIIDwBGL18gVOB1KyFAMAAA==
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2024-10-17 00:00:00\",\n    \"acceptedDate\": \"2024-10-17 18:30:18\",\n
+        \   \"formType\": \"4\",\n    \"link\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019324000116/0000320193-24-000116-index.htm\",\n
+        \   \"finalLink\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019324000116/xslF345X05/wk-form4_1729204211.xml\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2024-10-08 00:00:00\",\n    \"acceptedDate\": \"2024-10-08 18:30:13\",\n
+        \   \"formType\": \"4\",\n    \"link\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019324000114/0000320193-24-000114-index.htm\",\n
+        \   \"finalLink\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019324000114/xslF345X05/wk-form4_1728426607.xml\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -34,8 +37,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -50,6 +51,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '788'
     status:
       code: 200
       message: OK

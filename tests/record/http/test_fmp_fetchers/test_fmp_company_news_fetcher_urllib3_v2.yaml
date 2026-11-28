@@ -12,15 +12,14 @@ interactions:
     uri: https://financialmodelingprep.com/stable/news/stock?apikey=MOCK_API_KEY&limit=1&page=0&symbols=AAPL%2CMSFT
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA52RPW/bMBCG9/yKg5YuomkKaWt4U5uxCRwkS1F0oKSTRJtf4FGx06L/vaQcOUHG
-        DAKE0+m95577dQXwNz0ABT2bxuliC0Vd734U5bnqp0YrGrG7kRHzx2pdfWFCsGoD4nr7+etWXL/v
-        DbnvDo/w04UD7BzFpSOqqOeUxzAZD9FBE1AeYAhush04C0YSqSeEOqg/zkpoR+XBa2kj4MlLSyo1
-        +eD22EbscsKAFkOCg0qU6/Ua9q6hZZ4ycpjnjTF62nI+F2jVKyttq6Q2rkOt7OAD+lXrDLd4JB4z
-        HYuOzXTsTMecZS90TJ7pWKZjMx3LXoSoNqu9H5bxpM7O7LNPEnL+RQSe4uxhxDd7GRkOBDHVetXH
-        EfwoCcH18Phw+/0TwW50aNUJcm4Jx2QaX7qDgWZSuiPQblDtrI2gdwHunlSnZAm19zr9VN/elPAt
-        ONklmhLuJ6nTiwGZ9aesQKuFcQr6rbrXJXjelQvBqw1vJlIW6WPOLpuzy0VzwnJRVol0UJYPyovE
-        9O/q93+rz6ILsAIAAA==
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"publishedDate\": \"2026-11-28
+        14:57:14\",\n    \"publisher\": \"New York Post\",\n    \"title\": \"Trump
+        to break ground on massive Arizona chip plant expansion projected to generate
+        21,000 jobs\",\n    \"image\": \"https://images.financialmodelingprep.com/news/trump-to-break-ground-on-massive-arizona-chip-plant-20261128.jpg\",\n
+        \   \"site\": \"nypost.com\",\n    \"text\": \"The expansion marks the fifth
+        phase of TSMC's Phoenix site, where the firm builds logic chips for Nvidia,
+        Apple, AMD, Broadcom, Qualcomm and others.\",\n    \"url\": \"https://nypost.com/2026/11/28/business/trump-to-break-ground-on-massive-arizona-chip-plant-expansion-projected-to-generate-21000-jobs/\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -37,8 +36,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -53,6 +50,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '688'
     status:
       code: 200
       message: OK

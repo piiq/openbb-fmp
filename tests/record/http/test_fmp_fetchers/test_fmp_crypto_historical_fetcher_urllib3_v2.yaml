@@ -12,19 +12,42 @@ interactions:
     uri: https://financialmodelingprep.com/stable/historical-price-eod/full?apikey=MOCK_API_KEY&from=2023-01-01&symbol=BTCUSD&to=2023-01-10
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA6WWz24TQQzG732KKOfGmvGM/wxH4AGQgBPiUErUIKVJRUsrhHh3vJt4NruTILEc
-        crFnd/zzZ3+bT1eLxS/7LRbLx5/3X/bb5avF8vWHNx/fv11eH+Jfb57WXRQDplWIqxg8s39Y7ywT
-        JYpAycfo5tvdpo/mkiHJMbrdvxyOZoJ4jN1u94/rw9GcgI7R5/32x30fJg2akpZc/IHNze6uSyET
-        EI+i79bfb9e7p+45oEy1nOeXm4f+jhQJEIUs/Pv637FDabHRWBywYqfCgA5TsQNC8aMDd984bcCV
-        MUti5TGipQhB4yg4cAdI1q/6NufGEIAKzubWKTeXjIOwlTuyAOGYm0sMkFu9+8413EVYFaVE165i
-        R/0Ld4QgJXi2cofEVuVcajlD7QU7MheTT1yjihxslv1oRR43rSKLLYSwzUGDvCLgdIF4FSCkhLGg
-        X+7U/TXlP6acG241rcgrqWoHFIjec0dnCaA+AqfoCqFWWqc855iYscQxZpdCHK5sx1xQcbretiwC
-        qnOxqcXOGaaWxioItVynFjI5mt3u+8buXAN14k4epXa3V1FBLg25SR5jDNPttluSXT5/u3MDzqxQ
-        3L+GUVe/uoptTq5nsLu++QycWFpGG3Ib2joeVWwhyDKKjnabkBtqUTY/mMuczjDb+1yQyiym9lRs
-        DqFBZi4DwYnS5gTmTBjGcJZC4MsmHiIxlbpGldnKgUjzNxtb6hjBB3SA1gLFo05N5irV20/BeRiV
-        ARyDGaOQfWyn4ESm50XylKxnDXb3yctzoWMDTSmCTu3MbGjqZbmcEdoaRu1nC+3vC5sl1gccVwrI
-        Zdx8xsWIE3A4rPPV5z9bfNi/ngkAAA==
+      string: "[\n  {\n    \"symbol\": \"BTCUSD\",\n    \"date\": \"2023-01-10\",\n
+        \   \"open\": 17177.94,\n    \"high\": 17494.37,\n    \"low\": 17145.1,\n
+        \   \"close\": 17443.5,\n    \"volume\": 15808338949,\n    \"change\": 265.56,\n
+        \   \"changePercent\": 1.54594,\n    \"vwap\": 17315.2275\n  },\n  {\n    \"symbol\":
+        \"BTCUSD\",\n    \"date\": \"2023-01-09\",\n    \"open\": 17125.17,\n    \"high\":
+        17396.25,\n    \"low\": 17102.97,\n    \"close\": 17177.98,\n    \"volume\":
+        18624736866,\n    \"change\": 52.81,\n    \"changePercent\": 0.30838,\n    \"vwap\":
+        17200.5925\n  },\n  {\n    \"symbol\": \"BTCUSD\",\n    \"date\": \"2023-01-08\",\n
+        \   \"open\": 16942.37,\n    \"high\": 17167.52,\n    \"low\": 16910.41,\n
+        \   \"close\": 17125.18,\n    \"volume\": 9768827914,\n    \"change\": 182.81,\n
+        \   \"changePercent\": 1.07901,\n    \"vwap\": 17036.37\n  },\n  {\n    \"symbol\":
+        \"BTCUSD\",\n    \"date\": \"2023-01-07\",\n    \"open\": 16948,\n    \"high\":
+        16977.76,\n    \"low\": 16903.58,\n    \"close\": 16942.37,\n    \"volume\":
+        7714767174,\n    \"change\": -5.63,\n    \"changePercent\": -0.03321926,\n
+        \   \"vwap\": 16942.9275\n  },\n  {\n    \"symbol\": \"BTCUSD\",\n    \"date\":
+        \"2023-01-06\",\n    \"open\": 16825.53,\n    \"high\": 17027.11,\n    \"low\":
+        16670.82,\n    \"close\": 16948.06,\n    \"volume\": 14413662913,\n    \"change\":
+        122.53,\n    \"changePercent\": 0.72824,\n    \"vwap\": 16867.88\n  },\n  {\n
+        \   \"symbol\": \"BTCUSD\",\n    \"date\": \"2023-01-05\",\n    \"open\":
+        16844.4,\n    \"high\": 16872.13,\n    \"low\": 16750.07,\n    \"close\":
+        16825.69,\n    \"volume\": 13692758566,\n    \"change\": -18.71,\n    \"changePercent\":
+        -0.11108,\n    \"vwap\": 16823.0725\n  },\n  {\n    \"symbol\": \"BTCUSD\",\n
+        \   \"date\": \"2023-01-04\",\n    \"open\": 16668.95,\n    \"high\": 16988,\n
+        \   \"low\": 16645.87,\n    \"close\": 16844.42,\n    \"volume\": 18421743322,\n
+        \   \"change\": 175.47,\n    \"changePercent\": 1.05268,\n    \"vwap\": 16786.81\n
+        \ },\n  {\n    \"symbol\": \"BTCUSD\",\n    \"date\": \"2023-01-03\",\n    \"open\":
+        16666.86,\n    \"high\": 16772.3,\n    \"low\": 16600,\n    \"close\": 16669.47,\n
+        \   \"volume\": 13903079207,\n    \"change\": 2.61,\n    \"changePercent\":
+        0.01565982,\n    \"vwap\": 16677.1575\n  },\n  {\n    \"symbol\": \"BTCUSD\",\n
+        \   \"date\": \"2023-01-02\",\n    \"open\": 16611.9,\n    \"high\": 16789.99,\n
+        \   \"low\": 16542.52,\n    \"close\": 16666.95,\n    \"volume\": 12097775227,\n
+        \   \"change\": 55.05,\n    \"changePercent\": 0.33139,\n    \"vwap\": 16652.84\n
+        \ },\n  {\n    \"symbol\": \"BTCUSD\",\n    \"date\": \"2023-01-01\",\n    \"open\":
+        16531.83,\n    \"high\": 16621,\n    \"low\": 16490,\n    \"close\": 16611.58,\n
+        \   \"volume\": 9244361700,\n    \"change\": 79.75,\n    \"changePercent\":
+        0.4824,\n    \"vwap\": 16563.6025\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -41,8 +64,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -57,6 +78,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '2462'
     status:
       code: 200
       message: OK

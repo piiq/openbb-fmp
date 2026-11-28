@@ -12,13 +12,16 @@ interactions:
     uri: https://financialmodelingprep.com/stable/analyst-estimates?apikey=MOCK_API_KEY&limit=1&page=0&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA2WRQW/CMAyF7/yKqueBbCdx4t16QNokDtOu0w5lVIAEBS2FDU377zM0Bbo26sXf
-        83Oe8zbKsh/9syyPp+18t8kfs7woXmb5Q1tdlE11rhEYHIOMiTvyWR2r+lDNdl/KnefgQ0BywfT5
-        03q5UoEHAAwWxUHoC4rjUjlbR8Bw+RKv5utmUbb+hNaAIWsDuB5O9uSRxRAyIfV4606W0XonFsN9
-        e+uNIpadcUgid7BzdhycM0Qe+I4mX4MGRLOx71rrqnmuP3bbtBjUYIga24v9r+gmoC5GN0PODCTt
-        GBTw3iHrlrvlxGU5/d5XdUxzjNdjziZhoEhzrGYEYQ5gBpJ2jkUvIhpVrm+wj+kKNBG+FZMl2okR
-        3dsNpNQ4QX+9SX3YFnW5OcUmvrZvrhIZwuk+XnoV/I7e/wBKHNTNmwIAAA==
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2031-09-26\",\n
+        \   \"revenueLow\": 576878812583,\n    \"revenueHigh\": 700018419508,\n    \"revenueAvg\":
+        645206000000,\n    \"ebitdaLow\": 214303244805,\n    \"ebitdaHigh\": 271693216212,\n
+        \   \"ebitdaAvg\": 246147594185,\n    \"ebitLow\": 199465351299,\n    \"ebitHigh\":
+        256855322706,\n    \"ebitAvg\": 231309700679,\n    \"netIncomeLow\": 164511195794,\n
+        \   \"netIncomeHigh\": 211844192534,\n    \"netIncomeAvg\": 190775165760,\n
+        \   \"sgaExpenseLow\": 37373319258,\n    \"sgaExpenseHigh\": 45350966803,\n
+        \   \"sgaExpenseAvg\": 41799922790,\n    \"epsAvg\": 12.96,\n    \"epsHigh\":
+        14.39129,\n    \"epsLow\": 11.1758,\n    \"numAnalystsRevenue\": 9,\n    \"numAnalystsEps\":
+        11\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -35,8 +38,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -51,6 +52,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '667'
     status:
       code: 200
       message: OK
@@ -67,13 +70,16 @@ interactions:
     uri: https://financialmodelingprep.com/stable/analyst-estimates?apikey=MOCK_API_KEY&limit=1&page=0&period=annual&symbol=MSFT
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA2WRT08CQQzF73yKzZ6FtNN2/njjgNFEL+rNeFhggiSwEGdBifG7O5uZZVmZZC79
-        vby2r2+joviJvyjKcNrOd5vytiifXu5ey5tUXVaNb2sKCMegxwQd+fRHXx/84+4rcsvKkVEg2sCQ
-        369XH1HgWDQiCCLxUDA9rloOYFAJtC9zP183yyr5s20FDAI4xNleBJxhw9poO+DJXRTZSLQTlguc
-        vMlqsKzBGHQXMDsz2zi1Y8fGXNDkywqiJRilpNuq9s1DvdhtczCEmuJjUhb+K3IH0nFyAUvuWpLa
-        EMfcELX04YRVNfve+zrkPggGWFiJPS/RS3IjVBAXBWPjKa40qRMik1VxIqJzFvuQl9UTAumrXUCu
-        LWvdg3wyNWEm09Xrw3ZaV5tTaMJzOnzUKHtNZ/vQDiIR/I7e/wCa9Rz8oQIAAA==
+      string: "[\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2031-06-30\",\n
+        \   \"revenueLow\": 842937205670,\n    \"revenueHigh\": 945611051134,\n    \"revenueAvg\":
+        900712500000,\n    \"ebitdaLow\": 489007405010,\n    \"ebitdaHigh\": 550974746768,\n
+        \   \"ebitdaAvg\": 523876869545,\n    \"ebitLow\": 386084607719,\n    \"ebitHigh\":
+        448051949477,\n    \"ebitAvg\": 420954072254,\n    \"netIncomeLow\": 316333343280,\n
+        \   \"netIncomeHigh\": 367475083980,\n    \"netIncomeAvg\": 345111165000,\n
+        \   \"sgaExpenseLow\": 107045425819,\n    \"sgaExpenseHigh\": 120084078561,\n
+        \   \"sgaExpenseAvg\": 114382367339,\n    \"epsAvg\": 46.305,\n    \"epsHigh\":
+        49.30566,\n    \"epsLow\": 42.44376,\n    \"numAnalystsRevenue\": 28,\n    \"numAnalystsEps\":
+        15\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -90,8 +96,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -106,6 +110,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '673'
     status:
       code: 200
       message: OK

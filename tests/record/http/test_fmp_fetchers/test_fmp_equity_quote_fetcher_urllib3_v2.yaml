@@ -12,12 +12,13 @@ interactions:
     uri: https://financialmodelingprep.com/stable/quote?apikey=MOCK_API_KEY&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA12Qy07DMBBF9/0KK+vKcvyKwy5qFyBVqIglYmHCKI2IH0rSQIT4d2LXKY+FN+eM
-        587M0wahz+UhlA2zeXFddoOyqjoesu2FWm0gMu87QHe2xqvxfVsHxYTCgidYn7Rt4Ah9DXbUTfAE
-        K0b534IFU1zKxCbXnWMKpVKxMieJv+r54N5jhMCS/9DbtjlFXGKR6Ay6X7EMkb/4pQnlDHOasNH9
-        G4w77RchaE5YwUulCFmj43LV1AgSGoafhfynKImOcKzygq1zwMd1w+y+etxXD+u9nAebznW9hu9h
-        at152HVugLSoUEmOrYFh1CbMmBelUIRyki/ua/P8DW9bBaq4AQAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"name\": \"Apple Inc.\",\n
+        \   \"price\": 358.54,\n    \"changePercentage\": 0.83244,\n    \"change\":
+        2.96,\n    \"volume\": 22683910,\n    \"dayLow\": 355.64,\n    \"dayHigh\":
+        359.5,\n    \"yearHigh\": 360.83,\n    \"yearLow\": 243.42,\n    \"marketCap\":
+        5210374988000,\n    \"priceAvg50\": 343.476,\n    \"priceAvg200\": 304.81735,\n
+        \   \"exchange\": \"NASDAQ\",\n    \"open\": 358.44,\n    \"previousClose\":
+        355.58,\n    \"timestamp\": 1795802401\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -34,8 +35,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -50,6 +49,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '440'
     status:
       code: 200
       message: OK

@@ -12,67 +12,376 @@ interactions:
     uri: https://financialmodelingprep.com/stable/ipos-calendar?apikey=MOCK_API_KEY&from=2024-09-20&to=2024-10-20
   response:
     body:
-      string: !!binary |
-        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
-        SM1vBymGroEvOKB/f/jrfwGAYJFZRmQAAA==
+      string: "[\n  {\n    \"symbol\": \"EIIA\",\n    \"date\": \"2024-10-18\",\n
+        \   \"daa\": \"2024-10-18T04:00:00.000Z\",\n    \"company\": \"Eagle Point
+        Institutional Incom\",\n    \"exchange\": \"NYSE\",\n    \"actions\": \"Expected\",\n
+        \   \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n
+        \   \"marketCap\": null\n  },\n  {\n    \"symbol\": \"SPHL\",\n    \"date\":
+        \"2024-10-17\",\n    \"daa\": \"2024-10-17T04:00:00.000Z\",\n    \"company\":
+        \"Springview Holdings Ltd Class A Ordinary Shares\",\n    \"exchange\": \"NASDAQ\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 1500000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 6000000,\n    \"marketCap\": 86000000\n  },\n  {\n
+        \   \"symbol\": \"603205.SS\",\n    \"date\": \"2024-10-17\",\n    \"daa\":
+        \"2024-10-17T04:00:00.000Z\",\n    \"company\": \"Jianerkang Med Co Ltd\",\n
+        \   \"exchange\": \"SHH\",\n    \"actions\": \"Priced\",\n    \"shares\":
+        12000000,\n    \"priceRange\": null,\n    \"dealSize\": null,\n    \"marketCap\":
+        null\n  },\n  {\n    \"symbol\": \"ORIS\",\n    \"date\": \"2024-10-17\",\n
+        \   \"daa\": \"2024-10-17T04:00:00.000Z\",\n    \"company\": \"Oriental Rise
+        Holdings Limited Ordinary Shares\",\n    \"exchange\": \"NASDAQ\",\n    \"actions\":
+        \"Priced\",\n    \"shares\": 1750000,\n    \"priceRange\": null,\n    \"dealSize\":
+        7000000,\n    \"marketCap\": 87000000\n  },\n  {\n    \"symbol\": \"NDAA\",\n
+        \   \"date\": \"2024-10-17\",\n    \"daa\": \"2024-10-17T04:00:00.000Z\",\n
+        \   \"company\": \"Ned Davis Research 360 Dynamic Allocation ETF\",\n    \"exchange\":
+        \"NASDAQ\",\n    \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"BTGD\",\n    \"date\": \"2024-10-16\",\n    \"daa\": \"2024-10-16T04:00:00.000Z\",\n
+        \   \"company\": \"STKD Bitcoin & Gold ETF\",\n    \"exchange\": \"NASDAQ\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"PTLE\",\n    \"date\": \"2024-10-16\",\n    \"daa\": \"2024-10-16T04:00:00.000Z\",\n
+        \   \"company\": \"PTL Limited\",\n    \"exchange\": \"NASDAQ\",\n    \"actions\":
+        \"Priced\",\n    \"shares\": 1250000,\n    \"priceRange\": null,\n    \"dealSize\":
+        5000000,\n    \"marketCap\": 50000000\n  },\n  {\n    \"symbol\": \"N A.KQ\",\n
+        \   \"date\": \"2024-10-16\",\n    \"daa\": \"2024-10-16T04:00:00.000Z\",\n
+        \   \"company\": \"Onconic Therapeutics Inc\",\n    \"exchange\": \"KOE\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 465000,\n    \"priceRange\":
+        \"11.73279 - 13.19938\",\n    \"dealSize\": null,\n    \"marketCap\": null\n
+        \ },\n  {\n    \"symbol\": \"KMID\",\n    \"date\": \"2024-10-16\",\n    \"daa\":
+        \"2024-10-16T04:00:00.000Z\",\n    \"company\": \"Virtus ETF Trust II\",\n
+        \   \"exchange\": \"NYSE\",\n    \"actions\": \"Expected\",\n    \"shares\":
+        null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n    \"marketCap\":
+        null\n  },\n  {\n    \"symbol\": \"SFHG\",\n    \"date\": \"2024-10-15\",\n
+        \   \"daa\": \"2024-10-15T04:00:00.000Z\",\n    \"company\": \"Samfine Creation
+        Holdings Group Limited\",\n    \"exchange\": \"NASDAQ\",\n    \"actions\":
+        \"Priced\",\n    \"shares\": 2000000,\n    \"priceRange\": null,\n    \"dealSize\":
+        8000000,\n    \"marketCap\": 80000000\n  },\n  {\n    \"symbol\": \"APN.L\",\n
+        \   \"date\": \"2024-10-15\",\n    \"daa\": \"2024-10-15T04:00:00.000Z\",\n
+        \   \"company\": \"Applied Nutrition Ltd\",\n    \"exchange\": \"LSE\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 112500000,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"2567.HK\",\n    \"date\": \"2024-10-14\",\n    \"daa\": \"2024-10-14T04:00:00.000Z\",\n
+        \   \"company\": \"Qiniu Ltd\",\n    \"exchange\": \"HKSE\",\n    \"actions\":
+        \"Expected\",\n    \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\":
+        null,\n    \"marketCap\": 2376001599\n  },\n  {\n    \"symbol\": \"544270.BO\",\n
+        \   \"date\": \"2024-10-11\",\n    \"daa\": \"2024-10-11T04:00:00.000Z\",\n
+        \   \"company\": \"Khyati Global Ventures Ltd\",\n    \"exchange\": \"BSE\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 93600,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"CCIRU\",\n    \"date\": \"2024-10-11\",\n    \"daa\": \"2024-10-11T04:00:00.000Z\",\n
+        \   \"company\": \"Cohen Circle Acquisition Corp. I\",\n    \"exchange\":
+        \"NASDAQ\",\n    \"actions\": \"Priced\",\n    \"shares\": 20000000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 200000000,\n    \"marketCap\": 276000000\n  },\n
+        \ {\n    \"symbol\": \"CBLL\",\n    \"date\": \"2024-10-11\",\n    \"daa\":
+        \"2024-10-11T04:00:00.000Z\",\n    \"company\": \"CeriBell, Inc.\",\n    \"exchange\":
+        \"NASDAQ\",\n    \"actions\": \"Priced\",\n    \"shares\": 10606060,\n    \"priceRange\":
+        null,\n    \"dealSize\": 180303020,\n    \"marketCap\": 578317118\n  },\n
+        \ {\n    \"symbol\": \"CAMP\",\n    \"date\": \"2024-10-11\",\n    \"daa\":
+        \"2024-10-11T04:00:00.000Z\",\n    \"company\": \"CAMP4 Therapeutics Corporation\",\n
+        \   \"exchange\": \"NASDAQ\",\n    \"actions\": \"Priced\",\n    \"shares\":
+        6820000,\n    \"priceRange\": null,\n    \"dealSize\": 75020000,\n    \"marketCap\":
+        214556309\n  },\n  {\n    \"symbol\": \"STFS\",\n    \"date\": \"2024-10-11\",\n
+        \   \"daa\": \"2024-10-11T04:00:00.000Z\",\n    \"company\": \"Star Fashion
+        Culture Holdings Limited\",\n    \"exchange\": \"NASDAQ\",\n    \"actions\":
+        \"Priced\",\n    \"shares\": 2150000,\n    \"priceRange\": null,\n    \"dealSize\":
+        8600000,\n    \"marketCap\": 48600000\n  },\n  {\n    \"symbol\": \"UPB\",\n
+        \   \"date\": \"2024-10-11\",\n    \"daa\": \"2024-10-11T04:00:00.000Z\",\n
+        \   \"company\": \"Upstream Bio, Inc.\",\n    \"exchange\": \"NASDAQ\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 15000000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 255000000,\n    \"marketCap\": 872808815\n  },\n
+        \ {\n    \"symbol\": \"OZPH.ME\",\n    \"date\": \"2024-10-11\",\n    \"daa\":
+        \"2024-10-11T04:00:00.000Z\",\n    \"company\": \"Ozon Farmatsevtika PAO\",\n
+        \   \"exchange\": \"MCX\",\n    \"actions\": \"Priced\",\n    \"shares\":
+        98571429,\n    \"priceRange\": null,\n    \"dealSize\": null,\n    \"marketCap\":
+        null\n  },\n  {\n    \"symbol\": \"RSMC\",\n    \"date\": \"2024-10-11\",\n
+        \   \"daa\": \"2024-10-11T04:00:00.000Z\",\n    \"company\": \"Rockefeller
+        U.S. Small-Mid Cap ETF\",\n    \"exchange\": \"NYSE\",\n    \"actions\": \"Expected\",\n
+        \   \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n
+        \   \"marketCap\": null\n  },\n  {\n    \"symbol\": \"RDACU\",\n    \"date\":
+        \"2024-10-11\",\n    \"daa\": \"2024-10-11T04:00:00.000Z\",\n    \"company\":
+        \"Rising Dragon Acquisition Corp.\",\n    \"exchange\": \"NASDAQ\",\n    \"actions\":
+        \"Priced\",\n    \"shares\": 5000000,\n    \"priceRange\": null,\n    \"dealSize\":
+        50000000,\n    \"marketCap\": 75795430\n  },\n  {\n    \"symbol\": \"INFO\",\n
+        \   \"date\": \"2024-10-10\",\n    \"daa\": \"2024-10-10T04:00:00.000Z\",\n
+        \   \"company\": \"Harbor PanAgora Dynamic Large Cap Core ETF \",\n    \"exchange\":
+        \"NYSE\",\n    \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": 76509943\n  },\n  {\n    \"symbol\":
+        \"MOOV\",\n    \"date\": \"2024-10-10\",\n    \"daa\": \"2024-10-10T04:00:00.000Z\",\n
+        \   \"company\": \"Moove Lubricants Holdings\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": 25000000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 503125000,\n    \"marketCap\": null\n  },\n  {\n
+        \   \"symbol\": \"SKYQ\",\n    \"date\": \"2024-10-10\",\n    \"daa\": \"2024-10-10T04:00:00.000Z\",\n
+        \   \"company\": \"Sky Quarry Inc.\",\n    \"exchange\": \"NASDAQ\",\n    \"actions\":
+        \"Priced\",\n    \"shares\": 1118005,\n    \"priceRange\": null,\n    \"dealSize\":
+        6708030,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\": \"CLIK\",\n
+        \   \"date\": \"2024-10-09\",\n    \"daa\": \"2024-10-09T04:00:00.000Z\",\n
+        \   \"company\": \"Click Holdings Limited\",\n    \"exchange\": \"NASDAQ\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 1400000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 5600000,\n    \"marketCap\": 59600000\n  },\n  {\n
+        \   \"symbol\": \"KLC\",\n    \"date\": \"2024-10-09\",\n    \"daa\": \"2024-10-09T04:00:00.000Z\",\n
+        \   \"company\": \"KinderCare Learning Companies, Inc.\",\n    \"exchange\":
+        \"NYSE\",\n    \"actions\": \"Priced\",\n    \"shares\": 24000000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 576000000,\n    \"marketCap\": 2744786136\n  },\n
+        \ {\n    \"symbol\": \"FBGL\",\n    \"date\": \"2024-10-09\",\n    \"daa\":
+        \"2024-10-09T04:00:00.000Z\",\n    \"company\": \"FBS Global Ltd\",\n    \"exchange\":
+        \"NASDAQ\",\n    \"actions\": \"Expected\",\n    \"shares\": 2250000,\n    \"priceRange\":
+        \"4.50 - 5.00\",\n    \"dealSize\": 12937500,\n    \"marketCap\": null\n  },\n
+        \ {\n    \"symbol\": \"544267.BO\",\n    \"date\": \"2024-10-08\",\n    \"daa\":
+        \"2024-10-08T04:00:00.000Z\",\n    \"company\": \"Subam Papers Ltd\",\n    \"exchange\":
+        \"BSE\",\n    \"actions\": \"Priced\",\n    \"shares\": 5856000,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"VERN.JK\",\n    \"date\": \"2024-10-08\",\n    \"daa\": \"2024-10-08T04:00:00.000Z\",\n
+        \   \"company\": \"Verona Indah Pictures Tbk.\",\n    \"exchange\": \"JSE\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 1121650000,\n    \"priceRange\":
+        \"0.01239 - 0.01272\",\n    \"dealSize\": null,\n    \"marketCap\": 953103974400\n
+        \ },\n  {\n    \"symbol\": \"PLTY\",\n    \"date\": \"2024-10-08\",\n    \"daa\":
+        \"2024-10-08T04:00:00.000Z\",\n    \"company\": \"Tidal Trust II - YieldMax
+        PLTR Option Income Strategy ETF\",\n    \"exchange\": \"NYSE\",\n    \"actions\":
+        \"Expected\",\n    \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\":
+        null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\": \"SKK\",\n    \"date\":
+        \"2024-10-08\",\n    \"daa\": \"2024-10-08T04:00:00.000Z\",\n    \"company\":
+        \"SKK Holdings Limited\",\n    \"exchange\": \"NASDAQ\",\n    \"actions\":
+        \"Priced\",\n    \"shares\": 2500000,\n    \"priceRange\": null,\n    \"dealSize\":
+        10000000,\n    \"marketCap\": 62500000\n  },\n  {\n    \"symbol\": \"SOBO\",\n
+        \   \"date\": \"2024-10-08\",\n    \"daa\": \"2024-10-08T04:00:00.000Z\",\n
+        \   \"company\": \"South Bow Corporation\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": 4888283132\n  },\n  {\n
+        \   \"symbol\": \"LPBBU\",\n    \"date\": \"2024-10-08\",\n    \"daa\": \"2024-10-08T04:00:00.000Z\",\n
+        \   \"company\": \"Launch Two Acquisition Corp.\",\n    \"exchange\": \"NASDAQ\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 20000000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 200000000,\n    \"marketCap\": 250000000\n  },\n
+        \ {\n    \"symbol\": \"PTMR.JK\",\n    \"date\": \"2024-10-08\",\n    \"daa\":
+        \"2024-10-08T04:00:00.000Z\",\n    \"company\": \"Master Print Tbk.\",\n    \"exchange\":
+        \"JSE\",\n    \"actions\": \"Priced\",\n    \"shares\": 435000000,\n    \"priceRange\":
+        \"0.00821 - 0.00886\",\n    \"dealSize\": null,\n    \"marketCap\": 261259008768\n
+        \ },\n  {\n    \"symbol\": \"BUYO\",\n    \"date\": \"2024-10-08\",\n    \"daa\":
+        \"2024-10-08T04:00:00.000Z\",\n    \"company\": \"Kraneshares Trust - Kraneshares
+        Man Buyout Beta Index Etf\",\n    \"exchange\": \"NYSE\",\n    \"actions\":
+        \"Expected\",\n    \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\":
+        null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\": \"WCME\",\n    \"date\":
+        \"2024-10-07\",\n    \"daa\": \"2024-10-07T04:00:00.000Z\",\n    \"company\":
+        \"First Trust WCM Developing World Equity ETF\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"COXAII.MX\",\n    \"date\": \"2024-10-07\",\n    \"daa\": \"2024-10-07T04:00:00.000Z\",\n
+        \   \"company\": \"Cox Energy SAB de CV\",\n    \"exchange\": \"BMV\",\n    \"actions\":
+        \"Filed\",\n    \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\":
+        null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\": \"SBXD\",\n    \"date\":
+        \"2024-10-07\",\n    \"daa\": \"2024-10-07T04:00:00.000Z\",\n    \"company\":
+        \"SilverBox Corp IV\",\n    \"exchange\": \"NYSE\",\n    \"actions\": \"Expected\",\n
+        \   \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n
+        \   \"marketCap\": 204140910\n  },\n  {\n    \"symbol\": \"WCMI\",\n    \"date\":
+        \"2024-10-07\",\n    \"daa\": \"2024-10-07T04:00:00.000Z\",\n    \"company\":
+        \"First Trust WCM International Equity ETF\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"9639.HK\",\n    \"date\": \"2024-10-07\",\n    \"daa\": \"2024-10-07T04:00:00.000Z\",\n
+        \   \"company\": \"Wing Lee Dvlp Constr Hldg Ltd\",\n    \"exchange\": \"HKSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": 620000000\n  },\n  {\n
+        \   \"symbol\": \"2576.HK\",\n    \"date\": \"2024-10-04\",\n    \"daa\":
+        \"2024-10-04T04:00:00.000Z\",\n    \"company\": \"Zhejiang Taimei Med Tech
+        Co\",\n    \"exchange\": \"HKSE\",\n    \"actions\": \"Expected\",\n    \"shares\":
+        null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n    \"marketCap\":
+        null\n  },\n  {\n    \"symbol\": \"FLX\",\n    \"date\": \"2024-10-04\",\n
+        \   \"daa\": \"2024-10-04T04:00:00.000Z\",\n    \"company\": \"BingEx Limited\",\n
+        \   \"exchange\": \"NASDAQ\",\n    \"actions\": \"Priced\",\n    \"shares\":
+        4000000,\n    \"priceRange\": null,\n    \"dealSize\": 66000000,\n    \"marketCap\":
+        1171828510\n  },\n  {\n    \"symbol\": \"CBNA\",\n    \"date\": \"2024-10-04\",\n
+        \   \"daa\": \"2024-10-04T04:00:00.000Z\",\n    \"company\": \"Chain Bridge
+        Bancorp, Inc.\",\n    \"exchange\": \"NYSE\",\n    \"actions\": \"Priced\",\n
+        \   \"shares\": 1850000,\n    \"priceRange\": null,\n    \"dealSize\": 40700000,\n
+        \   \"marketCap\": 141216240\n  },\n  {\n    \"symbol\": \"SPG.F\",\n    \"date\":
+        \"2024-10-04\",\n    \"daa\": \"2024-10-04T04:00:00.000Z\",\n    \"company\":
+        \"SPRINGER NATURE INH O.N.\",\n    \"exchange\": \"XETRA\",\n    \"actions\":
+        \"Priced\",\n    \"shares\": 23174605,\n    \"priceRange\": null,\n    \"dealSize\":
+        null,\n    \"marketCap\": 4836977805\n  },\n  {\n    \"symbol\": \"EDGU\",\n
+        \   \"date\": \"2024-10-03\",\n    \"daa\": \"2024-10-03T04:00:00.000Z\",\n
+        \   \"company\": \"The Advisors\u2019 Inner Circle Fu\",\n    \"exchange\":
+        \"NYSE\",\n    \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"FTCE\",\n    \"date\": \"2024-10-03\",\n    \"daa\": \"2024-10-03T04:00:00.000Z\",\n
+        \   \"company\": \"First Trust Exchange-Traded Fun\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"EDGI\",\n    \"date\": \"2024-10-03\",\n    \"daa\": \"2024-10-03T04:00:00.000Z\",\n
+        \   \"company\": \"The Advisors\u2019 Inner Circle Fu\",\n    \"exchange\":
+        \"NYSE\",\n    \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"EDGH\",\n    \"date\": \"2024-10-03\",\n    \"daa\": \"2024-10-03T04:00:00.000Z\",\n
+        \   \"company\": \"The Advisors\u2019 Inner Circle Fu\",\n    \"exchange\":
+        \"NYSE\",\n    \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"EDGF\",\n    \"date\": \"2024-10-03\",\n    \"daa\": \"2024-10-03T04:00:00.000Z\",\n
+        \   \"company\": \"The Advisors\u2019 Inner Circle Fu\",\n    \"exchange\":
+        \"NYSE\",\n    \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"FVR\",\n    \"date\": \"2024-10-02\",\n    \"daa\": \"2024-10-02T04:00:00.000Z\",\n
+        \   \"company\": \"FrontView REIT, Inc.\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 13200000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 250800000,\n    \"marketCap\": 284568890\n  },\n
+        \ {\n    \"symbol\": \"WCT\",\n    \"date\": \"2024-10-02\",\n    \"daa\":
+        \"2024-10-02T04:00:00.000Z\",\n    \"company\": \"Wellchange Holdings Co Ltd\",\n
+        \   \"exchange\": \"NASDAQ\",\n    \"actions\": \"Priced\",\n    \"shares\":
+        2000000,\n    \"priceRange\": null,\n    \"dealSize\": 8000000,\n    \"marketCap\":
+        53767020\n  },\n  {\n    \"symbol\": \"GNIP.L\",\n    \"date\": \"2024-10-02\",\n
+        \   \"daa\": \"2024-10-02T04:00:00.000Z\",\n    \"company\": \"GenIP Plc\",\n
+        \   \"exchange\": \"LSE\",\n    \"actions\": \"Priced\",\n    \"shares\":
+        3799231,\n    \"priceRange\": null,\n    \"dealSize\": null,\n    \"marketCap\":
+        5255250\n  },\n  {\n    \"symbol\": \"SARO\",\n    \"date\": \"2024-10-02\",\n
+        \   \"daa\": \"2024-10-02T04:00:00.000Z\",\n    \"company\": \"StandardAero,
+        Inc.\",\n    \"exchange\": \"NYSE\",\n    \"actions\": \"Priced\",\n    \"shares\":
+        60000000,\n    \"priceRange\": null,\n    \"dealSize\": 1440000000,\n    \"marketCap\":
+        8027079120\n  },\n  {\n    \"symbol\": \"CPSO\",\n    \"date\": \"2024-10-01\",\n
+        \   \"daa\": \"2024-10-01T04:00:00.000Z\",\n    \"company\": \"Calamos ETF
+        Trust\",\n    \"exchange\": \"NYSE\",\n    \"actions\": \"Expected\",\n    \"shares\":
+        null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n    \"marketCap\":
+        null\n  },\n  {\n    \"symbol\": \"ZENA\",\n    \"date\": \"2024-10-01\",\n
+        \   \"daa\": \"2024-10-01T04:00:00.000Z\",\n    \"company\": \"ZenaTech, Inc.\",\n
+        \   \"exchange\": \"NASDAQ\",\n    \"actions\": \"Priced\",\n    \"shares\":
+        17663879,\n    \"priceRange\": null,\n    \"dealSize\": 7100900,\n    \"marketCap\":
+        155442320\n  },\n  {\n    \"symbol\": \"CPRO\",\n    \"date\": \"2024-10-01\",\n
+        \   \"daa\": \"2024-10-01T04:00:00.000Z\",\n    \"company\": \"Calamos ETF
+        Trust\",\n    \"exchange\": \"NYSE\",\n    \"actions\": \"Expected\",\n    \"shares\":
+        null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n    \"marketCap\":
+        null\n  },\n  {\n    \"symbol\": \"ELCV\",\n    \"date\": \"2024-10-01\",\n
+        \   \"daa\": \"2024-10-01T04:00:00.000Z\",\n    \"company\": \"Strategy Shares
+        - Eventide High Dividend ETF\",\n    \"exchange\": \"NYSE\",\n    \"actions\":
+        \"Expected\",\n    \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\":
+        null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\": \"HTLM\",\n    \"date\":
+        \"2024-10-01\",\n    \"daa\": \"2024-10-01T04:00:00.000Z\",\n    \"company\":
+        \"HomesToLife Ltd\",\n    \"exchange\": \"NASDAQ\",\n    \"actions\": \"Priced\",\n
+        \   \"shares\": 1250000,\n    \"priceRange\": null,\n    \"dealSize\": 5000000,\n
+        \   \"marketCap\": 58000000\n  },\n  {\n    \"symbol\": \"NA.BO\",\n    \"date\":
+        \"2024-09-30\",\n    \"daa\": \"2024-09-30T04:00:00.000Z\",\n    \"company\":
+        \"Om Metallogic Ltd\",\n    \"exchange\": \"BSE\",\n    \"actions\": \"Filed\",\n
+        \   \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n
+        \   \"marketCap\": null\n  },\n  {\n    \"symbol\": \"SHUS\",\n    \"date\":
+        \"2024-09-30\",\n    \"daa\": \"2024-09-30T04:00:00.000Z\",\n    \"company\":
+        \"Syntax Stratified U.S. Total Market Hedged ETF\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"SSPY\",\n    \"date\": \"2024-09-30\",\n    \"daa\": \"2024-09-30T04:00:00.000Z\",\n
+        \   \"company\": \"Syntax Stratified LargeCap ETF\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"ZJK\",\n    \"date\": \"2024-09-30\",\n    \"daa\": \"2024-09-30T04:00:00.000Z\",\n
+        \   \"company\": \"ZJK Industrial Co., Ltd.\",\n    \"exchange\": \"NASDAQ\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 1250000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 6250000,\n    \"marketCap\": 306250000\n  },\n  {\n
+        \   \"symbol\": \"EQV\",\n    \"date\": \"2024-09-27\",\n    \"daa\": \"2024-09-27T04:00:00.000Z\",\n
+        \   \"company\": \"EQV Ventures Acquisition Corp.\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": 102021854\n  },\n  {\n
+        \   \"symbol\": \"2459.HK\",\n    \"date\": \"2024-09-27\",\n    \"daa\":
+        \"2024-09-27T04:00:00.000Z\",\n    \"company\": \"Sanergy Group Limited\",\n
+        \   \"exchange\": \"HKSE\",\n    \"actions\": \"Expected\",\n    \"shares\":
+        null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n    \"marketCap\":
+        41410000\n  },\n  {\n    \"symbol\": \"NFLU\",\n    \"date\": \"2024-09-27\",\n
+        \   \"daa\": \"2024-09-27T04:00:00.000Z\",\n    \"company\": \"T-Rex 2X Long
+        NFLX Daily Target ETF\",\n    \"exchange\": \"CBOE\",\n    \"actions\": \"Expected\",\n
+        \   \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n
+        \   \"marketCap\": null\n  },\n  {\n    \"symbol\": \"LGCY\",\n    \"date\":
+        \"2024-09-27\",\n    \"daa\": \"2024-09-27T04:00:00.000Z\",\n    \"company\":
+        \"Legacy Education Inc.\",\n    \"exchange\": \"NYSE\",\n    \"actions\":
+        \"Expected\",\n    \"shares\": 2000000,\n    \"priceRange\": \"5.00 - 7.00\",\n
+        \   \"dealSize\": 16100000,\n    \"marketCap\": 47468648\n  },\n  {\n    \"symbol\":
+        \"GRDN\",\n    \"date\": \"2024-09-26\",\n    \"daa\": \"2024-09-26T04:00:00.000Z\",\n
+        \   \"company\": \"Guardian Pharmacy Services, Inc.\",\n    \"exchange\":
+        \"NYSE\",\n    \"actions\": \"Priced\",\n    \"shares\": 8000000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 112000000,\n    \"marketCap\": 869319248\n  },\n
+        \ {\n    \"symbol\": \"IBG\",\n    \"date\": \"2024-09-26\",\n    \"daa\":
+        \"2024-09-26T04:00:00.000Z\",\n    \"company\": \"Innovation Beverage Group
+        Limited\",\n    \"exchange\": \"NASDAQ\",\n    \"actions\": \"Priced\",\n
+        \   \"shares\": 1350000,\n    \"priceRange\": null,\n    \"dealSize\": 5400000,\n
+        \   \"marketCap\": 33362620\n  },\n  {\n    \"symbol\": \"JDIV\",\n    \"date\":
+        \"2024-09-26\",\n    \"daa\": \"2024-09-26T04:00:00.000Z\",\n    \"company\":
+        \"JPMorgan Dividend Leaders ETF\",\n    \"exchange\": \"NYSE\",\n    \"actions\":
+        \"Expected\",\n    \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\":
+        null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\": \"BKV\",\n    \"date\":
+        \"2024-09-26\",\n    \"daa\": \"2024-09-26T04:00:00.000Z\",\n    \"company\":
+        \"BKV Corporation\",\n    \"exchange\": \"NYSE\",\n    \"actions\": \"Priced\",\n
+        \   \"shares\": 15000000,\n    \"priceRange\": null,\n    \"dealSize\": 270000000,\n
+        \   \"marketCap\": 1514260026\n  },\n  {\n    \"symbol\": \"BIOA\",\n    \"date\":
+        \"2024-09-26\",\n    \"daa\": \"2024-09-26T04:00:00.000Z\",\n    \"company\":
+        \"BioAge Labs, Inc.\",\n    \"exchange\": \"NASDAQ\",\n    \"actions\": \"Priced\",\n
+        \   \"shares\": 11000000,\n    \"priceRange\": null,\n    \"dealSize\": 198000000,\n
+        \   \"marketCap\": 615009312\n  },\n  {\n    \"symbol\": \"001279.SZ\",\n
+        \   \"date\": \"2024-09-25\",\n    \"daa\": \"2024-09-25T04:00:00.000Z\",\n
+        \   \"company\": \"Anhui Strong State New\",\n    \"exchange\": \"SHZ\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"PC\",\n    \"date\": \"2024-09-25\",\n    \"daa\": \"2024-09-25T04:00:00.000Z\",\n
+        \   \"company\": \"Premium Catering (Holdings) Limited\",\n    \"exchange\":
+        \"NASDAQ\",\n    \"actions\": \"Priced\",\n    \"shares\": 2000000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 9500000,\n    \"marketCap\": 76000000\n  },\n  {\n
+        \   \"symbol\": \"MRE.AX\",\n    \"date\": \"2024-09-25\",\n    \"daa\": \"2024-09-25T04:00:00.000Z\",\n
+        \   \"company\": \"Metrics Re Multi-Strategy Fund\",\n    \"exchange\": \"ASX\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        \"1.36 - 1.36\",\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n
+        \ {\n    \"symbol\": \"MMKT\",\n    \"date\": \"2024-09-25\",\n    \"daa\":
+        \"2024-09-25T04:00:00.000Z\",\n    \"company\": \"Texas Capital Government
+        Money Market ETF\",\n    \"exchange\": \"NYSE\",\n    \"actions\": \"Expected\",\n
+        \   \"shares\": null,\n    \"priceRange\": null,\n    \"dealSize\": null,\n
+        \   \"marketCap\": null\n  },\n  {\n    \"symbol\": \"8045.TW\",\n    \"date\":
+        \"2024-09-25\",\n    \"daa\": \"2024-09-25T04:00:00.000Z\",\n    \"company\":
+        \"TWOWAY Communications Inc\",\n    \"exchange\": \"TAI\",\n    \"actions\":
+        \"Priced\",\n    \"shares\": 9528000,\n    \"priceRange\": \"3.12617 - 3.12617\",\n
+        \   \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"CLOB\",\n    \"date\": \"2024-09-25\",\n    \"daa\": \"2024-09-25T04:00:00.000Z\",\n
+        \   \"company\": \"VanEck AA-BB CLO ETF\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"WUSA\",\n    \"date\": \"2024-09-24\",\n    \"daa\": \"2024-09-24T04:00:00.000Z\",\n
+        \   \"company\": \"WisdomTree US Domestic Economy ETF\",\n    \"exchange\":
+        \"NYSE\",\n    \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"544259.BO\",\n    \"date\": \"2024-09-24\",\n    \"daa\": \"2024-09-24T04:00:00.000Z\",\n
+        \   \"company\": \"Popular Foundations Ltd\",\n    \"exchange\": \"BSE\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 5100000,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"DATA.ME\",\n    \"date\": \"2024-09-24\",\n    \"daa\": \"2024-09-24T04:00:00.000Z\",\n
+        \   \"company\": \"Arenadata Software LLC\",\n    \"exchange\": \"MCX\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 28000000,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"THIR\",\n    \"date\": \"2024-09-24\",\n    \"daa\": \"2024-09-24T04:00:00.000Z\",\n
+        \   \"company\": \"THOR Financial Technologies Tru\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"MBAVW\",\n    \"date\": \"2024-09-23\",\n    \"daa\": \"2024-09-23T04:00:00.000Z\",\n
+        \   \"company\": \"M3-Brigade Acquisition V Corp. Warrant\",\n    \"exchange\":
+        \"NASDAQ\",\n    \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": 3737500\n  },\n  {\n    \"symbol\":
+        \"RSSE\",\n    \"date\": \"2024-09-23\",\n    \"daa\": \"2024-09-23T04:00:00.000Z\",\n
+        \   \"company\": \"First Trust Exchange-Traded Fun\",\n    \"exchange\": \"NYSE\",\n
+        \   \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\":
+        \"2549.HK\",\n    \"date\": \"2024-09-23\",\n    \"daa\": \"2024-09-23T04:00:00.000Z\",\n
+        \   \"company\": \"Carote Ltd\",\n    \"exchange\": \"HKSE\",\n    \"actions\":
+        \"Priced\",\n    \"shares\": 12986500,\n    \"priceRange\": null,\n    \"dealSize\":
+        null,\n    \"marketCap\": null\n  },\n  {\n    \"symbol\": \"MBAV\",\n    \"date\":
+        \"2024-09-23\",\n    \"daa\": \"2024-09-23T04:00:00.000Z\",\n    \"company\":
+        \"M3-Brigade Acquisition V Corp. Class A Ordinary shares\",\n    \"exchange\":
+        \"NASDAQ\",\n    \"actions\": \"Expected\",\n    \"shares\": null,\n    \"priceRange\":
+        null,\n    \"dealSize\": null,\n    \"marketCap\": 359015995\n  },\n  {\n
+        \   \"symbol\": \"544257.BO\",\n    \"date\": \"2024-09-23\",\n    \"daa\":
+        \"2024-09-23T04:00:00.000Z\",\n    \"company\": \"Sodhani Academy Of Fintech
+        Ena\",\n    \"exchange\": \"BSE\",\n    \"actions\": \"Priced\",\n    \"shares\":
+        1452000,\n    \"priceRange\": null,\n    \"dealSize\": null,\n    \"marketCap\":
+        null\n  },\n  {\n    \"symbol\": \"GLE\",\n    \"date\": \"2024-09-20\",\n
+        \   \"daa\": \"2024-09-20T04:00:00.000Z\",\n    \"company\": \"Global Engine
+        Group Holding Limited Ordinary Shares\",\n    \"exchange\": \"NASDAQ\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 2000000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 8000000,\n    \"marketCap\": 72000000\n  },\n  {\n
+        \   \"symbol\": \"CAPNU\",\n    \"date\": \"2024-09-20\",\n    \"daa\": \"2024-09-20T04:00:00.000Z\",\n
+        \   \"company\": \"Cayson Acquisition Corp Unit\",\n    \"exchange\": \"NASDAQ\",\n
+        \   \"actions\": \"Priced\",\n    \"shares\": 6000000,\n    \"priceRange\":
+        null,\n    \"dealSize\": 60000000,\n    \"marketCap\": 78300000\n  },\n  {\n
+        \   \"symbol\": \"RAMSH.ST\",\n    \"date\": \"2024-09-20\",\n    \"daa\":
+        \"2024-09-20T04:00:00.000Z\",\n    \"company\": \"Ramlosa Shipping Ab\",\n
+        \   \"exchange\": \"SAT\",\n    \"actions\": \"Priced\",\n    \"shares\":
+        884955,\n    \"priceRange\": \"3.00 - 3.00\",\n    \"dealSize\": 2654865,\n
+        \   \"marketCap\": null\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -89,8 +398,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -105,6 +412,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '25670'
     status:
       code: 200
       message: OK

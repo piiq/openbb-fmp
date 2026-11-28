@@ -12,12 +12,22 @@ interactions:
     uri: https://financialmodelingprep.com/stable/etf/sector-weightings?apikey=MOCK_API_KEY&symbol=IOO
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA52TMU/DMBCF9/6KUwamYtmum6aMlCI6oKACE2Iw5kgsObZkO0UR4r9jVFhNzeDl
-        zvre6d27pxnAR3oAVZiGF2eqC6h2bVvNf4qoovPfxQdUvXXGddNv7x1118c79AptlB2mX6ImTWp+
-        zk/G3qA0sVfSYwbLKGGijHutrbRKSwP36A9aYcjw16Rel+E3bhhGq5WM2tlTJBqy4KUSNowDethM
-        yiQlk6GvSP1f+hW+oQ36kPO/JpyV4bcWfT4ppF6UIXf2dQzRp5XmfBakEHspg1ZwKyP+hWbFIz9G
-        bXTU2WBQIgqjvU8nA9sQ08hZLi+NhAw9nEEbe/R5HwRntFmKFVtyyikVeH48z9nzF4iY+P1QBAAA
+      string: "[\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Technology\",\n
+        \   \"weightPercentage\": 46.8\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\":
+        \"Healthcare\",\n    \"weightPercentage\": 10.14\n  },\n  {\n    \"symbol\":
+        \"IOO\",\n    \"sector\": \"Financial Services\",\n    \"weightPercentage\":
+        9.69\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Communication
+        Services\",\n    \"weightPercentage\": 8.32\n  },\n  {\n    \"symbol\": \"IOO\",\n
+        \   \"sector\": \"Consumer Cyclical\",\n    \"weightPercentage\": 7.62\n  },\n
+        \ {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Consumer Defensive\",\n    \"weightPercentage\":
+        6.21\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Energy\",\n    \"weightPercentage\":
+        4.63\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Industrials\",\n
+        \   \"weightPercentage\": 4.3\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\":
+        \"Basic Materials\",\n    \"weightPercentage\": 1.63\n  },\n  {\n    \"symbol\":
+        \"IOO\",\n    \"sector\": \"Utilities\",\n    \"weightPercentage\": 0.44\n
+        \ },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Real Estate\",\n    \"weightPercentage\":
+        0.22\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Cash & Others\",\n
+        \   \"weightPercentage\": 1.4210854715202004e-14\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -34,8 +44,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -50,6 +58,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1104'
     status:
       code: 200
       message: OK

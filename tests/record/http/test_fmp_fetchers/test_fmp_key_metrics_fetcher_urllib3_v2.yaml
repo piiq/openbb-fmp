@@ -12,23 +12,32 @@ interactions:
     uri: https://financialmodelingprep.com/stable/key-metrics-ttm?apikey=MOCK_API_KEY&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA3VVTW/jNhC9768wcu4KwyE5JHtznKRYoG22qVGgKHqQbW4iRB+uJHvXKPrf+xRL
-        qmSnhq2D9d7wzcyb4R8fFou/8VssbppTsanym+8XN8vl5x9vvjv/W6T1a2xX6R4vLCvSzgTviah/
-        H8s21vs6a+JvaX6I6/VPb0BrlKc58Liufk3z2JwhipLg2IvViKlEqwnscR/rtM3K51XavDzk1dcz
-        RUvCSlkSR2wUezehPNQxXqB9Iso5zxws9Ogp+v720/pu2eMoMZpcMNZa54y2Pa6M7V3ctHMwJV0k
-        xagBgkKJ9Ojtoa5RiifIrvoEE2KtQvAaZVOOx8BZua2K+MshzbP2NGKDc2I0OxtsCD3yuU5f0uLn
-        Q7GJdS82JMLiHTsvzPoCGFt8z8CPSiUQSoTciJVAb49t02+3h3oXyyEjD0SXC0GAczyqRF9j006x
-        Q4++VvXrW3f2WZvmgzLD9PYZAxxBj7sZyokmM4PVsT3U5WO5bJrYNoMmzeKYRbSGjdxYumowxtO7
-        LEOKkalh75GxNRdHrNPyOdvk8eIoo4No74LF03itL1j3fx0mfWInyogP1PXfy+URn95LmhKrWaGz
-        ZLxQV6gLVo++L/Z5dYq7gSVOi5AVmJg0kx8MnNYlStD8nsV8xBJ8SZgNo5xhYT0q+zIZjAuGKMVW
-        wXA6UNA0FHmb7uO3/x1CEBG+MxZ5CXC26DnvLu7ruM26QSgnmVhjDTmlHZGWOeMpHmM5rA7EVx79
-        Y88G5VJmHLGmWx4/xBKy8mW5W+6KrMyathN5jNdRhGEdVmiYeCNK/9eqBhXcviDEHSg5PFVgcq8D
-        YG2gZwoDjK65MMpoq+3rbdqgyVWxj2VzzvSKjv0UHHJVWoPuh1HFXPU2bNbVukLb53YkCxNbQs/F
-        CB406E6PSPw5PsVtzI7pZlykqKmi2Uj1yM/paQrT2nv7DqyzbNlW9WBxxuzMcLv01Dx+eVvdj4e2
-        gfwdXHFGi048lls3dBTIqjDjDAquaIo5MYzWOCSL5ojMeKOkKyKrRDp/e8Zh3XOozrgZVqdt3jfB
-        2wSm08GTwdjpcVtuYehVhTPqBp2bED7ihgniNeZbcIzn4c6YDhEuhOlGwBVjwqz8c/BDVhc9VHfD
-        PIO20400uT+D8srOkLiNVucr5hKLTe9t8Gc0wP98+PNfWwOqddUHAAA=
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"marketCap\": 5210374988000,\n
+        \   \"enterpriseValueTTM\": 5254180988000,\n    \"evToSalesTTM\": 10.97286531031631,\n
+        \   \"evToOperatingCashFlowTTM\": 36.21150670241287,\n    \"evToFreeCashFlowTTM\":
+        38.61778229552537,\n    \"evToEBITDATTM\": 30.43079455577435,\n    \"netDebtToEBITDATTM\":
+        0.2537124985520676,\n    \"currentRatioTTM\": 1.0231998352117235,\n    \"incomeQualityTTM\":
+        1.09776432759599,\n    \"grahamNumberTTM\": 39.6268727862239,\n    \"grahamNetNetTTM\":
+        -11.371004300216985,\n    \"taxBurdenTTM\": 0.830052060764772,\n    \"interestBurdenTTM\":
+        1,\n    \"workingCapitalTTM\": 3942000000,\n    \"investedCapitalTTM\": 76304000000,\n
+        \   \"returnOnAssetsTTM\": 0.3267226633180735,\n    \"operatingReturnOnAssetsTTM\":
+        0.4012698428816954,\n    \"returnOnTangibleAssetsTTM\": 0.34396387956384833,\n
+        \   \"returnOnEquityTTM\": 1.2761468908552864,\n    \"returnOnInvestedCapitalTTM\":
+        0.5321759048603942,\n    \"returnOnCapitalEmployedTTM\": 0.6736605677803208,\n
+        \   \"earningsYieldTTM\": 0.025301504174262364,\n    \"freeCashFlowYieldTTM\":
+        0.026112515953909305,\n    \"capexToOperatingCashFlowTTM\": 0.06231004086921163,\n
+        \   \"capexToDepreciationTTM\": 0.6735454071370036,\n    \"capexToRevenueTTM\":
+        0.01888128244861476,\n    \"salesGeneralAndAdministrativeToRevenueTTM\": 0.062180212766846134,\n
+        \   \"researchAndDevelopementToRevenueTTM\": 0.09557591983860796,\n    \"stockBasedCompensationToRevenueTTM\":
+        0.02879703613360789,\n    \"intangiblesToTotalAssetsTTM\": 0.050125077864678604,\n
+        \   \"averageReceivablesTTM\": 71310000000,\n    \"averagePayablesTTM\": 73388500000,\n
+        \   \"averageInventoryTTM\": 12816500000,\n    \"daysOfSalesOutstandingTTM\":
+        63.81176984090519,\n    \"daysOfPayablesOutstandingTTM\": 122.42276701246166,\n
+        \   \"daysOfInventoryOutstandingTTM\": 21.642628205128204,\n    \"operatingCycleTTM\":
+        85.45439804603339,\n    \"cashConversionCycleTTM\": -36.96836896642827,\n
+        \   \"freeCashFlowToEquityTTM\": 117749000000,\n    \"freeCashFlowToFirmTTM\":
+        136056000000,\n    \"tangibleAssetValueTTM\": 91815000000,\n    \"netCurrentAssetValueTTM\":
+        -118598000000\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -45,8 +54,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -61,6 +68,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '2005'
     status:
       code: 200
       message: OK
@@ -77,24 +86,31 @@ interactions:
     uri: https://financialmodelingprep.com/stable/key-metrics?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA21V227bRhB9z1cIfq6J2dvMbt9kyS4CFHXqqAWMog8ramMT5kXlrpQIRf69Q0pk
-        STmExIfdc+Z+hn99WCz+5f9icRNP1bYpb35e3CyXn369+el8uvMpdGcSJN6Cu5U43HwpYu7L5+Db
-        4X642Ye2aHbd6cPzcNaGfdOmsFsd2jbU+am7/ePzeriufPsW0srv+dwAAGkUBNrA5T7UKbT7tojh
-        T18eQo/S2hg5Rx03zWdfhsj3AjKjDJARWliQ5HACeuQQfSrql5WPrw9l85UJSmeESIYkoAPpcEp4
-        aEOYYikDIpBWGSfJGjWB3t993KyXDJIukwLRCoHEBqWiC6oOaR22aQKFTBpFQmpnOSdAGnznfbnS
-        EwfbdEllIJVwjv1KIUgqc8EVdd5U4feDL4t0OgMdEWolyTjj3AX20vpXX/12qLah65pymSLrJBKg
-        YBzOYSHxj2G3QmTSdaGR0FYYxl+AyX+7O7S7UPc5WAXQRQ/smEiOoXHrQkwjUFwuvjbtW9+CfZF8
-        2YejJfTPSD0ykYdmhBAq0DNMG9KhrR/rZYwhxT4OxQFKiagUd57GGjVD05/eU7RQ1glymmuqhbBX
-        xje+fim2ZZg60cqhssRVU1Zbpa4o9/8chlawXWG0BeuMktemP77LsRtcnmvjQFuErihXlAv0vtqX
-        zSnsegqSQgSDRBaUhMELq7PmjONzEcozkHWqlQBjjDWahEM96Hky4lM464GEcsQ1NWZMM/f78O3H
-        QmIS8pQCN8qi4znFK9I67NuQF91M10PwRhvd+SEAhXP4UziGutc8WxbWWiGt1FwboUedxE71v4Sa
-        oymX9W65q4q6iKmL7RiuTKDsFoKQrHbLa0bpsbyRy5W/Mn/N+JLnpWLtXbEdq8A4wRLk5vy/VWJq
-        8rc7H7mRTbUPdeyzu+JKHhfi/IRSzLWDKlkhl/mKm2bTcGsncwYGhOQ9RhY18guGcP2Rk30JTyEP
-        xdFvz1uPeBDNTB8X2Cd/GjHdnPwI041inZq2n1r26swUtPOn+PilX6+PhxQ55B33naGoMt5xhM5q
-        cGCEmxEGx3OOkDLTkltA7IebMC7bM2mMZM6SIkMtkdvPbrr3UItR2qtTXnbFtibjgVLOgmYJKTXE
-        lPOYrhq23kZuz4C+VZg5tAotb33Nhof9NtUEr+tR0oJIu1kJ58iHoq06nHpX6jTdJMO3zAneqjMY
-        fyLOX8o0A/ImtoaT6h9Gfv/w93+ap8ClwgcAAA==
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-09-26\",\n
+        \   \"fiscalYear\": \"2026\",\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"marketCap\": 5000746170450,\n    \"enterpriseValue\": 5044552170450,\n
+        \   \"evToSales\": 10.535075141802796,\n    \"evToOperatingCashFlow\": 34.766757206902966,\n
+        \   \"evToFreeCashFlow\": 37.07702835927853,\n    \"evToEBITDA\": 29.216681167902237,\n
+        \   \"netDebtToEBITDA\": 0.2537124985520676,\n    \"currentRatio\": 1.0231998352117235,\n
+        \   \"incomeQuality\": 1.09776432759599,\n    \"grahamNumber\": 39.37892670615956,\n
+        \   \"grahamNetNet\": -11.299855714815267,\n    \"taxBurden\": 0.830052060764772,\n
+        \   \"interestBurden\": 1,\n    \"workingCapital\": 3942000000,\n    \"investedCapital\":
+        76304000000,\n    \"returnOnAssets\": 0.3267226633180735,\n    \"operatingReturnOnAssets\":
+        0.4138917947234118,\n    \"returnOnTangibleAssets\": 0.34396387956384833,\n
+        \   \"returnOnEquity\": 1.17915480895328,\n    \"returnOnInvestedCapital\":
+        0.5321759048603942,\n    \"returnOnCapitalEmployed\": 0.6736605677803208,\n
+        \   \"earningsYield\": 0.026431055585471964,\n    \"freeCashFlowYield\": 0.02720713976725533,\n
+        \   \"capexToOperatingCashFlow\": 0.06231004086921163,\n    \"capexToDepreciation\":
+        0.6735454071370036,\n    \"capexToRevenue\": 0.01888128244861476,\n    \"salesGeneralAndAdministrativeToRevenue\":
+        0.062180212766846134,\n    \"researchAndDevelopementToRevenue\": 0.09557591983860796,\n
+        \   \"stockBasedCompensationToRevenue\": 0.02879703613360789,\n    \"intangiblesToTotalAssets\":
+        0.050125077864678604,\n    \"averageReceivables\": 78335000000,\n    \"averagePayables\":
+        76056000000,\n    \"averageInventory\": 10129500000,\n    \"daysOfSalesOutstanding\":
+        63.81176984090519,\n    \"daysOfPayablesOutstanding\": 122.42276701246166,\n
+        \   \"daysOfInventoryOutstanding\": 21.642628205128204,\n    \"operatingCycle\":
+        85.45439804603339,\n    \"cashConversionCycle\": -36.96836896642827,\n    \"freeCashFlowToEquity\":
+        117749000000,\n    \"freeCashFlowToFirm\": 136056000000,\n    \"tangibleAssetValue\":
+        91815000000,\n    \"netCurrentAssetValue\": -118598000000\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -111,8 +127,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -127,6 +141,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1986'
     status:
       code: 200
       message: OK

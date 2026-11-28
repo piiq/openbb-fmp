@@ -12,14 +12,27 @@ interactions:
     uri: https://financialmodelingprep.com/stable/historical-price-eod/full?apikey=MOCK_API_KEY&from=2023-01-01&symbol=AAPL&to=2023-01-10
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA53UPW+DQAwG4L2/AjEHy74vH92yd8hedUhTlFQiIWrSRFXV/94jxcdnhjKwvAf4
-        Hmzu+SFJvsOVJOnpa/9aleljki6Xq6d08Ze+rc9FnSlUOkPKCGWlOhaHsEIaQbkm271vd7eM2qys
-        rnWkPJBqok1ZnYrmWdZNeKnKz32dOu1zpxDl5t36sK1zBMO9bFV8bIrD+bakHXp5/eW6PjZvx1zZ
-        EP4s/uvEfMIZ60enBkMDZw4+n3CSHToZOUdP4o/OLGji3UNpWFTGKtlIh5r7eVA3hCoHKKgIDWVF
-        JVAzAQ16F9sgUM9sDQ9IIdfgqJe1TAVe5keIioFxbjftCMkQv7wg6wryYVsky0ZapAUcIzEMLaMf
-        dVMB3VNmBG7EdEA8D2kmOhlbFJG+rSnI4In7jkgX/qkRMifSTk+NrO2HvYk1xE4KdJxseGY79dQh
-        JBU6MzseWYpHSLeb8XcSKJEiYjs+hDIL6m47zdDI4PBGfHj5BUrZ11tqBQAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2023-01-10\",\n
+        \   \"open\": 130.26,\n    \"high\": 131.26,\n    \"low\": 128.12,\n    \"close\":
+        130.73,\n    \"volume\": 63896200,\n    \"change\": 0.47,\n    \"changePercent\":
+        0.36082,\n    \"vwap\": 130.0925\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\":
+        \"2023-01-09\",\n    \"open\": 130.47,\n    \"high\": 133.41,\n    \"low\":
+        129.89,\n    \"close\": 130.15,\n    \"volume\": 70790813,\n    \"change\":
+        -0.315,\n    \"changePercent\": -0.24527,\n    \"vwap\": 130.98\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"date\": \"2023-01-06\",\n    \"open\": 126.01,\n
+        \   \"high\": 130.29,\n    \"low\": 124.89,\n    \"close\": 129.62,\n    \"volume\":
+        87754715,\n    \"change\": 3.61,\n    \"changePercent\": 2.86,\n    \"vwap\":
+        127.7025\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2023-01-05\",\n
+        \   \"open\": 127.13,\n    \"high\": 127.77,\n    \"low\": 124.76,\n    \"close\":
+        125.02,\n    \"volume\": 80962708,\n    \"change\": -2.11,\n    \"changePercent\":
+        -1.66,\n    \"vwap\": 126.17\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\":
+        \"2023-01-04\",\n    \"open\": 126.89,\n    \"high\": 128.66,\n    \"low\":
+        125.08,\n    \"close\": 126.36,\n    \"volume\": 89113633,\n    \"change\":
+        -0.53,\n    \"changePercent\": -0.41768,\n    \"vwap\": 126.7475\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"date\": \"2023-01-03\",\n    \"open\": 130.28,\n
+        \   \"high\": 130.9,\n    \"low\": 124.17,\n    \"close\": 125.07,\n    \"volume\":
+        112117500,\n    \"change\": -5.21,\n    \"changePercent\": -4,\n    \"vwap\":
+        127.605\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -36,8 +49,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -52,6 +63,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1386'
     status:
       code: 200
       message: OK

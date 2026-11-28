@@ -12,10 +12,11 @@ interactions:
     uri: https://financialmodelingprep.com/stable/dividends?apikey=MOCK_API_KEY&limit=1&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA3WNOw/CIBSF9/4KwmwNj0qjW5OODjobByzXBENBkZoQ43+XpqGDj+Eu3/nOuYcC
-        oWc6hPA99idn8Abhptlt8WKiSgYYGSNMlJSWlOXEQ+e8av/mVxl7sOFLEPM0dEZ6GbSznxKZV6S6
-        tPqhFViVBLJkdW7/pFGDmRAndEUJF+uasIpXIhtnD7cBbBfHf/tB+gDeRJzCV3F8A+WGv0MPAQAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-11-12\",\n
+        \   \"recordDate\": \"2026-11-12\",\n    \"paymentDate\": \"2026-11-16\",\n
+        \   \"declarationDate\": \"2026-11-02\",\n    \"adjDividend\": 0.27,\n    \"dividend\":
+        0.27,\n    \"yield\": 0.30151036970243467,\n    \"frequency\": \"Quarterly\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -32,8 +33,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -48,6 +47,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '271'
     status:
       code: 200
       message: OK

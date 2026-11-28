@@ -12,14 +12,14 @@ interactions:
     uri: https://financialmodelingprep.com/stable/news/general-latest?apikey=MOCK_API_KEY&from=None&limit=1&page=0&to=None
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA31RT2uDMBS/91M8pLBLo1WhFI9dEXYd7DR2iPqqb4uJJBErY999Sdq6UdgOubz3
-        fn/zugL4dA8gMnNfKREVIEchNpfZMFaCTIfNkVt0qyjbZjuWpizbQ5oX26zI0+juVvu7Up3hMBqS
-        aMztwJIVgaTExoDpRguNmiSsdweouPwAkiC4btFYOJHksiYuwp1FTbL1+xxm5HqhpJ63gbKzdjBF
-        koSBiRd4rxoUDjtoHOJa9YnEySQnZ4B5YuYNsF3FvD4jya76bCFgP/rMh0/TbB+/D+3NgaFLMSd1
-        rq55vc6SGc/Wr1+ku2ugJG/HznBweg8GaiUEHwwCGbAdwqCpppCfkxg1gmOs0cG0mz1jqLgOYF+G
-        85NvYCLbAZfgYC69V1mn8T6HioQgJZ2Gw1oV+Mvj02N88zZq8bu6aZriuxQJ1kqqfv6rsH/bytnl
-        q5zY1+rtGydwHEhpAgAA
+      string: "[\n  {\n    \"symbol\": null,\n    \"publishedDate\": \"2026-11-28
+        13:02:31\",\n    \"publisher\": \"Fox Business\",\n    \"title\": \"Feds shut
+        down $6B bank in largest financial shuttering in 3 years\",\n    \"image\":
+        \"https://images.financialmodelingprep.com/news/feds-shut-down-6b-bank-in-largest-financial-shuttering-20261128.jpg\",\n
+        \   \"site\": \"foxbusiness.com\",\n    \"text\": \"United Fidelity Bank's
+        collapse is the priciest failure since First Republic Bank in 2023, with an
+        estimated $1.83 billion cost to the FDIC.\",\n    \"url\": \"https://www.foxbusiness.com/economy/feds-shut-down-6b-bank-largest-financial-shuttering-3-years\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -36,8 +36,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -52,6 +50,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '617'
     status:
       code: 200
       message: OK

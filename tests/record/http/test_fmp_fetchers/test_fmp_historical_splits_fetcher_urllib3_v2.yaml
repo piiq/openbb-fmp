@@ -12,10 +12,16 @@ interactions:
     uri: https://financialmodelingprep.com/stable/splits?apikey=MOCK_API_KEY&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA4vmUlCoBmIFBaXiytyk/BwlKwUlR8cAHyUdiGhKYkkqSMzIwMhA18BC19gQJpNX
-        mptalFiSXwSUNoGpTs3Lz83Mg4oaQkWLC3IyS0IqC8AGFZfkJ2frgoWUgNK1OsS7wNBE18BM18AS
-        mwvM6eICA1NdAyNdIwtsLjCijwsMQGFghDUW6OECQ0sLc5ALDM2o7AKuWAD9037BjAIAAA==
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2020-08-31\",\n
+        \   \"numerator\": 4,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2014-06-09\",\n    \"numerator\":
+        7,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"date\": \"2005-02-28\",\n    \"numerator\":
+        2,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"date\": \"2000-06-21\",\n    \"numerator\":
+        2,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"date\": \"1987-06-16\",\n    \"numerator\":
+        2,\n    \"denominator\": 1,\n    \"splitType\": \"stock-split\"\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -32,8 +38,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -48,6 +52,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '652'
     status:
       code: 200
       message: OK

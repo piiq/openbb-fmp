@@ -12,13 +12,25 @@ interactions:
     uri: https://financialmodelingprep.com/stable/earnings?apikey=MOCK_API_KEY&limit=6&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA53SPU/EMAwG4P1+RdX5WtmO88XWgY2BhQkxFNoBqXecaIuEEP+dhAuCoSa9Rspi
-        55X8JLnfFcVH2EVRju+Hx5ehvCrKprm9KffnatdOfawRkK2AKuCfTn8am6dpbmPkOA/Db/l6nJ4P
-        IdeFDtWeU+e1f+uPc78USq2/QdQGrLEQVzo1tON0d+rSgTiSqRArgjL0P/cXUL5zQEsUqkEvU7D2
-        XqAgMtvzrPAPCRUD0xqS20ACWykQSCSRnEgCz5gngQflfJYEcbQNJJZJKL6SlkhhOV5BYm1NjhRu
-        m/wWEsbcIskJH49qYyUSK6tNlqSc8ghZUrzwi0k6ve4CCUUS1laJH4/Y5ElARBbXk3YPX/lBEgDs
-        BAAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2027-02-04\",\n
+        \   \"epsActual\": null,\n    \"epsEstimated\": 2.94,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": 156076700000,\n    \"lastUpdated\": \"2026-11-20\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-11-02\",\n    \"epsActual\":
+        2.05,\n    \"epsEstimated\": 1.99,\n    \"revenueActual\": 114477000000,\n
+        \   \"revenueEstimated\": 113404200000,\n    \"lastUpdated\": \"2026-11-28\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-07-30\",\n    \"epsActual\":
+        2.02,\n    \"epsEstimated\": 1.89,\n    \"revenueActual\": 109417000000,\n
+        \   \"revenueEstimated\": 109038900000,\n    \"lastUpdated\": \"2026-10-30\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-04-30\",\n    \"epsActual\":
+        2.01,\n    \"epsEstimated\": 1.95,\n    \"revenueActual\": 111184000000,\n
+        \   \"revenueEstimated\": 109457600000,\n    \"lastUpdated\": \"2026-07-29\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-01-29\",\n    \"epsActual\":
+        2.85,\n    \"epsEstimated\": 2.67,\n    \"revenueActual\": 143756000000,\n
+        \   \"revenueEstimated\": 138391000000,\n    \"lastUpdated\": \"2026-06-04\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2025-10-30\",\n    \"epsActual\":
+        1.85,\n    \"epsEstimated\": 1.73,\n    \"revenueActual\": 102466000000,\n
+        \   \"revenueEstimated\": 102227100000,\n    \"lastUpdated\": \"2026-06-04\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -35,8 +47,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -51,6 +61,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1260'
     status:
       code: 200
       message: OK
@@ -67,13 +79,24 @@ interactions:
     uri: https://financialmodelingprep.com/stable/earnings?apikey=MOCK_API_KEY&limit=6&symbol=MSFT
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA53SsU7DQAwG4L1PEWVuKp/j2D42hrIxARNiCCQDUlqqJkFCiHfnol5Fh5iDRMri
-        P5b8xX5cZdlneLMs7z92z29dfpXlt3c39/n6VG3qoZ1qCCgFuALlnLSH/vplGOupZT923U952w+v
-        u9DXhIQ2yjE5tu/tfmznmmJ02eiZlZQgPPGjru6Hh0MT82kiLlyYyOUh/1r/QxL6oECdk4R5vSUR
-        NCQeUTzAxaxzIGDHXP0BpAtAIAX6eZCQBUKyQGFISYFU2PkqCYJpsAUgMkEoFgisW1NU5STIEVEp
-        CdDpTy8AOfPknLGhcuMtj0Mpkx4oQQVSHlpycVVc7LyntDwsBkiE0yCpyBOLUoW/gdx5Qaunb4rT
-        s/7gBAAA
+      string: "[\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2027-01-27\",\n
+        \   \"epsActual\": null,\n    \"epsEstimated\": 4.86,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": 96684840000,\n    \"lastUpdated\": \"2026-11-21\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2026-10-28\",\n    \"epsActual\":
+        4.89,\n    \"epsEstimated\": 4.72,\n    \"revenueActual\": 92279000000,\n
+        \   \"revenueEstimated\": 90616650000,\n    \"lastUpdated\": \"2026-11-28\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2026-07-29\",\n    \"epsActual\":
+        4.74,\n    \"epsEstimated\": 4.24,\n    \"revenueActual\": 90007000000,\n
+        \   \"revenueEstimated\": 87619550000,\n    \"lastUpdated\": \"2026-10-29\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2026-04-29\",\n    \"epsActual\":
+        4.27,\n    \"epsEstimated\": 4.06,\n    \"revenueActual\": 82886000000,\n
+        \   \"revenueEstimated\": 81444370000,\n    \"lastUpdated\": \"2026-07-29\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2026-01-28\",\n    \"epsActual\":
+        4.14,\n    \"epsEstimated\": 3.9,\n    \"revenueActual\": 81273000000,\n    \"revenueEstimated\":
+        80308700000,\n    \"lastUpdated\": \"2026-04-28\"\n  },\n  {\n    \"symbol\":
+        \"MSFT\",\n    \"date\": \"2025-10-29\",\n    \"epsActual\": 4.13,\n    \"epsEstimated\":
+        3.67,\n    \"revenueActual\": 77673000000,\n    \"revenueEstimated\": 75494678452,\n
+        \   \"lastUpdated\": \"2026-01-29\"\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -90,8 +113,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -106,6 +127,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1248'
     status:
       code: 200
       message: OK

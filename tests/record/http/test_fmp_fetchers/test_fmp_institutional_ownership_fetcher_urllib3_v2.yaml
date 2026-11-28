@@ -12,15 +12,22 @@ interactions:
     uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=AAPL&year=2025
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA3VTS0/jMBC+8yuinmnl8diOzQ1VQiAhiBC31R7SxtCI4KDYBa1W/HectjbOo5F8
-        8feaGU/+XGTZf3+ybGH/vW/aZnGVLa6vi/vF5fF2W7/1V8R/SAkoDEBVOt0jlFC+JGKJJCC1+dTW
-        tZ29bZuqNq+exRWhJ7QprbubYUipzujXu9K89lmAJ4bZv2909/gCeGN3ZaetBxWDnHEuRZ4EPcwR
-        URGmKOJZtxhIhRLIkZ2IrnVlc6xdV309iioOUjIholmf+jziUSKJEMyn5pzMecXAJXAAxilBgNBH
-        +2V0Z3f1R6G7rTbO0wSufHY60ccZEl0JKs+YxESy4oIFJ6O/itbWrm6NPdQt0lkOQRBiRhV9WWi0
-        NttOl1ZXA2cGfLAPcxwaBz/1+N0JCWFTm3bsAOmI1lMc1bz29z1oeIVOV/vtSK4G/k9Thn9FPKNP
-        Ikjo4LAT67JpjvMFvwU5VUnE85CAKAVgPlEn3sgZIzJlFHt3UHOlFBIFY/uIY55zIelYG80F9T8c
-        CeV97F2f/VT67g5r5d3T7SkmOIvTS7XRnq8o5uAJ3xd/fwBgilfFpgQAAA==
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"date\":
+        \"2025-06-30\",\n    \"investorsHolding\": 5902,\n    \"lastInvestorsHolding\":
+        5889,\n    \"investorsHoldingChange\": 13,\n    \"numberOf13Fshares\": 9417455867,\n
+        \   \"lastNumberOf13Fshares\": 9390492333,\n    \"numberOf13FsharesChange\":
+        26963534,\n    \"totalInvested\": 1929518846633,\n    \"lastTotalInvested\":
+        2080664049750,\n    \"totalInvestedChange\": -151145203117,\n    \"ownershipPercent\":
+        63.1922,\n    \"lastOwnershipPercent\": 62.628,\n    \"ownershipPercentChange\":
+        0.5642,\n    \"newPositions\": 206,\n    \"lastNewPositions\": 166,\n    \"newPositionsChange\":
+        40,\n    \"increasedPositions\": 2415,\n    \"lastIncreasedPositions\": 2234,\n
+        \   \"increasedPositionsChange\": 181,\n    \"closedPositions\": 212,\n    \"lastClosedPositions\":
+        239,\n    \"closedPositionsChange\": -27,\n    \"reducedPositions\": 2912,\n
+        \   \"lastReducedPositions\": 3113,\n    \"reducedPositionsChange\": -201,\n
+        \   \"totalCalls\": 161031729,\n    \"lastTotalCalls\": 163386137,\n    \"totalCallsChange\":
+        -2354408,\n    \"totalPuts\": 159993091,\n    \"lastTotalPuts\": 153775682,\n
+        \   \"totalPutsChange\": 6217409,\n    \"putCallRatio\": 0.9936,\n    \"lastPutCallRatio\":
+        0.9412,\n    \"putCallRatioChange\": 5.2371\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -37,8 +44,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -53,6 +58,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1190'
     status:
       code: 200
       message: OK
@@ -69,15 +76,22 @@ interactions:
     uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=MSFT&year=2025
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA3VTO2/bMBDe8ysEz7HAu+Mzq4GgGZoYqbeigyIxsVCFCiS6QVHkv4dqLJqyJQFc
-        +L3ujqefV1n2L5wsW/V/X5/aZnWTrb7/uN2trr9uy/r3cMXCp7RhYEagKrwdEGQo1kyuiY1I7f7Y
-        3rdd/61tqtq9BJZkio5oU/T+bo7BcEG/2RfuZchScGS4w+uT7R6egW77fdHZfjAAjYaAGZEE3c8Q
-        BWnJDdOSltxOgUZyzpDGynzri+areFsFHKVCpbkUCEonsbtzXpgbSRSkSMOcV0yUgjgiAFdGHYnt
-        u7Ndv6/ftrYrrfOBpSkP3WKS+HBJUphzocSCS0wElivkY5iz79u2r33dumFWyNNnu5+CIHFGFY1j
-        p7UrO1v0tpo4a0rrv5vngFn0ODUwllg27ZkB6HQZNhc4SpjXRvO1kkdGZ6tDeSFPX/1xjoFiQZ9E
-        pBuxKZpmUBrSJLlIx79LcYWSuORwoY2+CGHtNEx2d3vw/8UCSZ1+gGgeYQJuyJwrk5IVi4N5O/gh
-        +LEIbQWM5ZpNxrKd4pAzkmZGe3JHygUwCpSPq1+fhsbep6IEAAA=
+      string: "[\n  {\n    \"symbol\": \"MSFT\",\n    \"cik\": \"0000789019\",\n    \"date\":
+        \"2025-06-30\",\n    \"investorsHolding\": 6073,\n    \"lastInvestorsHolding\":
+        6002,\n    \"investorsHoldingChange\": 71,\n    \"numberOf13Fshares\": 6182931095,\n
+        \   \"lastNumberOf13Fshares\": 5386490863,\n    \"numberOf13FsharesChange\":
+        796440232,\n    \"totalInvested\": 2672784652178,\n    \"lastTotalInvested\":
+        2019362537381,\n    \"totalInvestedChange\": 653422114797,\n    \"ownershipPercent\":
+        83.1822,\n    \"lastOwnershipPercent\": 72.4575,\n    \"ownershipPercentChange\":
+        10.7247,\n    \"newPositions\": 243,\n    \"lastNewPositions\": 162,\n    \"newPositionsChange\":
+        81,\n    \"increasedPositions\": 2832,\n    \"lastIncreasedPositions\": 2819,\n
+        \   \"increasedPositionsChange\": 13,\n    \"closedPositions\": 185,\n    \"lastClosedPositions\":
+        261,\n    \"closedPositionsChange\": -76,\n    \"reducedPositions\": 2618,\n
+        \   \"lastReducedPositions\": 2625,\n    \"reducedPositionsChange\": -7,\n
+        \   \"totalCalls\": 93836453,\n    \"lastTotalCalls\": 72634641,\n    \"totalCallsChange\":
+        21201812,\n    \"totalPuts\": 75237863,\n    \"lastTotalPuts\": 75314939,\n
+        \   \"totalPutsChange\": -77076,\n    \"putCallRatio\": 0.8018,\n    \"lastPutCallRatio\":
+        1.0369,\n    \"putCallRatioChange\": -23.5103\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -94,8 +108,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -110,6 +122,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '1186'
     status:
       code: 200
       message: OK

@@ -12,35 +12,48 @@ interactions:
     uri: https://financialmodelingprep.com/stable/profile?apikey=MOCK_API_KEY&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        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
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"price\": 358.54,\n    \"marketCap\":
+        5210374988000,\n    \"beta\": 1.089,\n    \"lastDividend\": 1.07,\n    \"range\":
+        \"243.42-360.83\",\n    \"change\": 2.96,\n    \"changePercentage\": 0.83244,\n
+        \   \"volume\": 22683910,\n    \"averageVolume\": 45465734,\n    \"companyName\":
+        \"Apple Inc.\",\n    \"currency\": \"USD\",\n    \"cik\": \"0000320193\",\n
+        \   \"isin\": \"US0378331005\",\n    \"cusip\": \"037833100\",\n    \"exchangeFullName\":
+        \"NASDAQ Global Select\",\n    \"exchange\": \"NASDAQ\",\n    \"industry\":
+        \"Consumer Electronics\",\n    \"website\": \"https://www.apple.com\",\n    \"description\":
+        \"Apple Inc. is a global technology corporation that specializes in the conceptualization,
+        production, and sale of a diverse suite of electronic devices. Its comprehensive
+        hardware lineup features the well-known iPhone smartphones, Mac personal computers,
+        and versatile iPad tablets. The company also supplies a range of wearables,
+        smart home products, and accessories, including AirPods, Apple TV, Apple Watch,
+        items from the Beats brand, and HomePod speakers. Beyond its device offerings,
+        Apple delivers essential support services like AppleCare and robust cloud
+        solutions. It oversees key digital platforms, prominently the App Store, which
+        acts as a central hub for customers to discover and download countless applications
+        and digital content, from e-books and music to videos, games, and podcasts.
+        The company also generates revenue via advertising, leveraging both its proprietary
+        ad platforms and third-party licensing deals. Apple's ecosystem is further
+        bolstered by a wide array of subscription-based services: Apple Arcade for
+        gaming, Apple Fitness+ for personalized wellness, Apple Music for curated
+        audio experiences and on-demand radio, Apple News+ for access to news and
+        magazines, and Apple TV+ for exclusive original video programming. Its financial
+        services portfolio includes the co-branded Apple Card and the mobile payment
+        system, Apple Pay. Additionally, Apple strategically licenses its intellectual
+        property. The company serves a broad clientele that spans individual consumers,
+        small and medium-sized enterprises, as well as institutional clients in the
+        education, corporate, and governmental sectors. Products are distributed through
+        a multi-channel strategy, utilizing Apple's own physical retail locations
+        and online storefronts, a dedicated direct sales team, and collaborations
+        with external partners such as mobile network providers, wholesalers, general
+        retailers, and authorized resellers. The App Store additionally functions
+        as the primary conduit for third-party applications designed for its devices.
+        Founded in 1976, Apple Inc. is headquartered in Cupertino, California.\",\n
+        \   \"ceo\": \"John Ternus\",\n    \"sector\": \"Technology\",\n    \"country\":
+        \"US\",\n    \"fullTimeEmployees\": \"167000\",\n    \"phone\": \"(408) 996-1010\",\n
+        \   \"address\": \"One Apple Park Way\",\n    \"city\": \"Cupertino\",\n    \"state\":
+        \"CA\",\n    \"zip\": \"95014\",\n    \"image\": \"https://images.financialmodelingprep.com/symbol/AAPL.png\",\n
+        \   \"ipoDate\": \"1980-12-12\",\n    \"defaultImage\": false,\n    \"isEtf\":
+        false,\n    \"isActivelyTrading\": true,\n    \"isAdr\": false,\n    \"isFund\":
+        false\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -57,8 +70,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -73,6 +84,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '3149'
     status:
       code: 200
       message: OK

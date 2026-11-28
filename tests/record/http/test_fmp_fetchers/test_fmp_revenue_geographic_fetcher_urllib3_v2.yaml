@@ -12,22 +12,93 @@ interactions:
     uri: https://financialmodelingprep.com/stable/revenue-geographic-segmentation?apikey=MOCK_API_KEY&period=annual&structure=flat&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA62YT2sbMRDF7/kUi88JaGY0kqY3k/6BUmho6CGUHrbOpjEktlk7h1Dy3Ss7dmqk
-        2mOxCiSQ1ex6+c3o6T3/OGuaP/G3aUbL58df84fRu2Y0Hl99GZ2/Xr2bLiftw03X9nEFDbrt9UXX
-        T+e36+qPN7vavlvM+1V3e/nU991s8rxe/X79frd826669aX1Uy6MXKDbW2njyuuLxP/Hj/Hpk3bZ
-        XHe/H7vZKq6BBBPIbH7Od3Ufnvr5otuvQu+MTao+9V385L65vJ/O2r3igORDUvu5XbSzvRoyYtKa
-        b91y1czvmvFy2jZX7WR6N53s3yLBwestmzte4t+X81LOXIUzbzj7Es4+EOucAQzhiZydJe8Vzhi8
-        ST9V40xO3GDOtgpnu+EcSjg7byyrnA0QhlM5O+G0JxlnNlmNxtk4DoM5UxXOtOZMpogz8nZKjnAW
-        i3KqbHhkFg2zRU5HXsGM4oAHY8YqmHEzzrYIs7xNyRHMDJAWHcRst3N6dJolUxYVM/nhmKEKZthg
-        5hLMTHE7apiDkEmxHBSNQC59YC7ONhSKBjri4eJsqmA25WYDLbOK2QW31Qwds42nW9Awg812h4IZ
-        hIWGYgapgRmk/AyMqgGp7OaYDYYUy0HM5FRLh1Fm095qmL3fvcIAzKEK5rDBLEWY0Yhq6Ry+Ca6K
-        mUGs6jTAU6GjA293ujUAs6+C2Rc7Ddnp6DHKbIXCiZSt9S7dHSnlOJnFlGP3ZDDlKjkQXLHRCM6B
-        OstWcid8kHKwos1y1KnMhWuUybEdTLlKCgQuPgDjkGajl8+yITrVZnDwkKadjHK0zKXCzKbC+Vcl
-        A4ItztqOMQvR+SwbwTRuHKKMEqxm5sBKqZmLWd+m0/B1db9+gfnTbNVPu+VoY18cDu5FlZwIVOxF
-        HHpKMWe9oGgDUvE52Au2oH3rAfSG7ORexAQFei9ihguDe4FVeoHFhoU9g7ovyBGmvcj4GvYpLO3b
-        DkKvzzqEUIFvlRQJUHyGUqBMjDO+6L1qpdlmB4CWC2NkT1v7H7wWcLgRNFXwmuKQjjZKrIYXglNt
-        B0m21RW8AbPYmtMVv3u9f3DPfv4FHSHvnQoYAAA=
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2026,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2026-09-26\",\n
+        \   \"data\": {\n      \"Americas Segment\": 198083000000,\n      \"Europe
+        Segment\": 127604000000,\n      \"Greater China Segment\": 82378000000,\n
+        \     \"Japan Segment\": 30908000000,\n      \"Rest of Asia Pacific Segment\":
+        39861000000\n    }\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\":
+        2025,\n    \"period\": \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\":
+        \"2025-09-27\",\n    \"data\": {\n      \"Americas Segment\": 178353000000,\n
+        \     \"Europe Segment\": 111032000000,\n      \"Greater China Segment\":
+        64377000000,\n      \"Japan Segment\": 28703000000,\n      \"Rest of Asia
+        Pacific Segment\": 33696000000\n    }\n  },\n  {\n    \"symbol\": \"AAPL\",\n
+        \   \"fiscalYear\": 2024,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2024-09-28\",\n    \"data\": {\n      \"Americas
+        Segment\": 167045000000,\n      \"Europe Segment\": 101328000000,\n      \"Greater
+        China Segment\": 66952000000,\n      \"Japan Segment\": 25052000000,\n      \"Rest
+        of Asia Pacific Segment\": 30658000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2023,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2023-09-30\",\n    \"data\": {\n      \"Americas
+        Segment\": 162560000000,\n      \"Europe Segment\": 94294000000,\n      \"Greater
+        China Segment\": 72559000000,\n      \"Japan Segment\": 24257000000,\n      \"Rest
+        of Asia Pacific Segment\": 29615000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2022,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2022-09-24\",\n    \"data\": {\n      \"Americas
+        Segment\": 169658000000,\n      \"Europe Segment\": 95118000000,\n      \"Greater
+        China Segment\": 74200000000,\n      \"Japan Segment\": 25977000000,\n      \"Rest
+        of Asia Pacific Segment\": 29375000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2021,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2021-09-25\",\n    \"data\": {\n      \"Americas
+        Segment\": 153306000000,\n      \"Europe Segment\": 89307000000,\n      \"Greater
+        China Segment\": 68366000000,\n      \"Japan Segment\": 28482000000,\n      \"Rest
+        of Asia Pacific Segment\": 26356000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2020,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2020-09-26\",\n    \"data\": {\n      \"Americas
+        Segment\": 124556000000,\n      \"Europe Segment\": 68640000000,\n      \"Greater
+        China Segment\": 40308000000,\n      \"Japan Segment\": 21418000000,\n      \"Rest
+        of Asia Pacific Segment\": 19593000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2019,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2019-09-28\",\n    \"data\": {\n      \"Americas
+        Segment\": 116914000000,\n      \"Europe Segment\": 60288000000,\n      \"Greater
+        China Segment\": 43678000000,\n      \"Japan Segment\": 21506000000,\n      \"Rest
+        of Asia Pacific Segment\": 17788000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2018,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2018-09-29\",\n    \"data\": {\n      \"Americas
+        Segment\": 112093000000,\n      \"Europe Segment\": 62420000000,\n      \"Greater
+        China Segment\": 51942000000,\n      \"Japan Segment\": 21733000000,\n      \"Rest
+        of Asia Pacific Segment\": 17407000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2017,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2017-09-30\",\n    \"data\": {\n      \"Americas
+        Segment\": 96600000000,\n      \"Europe Segment\": 54938000000,\n      \"Greater
+        China Segment\": 44764000000,\n      \"Japan Segment\": 17733000000,\n      \"Rest
+        of Asia Pacific Segment\": 15199000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2016,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2016-09-24\",\n    \"data\": {\n      \"Americas
+        Segment\": 86613000000,\n      \"Europe Segment\": 49952000000,\n      \"Greater
+        China Segment\": 48492000000,\n      \"Japan Segment\": 16928000000,\n      \"Rest
+        of Asia Pacific Segment\": 13654000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2015,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2015-09-26\",\n    \"data\": {\n      \"Americas
+        Segment\": 93864000000,\n      \"Europe Segment\": 50337000000,\n      \"Greater
+        China Segment\": 58715000000,\n      \"Japan Segment\": 15706000000,\n      \"Rest
+        of Asia Pacific Segment\": 15093000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2014,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2014-09-27\",\n    \"data\": {\n      \"Americas
+        Segment\": 65232000000,\n      \"Europe Segment\": 40929000000,\n      \"Greater
+        China Segment\": 29846000000,\n      \"Japan Segment\": 14982000000,\n      \"Rest
+        of Asia Pacific Segment\": 10344000000,\n      \"Other Countries\": 21462000000\n
+        \   }\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2013,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2013-09-28\",\n
+        \   \"data\": {\n      \"Americas Segment\": 62739000000,\n      \"Europe
+        Segment\": 37883000000,\n      \"Greater China Segment\": 25417000000,\n      \"Japan
+        Segment\": 13462000000,\n      \"Rest of Asia Pacific Segment\": 11181000000,\n
+        \     \"Other Countries\": 20228000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2012,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2012-09-29\",\n    \"data\": {\n      \"Americas
+        Segment\": 57512000000,\n      \"Europe Segment\": 36323000000,\n      \"Japan
+        Segment\": 10571000000,\n      \"Rest of Asia Pacific Segment\": 33274000000,\n
+        \     \"Other Countries\": 18828000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2011,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2011-09-24\",\n    \"data\": {\n      \"Americas
+        Segment\": 38315000000,\n      \"Europe Segment\": 27778000000,\n      \"Japan
+        Segment\": 5437000000,\n      \"Rest of Asia Pacific Segment\": 22592000000,\n
+        \     \"Other Countries\": 14127000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2010,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2010-09-25\",\n    \"data\": {\n      \"Americas
+        Segment\": 24498000000,\n      \"Europe Segment\": 18692000000,\n      \"Japan
+        Segment\": 3981000000,\n      \"Rest of Asia Pacific Segment\": 8256000000,\n
+        \     \"Other Countries\": 9798000000\n    }\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -44,8 +115,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -60,6 +129,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '6154'
     status:
       code: 200
       message: OK

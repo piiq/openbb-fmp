@@ -12,10 +12,13 @@ interactions:
     uri: https://financialmodelingprep.com/stable/etf/country-weightings?apikey=MOCK_API_KEY&symbol=QQQ
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA4vmUlCoBmIFBaXk/NK8kqJKJSsFpdC8zJLUFIXgksSS1GIlHYh8eWpmekZJQGpR
-        cmpeSWJ6KkihpbmesaGqElBBrQ5Wk5wT8xJTEvEZYaBnaY7PBL/UkozUopzEvBS8LjHQszDCZ4xT
-        UWJVZg5+E4zN8HolIzOPgE+MLPAZAA1V78y89JT8XAImmUJM4ooFAGzzYK2iAQAA
+      string: "[\n  {\n    \"country\": \"United States\",\n    \"weightPercentage\":
+        \"97.31%\"\n  },\n  {\n    \"country\": \"Canada\",\n    \"weightPercentage\":
+        \"0.97%\"\n  },\n  {\n    \"country\": \"Netherlands\",\n    \"weightPercentage\":
+        \"0.82%\"\n  },\n  {\n    \"country\": \"Brazil\",\n    \"weightPercentage\":
+        \"0.36%\"\n  },\n  {\n    \"country\": \"China\",\n    \"weightPercentage\":
+        \"0.28%\"\n  },\n  {\n    \"country\": \"United Kingdom\",\n    \"weightPercentage\":
+        \"0.25%\"\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -32,8 +35,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -48,6 +49,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '418'
     status:
       code: 200
       message: OK
@@ -110,12 +113,21 @@ interactions:
     uri: https://financialmodelingprep.com/stable/etf/country-weightings?apikey=MOCK_API_KEY&symbol=IWM
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA6XSvWrDMBAA4D1PIQTZTHCcltTZki4JgRJwO5UOR3TIB+4pyDLGDn33urhjuRs6
-        SItOH/f3vjDmPh1j7DV0nOJgd8a+MSV0pkqQsLXZ/N4j+TpdMF6RE3j8CSy3q/JpaaeAr+xP6RBh
-        pEYi8tWmlISqpzRibICdzBRbiXkGBgf/EX6bcib2LnzK0vpBkl6BemBZyMVcXkLsYVCER0nYd22K
-        0JDSklwspJp6AbcQUUE2EnIM7M15uhSkEMdbE2ulrCXgFFFfMZk4YOOpUzZDyYKdMpH59+LjGw7N
-        H+m5AwAA
+      string: "[\n  {\n    \"country\": \"United States\",\n    \"weightPercentage\":
+        \"97.98%\"\n  },\n  {\n    \"country\": \"Brazil\",\n    \"weightPercentage\":
+        \"0.39%\"\n  },\n  {\n    \"country\": \"Switzerland\",\n    \"weightPercentage\":
+        \"0.27%\"\n  },\n  {\n    \"country\": \"Canada\",\n    \"weightPercentage\":
+        \"0.27%\"\n  },\n  {\n    \"country\": \"United Kingdom\",\n    \"weightPercentage\":
+        \"0.14%\"\n  },\n  {\n    \"country\": \"Taiwan\",\n    \"weightPercentage\":
+        \"0.07%\"\n  },\n  {\n    \"country\": \"Norway\",\n    \"weightPercentage\":
+        \"0.05%\"\n  },\n  {\n    \"country\": \"Australia\",\n    \"weightPercentage\":
+        \"0.04%\"\n  },\n  {\n    \"country\": \"Singapore\",\n    \"weightPercentage\":
+        \"0.03%\"\n  },\n  {\n    \"country\": \"Hong Kong\",\n    \"weightPercentage\":
+        \"0.02%\"\n  },\n  {\n    \"country\": \"China\",\n    \"weightPercentage\":
+        \"0.01%\"\n  },\n  {\n    \"country\": \"Ireland\",\n    \"weightPercentage\":
+        \"0.01%\"\n  },\n  {\n    \"country\": \"Belgium\",\n    \"weightPercentage\":
+        \"0.01%\"\n  },\n  {\n    \"country\": \"India\",\n    \"weightPercentage\":
+        \"0%\"\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -132,8 +144,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -148,6 +158,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '953'
     status:
       code: 200
       message: OK

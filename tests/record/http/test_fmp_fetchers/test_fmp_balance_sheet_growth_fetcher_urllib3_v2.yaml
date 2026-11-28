@@ -12,24 +12,39 @@ interactions:
     uri: https://financialmodelingprep.com/stable/balance-sheet-statement-growth?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA41WTW8bNxC951cIPlcGOfzuTbDTIoCbGHZ6CIoeVlpGWnS1VLmUE6Hof++jPizt
-        h9wcDANLvuG8NzNv9Me7yeQf/E0mN+1uPQ/1zc+Tm9ns8eHmp8PXskg+fyNGesrclPTp5GvVLor6
-        iy/i6fx0svGxCmX++suX07foNyEmX95tY/TNYpdPf3++Px0vY/iWVndFu5o1Zf73/u9t9VLUvkkt
-        rrJbxpkgKa0wRlnOiXeAzysE/+zj+kPz4tu0PsOs5YqIS6mlFsaqsfeuo4VhGcy4Ek5YZ7rwjz49
-        +YVHnvPaHxBcGklOMKONFFYo0QHk+E0KMbPnt0oKRGdCaaNtl8+ntPLxIFWata0/5kNOKum4k1AB
-        XGQH8zmkoh5iuFFMMaucMFwwYakDeowB1Uq7x7poUtZ8k9mDGLDTTEcb5qRlloRBot0Xfw2h/FbV
-        uWdYj2cqmmUFVc6JjCIh/v/efQjNcrw40E5baS1zJMi4rhrF99d409w+jitlnCG0jxB97fZ6fwzN
-        iHwcKKvJWKuNIjGi+SiOOW4VaUNITQt0xfC9K3z3MS8zIM05HjfOMSU5153bs8UibJv0WOwumtAY
-        9B5YciaNvTIp935+LLLEdFhgUGaMiVZ9HS9jd87u/VcP3uWTR1tv/YG3lhx8pdKccc24GPI+ivVQ
-        FfOqrlJ1zJoMt4IjES2lM1IPRbkCZKSsloaEcKgWaeq+eeqfM2FOjhgjzITRDvNh3mJ1ru5V/tDo
-        Iqc3AL026xOxXAqYnFbwOqvEiALXsXCS7HICNieZJDHiJz3IMPowZs6HofUUQSfNuhk9xiP/5xQW
-        fw1C3oX1OjSvZ1CdEfoBXmRhYWRt5/aTT0XV+PJ9EZuqWbZ7h3SaSeUsGh+iKNatEzp/u97W2E/l
-        oa3CehP9yjdt9eI/NIuw9g+hPc4/+sIoJbKTwzyZHRnHlCXYp7sKdeljm+0w7calGr93q8BRKcW1
-        Qk9K0fXa36omRNyE4/kIKxuP/KPR+hXLe2w8qbcNZB9n4K1YYhKuqjlGi8NlRzDneSJrOBFs2JLR
-        sJ3OXeySC6shjRWGhYfhk9SrwtHK2sFORdE0ppobyZ3GjAxr14dAOBCFBzMQx5wPGndTVOWVKehY
-        KVOadDZRKGjyIhi+fXEfDLFnLbY/cfxcYP2HwTBu0ePfN+jSE4KgseAiS+icwtLoTlGxqXKhfdH6
-        T/O6WhapCk17dpgp/5H7HVPqQWZlWeVLmXqFfXwMMVQnIug27l5HGof/vvvzP8UYF0BDCgAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-09-26\",\n
+        \   \"fiscalYear\": \"2026\",\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"growthCashAndCashEquivalents\": 0.01032448377581121,\n    \"growthShortTermInvestments\":
+        0.08815221446463785,\n    \"growthCashAndShortTermInvestments\": 0.037022140153938975,\n
+        \   \"growthNetReceivables\": 0.14742930767438353,\n    \"growthInventory\":
+        1.54302203567681,\n    \"growthOtherCurrentAssets\": 0.2945491943777854,\n
+        \   \"growthTotalCurrentAssets\": 0.17505085937130382,\n    \"growthPropertyPlantEquipmentNet\":
+        -0.14670948082373564,\n    \"growthGoodwill\": 0,\n    \"growthIntangibleAssets\":
+        0,\n    \"growthGoodwillAndIntangibleAssets\": 0,\n    \"growthLongTermInvestments\":
+        0.03203684880923279,\n    \"growthTaxAssets\": -0.019155797275833854,\n    \"growthOtherNonCurrentAssets\":
+        0.11579862788675234,\n    \"growthTotalNonCurrentAssets\": 0.09185267223263474,\n
+        \   \"growthOtherAssets\": 0,\n    \"growthTotalAssets\": 0.12611867799054116,\n
+        \   \"growthAccountPayables\": 0.177383338104781,\n    \"growthShortTermDebt\":
+        -0.4144817748044665,\n    \"growthTaxPayables\": 0,\n    \"growthDeferredRevenue\":
+        0.06416344561016013,\n    \"growthOtherCurrentLiabilities\": 0.2718318176449746,\n
+        \   \"growthTotalCurrentLiabilities\": 0.025864723391152623,\n    \"growthLongTermDebt\":
+        -0.12920028597691757,\n    \"growthDeferredRevenueNonCurrent\": 0,\n    \"growthDeferredTaxLiabilitiesNonCurrent\":
+        0,\n    \"growthOtherNonCurrentLiabilities\": 0.8143324651038536,\n    \"growthTotalNonCurrentLiabilities\":
+        0.02221443646404231,\n    \"growthOtherLiabilities\": 0,\n    \"growthTotalLiabilities\":
+        0.024332067752917606,\n    \"growthPreferredStock\": 0,\n    \"growthCommonStock\":
+        0.12020135088919288,\n    \"growthRetainedEarnings\": 1.9604598990465507,\n
+        \   \"growthAccumulatedOtherComprehensiveIncomeLoss\": -0.15275534015437084,\n
+        \   \"growthOthertotalStockholdersEquity\": 0,\n    \"growthTotalStockholdersEquity\":
+        0.5202555165258432,\n    \"growthMinorityInterest\": 0,\n    \"growthTotalEquity\":
+        0.5202555165258432,\n    \"growthTotalLiabilitiesAndStockholdersEquity\":
+        0.12611867799054116,\n    \"growthTotalInvestments\": 0.042949236158613686,\n
+        \   \"growthTotalDebt\": -0.2871228098276338,\n    \"growthNetDebt\": -0.4269455672854284,\n
+        \   \"growthAccountsReceivables\": 0.10156623174196143,\n    \"growthOtherReceivables\":
+        0.20241109101868596,\n    \"growthPrepaids\": 0,\n    \"growthTotalPayables\":
+        0.05626478111877986,\n    \"growthOtherPayables\": -0.5938076213890596,\n
+        \   \"growthAccruedExpenses\": -0.21583137122995852,\n    \"growthCapitalLeaseObligationsCurrent\":
+        -1,\n    \"growthCapitalLeaseObligationsNonCurrent\": -1,\n    \"growthAdditionalPaidInCapital\":
+        0,\n    \"growthTreasuryStock\": 0\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -46,8 +61,6 @@ interactions:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -62,6 +75,8 @@ interactions:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
+      content-length:
+      - '2627'
     status:
       code: 200
       message: OK
