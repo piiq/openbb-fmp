@@ -1,0 +1,85 @@
+[project]
+name = "openbb-fmp"
+version = "2.0.0"
+description = "Financial Modeling Prep provider extension for OpenBB 5."
+readme = "README.md"
+requires-python = ">=3.12,<4"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "OpenBB Team", email = "hello@openbb.co" }]
+dependencies = [
+    "numpy>=2.3,<3",
+    "openbb-core[pandas]>=2.0.1,<3",
+    "pydantic>=2.12.3,<3",
+    "python-dateutil>=2.9,<3",
+]
+
+[project.entry-points."openbb_provider_extension"]
+fmp = "openbb_fmp:fmp_provider"
+
+[project.entry-points."openbb_core_extension"]
+fmp = "openbb_fmp.router:router"
+
+[project.urls]
+Repository = "https://github.com/piiq/openbb-fmp"
+Documentation = "https://github.com/piiq/openbb-fmp#readme"
+Upstream = "https://github.com/openbq-org/OpenBB"
+
+[project.optional-dependencies]
+api = [
+    "openbb-platform-api>=2.0.1,<3",
+]
+cli = [
+    "openbb-cli>=2.0.1,<3",
+]
+routers = [
+    "openbb-crypto>=2,<3",
+    "openbb-currency>=2,<3",
+    "openbb-economy>=2,<3",
+    "openbb-equity>=2,<3",
+    "openbb-etf>=2,<3",
+    "openbb-fixedincome>=2,<3",
+    "openbb-index>=2,<3",
+    "openbb-news>=2,<3",
+]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["openbb_fmp"]
+
+[tool.hatch.build.targets.sdist]
+include = ["openbb_fmp", "tests", "README.md", "LICENSE", "pyproject.toml", "uv.lock"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "ASYNC"]
+
+[tool.ty.environment]
+python-version = "3.12"
+
+[tool.ty.src]
+include = ["openbb_fmp", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = ["record_http: replay upstream FMP HTTP recordings without a live API key"]
+
+[dependency-groups]
+dev = [
+    "hatchling>=1.27",
+    "httpx>=0.28,<1",
+    "pytest>=9,<10",
+    "pytest-asyncio>=1.4,<2",
+    "ruff>=0.17.5,<0.18",
+    "ty>=0.0.97,<0.1",
+    "vcrpy>=9.2,<10",
+]
