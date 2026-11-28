@@ -1,0 +1,18 @@
+name: Feature request
+description: Suggest an endpoint or improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: Describe the problem you want to solve.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the behavior and link the relevant FMP endpoint documentation when applicable.
+    validations:
+      required: true
