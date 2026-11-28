@@ -13,26 +13,29 @@ interactions:
   response:
     body:
       string: !!binary |
-        H4sIAAAAAAAAA72W32/aMBDH3/tXnHjoXhBa+BHK3lroupVVsLKtD9MeLOdCTjg2uth00bT/fQ6U
-        UdqkGlvYQyTnbEf++Hv3vXw9AfjhH4CGJauw8QYaM9RkGL6QRJgyZhShtmBiuDOsonv/CjeCF2hJ
-        zxvNzWYt0vXeG27BFeMc4Npk9yQW2wVLkft57ZR6CEjHjFrm0/VE4/NstF06Rx0hF8FU+BM9RHMU
-        fGFY739lfegZaYn7cSEtrYqYZYc+9LNZAjpMCGOYolkqhEkce2CGU6jkv0UrSD1DzlowQuKIEWDy
-        6oIJ9T51Nww6nXBwAHiMFejBIOzXgV7OeAqbK3lLWmhJQm1vpUzmMa6EBpgKxkVyDJmDQb9dI+uI
-        GKX1A6/k0PDSsLAI51Iap6tSeZgwZQBjoyNzDMS6Mvl5ru4IR7hCZZapnyhDPI+Y1joikxTHgPQ6
-        duuAfCzge73CrBjfohKWjM6ess1cIjLSBF5EoSMWqXGK/onvvwq4M9uhSVOnvTilnIX9jH2W+hSG
-        d27u0MJHJ/KdEn+FWmlAdQFvjGayRJ+jvvheMpprjGPGHC5bcEdKkUizfbZu2On3znoH4FW7ay2Z
-        WuquTbhC7XGVF9TpDNW61Uj2TYXzUlWFTXxRaoQPRZmWYAdnr38f+E+wX2ortYBvVL38jtIVqx81
-        1W3xlgn8iVJjkxxG3nCNefLLEITtzqAXtg/ArIYMDoU8+fYLDfRoWiIJAAA=
+        H4sIAAAAAAAAA7WWTW/TQBCG7/0VoxzKpaqSNF/llg8ItEBDU+CAOCzrcTyqPRuN1wkR4r8zbmtK
+        PhpRsTlYsmfX1jx633nXX48AfuoFUPPkU6y9hNoUmZzAZ7IIE8GcImQPLoYvTtJoqY/w3sgteuJZ
+        7eT+ZTbZ3btjwRlcuHxJ5rZam5uVLnGRpg8FW4gg29XkbqH2aTqqts6QI5SymBlt5qG6QiMDJ7z+
+        lbt+p8QW1+vGelqUNS8FaunXyQ7GYUIYw6sfaItyN1zFseIKHMOIBK13skl24RKGGxQu8kOANc67
+        nRBgu8U7hnvg18SGLZm0At6kvMSFYZgYwdtkHbNVP2s1uq0gpM0QpI/iDRNDkmnf6lGfIAyckWiT
+        7IYy55MVjE5h6NyGORudbvu83eiFoOs0QtBVOk5KqLFbqPGyUsl+HCtsroqOkVFUyaErOMd0y6/I
+        TLFaenwKH3CZezTROvQzjRvj04LWwyBbQW9ktWVKo6oKMcK7U+hHJtuYwHa92Wz1mmFYOq0QLPvC
+        c+iyrGCyxpPjfAtWKNdkhTfFrEAPHwuzeuw0rHChwrSKzBLzLS8wL++vMd0NOC0SkxNTObYciclc
+        kdL/AP61+wBwEzWepbkOWt9aHbXy1HsqPQfIGj6ibR3ojOgFzpbqXLiaa5TsI5ua75TApSq2NXqN
+        83o7BFunG5Jta/6uNVooVeIJuvljCxXgCEki0R+BFwMh3KI86/b+9PcvlPsC5tmcR99+A6ck0k2n
+        CQAA
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -42,19 +45,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:21 GMT
+      - Sat, 28 Nov 2026 21:26:03 GMT
       Etag:
-      - W/"922-nfaK9C8pWUf7lA9Re8An07lGMy0"
+      - W/"9a7-Cj72N0K77t/rTEG+er49xuannPI"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

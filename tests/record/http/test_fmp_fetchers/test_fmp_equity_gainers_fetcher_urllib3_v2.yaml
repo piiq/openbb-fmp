@@ -13,49 +13,51 @@ interactions:
   response:
     body:
       string: !!binary |
-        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
+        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
+        fr3/c4YalQC+yfX9MyXgr3//H0DxVSWoIQAA
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -65,19 +67,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:53 GMT
+      - Sat, 28 Nov 2026 21:26:42 GMT
       Etag:
-      - W/"21cc-rh8dL6j43zhR0xT94nCee0/tgv8"
+      - W/"21a8-+H18XRJi4vFuw77o7YzfIerWpR0"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

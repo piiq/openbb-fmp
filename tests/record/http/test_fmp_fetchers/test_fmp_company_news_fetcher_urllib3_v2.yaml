@@ -13,25 +13,26 @@ interactions:
   response:
     body:
       string: !!binary |
-        H4sIAAAAAAAAA3VSwW7UMBC99ytGuQDSOtmmING9bYp6QD2sKHtCHJx4khgS24zHhAjx79hJU1YI
-        DrYsz/i9N+/50xXAz7gAMj+PtR2yA2TH4+kh2623LtSD9j2qd5IxFct9+Ubsb0VZQnl9uLk+vH77
-        dy+lvg8YGMlvNdY8LO/v7k8VoFEeRms0W9KmA9vC0bkBd3DOH3OopPkKM0ryIHuUKtV9E0WEiPEE
-        qEfZLYA9s/OHolgufN5qI02j5TBahUMEd4Qub+xYGJx80bSuFole/KEXthUy0YvgRR25xcItFm6R
-        Bt7flmX+xXUbuderGbQOmeCfB8UfnEofe4Q7a3wYkeB+EwUnsowNa2ugCoQyQC99HI6kQwUeOdo0
-        omEPk+Z+dQWkURfGvDw/VucqPz+8Au4lw4SEoEe3PowowajI2VpK1CdCr1UswHuLUKXji2irGrXR
-        nkkmKbsUyJLD9ziN7noGwm9B05OUNYq4DfMOZNNYWrrZQmMDMbQ6Ge1ByUSf+nRk5l4vIXOfb+YE
-        Gi4jm6Ypv7Cw8MGzjFbVEY/noraSYlDODrqZBWEXhkXuv0P8f4Lb1xHPf/emyKKgX1effwOxJY+k
-        AAMAAA==
+        H4sIAAAAAAAAA52RPW/bMBCG9/yKg5YuomkKaWt4U5uxCRwkS1F0oKSTRJtf4FGx06L/vaQcOUHG
+        DAKE0+m95577dQXwNz0ABT2bxuliC0Vd734U5bnqp0YrGrG7kRHzx2pdfWFCsGoD4nr7+etWXL/v
+        DbnvDo/w04UD7BzFpSOqqOeUxzAZD9FBE1AeYAhush04C0YSqSeEOqg/zkpoR+XBa2kj4MlLSyo1
+        +eD22EbscsKAFkOCg0qU6/Ua9q6hZZ4ycpjnjTF62nI+F2jVKyttq6Q2rkOt7OAD+lXrDLd4JB4z
+        HYuOzXTsTMecZS90TJ7pWKZjMx3LXoSoNqu9H5bxpM7O7LNPEnL+RQSe4uxhxDd7GRkOBDHVetXH
+        EfwoCcH18Phw+/0TwW50aNUJcm4Jx2QaX7qDgWZSuiPQblDtrI2gdwHunlSnZAm19zr9VN/elPAt
+        ONklmhLuJ6nTiwGZ9aesQKuFcQr6rbrXJXjelQvBqw1vJlIW6WPOLpuzy0VzwnJRVol0UJYPyovE
+        9O/q93+rz6ILsAIAAA==
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -41,19 +42,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:18 GMT
+      - Sat, 28 Nov 2026 21:26:00 GMT
       Etag:
-      - W/"300-/meSdSnTMdZBy2iQ6rKUqdsFqgw"
+      - W/"2b0-+a80CwxR9D6NP5cO8gk0XFpulGE"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

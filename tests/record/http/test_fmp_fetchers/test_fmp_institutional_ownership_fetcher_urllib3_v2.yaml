@@ -9,28 +9,30 @@ interactions:
       Connection:
       - keep-alive
     method: GET
-    uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=MSFT&year=2025
+    uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=AAPL&year=2025
   response:
     body:
       string: !!binary |
-        H4sIAAAAAAAAA3VTvW7bMBDe8xSC51rg8Uge2dVA0A5tjNRb0UGR2FioQgUi3aAo+u6lklCmbEmA
-        Fn5/d8fj95ui+Bv/otj4P08Pfbf5WGy+fLs9bD68ndbtr/GIxY+0YWAS0FTBjghnXG6Z2iJLSOt+
-        Wx/6wX/qu6Z1j5ElDZfvaFf58HmBEc1X9Ltj5R7HLEwe7vT0YIe7n4C3/lgN1kdQgSKMNXKRBX1d
-        IEquhBYMNFtzmwIN40KREsky9KHq3oq3TcQ5SQRhjCBAymIPFzwwhFoKhUrIRa8pkchwE02Z0vhO
-        7F+cHfyxfd7bobYuRJbmpSGeBd5dc4iVGkCtmEyBwEtQLBXl7Mu+921oezeOiuNsmHMwyhZU506S
-        tHX1YCtvm5kzSZgtxCJHyVWPKWcLKaju+ksHwCxkd40TW9ae3WW618E2p/pCLlV+6/dLDNIr+qyB
-        NInXldhVXTdKDZJUHPMGDjlOXAEwc62djDmAkCB4ztifwqtYciRUV+YTjExrNJfKc80EgtJuPZ/C
-        GHxfxb4iFveOzV77fo5DyXBa3lx7dudYxncnI+XfzY//uDYCoKMEAAA=
+        H4sIAAAAAAAAA3VTS0/jMBC+8yuinmnl8diOzQ1VQiAhiBC31R7SxtCI4KDYBa1W/HectjbOo5F8
+        8feaGU/+XGTZf3+ybGH/vW/aZnGVLa6vi/vF5fF2W7/1V8R/SAkoDEBVOt0jlFC+JGKJJCC1+dTW
+        tZ29bZuqNq+exRWhJ7QprbubYUipzujXu9K89lmAJ4bZv2909/gCeGN3ZaetBxWDnHEuRZ4EPcwR
+        URGmKOJZtxhIhRLIkZ2IrnVlc6xdV309iioOUjIholmf+jziUSKJEMyn5pzMecXAJXAAxilBgNBH
+        +2V0Z3f1R6G7rTbO0wSufHY60ccZEl0JKs+YxESy4oIFJ6O/itbWrm6NPdQt0lkOQRBiRhV9WWi0
+        NttOl1ZXA2cGfLAPcxwaBz/1+N0JCWFTm3bsAOmI1lMc1bz29z1oeIVOV/vtSK4G/k9Thn9FPKNP
+        Ikjo4LAT67JpjvMFvwU5VUnE85CAKAVgPlEn3sgZIzJlFHt3UHOlFBIFY/uIY55zIelYG80F9T8c
+        CeV97F2f/VT67g5r5d3T7SkmOIvTS7XRnq8o5uAJ3xd/fwBgilfFpgQAAA==
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -40,19 +42,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:24 GMT
+      - Sat, 28 Nov 2026 21:26:08 GMT
       Etag:
-      - W/"4a3-1BsiS3WF4qzOyoS0zRLp3y5sNuE"
+      - W/"4a6-WZSRfOEq3OnTXy6hv/XhNIPrz7E"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK
@@ -66,28 +66,30 @@ interactions:
       Connection:
       - keep-alive
     method: GET
-    uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=AAPL&year=2025
+    uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=MSFT&year=2025
   response:
     body:
       string: !!binary |
-        H4sIAAAAAAAAA3VTS2vcMBC+51eYPXfNaEbP3sJCSKAkJuRWenBsNWvq2MHSNpTS/155s7a1jtbg
-        i77XaDTz/SrL/oY/yzbuz+tz326+Zpvr6+Lb5svHadX8Go8gfITADE1AXXo7IggotiC3BBPSdL+t
-        8/3gbvu2brqXwBKK9AltS+fvUgwlLuh3+7J7GbO2pE6U7vD6bIeHn4xu3L4crAuoAW5QkxAmSrpP
-        EZmSggPgRbclkaFCIbmcqve9L9uP8m0dCMxwFkqXSjEFUe7TiodAXBotRehg0muJNMQQjOJqDu3f
-        Ozu4ffNW2KGynQ8sCblCpqLEhwSJ5eHJ2AWXJRFyrgyfmmHfi941vuk7d7xgHHK/AmVKNRsTzS9a
-        DbZ0to7FSJxH1ndJDtP8osecw+TU+qrt1w48rn+XwHVaG83AiTDY+lCt1Jowsn/8zCCYi1vrlwTE
-        s5nYlW17bC8SC3OD8UA/nREkEdcK6ZN68eaAXOD8vEdKcfAnf0JJhq39J1yQkkga19poI4GTMLPD
-        28GP8Y9luOBokAOwePGLcxzysD6U0M4BMg9brQPh39WP//ez3IasBAAA
+        H4sIAAAAAAAAA3VTO2/bMBDe8ysEz7HAu+Mzq4GgGZoYqbeigyIxsVCFCiS6QVHkv4dqLJqyJQFc
+        +L3ujqefV1n2L5wsW/V/X5/aZnWTrb7/uN2trr9uy/r3cMXCp7RhYEagKrwdEGQo1kyuiY1I7f7Y
+        3rdd/61tqtq9BJZkio5oU/T+bo7BcEG/2RfuZchScGS4w+uT7R6egW77fdHZfjAAjYaAGZEE3c8Q
+        BWnJDdOSltxOgUZyzpDGynzri+areFsFHKVCpbkUCEonsbtzXpgbSRSkSMOcV0yUgjgiAFdGHYnt
+        u7Ndv6/ftrYrrfOBpSkP3WKS+HBJUphzocSCS0wElivkY5iz79u2r33dumFWyNNnu5+CIHFGFY1j
+        p7UrO1v0tpo4a0rrv5vngFn0ODUwllg27ZkB6HQZNhc4SpjXRvO1kkdGZ6tDeSFPX/1xjoFiQZ9E
+        pBuxKZpmUBrSJLlIx79LcYWSuORwoY2+CGHtNEx2d3vw/8UCSZ1+gGgeYQJuyJwrk5IVi4N5O/gh
+        +LEIbQWM5ZpNxrKd4pAzkmZGe3JHygUwCpSPq1+fhsbep6IEAAA=
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -97,19 +99,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:24 GMT
+      - Sat, 28 Nov 2026 21:26:08 GMT
       Etag:
-      - W/"4ac-ofWkQv9J03bj6nEFp6jSpN0chug"
+      - W/"4a2-TrubSM1JmIJZkd8cdpkaV3RhUaw"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

@@ -14,18 +14,20 @@ interactions:
     body:
       string: !!binary |
         H4sIAAAAAAAAA4vmUlCoBmIFBaXiytyk/BwlKwUlR8cAHyUdiGhKYkkqSMzIwMhA18BC19gQJpNX
-        mptalFiSXwSUNoGpTs3Lz83Mg4oaAgVrdYi3wdBE18BM18ASmw3mVLHBwFTXwEjXyAKbDUbUscEA
-        5AcjrKFEDRsMLS3MQTYYmpFoA1csAFx8mEfsAQAA
+        mptalFiSXwSUNoGpTs3Lz83Mg4oaQkWLC3IyS0IqC8AGFZfkJ2frgoWUgNK1OsS7wNBE18BM18AS
+        mwvM6eICA1NdAyNdIwtsLjCijwsMQGFghDUW6OECQ0sLc5ALDM2o7AKuWAD9037BjAIAAA==
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -35,19 +37,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:31 GMT
+      - Sat, 28 Nov 2026 21:26:16 GMT
       Etag:
-      - W/"1ec-KR2F9jus3gsXDPmn4lrU18BRQOE"
+      - W/"28c-BKgPyN3H8oTs/eNSVdR9An4PIS8"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

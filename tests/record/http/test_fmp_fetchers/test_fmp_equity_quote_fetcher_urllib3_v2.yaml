@@ -13,21 +13,23 @@ interactions:
   response:
     body:
       string: !!binary |
-        H4sIAAAAAAAAA12Qu07DMBSG9z6FlbmyfIljh80qQ5EqVMSIGEw4SiPiOErSQIR4d+LELqWDl+87
-        /s/lZYPQ9/wQSvrJvrk6uUOJ1sdDsl1pYywsrG1rQA9NgaNpu6rwiokMExVgcTJNCUfoCmgGU3qf
-        Yk5yIf8VzJgSLOKv0dVnu0KqMkHzPIh3Mx3cp2+SKkzZH91X5Sn0znjAE5gu8oxgeoXXEJrlmEVs
-        TfcBw860s+CKEM4kkZQRcr2eHktBfB5LsWIyvXFz9SIpllzkIlj4uiyZPOrne/0UT+ZaaMIy/BIF
-        Y+XO/a52/XLNVOAYNFQW+sFYPyKVQgk/H53dz+b1Fw2v2Pu5AQAA
+        H4sIAAAAAAAAA12Qy07DMBBF9/0KK+vKcvyKwy5qFyBVqIglYmHCKI2IH0rSQIT4d2LXKY+FN+eM
+        587M0wahz+UhlA2zeXFddoOyqjoesu2FWm0gMu87QHe2xqvxfVsHxYTCgidYn7Rt4Ah9DXbUTfAE
+        K0b534IFU1zKxCbXnWMKpVKxMieJv+r54N5jhMCS/9DbtjlFXGKR6Ay6X7EMkb/4pQnlDHOasNH9
+        G4w77RchaE5YwUulCFmj43LV1AgSGoafhfynKImOcKzygq1zwMd1w+y+etxXD+u9nAebznW9hu9h
+        at152HVugLSoUEmOrYFh1CbMmBelUIRyki/ua/P8DW9bBaq4AQAA
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -37,19 +39,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:38 GMT
+      - Sat, 28 Nov 2026 21:26:24 GMT
       Etag:
-      - W/"1b9-Y0olwV4IWG5k9+ZadKCVZLhK6Pc"
+      - W/"1b8-V+lJwX3wElxS7iEro/skrucqgpI"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

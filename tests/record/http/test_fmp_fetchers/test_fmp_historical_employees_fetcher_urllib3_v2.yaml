@@ -13,21 +13,23 @@ interactions:
   response:
     body:
       string: !!binary |
-        H4sIAAAAAAAAA12Qy07DMBBF9/0KK2scP1JFNLuIbhAIEOoOsTDONLEaP+S4DRHi34kTEipG8ubc
-        O3M987ZB6Gt8CCXdoD9smxQoKcuXx+RmplKdIqJjZZyyXbYIQkpwQRgJB6UhejjlW8wYpgzRvKCs
-        yPLF7MArWz0fX8FZH1Yz3WF+uyZZ7YQZnsQ8rXSuBXRvZLoYjtbrw+AmlVH8sHLVKlPvRfj3i0UH
-        7Vo7ANzZs4nZLN+O2/yKnT17OTU2IbiuIKTv+7QDmdb2QkovG3WBjkBVC08qEQSZz0D+LsLjOMav
-        EY7LTRArU8Fn2gSdjIHfm/cfuku9qHIBAAA=
+        H4sIAAAAAAAAA12QS0vEMBSF9/MrQtaT5lGmOt0V3YiiIrMTFzG904ZpHqSZqUX87/Zhqxi4EL5z
+        bk7ufd0g9DkUQrjtzbtrcI5wUTw/4O1MlT6NiA0nFYzv00WQSoGP0io4aAOjRzCREc4JSxG7ztku
+        57vF7CFoVz4dX8C7EFcz2xORrUnOeGn7Rzm/VnjfALqzKlkMRxfMofeTyhm5X7lutK1uZfz3i0UH
+        4xvXA9y4sx2zeXY1TPMjtu4c1NRYx+jbnNKu65IWVFK5Cy2CqvUFWgplJQMtZZR0XgP93YjIxrvI
+        /iAyDjdBom0JH0kdDR4CvzZv3+M31EJyAQAA
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -37,19 +39,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:35 GMT
+      - Sat, 28 Nov 2026 21:26:21 GMT
       Etag:
-      - W/"172-gd7iRRwhH24qRvKXp0NtrKTg+Oo"
+      - W/"172-hBbD8v7Nf1uQJF9VRqZs5kOaZJo"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

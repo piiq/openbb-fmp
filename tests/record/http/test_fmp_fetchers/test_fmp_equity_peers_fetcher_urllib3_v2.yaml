@@ -13,21 +13,26 @@ interactions:
   response:
     body:
       string: !!binary |
-        H4sIAAAAAAAAA33RQUvDMBQH8Ps+xaPnEpI0SROvG4zB2IbFDRUPWe2huPaFtBOr+N2NUy+22SGX
-        /wv8eP/3OAP4CA8g6YbmiKfkBpLl7nabpD9piY2z7bCxTXUZ4c5jCqu2JH8/nK/L7xknWv9GzUs/
-        ty5kQkpDBaU05J/plFVsNzGrwBa7aYtJItV/jGlNtckZu6rdx7UBlh7PDuboHXrb19iOljQkz0Zw
-        bjgzQgvOVZTe3z2sIvT+/F6/XVMzko2q5YpRoUTGouJhvSgi4qGy3h5PFSyq10B0sO6fRyWriY7D
-        Obk0ly1nT1/kRcP/PQIAAA==
+        H4sIAAAAAAAAA32TQW8TMRCF7/0VVs6RNfbYYy+3KtC0IgoV20MBcTCbVbJK1l68G6SA+O84bZEg
+        W69kXzyWvvfmzXy5YuxXuozN+lP7LRxmb9gMQEolePl5Nn8uVaHtnD+tXVuf68tQx6Hesztf8b9f
+        uthU56JELuzLW7sfFq5Lj8agNSCUEipVfs9fhRJpA/x9mYGuluzdoa6GGHxT9a+yE8ACXMIlagAt
+        AYVM1SwfAaw2edPlzsX6mc7eusGxh7ra+XAI2xNbBD5nq2EzVoSWK3GpiFI/ZDoWp+UQ5eVc+30d
+        Uxd8+OGGJvierZq2GerNSIIQXOqRBABAJKEpnwgByiJJyCVye3TfG583T4bTCFyQICOFLFDkwdYC
+        ToDLXe1/psseovN9n9yz23DYNH7b59Voy2kchNKFOA9NPoj7xcebm4yQe+dd/zQR//BjF+JTJKMk
+        DLdoRh1RgrREIiHzHSk/rD/lmhH8iS1jOHZTbGl4YS7JghAESYKpvSjL9Srnv3Rtf/Tb/xYzPw6a
+        y9EqWIVgC9LaKJuV8Hh3vchJeGxcaJsp68i1HE0haEzbLhUWZ+rV1z8r3pR5CAUAAA==
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -37,19 +42,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:35 GMT
+      - Sat, 28 Nov 2026 21:26:21 GMT
       Etag:
-      - W/"23d-YEAJEs+QJhYRxkodIT+3w+pF/Kk"
+      - W/"508-fr4x+QBsOtXo88mZNtcfe2jbJzM"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

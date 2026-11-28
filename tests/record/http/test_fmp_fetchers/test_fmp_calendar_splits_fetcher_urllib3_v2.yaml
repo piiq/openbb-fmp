@@ -13,29 +13,31 @@ interactions:
   response:
     body:
       string: !!binary |
-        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
+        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
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -45,19 +47,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:31 GMT
+      - Sat, 28 Nov 2026 21:26:17 GMT
       Etag:
-      - W/"1929-yo+0fF7WaOmjnIiUEzILPVXyI8U"
+      - W/"1d53-Jcnzp6ERbIhyD1ht9sSahPr1WLk"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

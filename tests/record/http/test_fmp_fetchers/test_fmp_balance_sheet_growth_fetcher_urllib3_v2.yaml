@@ -13,33 +13,35 @@ interactions:
   response:
     body:
       string: !!binary |
-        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
+        H4sIAAAAAAAAA41WTW8bNxC951cIPlcGOfzuTbDTIoCbGHZ6CIoeVlpGWnS1VLmUE6Hof++jPizt
+        h9wcDANLvuG8NzNv9Me7yeQf/E0mN+1uPQ/1zc+Tm9ns8eHmp8PXskg+fyNGesrclPTp5GvVLor6
+        iy/i6fx0svGxCmX++suX07foNyEmX95tY/TNYpdPf3++Px0vY/iWVndFu5o1Zf73/u9t9VLUvkkt
+        rrJbxpkgKa0wRlnOiXeAzysE/+zj+kPz4tu0PsOs5YqIS6mlFsaqsfeuo4VhGcy4Ek5YZ7rwjz49
+        +YVHnvPaHxBcGklOMKONFFYo0QHk+E0KMbPnt0oKRGdCaaNtl8+ntPLxIFWata0/5kNOKum4k1AB
+        XGQH8zmkoh5iuFFMMaucMFwwYakDeowB1Uq7x7poUtZ8k9mDGLDTTEcb5qRlloRBot0Xfw2h/FbV
+        uWdYj2cqmmUFVc6JjCIh/v/efQjNcrw40E5baS1zJMi4rhrF99d409w+jitlnCG0jxB97fZ6fwzN
+        iHwcKKvJWKuNIjGi+SiOOW4VaUNITQt0xfC9K3z3MS8zIM05HjfOMSU5153bs8UibJv0WOwumtAY
+        9B5YciaNvTIp935+LLLEdFhgUGaMiVZ9HS9jd87u/VcP3uWTR1tv/YG3lhx8pdKccc24GPI+ivVQ
+        FfOqrlJ1zJoMt4IjES2lM1IPRbkCZKSsloaEcKgWaeq+eeqfM2FOjhgjzITRDvNh3mJ1ru5V/tDo
+        Iqc3AL026xOxXAqYnFbwOqvEiALXsXCS7HICNieZJDHiJz3IMPowZs6HofUUQSfNuhk9xiP/5xQW
+        fw1C3oX1OjSvZ1CdEfoBXmRhYWRt5/aTT0XV+PJ9EZuqWbZ7h3SaSeUsGh+iKNatEzp/u97W2E/l
+        oa3CehP9yjdt9eI/NIuw9g+hPc4/+sIoJbKTwzyZHRnHlCXYp7sKdeljm+0w7calGr93q8BRKcW1
+        Qk9K0fXa36omRNyE4/kIKxuP/KPR+hXLe2w8qbcNZB9n4K1YYhKuqjlGi8NlRzDneSJrOBFs2JLR
+        sJ3OXeySC6shjRWGhYfhk9SrwtHK2sFORdE0ppobyZ3GjAxr14dAOBCFBzMQx5wPGndTVOWVKehY
+        KVOadDZRKGjyIhi+fXEfDLFnLbY/cfxcYP2HwTBu0ePfN+jSE4KgseAiS+icwtLoTlGxqXKhfdH6
+        T/O6WhapCk17dpgp/5H7HVPqQWZlWeVLmXqFfXwMMVQnIug27l5HGof/vvvzP8UYF0BDCgAA
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -49,19 +51,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:22 GMT
+      - Sat, 28 Nov 2026 21:26:05 GMT
       Etag:
-      - W/"a2b-6J9Ixkyi74D2ntrrDIEshdN9n5U"
+      - W/"a43-vL6SWUJP0s0uKwOloORnAF7WrMY"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

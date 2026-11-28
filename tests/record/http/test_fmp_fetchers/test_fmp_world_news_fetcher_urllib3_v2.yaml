@@ -13,23 +13,25 @@ interactions:
   response:
     body:
       string: !!binary |
-        H4sIAAAAAAAAA4WQsU7DMBCG9z7FKRNITVMiKtEuiBaQKjFULAyI4ZJcGlPHjuxLQ4WQeAfekCfh
-        nFIEXRg82P7v+//7HwcAr3IAIr+rM6ujGZhW6+H+rWkzrXxFxTUyyVeUjtNJPJ7GaQrp2WySzs4v
-        oiOtC7ql2ZJn61YaczooWLHuKQ9Ka7gXJCxa9rA0pQ4XhHmbZZouDwOqxnU/UDE3fpYk/YMflcqg
-        yRXq2haklVk3jppRbuvEUOeTTvCxE2KcCz5We3yMcdbj47DEeJqmo+dmfbDyar+g+g7ehOAB+ROe
-        XjgI7tAzdESbIXBFcEsFOZRtyJPbEogjKMPkhAIhg4dOcQXCzDcexIYlLyADadrKfwFb1C2yssbD
-        5/sHZDvwtiaoCX0rmGEQWweG0PWWlVpXgf5rzhpwlFtXwElQzNuyJGYptlA5yjaApuhnF1ermxBL
-        WWALBsWHO3s6OmzZOv2n7+M2ktBdMp7+13ESCe9t8PQF6g8WLGACAAA=
+        H4sIAAAAAAAAA31RT2uDMBS/91M8pLBLo1WhFI9dEXYd7DR2iPqqb4uJJBErY999Sdq6UdgOubz3
+        fn/zugL4dA8gMnNfKREVIEchNpfZMFaCTIfNkVt0qyjbZjuWpizbQ5oX26zI0+juVvu7Up3hMBqS
+        aMztwJIVgaTExoDpRguNmiSsdweouPwAkiC4btFYOJHksiYuwp1FTbL1+xxm5HqhpJ63gbKzdjBF
+        koSBiRd4rxoUDjtoHOJa9YnEySQnZ4B5YuYNsF3FvD4jya76bCFgP/rMh0/TbB+/D+3NgaFLMSd1
+        rq55vc6SGc/Wr1+ku2ugJG/HznBweg8GaiUEHwwCGbAdwqCpppCfkxg1gmOs0cG0mz1jqLgOYF+G
+        85NvYCLbAZfgYC69V1mn8T6HioQgJZ2Gw1oV+Mvj02N88zZq8bu6aZriuxQJ1kqqfv6rsH/bytnl
+        q5zY1+rtGydwHEhpAgAA
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -39,19 +41,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:21 GMT
+      - Sat, 28 Nov 2026 21:26:04 GMT
       Etag:
-      - W/"260-W1kNXsbSjZzHooJekG8u5og0O8c"
+      - W/"269-rXUiLIdlc0J18D/tToXqHZVUB+4"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK

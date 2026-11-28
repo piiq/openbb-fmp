@@ -13,20 +13,21 @@ interactions:
   response:
     body:
       string: !!binary |
-        H4sIAAAAAAAAA3WNPQvCMBRF9/6KkNlK89GauhU6OugsDrF5QiRNNaZCEP+7KbUFUYe3nHvuffsE
-        oUc8hPAttMfO4DXCVbXd4MVIlfQwMJrRPM1ESsiUOGg6p+q/+UWGFqz/Evg8DY2RTnrd2U9plbJ5
-        Rapzre9agVVRyJa0mNo/adBgRsS5KAUjIieszFlR8rdxcnDtwTZh+LfrpfPgTMAxfCaHFwwicKcP
-        AQAA
+        H4sIAAAAAAAAA3WNOw/CIBSF9/4KwmwNj0qjW5OODjobByzXBENBkZoQ43+XpqGDj+Eu3/nOuYcC
+        oWc6hPA99idn8Abhptlt8WKiSgYYGSNMlJSWlOXEQ+e8av/mVxl7sOFLEPM0dEZ6GbSznxKZV6S6
+        tPqhFViVBLJkdW7/pFGDmRAndEUJF+uasIpXIhtnD7cBbBfHf/tB+gDeRJzCV3F8A+WGv0MPAQAA
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
@@ -36,19 +37,17 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:32 GMT
+      - Sat, 28 Nov 2026 21:26:17 GMT
       Etag:
-      - W/"10f-K0MvcS0xniNGvOUlg+I3gcjmoY0"
+      - W/"10f-NzKz/xHxqxaFSSkxjhsuMl5bpBE"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
     status:
       code: 200
       message: OK
