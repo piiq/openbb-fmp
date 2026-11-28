@@ -4,21 +4,21 @@ Financial Modeling Prep provider for OpenBB 5. Requires Python 3.12+ and `openbb
 
 ## Installation
 
-Install from GitHub into your OpenBB environment:
+Install from GitHub into your OpenBB environment with pip:
+
+```bash
+python -m pip install 'openbb-fmp @ git+https://github.com/piiq/openbb-fmp.git'
+```
+
+Or add it to a uv project:
 
 ```bash
 uv add 'openbb-fmp @ git+https://github.com/piiq/openbb-fmp.git'
-uv run openbb-build
 ```
 
-For the REST API, CLI, and standard OpenBB routers:
+To install the REST API, CLI, and standard OpenBB routers, use `openbb-fmp[api,cli,routers]` in either command. Append `@<commit-or-tag>` to the Git URL to pin a version. Git must be installed.
 
-```bash
-uv add 'openbb-fmp[api,cli,routers] @ git+https://github.com/piiq/openbb-fmp.git'
-uv run openbb-build
-```
-
-For an existing virtual environment, use `uv pip install` in place of `uv add`, then run `openbb-build` directly. Append `@<commit-or-tag>` to the Git URL to pin a version.
+OpenBB rebuilds its Python interface on import when installed extensions change. Restart an existing Python session after installing. If `OPENBB_AUTO_BUILD=false`, run `openbb-build` in the environment after installing extensions; in a uv project, use `uv run openbb-build`.
 
 | Extra | Packages |
 | --- | --- |
@@ -64,7 +64,7 @@ prices = obb.equity.price.historical(symbol="AAPL", provider="fmp")
 Install the `api` extra and start the API:
 
 ```bash
-uv run openbb-api
+openbb-api
 ```
 
 For example, request `/api/v1/fmp/equity_quote?symbol=AAPL`. API documentation is at `/docs`, and OpenBB Workspace metadata is at `/widgets.json`.
@@ -72,10 +72,10 @@ For example, request `/api/v1/fmp/equity_quote?symbol=AAPL`. API documentation i
 With the `cli` extra:
 
 ```bash
-uv run openbb fmp.equity_quote --symbol AAPL
+openbb fmp.equity_quote --symbol AAPL
 ```
 
-Use `uv run openbb -i` for the interactive CLI.
+Use `openbb -i` for the interactive CLI. In a uv project, prefix these commands with `uv run`.
 
 ## Contributing and security
 
