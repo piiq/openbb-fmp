@@ -1,11 +1,9 @@
 """Exercise installed entry points, generated commands, and the REST API."""
 
 from importlib.metadata import entry_points
-from pathlib import Path
 from typing import Any, cast
 
 import pytest
-import vcr
 from fastapi.routing import APIRoute
 from fastapi.testclient import TestClient
 
@@ -36,19 +34,6 @@ def test_installed_entry_points():
     assert list(provider)[0].load() is fmp_provider
     assert list(extension)[0].load() is router
     assert fmp_provider.credentials == ["fmp_api_key"]
-
-
-@pytest.fixture
-def quote_recording():
-    cassette = (
-        Path(__file__).parent
-        / "record/http/test_fmp_fetchers"
-        / "test_fmp_equity_quote_fetcher_urllib3_v2.yaml"
-    )
-    with vcr.VCR(
-        record_mode="none", filter_query_parameters=[("apikey", "MOCK_API_KEY")]
-    ).use_cassette(str(cassette)):
-        yield
 
 
 def test_python_client(quote_recording):

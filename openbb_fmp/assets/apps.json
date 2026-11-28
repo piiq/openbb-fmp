@@ -1,0 +1,60 @@
+[
+  {
+    "name": "FMP Equity Research",
+    "description": "Quotes, historical prices, and financial statements from Financial Modeling Prep.",
+    "allowCustomization": true,
+    "tabs": {
+      "equity": {
+        "id": "equity",
+        "name": "Equity",
+        "layout": [
+          {
+            "i": "fmp_equity_quote_fmp_obb",
+            "x": 0,
+            "y": 0,
+            "w": 40,
+            "h": 6,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_equity_historical_fmp_obb",
+            "x": 0,
+            "y": 6,
+            "w": 40,
+            "h": 14,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_balance_sheet_fmp_obb",
+            "x": 0,
+            "y": 20,
+            "w": 40,
+            "h": 14,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

@@ -24,6 +24,7 @@ OpenBB rebuilds its Python interface on import when installed extensions change.
 | --- | --- |
 | `api` | `openbb-platform-api` |
 | `cli` | `openbb-cli` |
+| `mcp` | `openbb-mcp-server` |
 | `routers` | Equity, ETF, index, crypto, currency, economy, fixed income, and news routers |
 
 ## Credentials
@@ -67,7 +68,7 @@ Install the `api` extra and start the API:
 openbb-api
 ```
 
-For example, request `/api/v1/fmp/equity_quote?symbol=AAPL`. API documentation is at `/docs`, and OpenBB Workspace metadata is at `/widgets.json`.
+For example, request `/api/v1/fmp/equity_quote?symbol=AAPL`. API documentation is at `/docs`, and OpenBB Workspace widgets are at `/widgets.json`. The API also discovers the bundled Equity Research dashboard at `/api/v1/fmp/apps.json` and includes it in `/apps.json`.
 
 With the `cli` extra:
 
@@ -76,6 +77,16 @@ openbb fmp.equity_quote --symbol AAPL
 ```
 
 Use `openbb -i` for the interactive CLI. In a uv project, prefix these commands with `uv run`.
+
+## MCP
+
+Install the `mcp` extra to expose FMP commands through OpenBB's MCP server:
+
+```bash
+openbb-mcp
+```
+
+The default endpoint is `http://127.0.0.1:8001/mcp`. For a client that launches a local process, use `openbb-mcp --transport stdio`.
 
 ## Contributing and security
 

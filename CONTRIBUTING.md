@@ -7,7 +7,7 @@ Report bugs and request features through [GitHub issues](https://github.com/piiq
 Fork the repository and create a branch from `main`. The development interpreter is Python 3.13.
 
 ```bash
-uv sync --locked --extra api --extra cli --extra routers
+uv sync --locked --all-extras
 uv run ruff check .
 uv run ruff format --check .
 uv run ty check
@@ -18,6 +18,14 @@ uv build
 Include tests and documentation for behavior changes. Use `uv add` or `uv lock --upgrade-package <name>` for dependency changes and commit the resulting `pyproject.toml` and `uv.lock` changes.
 
 Tests replay recorded responses with a mock key and do not make live HTTP requests. Keep tests deterministic and remove credentials from recordings.
+
+To refresh the HTTP recordings with live FMP requests:
+
+```bash
+uv run pytest tests/test_fmp_fetchers.py --record-http
+```
+
+Recording uses `FMP_API_KEY` or `credentials.fmp_api_key` in `~/.openbb_platform/user_settings.json`. Successful tests replace their cassettes; failed tests retain the previous recordings. The recorder replaces the API key in request URLs and echoed response content with `MOCK_API_KEY`. Run `uv run pytest` afterwards to verify replay without live requests.
 
 ## Pull requests
 
