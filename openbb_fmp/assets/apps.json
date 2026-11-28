@@ -3,6 +3,14 @@
     "name": "FMP Equity Research",
     "description": "Quotes, historical prices, and financial statements from Financial Modeling Prep.",
     "allowCustomization": true,
+    "groups": [
+      {
+        "name": "Symbol",
+        "type": "endpointParam",
+        "paramName": "symbol",
+        "defaultValue": "AAPL"
+      }
+    ],
     "tabs": {
       "equity": {
         "id": "equity",

@@ -23,9 +23,13 @@ def test_workspace_dashboard():
         response = client.get("/api/v1/fmp/apps.json")
     assert response.status_code == 200
     for dashboard in response.json():
+        groups = {group["name"]: group for group in dashboard["groups"]}
+        assert groups["Symbol"]["paramName"] == "symbol"
+        assert groups["Symbol"]["type"] == "endpointParam"
         for tab in dashboard["tabs"].values():
             for item in tab["layout"]:
                 assert item["i"] in widgets, item["i"]
+                assert set(item["groups"]) <= groups.keys()
 
 
 async def test_workspace_app_discovery():
