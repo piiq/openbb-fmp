@@ -14,6 +14,8 @@ def validate_response(
     status: int, text: str, headers: Mapping[str, Any], url: str
 ) -> list | dict:
     """Parse FMP data or raise an OpenBB error."""
+    endpoint = urlsplit(url).path
+    prefix = f"FMP request failed (HTTP {status}, {endpoint})."
     try:
         data = json.loads(text)
     except ValueError:
@@ -29,7 +31,9 @@ def validate_response(
     if 200 <= status < 300 and not message:
         if isinstance(data, (list, dict)):
             return data
-        raise OpenBBError("FMP returned an invalid JSON response. Try again later.")
+        raise OpenBBError(
+            f"{prefix} FMP returned an invalid JSON response. Try again later."
+        )
 
     detail = str(message or (data if isinstance(data, str) else "")).strip()
     key = parse_qs(urlsplit(url).query).get("apikey", [""])[0]
@@ -37,13 +41,16 @@ def validate_response(
         detail = detail.replace(key, "REDACTED")
     detail = re.sub(r"(?i)(apikey=)[^&\s\"<>]+", r"\1REDACTED", detail)
     lower = detail.lower()
-    prefix = f"FMP request failed (HTTP {status})."
     retry_after = next(
         (str(v) for k, v in headers.items() if k.lower() == "retry-after"), None
     )
 
     if status >= 500:
-        action = "FMP is temporarily unavailable. Try again later."
+        action = (
+            "FMP is temporarily unavailable. Check https://status.financialmodelingprep.com "
+            "and try again later. If the failure persists, contact FMP support with "
+            "the endpoint and HTTP status."
+        )
     elif status == 429 or any(
         phrase in lower
         for phrase in (
@@ -56,18 +63,39 @@ def validate_response(
         )
     ):
         if "bandwidth" in lower:
-            action = "FMP bandwidth allowance exhausted. Check your plan's rolling allowance."
+            action = (
+                "FMP bandwidth allowance exhausted. Check 30-day bandwidth usage in the FMP Dashboard. "
+                "Request shorter date ranges and refresh less often; capacity returns as older usage "
+                "leaves the rolling 30-day window. Additional bandwidth is available through FMP."
+            )
         elif "daily" in lower:
-            action = "FMP daily request allowance exhausted. Wait for the daily reset or change your plan."
+            action = (
+                "FMP daily request allowance exhausted. Check daily usage in the FMP Dashboard "
+                "and wait for calls to become available. Reduce repeated requests; "
+                "FMP does not publish a fixed reset time for every account."
+            )
+        elif status == 429 or "rate limit" in lower or "too many requests" in lower:
+            action = (
+                "FMP request limit reached: requests are arriving too quickly. "
+                "Pause requests, reduce concurrency and refresh frequency, then retry."
+            )
         else:
-            action = "FMP request limit reached. Wait for your allowance to reset or check your plan's limits."
+            action = (
+                "FMP request limit reached. Check daily calls and 30-day bandwidth usage "
+                "in the FMP Dashboard to identify the exhausted allowance."
+            )
         if retry_after:
             action += f" Retry after {retry_after}{' seconds' if retry_after.isdigit() else ''}."
     elif status == 401 or "invalid api key" in lower:
         raise UnauthorizedError(
             f"{prefix} Set a valid FMP_API_KEY or fmp_api_key in OpenBB credentials."
+            + (
+                f" FMP: {detail[:1000]}"
+                if detail and not detail.startswith("<")
+                else ""
+            )
         )
-    elif status in (402, 403) or any(
+    elif status == 402 or any(
         phrase in lower
         for phrase in (
             "subscription",
@@ -75,7 +103,6 @@ def validate_response(
             "premium",
             "exclusive endpoint",
             "special endpoint",
-            "unauthorized",
         )
     ):
         raise UnauthorizedError(
@@ -87,12 +114,28 @@ def validate_response(
                 else ""
             )
         )
+    elif status == 403 or "unauthorized" in lower:
+        raise UnauthorizedError(
+            f"{prefix} FMP denied access. Verify the active key in the FMP Dashboard "
+            "and check the Market Data tab for endpoint access."
+            + (
+                f" FMP: {detail[:1000]}"
+                if detail and not detail.startswith("<")
+                else ""
+            )
+        )
     elif status == 404:
-        action = "FMP endpoint not found. Check the endpoint and update openbb-fmp."
+        action = (
+            "FMP endpoint not found. Update openbb-fmp; if it persists, "
+            "report the failing command and endpoint."
+        )
     elif status == 400:
         action = "Check the request parameters."
     else:
-        action = "Check the FMP response and request parameters."
+        action = (
+            "Check the reported FMP error. If it persists, contact FMP support "
+            "with the endpoint, HTTP status, and error message."
+        )
 
     # HTML gateway responses are not useful error details.
     if detail and not detail.startswith("<"):

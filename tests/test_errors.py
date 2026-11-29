@@ -242,3 +242,43 @@ async def test_paginated_fetchers_propagate_quota_failures(upstream_session, mod
         params = {"start_date": date(2025, 1, 1), "end_date": date(2025, 5, 1)}
     with pytest.raises(OpenBBError, match="request limit reached"):
         await fetcher.fetch_data(params, {"fmp_api_key": "test-credential"})
+
+
+@pytest.mark.parametrize(
+    ("status", "body", "actions"),
+    [
+        (429, "Too Many Requests", ["Pause requests", "reduce concurrency"]),
+        (
+            403,
+            "Daily limit reached",
+            ["daily usage", "wait for calls", "fixed reset time"],
+        ),
+        (
+            200,
+            '{"error":"Bandwidth Limit Reached"}',
+            ["shorter date ranges", "rolling 30-day"],
+        ),
+        (
+            500,
+            "Internal Server Error",
+            ["https://status.financialmodelingprep.com", "contact FMP support"],
+        ),
+        (403, "Forbidden", ["Verify the active key", "Market Data"]),
+        (
+            403,
+            '{"Error Message":"Unauthorized"}',
+            ["Verify the active key", "Market Data"],
+        ),
+        (200, "not JSON", ["invalid JSON response", "Try again later"]),
+    ],
+)
+def test_errors_identify_endpoint_and_recovery_action(status, body, actions):
+    with pytest.raises(OpenBBError) as caught:
+        validate_response(status, body, {}, URL)
+    message = str(caught.value)
+    assert "/stable/quote" in message
+    assert "test-credential" not in message
+    for action in actions:
+        assert action in message
+    if body in ("Forbidden", '{"Error Message":"Unauthorized"}'):
+        assert "subscription does not grant" not in message
