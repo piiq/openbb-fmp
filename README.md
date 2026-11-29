@@ -1,86 +1,47 @@
 # OpenBB FMP
 
-Financial Modeling Prep provider for OpenBB 5. Requires Python 3.12+ and `openbb-core` 2.x.
+Financial Modeling Prep data for OpenBB 5: prices, financial statements, company data, news, ETFs, and economic calendars. Requires Python 3.12+ and an [FMP API key](https://site.financialmodelingprep.com/developer/docs). Data access depends on your FMP subscription.
 
-## Installation
+## Install
 
-Install from GitHub into your OpenBB environment with pip:
+Install into your OpenBB environment:
 
 ```bash
 python -m pip install 'openbb-fmp @ git+https://github.com/piiq/openbb-fmp.git'
 ```
 
-Or add it to a uv project:
+With the REST API, CLI, and standard OpenBB routers:
 
 ```bash
-uv add 'openbb-fmp @ git+https://github.com/piiq/openbb-fmp.git'
+pip install 'openbb-fmp[api,cli,routers] @ git+https://github.com/piiq/openbb-fmp.git'
 ```
 
-To install the REST API, CLI, and standard OpenBB routers, use `openbb-fmp[api,cli,routers]` in either command. Append `@<commit-or-tag>` to the Git URL to pin a version. Git must be installed.
+For a uv project, replace `pip install` with `uv add`. The `mcp` extra adds the MCP server. See [installation and credentials](docs/installation.md) for all extras, version pinning, and build settings.
 
-OpenBB rebuilds its Python interface on import when installed extensions change. Restart an existing Python session after installing. If `OPENBB_AUTO_BUILD=false`, run `openbb-build` in the environment after installing extensions; in a uv project, use `uv run openbb-build`.
+## Use
 
-| Extra | Packages |
-| --- | --- |
-| `api` | `openbb-platform-api` |
-| `cli` | `openbb-cli` |
-| `routers` | Equity, ETF, index, crypto, currency, economy, fixed income, and news routers |
-
-## Credentials
-
-Get an API key from [Financial Modeling Prep](https://site.financialmodelingprep.com/developer/docs):
+Set your key:
 
 ```bash
 export FMP_API_KEY='your-key'
 ```
 
-You can also set `obb.user.credentials.fmp_api_key` for a Python session or add `fmp_api_key` under `credentials` in `~/.openbb_platform/user_settings.json`. Endpoint access depends on your FMP subscription.
-
-## Python
-
-The `obb.fmp` namespace is available without additional routers:
+Fetch a quote:
 
 ```python
 from openbb import obb
 
 quote = obb.fmp.equity_quote(symbol="AAPL")
-prices = obb.fmp.equity_historical(
-    symbol="AAPL",
-    start_date="2026-01-01",
-    end_date="2026-01-31",
-)
-df = prices.to_dataframe()
+print(quote.to_dataframe())
 ```
 
-With the standard routers installed, select `fmp` as the provider:
+## Documentation
 
-```python
-quote = obb.equity.price.quote(symbol="AAPL", provider="fmp")
-prices = obb.equity.price.historical(symbol="AAPL", provider="fmp")
-```
+- [Python, API, CLI, Workspace, and MCP usage](docs/usage.md)
+- [Error messages and recovery](docs/errors.md)
+- [FMP API documentation](https://site.financialmodelingprep.com/developer/docs)
+- [Contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md)
 
-## API and CLI
+## License
 
-Install the `api` extra and start the API:
-
-```bash
-openbb-api
-```
-
-For example, request `/api/v1/fmp/equity_quote?symbol=AAPL`. API documentation is at `/docs`, and OpenBB Workspace metadata is at `/widgets.json`.
-
-With the `cli` extra:
-
-```bash
-openbb fmp.equity_quote --symbol AAPL
-```
-
-Use `openbb -i` for the interactive CLI. In a uv project, prefix these commands with `uv run`.
-
-## Contributing and security
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for development and testing instructions. Report vulnerabilities through [private security reporting](SECURITY.md).
-
-## License and attribution
-
-Licensed under [AGPL-3.0-only](LICENSE). The provider originates from [OpenBB's FMP extension](https://github.com/openbq-org/OpenBB/tree/90d427c5a520e134cf2549ea9783e3cfd2a8c9e6/openbb_platform/providers/fmp) at commit `90d427c5a520e134cf2549ea9783e3cfd2a8c9e6`.
+[AGPL-3.0-only](LICENSE). Derived from [OpenBB's FMP provider](https://github.com/openbq-org/OpenBB/tree/90d427c5a520e134cf2549ea9783e3cfd2a8c9e6/openbb_platform/providers/fmp).

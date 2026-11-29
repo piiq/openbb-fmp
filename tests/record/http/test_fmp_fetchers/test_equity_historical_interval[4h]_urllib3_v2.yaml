@@ -1,0 +1,55 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-chart/4hour?apikey=MOCK_API_KEY&from=2026-11-23&symbol=AAPL&to=2026-11-23
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-11-23 13:30:00\",\n    \"open\": 349.28,\n
+        \   \"low\": 348.17,\n    \"high\": 351.71,\n    \"close\": 349.69,\n    \"volume\":
+        13736037\n  },\n  {\n    \"date\": \"2026-11-23 09:30:00\",\n    \"open\":
+        347.78,\n    \"low\": 345.49,\n    \"high\": 352.6,\n    \"close\": 349.25,\n
+        \   \"volume\": 24543821.17258\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:45 GMT
+      Etag:
+      - W/"12d-U0VEY/gArYS0+F9cxuNQD5ahgQ0"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '301'
+    status:
+      code: 200
+      message: OK
+version: 1

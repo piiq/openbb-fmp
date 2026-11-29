@@ -1,0 +1,108 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-chart/1hour?apikey=MOCK_API_KEY&from=2026-11-23&symbol=BTCUSD&to=2026-11-23
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-11-23 23:00:00\",\n    \"open\": 60265.25,\n
+        \   \"low\": 60209.39,\n    \"high\": 60616.89,\n    \"close\": 60304.73,\n
+        \   \"volume\": 2201544215.0678515\n  },\n  {\n    \"date\": \"2026-11-23
+        22:00:00\",\n    \"open\": 60018.54,\n    \"low\": 59398.62,\n    \"high\":
+        60326.96,\n    \"close\": 60265.25,\n    \"volume\": 2906615679.069425\n  },\n
+        \ {\n    \"date\": \"2026-11-23 21:00:00\",\n    \"open\": 61017.42,\n    \"low\":
+        60016.44,\n    \"high\": 61040.12,\n    \"close\": 60018.49,\n    \"volume\":
+        2766975060.5765505\n  },\n  {\n    \"date\": \"2026-11-23 20:00:00\",\n    \"open\":
+        61256.06,\n    \"low\": 60998.72,\n    \"high\": 61601.93,\n    \"close\":
+        61017.42,\n    \"volume\": 1965167315.2994442\n  },\n  {\n    \"date\": \"2026-11-23
+        19:00:00\",\n    \"open\": 61184.22,\n    \"low\": 60974.99,\n    \"high\":
+        61295.36,\n    \"close\": 61255.71,\n    \"volume\": 1841315367.3130047\n
+        \ },\n  {\n    \"date\": \"2026-11-23 18:00:00\",\n    \"open\": 61153.05,\n
+        \   \"low\": 61047.97,\n    \"high\": 61487.84,\n    \"close\": 61183.76,\n
+        \   \"volume\": 1876201902.5121746\n  },\n  {\n    \"date\": \"2026-11-23
+        17:00:00\",\n    \"open\": 61234.78,\n    \"low\": 60983.06,\n    \"high\":
+        61292.17,\n    \"close\": 61153.05,\n    \"volume\": 1367376795.0135221\n
+        \ },\n  {\n    \"date\": \"2026-11-23 16:00:00\",\n    \"open\": 61123.29,\n
+        \   \"low\": 60978.89,\n    \"high\": 61353.45,\n    \"close\": 61234.36,\n
+        \   \"volume\": 2639003799.0484962\n  },\n  {\n    \"date\": \"2026-11-23
+        15:00:00\",\n    \"open\": 61155.97,\n    \"low\": 60961.54,\n    \"high\":
+        61361.19,\n    \"close\": 61121.31,\n    \"volume\": 2804422590.049718\n  },\n
+        \ {\n    \"date\": \"2026-11-23 14:00:00\",\n    \"open\": 61277.78,\n    \"low\":
+        60693.39,\n    \"high\": 61667.98,\n    \"close\": 61155.97,\n    \"volume\":
+        2205670097.1725936\n  },\n  {\n    \"date\": \"2026-11-23 13:00:00\",\n    \"open\":
+        61574.64,\n    \"low\": 61218.36,\n    \"high\": 61655.46,\n    \"close\":
+        61277.78,\n    \"volume\": 2014487231.493909\n  },\n  {\n    \"date\": \"2026-11-23
+        12:00:00\",\n    \"open\": 62150.88,\n    \"low\": 61186.65,\n    \"high\":
+        62150.88,\n    \"close\": 61574.12,\n    \"volume\": 2170199387.1407037\n
+        \ },\n  {\n    \"date\": \"2026-11-23 11:00:00\",\n    \"open\": 62793.4,\n
+        \   \"low\": 61740.59,\n    \"high\": 62831.41,\n    \"close\": 62150.88,\n
+        \   \"volume\": 2049696660.855641\n  },\n  {\n    \"date\": \"2026-11-23 10:00:00\",\n
+        \   \"open\": 62807.87,\n    \"low\": 62542.44,\n    \"high\": 63556.39,\n
+        \   \"close\": 62793.75,\n    \"volume\": 3336336451.6791325\n  },\n  {\n
+        \   \"date\": \"2026-11-23 09:00:00\",\n    \"open\": 63747.97,\n    \"low\":
+        62533.24,\n    \"high\": 64441.05,\n    \"close\": 62808.03,\n    \"volume\":
+        5331618118.426718\n  },\n  {\n    \"date\": \"2026-11-23 08:00:00\",\n    \"open\":
+        61225.72,\n    \"low\": 60978.35,\n    \"high\": 63773.33,\n    \"close\":
+        63747,\n    \"volume\": 2008600907.4109619\n  },\n  {\n    \"date\": \"2026-11-23
+        07:00:00\",\n    \"open\": 61330.62,\n    \"low\": 60982.9,\n    \"high\":
+        61344.49,\n    \"close\": 61227.07,\n    \"volume\": 698422665.7531121\n  },\n
+        \ {\n    \"date\": \"2026-11-23 06:00:00\",\n    \"open\": 61326.85,\n    \"low\":
+        61188,\n    \"high\": 61440.95,\n    \"close\": 61330.74,\n    \"volume\":
+        770350634.7633182\n  },\n  {\n    \"date\": \"2026-11-23 05:00:00\",\n    \"open\":
+        61337.21,\n    \"low\": 61197.21,\n    \"high\": 61391.42,\n    \"close\":
+        61326.8,\n    \"volume\": 390540141.69805574\n  },\n  {\n    \"date\": \"2026-11-23
+        04:00:00\",\n    \"open\": 61411.56,\n    \"low\": 61183.99,\n    \"high\":
+        61793,\n    \"close\": 61337.19,\n    \"volume\": 1101658217.0977612\n  },\n
+        \ {\n    \"date\": \"2026-11-23 03:00:00\",\n    \"open\": 61361.66,\n    \"low\":
+        61039.35,\n    \"high\": 61487.72,\n    \"close\": 61411.54,\n    \"volume\":
+        595058558.796469\n  },\n  {\n    \"date\": \"2026-11-23 02:00:00\",\n    \"open\":
+        61375.04,\n    \"low\": 61306.21,\n    \"high\": 61470.31,\n    \"close\":
+        61361.26,\n    \"volume\": 835983700.2702619\n  },\n  {\n    \"date\": \"2026-11-23
+        01:00:00\",\n    \"open\": 61584.59,\n    \"low\": 61302.94,\n    \"high\":
+        61720.61,\n    \"close\": 61375.02,\n    \"volume\": 1101735137.7109408\n
+        \ },\n  {\n    \"date\": \"2026-11-23 00:00:00\",\n    \"open\": 61142.04,\n
+        \   \"low\": 61008.01,\n    \"high\": 61714.53,\n    \"close\": 61584.03,\n
+        \   \"volume\": 902761882.6622359\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:53 GMT
+      Etag:
+      - W/"f63-Y+sVky+AP9WgKzrME7LLaeeuSQo"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '3939'
+    status:
+      code: 200
+      message: OK
+version: 1

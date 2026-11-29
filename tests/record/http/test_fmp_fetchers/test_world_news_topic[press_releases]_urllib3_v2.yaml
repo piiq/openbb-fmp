@@ -1,0 +1,58 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/news/press-releases-latest?apikey=MOCK_API_KEY&from=None&limit=1&page=0&to=None
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AREC\",\n    \"publishedDate\": \"2026-11-28
+        22:14:00\",\n    \"publisher\": \"Business Wire\",\n    \"title\": \"AREC
+        Investors Have Opportunity to Join American Resources Corporation Fraud Investigation
+        with SBS Law\",\n    \"image\": \"https://images.financialmodelingprep.com/news/arec-investors-have-opportunity-to-join-american-resources-corporation-20261128.jpg\",\n
+        \   \"site\": \"businesswire.com\",\n    \"text\": \"LOS ANGELES--(BUSINESS
+        WIRE)---- $AREC--AREC Investors Have Opportunity to Join American Resources
+        Corporation Fraud Investigation with SBS Law.\",\n    \"url\": \"https://www.businesswire.com/news/home/20261128617981/en/AREC-Investors-Have-Opportunity-to-Join-American-Resources-Corporation-Fraud-Investigation-with-SBS-Law/\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:56 GMT
+      Etag:
+      - W/"2e8-0bw40qF+a0bOOXbpqDIFFrKD9qo"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '744'
+    status:
+      code: 200
+      message: OK
+version: 1

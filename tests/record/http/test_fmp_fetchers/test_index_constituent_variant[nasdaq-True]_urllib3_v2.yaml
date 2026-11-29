@@ -1,0 +1,2020 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-nasdaq-constituent/?apikey=MOCK_API_KEY
+  response:
+    body:
+      string: "[\n  {\n    \"dateAdded\": \"October 09, 2026\",\n    \"addedSecurity\":
+        \"Moderna, Inc.\",\n    \"removedTicker\": \"WBD\",\n    \"removedSecurity\":
+        \"Warner Bros. Discovery\",\n    \"date\": \"2026-10-09\",\n    \"symbol\":
+        \"MRNA\",\n    \"reason\": \"Warner Bros. Discovery was acquired by Paramount
+        Skydance. The combined entity, Skydance Corporation, is listed on the NYSE.\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MRNA\"\n  },\n
+        \ {\n    \"dateAdded\": \"September 14, 2026\",\n    \"addedSecurity\": \"\",\n
+        \   \"removedTicker\": \"KHC\",\n    \"removedSecurity\": \"Kraft Heinz Co\",\n
+        \   \"date\": \"2026-09-14\",\n    \"symbol\": \"KHC\",\n    \"reason\": \"Kraft
+        Heinz moved its stock listing to the NYSE.\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"August 05, 2026\",\n
+        \   \"addedSecurity\": null,\n    \"removedTicker\": \"EA\",\n    \"removedSecurity\":
+        \"Electronic Arts\",\n    \"date\": \"2026-08-05\",\n    \"symbol\": \"EA\",\n
+        \   \"reason\": \"EA was taken private.\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"July 7, 2026\",\n
+        \   \"addedSecurity\": \"Space Exploration Technologies Corp.\",\n    \"removedTicker\":
+        \"\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2026-07-07\",\n    \"symbol\":
+        \"SPCX\",\n    \"reason\": \"SpaceX was added to the index on an accelerated
+        basis, due to updated rules aimed at incorporating newly public megacap companies
+        at a faster pace.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"SPCX\"\n  },\n  {\n    \"dateAdded\": \"June 29, 2026\",\n    \"addedSecurity\":
+        \"Honeywell Aerospace Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2026-06-29\",\n    \"symbol\": \"HONA\",\n    \"reason\":
+        \"Honeywell International spun off Honeywell Aerospace then renamed itself
+        Honeywell Technologies.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"HONA\"\n  },\n  {\n    \"dateAdded\": \"June 22, 2026\",\n    \"addedSecurity\":
+        \"Rocket Lab USA, Inc.\",\n    \"removedTicker\": \"VRSK\",\n    \"removedSecurity\":
+        \"Verisk Analytics\",\n    \"date\": \"2026-06-22\",\n    \"symbol\": \"RKLB\",\n
+        \   \"reason\": \"Quarterly rebalance\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"RKLB\"\n  },\n  {\n    \"dateAdded\": \"June 22, 2026\",\n
+        \   \"addedSecurity\": \"Teradyne, Inc.\",\n    \"removedTicker\": \"ZS\",\n
+        \   \"removedSecurity\": \"Zscaler\",\n    \"date\": \"2026-06-22\",\n    \"symbol\":
+        \"TER\",\n    \"reason\": \"Quarterly rebalance\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"TER\"\n  },\n  {\n    \"dateAdded\": \"June 22, 2026\",\n
+        \   \"addedSecurity\": \"Nebius Group N.V.\",\n    \"removedTicker\": \"CTSH\",\n
+        \   \"removedSecurity\": \"Cognizant\",\n    \"date\": \"2026-06-22\",\n    \"symbol\":
+        \"NBIS\",\n    \"reason\": \"Quarterly rebalance\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"NBIS\"\n  },\n  {\n    \"dateAdded\": \"June 22, 2026\",\n
+        \   \"addedSecurity\": \"CoreWeave, Inc. Class A Common Stock\",\n    \"removedTicker\":
+        \"CHTR\",\n    \"removedSecurity\": \"Charter Communications\",\n    \"date\":
+        \"2026-06-22\",\n    \"symbol\": \"CRWV\",\n    \"reason\": \"Quarterly rebalance\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"CRWV\"\n  },\n
+        \ {\n    \"dateAdded\": \"June 22, 2026\",\n    \"addedSecurity\": \"Astera
+        Labs, Inc. Common Stock\",\n    \"removedTicker\": \"INSM\",\n    \"removedSecurity\":
+        \"Insmed\",\n    \"date\": \"2026-06-22\",\n    \"symbol\": \"ALAB\",\n    \"reason\":
+        \"Quarterly rebalance\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"ALAB\"\n  },\n  {\n    \"dateAdded\": \"May 18, 2026\",\n    \"addedSecurity\":
+        \"Lumentum Holdings Inc.\",\n    \"removedTicker\": \"CSGP\",\n    \"removedSecurity\":
+        \"CoStar Group\",\n    \"date\": \"2026-05-18\",\n    \"symbol\": \"LITE\",\n
+        \   \"reason\": \"CoStar did not meet the minimum monthly weight requirements.\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"LITE\"\n  },\n
+        \ {\n    \"dateAdded\": \"April 20, 2026\",\n    \"addedSecurity\": \"Sandisk
+        Corporation\",\n    \"removedTicker\": \"TEAM\",\n    \"removedSecurity\":
+        \"Atlassian Corporation\",\n    \"date\": \"2026-04-20\",\n    \"symbol\":
+        \"SNDK\",\n    \"reason\": \"Atlassian did not meet the minimum monthly weight
+        requirements.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"SNDK\"\n  },\n  {\n    \"dateAdded\": \"January 20, 2026\",\n    \"addedSecurity\":
+        \"Walmart\",\n    \"removedTicker\": \"AZN\",\n    \"removedSecurity\": \"AstraZeneca\",\n
+        \   \"date\": \"2026-01-20\",\n    \"symbol\": \"WMT\",\n    \"reason\": \"Walmart
+        transferred its listing from NYSE to NASDAQ and replaced AstraZeneca in the
+        index\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\": \"WMT\"\n
+        \ },\n  {\n    \"dateAdded\": \"January 12, 2026\",\n    \"addedSecurity\":
+        null,\n    \"removedTicker\": \"VSNT\",\n    \"removedSecurity\": \"Versant
+        Media Group, Inc.\",\n    \"date\": \"2026-01-12\",\n    \"symbol\": \"VSNT\",\n
+        \   \"reason\": \"Versant did not meet the minimum monthly weight requirement\",\n
+        \   \"changeType\": \"removal\",\n    \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\":
+        \"January 5, 2026\",\n    \"addedSecurity\": \"Versant\",\n    \"removedTicker\":
+        \"\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2026-01-05\",\n    \"symbol\":
+        \"VSNT\",\n    \"reason\": \"Versant was spun off from Comcast\",\n    \"changeType\":
+        \"addition\",\n    \"addedTicker\": \"VSNT\"\n  },\n  {\n    \"dateAdded\":
+        \"December 22, 2025\",\n    \"addedSecurity\": \"Insmed Incorporated\",\n
+        \   \"removedTicker\": \"GFS\",\n    \"removedSecurity\": \"GlobalFoundries\",\n
+        \   \"date\": \"2025-12-22\",\n    \"symbol\": \"INSM\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"INSM\"\n  },\n  {\n    \"dateAdded\": \"December 22, 2025\",\n    \"addedSecurity\":
+        \"Ferrovial SE\",\n    \"removedTicker\": \"CDW\",\n    \"removedSecurity\":
+        \"CDW Corporation\",\n    \"date\": \"2025-12-22\",\n    \"symbol\": \"FER\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"FER\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2025\",\n    \"addedSecurity\": \"Alnylam Pharmaceuticals\",\n    \"removedTicker\":
+        \"BIIB\",\n    \"removedSecurity\": \"Biogen\",\n    \"date\": \"2025-12-22\",\n
+        \   \"symbol\": \"ALNY\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ALNY\"\n  },\n  {\n    \"dateAdded\":
+        \"December 22, 2025\",\n    \"addedSecurity\": \"Seagate Technology Holdings\",\n
+        \   \"removedTicker\": \"ON\",\n    \"removedSecurity\": \"ON Semiconductor\",\n
+        \   \"date\": \"2025-12-22\",\n    \"symbol\": \"STX\",\n    \"reason\": \"Annual
+        Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"STX\"\n  },\n  {\n    \"dateAdded\": \"December 22, 2025\",\n    \"addedSecurity\":
+        \"Western Digital\",\n    \"removedTicker\": \"TTD\",\n    \"removedSecurity\":
+        \"Trade Desk\",\n    \"date\": \"2025-12-22\",\n    \"symbol\": \"WDC\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"WDC\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2025\",\n    \"addedSecurity\": \"Monolithic Power Systems\",\n    \"removedTicker\":
+        \"LULU\",\n    \"removedSecurity\": \"Lululemon Athletica\",\n    \"date\":
+        \"2025-12-22\",\n    \"symbol\": \"MPWR\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MPWR\"\n  },\n
+        \ {\n    \"dateAdded\": \"November 6, 2025\",\n    \"addedSecurity\": \"\",\n
+        \   \"removedTicker\": \"SOLS\",\n    \"removedSecurity\": \"Solstice Advanced
+        Materials\",\n    \"date\": \"2025-11-06\",\n    \"symbol\": \"SOLS\",\n    \"reason\":
+        \"Solstice Advanced Materials did not meet the minimum monthly weight requirements\",\n
+        \   \"changeType\": \"removal\",\n    \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\":
+        \"October 30, 2025\",\n    \"addedSecurity\": \"Solstice Advanced Materials\",\n
+        \   \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n    \"date\":
+        \"2025-10-30\",\n    \"symbol\": \"SOLS\",\n    \"reason\": \"Solstice Advanced
+        Materials was spun off from Honeywell\",\n    \"changeType\": \"addition\",\n
+        \   \"addedTicker\": \"SOLS\"\n  },\n  {\n    \"dateAdded\": \"July 28, 2025\",\n
+        \   \"addedSecurity\": \"Thomson Reuters Corporation\",\n    \"removedTicker\":
+        \"ANSS\",\n    \"removedSecurity\": \"ANSYS Inc\",\n    \"date\": \"2025-07-28\",\n
+        \   \"symbol\": \"TRI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"TRI\"\n  },\n  {\n    \"dateAdded\":
+        \"July 17, 2025\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"ANSS\",\n
+        \   \"removedSecurity\": \"ANSYS Inc\",\n    \"date\": \"2025-07-17\",\n    \"symbol\":
+        \"ANSS\",\n    \"reason\": \"Ansys was acquired by Synopsys.\",\n    \"changeType\":
+        \"removal\",\n    \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"May
+        19, 2025\",\n    \"addedSecurity\": \"Shopify\",\n    \"removedTicker\": \"MDB\",\n
+        \   \"removedSecurity\": \"MongoDB\",\n    \"date\": \"2025-05-19\",\n    \"symbol\":
+        \"SHOP\",\n    \"reason\": \"MongoDB did not meet the minimum monthly weight
+        requirements.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"SHOP\"\n  },\n  {\n    \"dateAdded\": \"December 23, 2024\",\n    \"addedSecurity\":
+        \"Axon Enterprise Inc.\",\n    \"removedTicker\": \"SMCI\",\n    \"removedSecurity\":
+        \"Super Micro Computer Inc\",\n    \"date\": \"2024-12-23\",\n    \"symbol\":
+        \"AXON\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"AXON\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        2024\",\n    \"addedSecurity\": \"Palantir Technologies\",\n    \"removedTicker\":
+        \"ILMN\",\n    \"removedSecurity\": \"Illumina Inc.\",\n    \"date\": \"2024-12-23\",\n
+        \   \"symbol\": \"PLTR\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"PLTR\"\n  },\n  {\n    \"dateAdded\":
+        \"December 23, 2024\",\n    \"addedSecurity\": \"MicroStrategy Inc.\",\n    \"removedTicker\":
+        \"MRNA\",\n    \"removedSecurity\": \"Moderna Inc.\",\n    \"date\": \"2024-12-23\",\n
+        \   \"symbol\": \"MSTR\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"MSTR\"\n  },\n  {\n    \"dateAdded\":
+        \"November 18, 2024\",\n    \"addedSecurity\": \"Applovin Corp\",\n    \"removedTicker\":
+        \"DLTR\",\n    \"removedSecurity\": \"Dollar Tree Inc\",\n    \"date\": \"2024-11-18\",\n
+        \   \"symbol\": \"APP\",\n    \"reason\": \"Dollar Tree did not meet the minimum
+        monthly weight requirements.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"APP\"\n  },\n  {\n    \"dateAdded\": \"July 22, 2024\",\n    \"addedSecurity\":
+        \"Super Micro Computer Inc\",\n    \"removedTicker\": \"WBA\",\n    \"removedSecurity\":
+        \"Walgreens Boots Alliance Inc\",\n    \"date\": \"2024-07-22\",\n    \"symbol\":
+        \"SMCI\",\n    \"reason\": \"Walgreens Boots Alliance did not meet the minimum
+        monthly weight requirements.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"SMCI\"\n  },\n  {\n    \"dateAdded\": \"June 24, 2024\",\n    \"addedSecurity\":
+        \"Arm Holdings\",\n    \"removedTicker\": \"SIRI\",\n    \"removedSecurity\":
+        \"Sirius XM\",\n    \"date\": \"2024-06-24\",\n    \"symbol\": \"ARM\",\n
+        \   \"reason\": \"Sirius XM did not meet the minimum monthly weight requirements.\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"ARM\"\n  },\n
+        \ {\n    \"dateAdded\": \"March 18, 2024\",\n    \"addedSecurity\": \"Linde
+        plc\",\n    \"removedTicker\": \"SPLK\",\n    \"removedSecurity\": \"Splunk
+        Inc\",\n    \"date\": \"2024-03-18\",\n    \"symbol\": \"LIN\",\n    \"reason\":
+        \"Splunk was acquired by Cisco.\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"LIN\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        2023\",\n    \"addedSecurity\": \"DoorDash Inc\",\n    \"removedTicker\":
+        \"ENPH\",\n    \"removedSecurity\": \"Enphase Energy Inc\",\n    \"date\":
+        \"2023-12-18\",\n    \"symbol\": \"DASH\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"DASH\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 18, 2023\",\n    \"addedSecurity\": \"CDW
+        Corporation\",\n    \"removedTicker\": \"ALGN\",\n    \"removedSecurity\":
+        \"Align Technology Inc\",\n    \"date\": \"2023-12-18\",\n    \"symbol\":
+        \"CDW\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CDW\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        2023\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"EBAY\",\n
+        \   \"removedSecurity\": \"eBay Inc\",\n    \"date\": \"2023-12-18\",\n    \"symbol\":
+        \"CCEP\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CCEP\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        2023\",\n    \"addedSecurity\": \"MongoDB Inc\",\n    \"removedTicker\": \"JD\",\n
+        \   \"removedSecurity\": \"JD.com Inc\",\n    \"date\": \"2023-12-18\",\n
+        \   \"symbol\": \"MDB\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"MDB\"\n  },\n  {\n    \"dateAdded\":
+        \"December 18, 2023\",\n    \"addedSecurity\": \"Roper Technologies Inc\",\n
+        \   \"removedTicker\": \"LCID\",\n    \"removedSecurity\": \"Lucid Group Inc\",\n
+        \   \"date\": \"2023-12-18\",\n    \"symbol\": \"ROP\",\n    \"reason\": \"Annual
+        Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"ROP\"\n  },\n  {\n    \"dateAdded\": \"December 18, 2023\",\n    \"addedSecurity\":
+        \"Splunk Inc\",\n    \"removedTicker\": \"ZM\",\n    \"removedSecurity\":
+        \"Zoom Video Communications Inc\",\n    \"date\": \"2023-12-18\",\n    \"symbol\":
+        \"SPLK\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SPLK\"\n  },\n  {\n    \"dateAdded\": \"December 14,
+        2023\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"SGEN\",\n
+        \   \"removedSecurity\": \"Seagen Inc\",\n    \"date\": \"2023-12-14\",\n
+        \   \"symbol\": \"TTWO\",\n    \"reason\": \"Seagen Inc. merged with Pfizer.\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"TTWO\"\n  },\n
+        \ {\n    \"dateAdded\": \"July 17, 2023\",\n    \"addedSecurity\": \"Trade
+        Desk Inc\",\n    \"removedTicker\": \"ATVI\",\n    \"removedSecurity\": \"Activision
+        Blizzard Inc\",\n    \"date\": \"2023-07-17\",\n    \"symbol\": \"TTD\",\n
+        \   \"reason\": \"Activision Blizzard was acquired by Microsoft.\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"TTD\"\n  },\n  {\n    \"dateAdded\":
+        \"June 20, 2023\",\n    \"addedSecurity\": \"ON Semiconductor Corp\",\n    \"removedTicker\":
+        \"RIVN\",\n    \"removedSecurity\": \"Rivian Automotive Inc\",\n    \"date\":
+        \"2023-06-20\",\n    \"symbol\": \"ON\",\n    \"reason\": \"Rivian did not
+        meet the minimum monthly weight requirements.\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ON\"\n  },\n  {\n    \"dateAdded\": \"June 7, 2023\",\n
+        \   \"addedSecurity\": \"GE HealthCare Technologies Inc\",\n    \"removedTicker\":
+        \"FISV\",\n    \"removedSecurity\": \"Fiserv Inc\",\n    \"date\": \"2023-06-07\",\n
+        \   \"symbol\": \"GEHC\",\n    \"reason\": \"Fiserv transferred its listing
+        from Nasdaq to NYSE.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"GEHC\"\n  },\n  {\n    \"dateAdded\": \"December 19, 2022\",\n    \"addedSecurity\":
+        \"Diamondback Energy Inc\",\n    \"removedTicker\": \"DOCU\",\n    \"removedSecurity\":
+        \"DocuSign Inc\",\n    \"date\": \"2022-12-19\",\n    \"symbol\": \"FANG\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"FANG\"\n  },\n  {\n    \"dateAdded\": \"December 19,
+        2022\",\n    \"addedSecurity\": \"Baker Hughes Co\",\n    \"removedTicker\":
+        \"MTCH\",\n    \"removedSecurity\": \"Match Group Inc\",\n    \"date\": \"2022-12-19\",\n
+        \   \"symbol\": \"BKR\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"BKR\"\n  },\n  {\n    \"dateAdded\":
+        \"December 19, 2022\",\n    \"addedSecurity\": \"GlobalFoundries Inc\",\n
+        \   \"removedTicker\": \"BIDU\",\n    \"removedSecurity\": \"Baidu Inc\",\n
+        \   \"date\": \"2022-12-19\",\n    \"symbol\": \"GFS\",\n    \"reason\": \"Annual
+        Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"GFS\"\n  },\n  {\n    \"dateAdded\": \"December 19, 2022\",\n    \"addedSecurity\":
+        \"Warner Bros Discovery Inc\",\n    \"removedTicker\": \"SPLK\",\n    \"removedSecurity\":
+        \"Splunk Inc\",\n    \"date\": \"2022-12-19\",\n    \"symbol\": \"WBD\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"WBD\"\n  },\n  {\n    \"dateAdded\": \"December 19,
+        2022\",\n    \"addedSecurity\": \"Rivian Automotive Inc\",\n    \"removedTicker\":
+        \"SWKS\",\n    \"removedSecurity\": \"Skyworks Solutions Inc\",\n    \"date\":
+        \"2022-12-19\",\n    \"symbol\": \"RIVN\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"RIVN\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 19, 2022\",\n    \"addedSecurity\": \"CoStar
+        Group Inc\",\n    \"removedTicker\": \"VRSN\",\n    \"removedSecurity\": \"VeriSign
+        Inc\",\n    \"date\": \"2022-12-19\",\n    \"symbol\": \"CSGP\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"CSGP\"\n  },\n  {\n    \"dateAdded\": \"December 19, 2022\",\n    \"addedSecurity\":
+        \"NetEase Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"2022-12-19\",\n    \"symbol\": \"NTES\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"NTES\"\n  },\n  {\n    \"dateAdded\": \"November 21, 2022\",\n    \"addedSecurity\":
+        \"Enphase Energy Inc\",\n    \"removedTicker\": \"OKTA\",\n    \"removedSecurity\":
+        \"Okta Inc\",\n    \"date\": \"2022-11-21\",\n    \"symbol\": \"ENPH\",\n
+        \   \"reason\": \"Okta did not meet the minimum monthly weight requirements.\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"ENPH\"\n  },\n
+        \ {\n    \"dateAdded\": \"February 22, 2022\",\n    \"addedSecurity\": \"AstraZeneca
+        plc (ADR)\",\n    \"removedTicker\": \"XLNX\",\n    \"removedSecurity\": \"Xilinx
+        Inc\",\n    \"date\": \"2022-02-22\",\n    \"symbol\": \"AZN\",\n    \"reason\":
+        \"Xilinx was acquired by AMD.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"AZN\"\n  },\n  {\n    \"dateAdded\": \"February 2, 2022\",\n    \"addedSecurity\":
+        \"Constellation Energy Corp\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2022-02-02\",\n    \"symbol\": \"CEG\",\n    \"reason\":
+        \"Exelon spun off Constellation Energy.\",\n    \"changeType\": \"addition\",\n
+        \   \"addedTicker\": \"CEG\"\n  },\n  {\n    \"dateAdded\": \"January 24,
+        2022\",\n    \"addedSecurity\": \"Old Dominion Freight Line Inc\",\n    \"removedTicker\":
+        \"PTON\",\n    \"removedSecurity\": \"Peloton Interactive Inc\",\n    \"date\":
+        \"2022-01-24\",\n    \"symbol\": \"ODFL\",\n    \"reason\": \"Peloton did
+        not meet the minimum monthly weight requirements.\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ODFL\"\n  },\n  {\n    \"dateAdded\":
+        \"December 20, 2021\",\n    \"addedSecurity\": \"Zscaler Inc\",\n    \"removedTicker\":
+        \"TCOM\",\n    \"removedSecurity\": \"Trip.com Group Ltd\",\n    \"date\":
+        \"2021-12-20\",\n    \"symbol\": \"ZS\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"ZS\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 20, 2021\",\n    \"addedSecurity\": \"Fortinet
+        Inc\",\n    \"removedTicker\": \"FOXA\",\n    \"removedSecurity\": \"Fox Corp
+        Class B\",\n    \"date\": \"2021-12-20\",\n    \"symbol\": \"FTNT\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"FTNT\"\n  },\n  {\n    \"dateAdded\": \"December 20, 2021\",\n    \"addedSecurity\":
+        \"Datadog Inc\",\n    \"removedTicker\": \"INCY\",\n    \"removedSecurity\":
+        \"Incyte Corp\",\n    \"date\": \"2021-12-20\",\n    \"symbol\": \"DDOG\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"DDOG\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        2021\",\n    \"addedSecurity\": \"Airbnb Inc\",\n    \"removedTicker\": \"CDW\",\n
+        \   \"removedSecurity\": \"CDW Corp\",\n    \"date\": \"2021-12-20\",\n    \"symbol\":
+        \"ABNB\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ABNB\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        2021\",\n    \"addedSecurity\": \"Lucid Group Inc\",\n    \"removedTicker\":
+        \"CHKP\",\n    \"removedSecurity\": \"Check Point Software Technologies Ltd\",\n
+        \   \"date\": \"2021-12-20\",\n    \"symbol\": \"LCID\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"LCID\"\n  },\n  {\n    \"dateAdded\": \"December 20, 2021\",\n    \"addedSecurity\":
+        \"Palo Alto Networks Inc\",\n    \"removedTicker\": \"CERN\",\n    \"removedSecurity\":
+        \"Cerner Corp\",\n    \"date\": \"2021-12-20\",\n    \"symbol\": \"PANW\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"PANW\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        2021\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"FOX\",\n    \"removedSecurity\":
+        \"Fox Corporation Class B\",\n    \"date\": \"2021-12-20\",\n    \"symbol\":
+        \"FOX\",\n    \"reason\": \"Annual index reconstitution.\",\n    \"changeType\":
+        \"removal\",\n    \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"August
+        26, 2021\",\n    \"addedSecurity\": \"CrowdStrike Holdings Inc\",\n    \"removedTicker\":
+        \"MXIM\",\n    \"removedSecurity\": \"Maxim Integrated Products Inc\",\n    \"date\":
+        \"2021-08-26\",\n    \"symbol\": \"CRWD\",\n    \"reason\": \"Maxim Integrated
+        Products was acquired by Analog Devices.\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CRWD\"\n  },\n  {\n    \"dateAdded\": \"July 21, 2021\",\n
+        \   \"addedSecurity\": \"Honeywell International Inc\",\n    \"removedTicker\":
+        \"ALXN\",\n    \"removedSecurity\": \"Alexion Pharmaceuticals Inc\",\n    \"date\":
+        \"2021-07-21\",\n    \"symbol\": \"HON\",\n    \"reason\": \"Alexion Pharmaceuticals
+        was acquired by AstraZeneca.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"HON\"\n  },\n  {\n    \"dateAdded\": \"December 21, 2020\",\n    \"addedSecurity\":
+        \"Okta Inc\",\n    \"removedTicker\": \"LBTYA\",\n    \"removedSecurity\":
+        \"Liberty Global Plc Class A\",\n    \"date\": \"2020-12-21\",\n    \"symbol\":
+        \"OKTA\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"OKTA\"\n  },\n  {\n    \"dateAdded\": \"December 21,
+        2020\",\n    \"addedSecurity\": \"Peloton Interactive, Inc\",\n    \"removedTicker\":
+        \"TTWO\",\n    \"removedSecurity\": \"Take-Two Interactive\",\n    \"date\":
+        \"2020-12-21\",\n    \"symbol\": \"PTON\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"PTON\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 21, 2020\",\n    \"addedSecurity\": \"\",\n
+        \   \"removedTicker\": \"LBTYK\",\n    \"removedSecurity\": \"Liberty Global
+        Plc Class C\",\n    \"date\": \"2020-12-21\",\n    \"symbol\": \"LBTYK\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"December 21, 2020\",\n
+        \   \"addedSecurity\": \"Match Group, Inc\",\n    \"removedTicker\": \"EXPE\",\n
+        \   \"removedSecurity\": \"Expedia Inc\",\n    \"date\": \"2020-12-21\",\n
+        \   \"symbol\": \"MTCH\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"MTCH\"\n  },\n  {\n    \"dateAdded\":
+        \"December 21, 2020\",\n    \"addedSecurity\": \"Atlassian Corporation PLC\",\n
+        \   \"removedTicker\": \"ULTA\",\n    \"removedSecurity\": \"Ulta Salon Cosmetics
+        and Fragrance Inc\",\n    \"date\": \"2020-12-21\",\n    \"symbol\": \"TEAM\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"TEAM\"\n  },\n  {\n    \"dateAdded\": \"December 21,
+        2020\",\n    \"addedSecurity\": \"Marvell Technology Group Ltd\",\n    \"removedTicker\":
+        \"CTXS\",\n    \"removedSecurity\": \"Citrix Systems Inc\",\n    \"date\":
+        \"2020-12-21\",\n    \"symbol\": \"MRVL\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MRVL\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 21, 2020\",\n    \"addedSecurity\": \"American
+        Electric Power Company Inc\",\n    \"removedTicker\": \"BMRN\",\n    \"removedSecurity\":
+        \"Biomarin Pharmaceutical Inc\",\n    \"date\": \"2020-12-21\",\n    \"symbol\":
+        \"AEP\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"AEP\"\n  },\n  {\n    \"dateAdded\": \"October 19,
+        2020\",\n    \"addedSecurity\": \"Keurig Dr Pepper Inc\",\n    \"removedTicker\":
+        \"WDC\",\n    \"removedSecurity\": \"Western Digital Corp\",\n    \"date\":
+        \"2020-10-19\",\n    \"symbol\": \"KDP\",\n    \"reason\": \"Western Digital
+        did not meet the minimum monthly weight requirement.\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"KDP\"\n  },\n  {\n    \"dateAdded\":
+        \"August 24, 2020\",\n    \"addedSecurity\": \"Pinduoduo Inc.\",\n    \"removedTicker\":
+        \"NTAP\",\n    \"removedSecurity\": \"NetApp Inc\",\n    \"date\": \"2020-08-24\",\n
+        \   \"symbol\": \"PDD\",\n    \"reason\": \"NetApp did not meet the minimum
+        monthly weight requirement.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"PDD\"\n  },\n  {\n    \"dateAdded\": \"July 20, 2020\",\n    \"addedSecurity\":
+        \"Moderna Inc\",\n    \"removedTicker\": \"CSGP\",\n    \"removedSecurity\":
+        \"CoStar Group\",\n    \"date\": \"2020-07-20\",\n    \"symbol\": \"MRNA\",\n
+        \   \"reason\": \"CoStar did not meet the minimum monthly weight requirement.\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MRNA\"\n  },\n
+        \ {\n    \"dateAdded\": \"June 22, 2020\",\n    \"addedSecurity\": \"DocuSign
+        Inc\",\n    \"removedTicker\": \"UAL\",\n    \"removedSecurity\": \"United
+        Continental Holdings Inc\",\n    \"date\": \"2020-06-22\",\n    \"symbol\":
+        \"DOCU\",\n    \"reason\": \"United Airlines did not meet the minimum monthly
+        weight requirement.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"DOCU\"\n  },\n  {\n    \"dateAdded\": \"April 30, 2020\",\n    \"addedSecurity\":
+        \"Zoom Video Communications Inc\",\n    \"removedTicker\": \"WLTW\",\n    \"removedSecurity\":
+        \"Willis Towers Watson\",\n    \"date\": \"2020-04-30\",\n    \"symbol\":
+        \"ZM\",\n    \"reason\": \"Willis Towers Watson did not meet the minimum monthly
+        weight requirement.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"ZM\"\n  },\n  {\n    \"dateAdded\": \"April 20, 2020\",\n    \"addedSecurity\":
+        \"DexCom Inc\",\n    \"removedTicker\": \"AAL\",\n    \"removedSecurity\":
+        \"American Airlines Group Inc\",\n    \"date\": \"2020-04-20\",\n    \"symbol\":
+        \"DXCM\",\n    \"reason\": \"American Airlines did not meet the minimum monthly
+        weight requirement.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"DXCM\"\n  },\n  {\n    \"dateAdded\": \"December 23, 2019\",\n    \"addedSecurity\":
+        \"Copart Inc\",\n    \"removedTicker\": \"VTRS\",\n    \"removedSecurity\":
+        \"Viatris Inc\",\n    \"date\": \"2019-12-23\",\n    \"symbol\": \"CPRT\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CPRT\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        2019\",\n    \"addedSecurity\": \"ANSYS Inc\",\n    \"removedTicker\": \"JBHT\",\n
+        \   \"removedSecurity\": \"J. B. Hunt Transport Services Inc\",\n    \"date\":
+        \"2019-12-23\",\n    \"symbol\": \"ANSS\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"ANSS\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 23, 2019\",\n    \"addedSecurity\": \"CoStar
+        Group\",\n    \"removedTicker\": \"HSIC\",\n    \"removedSecurity\": \"Henry
+        Schein Inc\",\n    \"date\": \"2019-12-23\",\n    \"symbol\": \"CSGP\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CSGP\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        2019\",\n    \"addedSecurity\": \"Splunk Inc\",\n    \"removedTicker\": \"HAS\",\n
+        \   \"removedSecurity\": \"Hasbro Inc\",\n    \"date\": \"2019-12-23\",\n
+        \   \"symbol\": \"SPLK\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"SPLK\"\n  },\n  {\n    \"dateAdded\":
+        \"December 23, 2019\",\n    \"addedSecurity\": \"CDW Corp\",\n    \"removedTicker\":
+        \"NLOK\",\n    \"removedSecurity\": \"NortonLifeLock Inc\",\n    \"date\":
+        \"2019-12-23\",\n    \"symbol\": \"CDW\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"CDW\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 23, 2019\",\n    \"addedSecurity\": \"Seagen
+        Inc\",\n    \"removedTicker\": \"WYNN\",\n    \"removedSecurity\": \"Wynn
+        Resorts Ltd\",\n    \"date\": \"2019-12-23\",\n    \"symbol\": \"SGEN\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SGEN\"\n  },\n  {\n    \"dateAdded\": \"November 21,
+        2019\",\n    \"addedSecurity\": \"Exelon Corp\",\n    \"removedTicker\": \"CELG\",\n
+        \   \"removedSecurity\": \"Celgene Corp\",\n    \"date\": \"2019-11-21\",\n
+        \   \"symbol\": \"EXC\",\n    \"reason\": \"Celgene was acquired by Bristol
+        Myers Squibb.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"EXC\"\n  },\n  {\n    \"dateAdded\": \"December 24, 2018\",\n    \"addedSecurity\":
+        \"Lululemon Athletica Inc\",\n    \"removedTicker\": \"HOLX\",\n    \"removedSecurity\":
+        \"Hologic Inc\",\n    \"date\": \"2018-12-24\",\n    \"symbol\": \"LULU\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"LULU\"\n  },\n  {\n    \"dateAdded\": \"December 24,
+        2018\",\n    \"addedSecurity\": \"United Continental Holdings Inc\",\n    \"removedTicker\":
+        \"SHPG\",\n    \"removedSecurity\": \"Shire PLC\",\n    \"date\": \"2018-12-24\",\n
+        \   \"symbol\": \"UAL\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"UAL\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2018\",\n    \"addedSecurity\": \"Verisign Inc\",\n    \"removedTicker\":
+        \"STX\",\n    \"removedSecurity\": \"Seagate Technology plc\",\n    \"date\":
+        \"2018-12-24\",\n    \"symbol\": \"VRSN\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"VRSN\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 24, 2018\",\n    \"addedSecurity\": \"Advanced
+        Micro Devices Inc\",\n    \"removedTicker\": \"ESRX\",\n    \"removedSecurity\":
+        \"Express Scripts Holding Co\",\n    \"date\": \"2018-12-24\",\n    \"symbol\":
+        \"AMD\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"AMD\"\n  },\n  {\n    \"dateAdded\": \"December 24,
+        2018\",\n    \"addedSecurity\": \"Willis Towers Watson\",\n    \"removedTicker\":
+        \"VOD\",\n    \"removedSecurity\": \"Vodafone Group plc\",\n    \"date\":
+        \"2018-12-24\",\n    \"symbol\": \"WLTW\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"WLTW\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 24, 2018\",\n    \"addedSecurity\": \"NetApp
+        Inc\",\n    \"removedTicker\": \"QRTEA\",\n    \"removedSecurity\": \"Liberty
+        Interactive Corp Series A\",\n    \"date\": \"2018-12-24\",\n    \"symbol\":
+        \"NTAP\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"NTAP\"\n  },\n  {\n    \"dateAdded\": \"November 19,
+        2018\",\n    \"addedSecurity\": \"Xcel Energy Inc\",\n    \"removedTicker\":
+        \"XRAY\",\n    \"removedSecurity\": \"Dentsply Sirona Inc\",\n    \"date\":
+        \"2018-11-19\",\n    \"symbol\": \"XEL\",\n    \"reason\": \"Dentsply Sirona
+        did not meet the minimum monthly weight requirement.\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"XEL\"\n  },\n  {\n    \"dateAdded\":
+        \"November 5, 2018\",\n    \"addedSecurity\": \"NXP Semiconductors NV\",\n
+        \   \"removedTicker\": \"CA\",\n    \"removedSecurity\": \"CA Inc\",\n    \"date\":
+        \"2018-11-05\",\n    \"symbol\": \"NXPI\",\n    \"reason\": \"NXP Semiconductors
+        rejoined the index following its failed acquisition by Qualcomm. CA Inc. merged
+        with Broadcom.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"NXPI\"\n  },\n  {\n    \"dateAdded\": \"July 23, 2018\",\n    \"addedSecurity\":
+        \"PepsiCo Inc\",\n    \"removedTicker\": \"DISH\",\n    \"removedSecurity\":
+        \"DISH Network Corp\",\n    \"date\": \"2018-07-23\",\n    \"symbol\": \"PEP\",\n
+        \   \"reason\": \"Dish Network did not meet the minimum monthly weight requirement.\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"PEP\"\n  },\n
+        \ {\n    \"dateAdded\": \"March 8, 2018\",\n    \"addedSecurity\": \"\",\n
+        \   \"removedTicker\": \"LVNTA\",\n    \"removedSecurity\": \"Liberty Ventures\",\n
+        \   \"date\": \"2018-03-08\",\n    \"symbol\": \"LVNTA\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"December 18, 2017\",\n    \"addedSecurity\":
+        \"Workday Inc Class A\",\n    \"removedTicker\": \"VIAB\",\n    \"removedSecurity\":
+        \"Viacom Inc Class A\",\n    \"date\": \"2017-12-18\",\n    \"symbol\": \"WDAY\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"WDAY\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        2017\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"TSCO\",\n
+        \   \"removedSecurity\": \"Tractor Supply Co\",\n    \"date\": \"2017-12-18\",\n
+        \   \"symbol\": \"TTWO\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"TTWO\"\n  },\n  {\n    \"dateAdded\":
+        \"December 18, 2017\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\":
+        \"DISCK\",\n    \"removedSecurity\": \"Discovery Communications Inc Series
+        C\",\n    \"date\": \"2017-12-18\",\n    \"symbol\": \"DISCK\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"December 18, 2017\",\n    \"addedSecurity\":
+        \"Synopsys Inc\",\n    \"removedTicker\": \"NCLH\",\n    \"removedSecurity\":
+        \"Norwegian Cruise Line Holdings Ltd\",\n    \"date\": \"2017-12-18\",\n    \"symbol\":
+        \"SNPS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SNPS\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        2017\",\n    \"addedSecurity\": \"ASML Holding NV\",\n    \"removedTicker\":
+        \"DISCA\",\n    \"removedSecurity\": \"Discovery Communications Inc Series
+        A\",\n    \"date\": \"2017-12-18\",\n    \"symbol\": \"ASML\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"ASML\"\n  },\n  {\n    \"dateAdded\": \"December 18, 2017\",\n    \"addedSecurity\":
+        \"Cadence Design Systems Inc\",\n    \"removedTicker\": \"AKAM\",\n    \"removedSecurity\":
+        \"Akamai Technologies Inc\",\n    \"date\": \"2017-12-18\",\n    \"symbol\":
+        \"CDNS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CDNS\"\n  },\n  {\n    \"dateAdded\": \"October 23,
+        2017\",\n    \"addedSecurity\": \"Align Technology Inc\",\n    \"removedTicker\":
+        \"MAT\",\n    \"removedSecurity\": \"Mattel Inc\",\n    \"date\": \"2017-10-23\",\n
+        \   \"symbol\": \"ALGN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ALGN\"\n  },\n  {\n    \"dateAdded\":
+        \"June 19, 2017\",\n    \"addedSecurity\": \"MercadoLibre Inc\",\n    \"removedTicker\":
+        \"YHOO\",\n    \"removedSecurity\": \"Yahoo! Inc\",\n    \"date\": \"2017-06-19\",\n
+        \   \"symbol\": \"MELI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"MELI\"\n  },\n  {\n    \"dateAdded\":
+        \"April 24, 2017\",\n    \"addedSecurity\": \"Wynn Resorts Ltd\",\n    \"removedTicker\":
+        \"TRIP\",\n    \"removedSecurity\": \"TripAdvisor Inc\",\n    \"date\": \"2017-04-24\",\n
+        \   \"symbol\": \"WYNN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"WYNN\"\n  },\n  {\n    \"dateAdded\":
+        \"March 20, 2017\",\n    \"addedSecurity\": \"IDEXX Laboratories Inc\",\n
+        \   \"removedTicker\": \"SBAC\",\n    \"removedSecurity\": \"SBA Comm's Corp\",\n
+        \   \"date\": \"2017-03-20\",\n    \"symbol\": \"IDXX\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"IDXX\"\n  },\n  {\n    \"dateAdded\": \"February 7, 2017\",\n    \"addedSecurity\":
+        \"J. B. Hunt Transport Services Inc\",\n    \"removedTicker\": \"NXPI\",\n
+        \   \"removedSecurity\": \"NXP Semiconductors NV\",\n    \"date\": \"2017-02-07\",\n
+        \   \"symbol\": \"JBHT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"JBHT\"\n  },\n  {\n    \"dateAdded\":
+        \"December 19, 2016\",\n    \"addedSecurity\": \"KLA-Tencor\",\n    \"removedTicker\":
+        \"BBBY\",\n    \"removedSecurity\": \"Bed Bath & Beyond Inc\",\n    \"date\":
+        \"2016-12-19\",\n    \"symbol\": \"KLAC\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"KLAC\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 19, 2016\",\n    \"addedSecurity\": \"Hasbro
+        Inc\",\n    \"removedTicker\": \"SRCL\",\n    \"removedSecurity\": \"Stericycle
+        Inc\",\n    \"date\": \"2016-12-19\",\n    \"symbol\": \"HAS\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"HAS\"\n  },\n  {\n    \"dateAdded\": \"December 19, 2016\",\n    \"addedSecurity\":
+        \"Cintas Corp\",\n    \"removedTicker\": \"WFM\",\n    \"removedSecurity\":
+        \"Whole Foods Market Inc\",\n    \"date\": \"2016-12-19\",\n    \"symbol\":
+        \"CTAS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CTAS\"\n  },\n  {\n    \"dateAdded\": \"December 19,
+        2016\",\n    \"addedSecurity\": \"Hologic Inc\",\n    \"removedTicker\": \"NTAP\",\n
+        \   \"removedSecurity\": \"NetApp Inc\",\n    \"date\": \"2016-12-19\",\n
+        \   \"symbol\": \"HOLX\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"HOLX\"\n  },\n  {\n    \"dateAdded\":
+        \"October 19, 2016\",\n    \"addedSecurity\": \"Shire PLC\",\n    \"removedTicker\":
+        \"LLTC\",\n    \"removedSecurity\": \"Linear Technology Corp\",\n    \"date\":
+        \"2016-10-19\",\n    \"symbol\": \"SHPG\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"SHPG\"\n  },\n
+        \ {\n    \"dateAdded\": \"July 18, 2016\",\n    \"addedSecurity\": \"Microchip
+        Technology Inc\",\n    \"removedTicker\": \"ENDP\",\n    \"removedSecurity\":
+        \"Endo Int'l plc\",\n    \"date\": \"2016-07-18\",\n    \"symbol\": \"MCHP\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MCHP\"\n  },\n  {\n    \"dateAdded\": \"June 20, 2016\",\n
+        \   \"addedSecurity\": \"\",\n    \"removedTicker\": \"BATRK\",\n    \"removedSecurity\":
+        \"Liberty Braves Group Series C\",\n    \"date\": \"2016-06-20\",\n    \"symbol\":
+        \"BATRK\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"June 20, 2016\",\n
+        \   \"addedSecurity\": \"Dentsply Sirona Inc\",\n    \"removedTicker\": \"BATRA\",\n
+        \   \"removedSecurity\": \"Liberty Braves Group Series A\",\n    \"date\":
+        \"2016-06-20\",\n    \"symbol\": \"XRAY\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"XRAY\"\n  },\n
+        \ {\n    \"dateAdded\": \"June 20, 2016\",\n    \"addedSecurity\": \"\",\n
+        \   \"removedTicker\": \"LMCK\",\n    \"removedSecurity\": \"Liberty Media
+        Class C\",\n    \"date\": \"2016-06-20\",\n    \"symbol\": \"LMCK\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"June 20, 2016\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"LMCA\",\n    \"removedSecurity\": \"Liberty
+        Media Class A\",\n    \"date\": \"2016-06-20\",\n    \"symbol\": \"LMCA\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"April 18, 2016\",\n
+        \   \"addedSecurity\": \"Liberty Braves Group Series A\",\n    \"removedTicker\":
+        \"\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2016-04-18\",\n    \"symbol\":
+        \"BATRA\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n
+        \   \"addedTicker\": \"BATRA\"\n  },\n  {\n    \"dateAdded\": \"April 18,
+        2016\",\n    \"addedSecurity\": \"Liberty Braves Group Series C\",\n    \"removedTicker\":
+        \"\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2016-04-18\",\n    \"symbol\":
+        \"BATRK\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n
+        \   \"addedTicker\": \"BATRK\"\n  },\n  {\n    \"dateAdded\": \"March 16,
+        2016\",\n    \"addedSecurity\": \"NetEase Inc\",\n    \"removedTicker\": \"SNDK\",\n
+        \   \"removedSecurity\": \"SanDisk Corp\",\n    \"date\": \"2016-03-16\",\n
+        \   \"symbol\": \"NTES\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"NTES\"\n  },\n  {\n    \"dateAdded\":
+        \"February 22, 2016\",\n    \"addedSecurity\": \"CSX Corp\",\n    \"removedTicker\":
+        \"KLAC\",\n    \"removedSecurity\": \"KLA-Tencor\",\n    \"date\": \"2016-02-22\",\n
+        \   \"symbol\": \"CSX\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"CSX\"\n  },\n  {\n    \"dateAdded\":
+        \"December 21, 2015\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\":
+        \"VEON\",\n    \"removedSecurity\": \"VEON Ltd\",\n    \"date\": \"2015-12-21\",\n
+        \   \"symbol\": \"TMUS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"TMUS\"\n  },\n  {\n    \"dateAdded\":
+        \"December 21, 2015\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\":
+        \"LILAK\",\n    \"removedSecurity\": \"Liberty Global plc LiLAC Class C\",\n
+        \   \"date\": \"2015-12-21\",\n    \"symbol\": \"LILAK\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"December 21, 2015\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"LILA\",\n    \"removedSecurity\": \"Liberty
+        Global plc LiLAC Class A\",\n    \"date\": \"2015-12-21\",\n    \"symbol\":
+        \"LILA\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"December 21, 2015\",\n
+        \   \"addedSecurity\": \"Trip.com Group\",\n    \"removedTicker\": \"CHRW\",\n
+        \   \"removedSecurity\": \"C.H. Robinson Worldwide Inc\",\n    \"date\": \"2015-12-21\",\n
+        \   \"symbol\": \"TCOM\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"TCOM\"\n  },\n  {\n    \"dateAdded\":
+        \"December 21, 2015\",\n    \"addedSecurity\": \"Endo Int'l plc\",\n    \"removedTicker\":
+        \"EXPD\",\n    \"removedSecurity\": \"Expeditors Int'l of Washington Inc\",\n
+        \   \"date\": \"2015-12-21\",\n    \"symbol\": \"ENDP\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"ENDP\"\n  },\n  {\n    \"dateAdded\": \"December 21, 2015\",\n    \"addedSecurity\":
+        \"Expedia Inc\",\n    \"removedTicker\": \"GRMN\",\n    \"removedSecurity\":
+        \"Garmin Ltd\",\n    \"date\": \"2015-12-21\",\n    \"symbol\": \"EXPE\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"EXPE\"\n  },\n  {\n    \"dateAdded\": \"December 21,
+        2015\",\n    \"addedSecurity\": \"Maxim Integrated Products Inc\",\n    \"removedTicker\":
+        \"GMCR\",\n    \"removedSecurity\": \"Keurig Green Mountain Inc\",\n    \"date\":
+        \"2015-12-21\",\n    \"symbol\": \"MXIM\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MXIM\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 21, 2015\",\n    \"addedSecurity\": \"Norwegian
+        Cruise Line Holdings Ltd\",\n    \"removedTicker\": \"SPLS\",\n    \"removedSecurity\":
+        \"Staples Inc\",\n    \"date\": \"2015-12-21\",\n    \"symbol\": \"NCLH\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"NCLH\"\n  },\n  {\n    \"dateAdded\": \"December 21,
+        2015\",\n    \"addedSecurity\": \"Ulta Salon Cosmetics and Fragrance Inc\",\n
+        \   \"removedTicker\": \"WYNN\",\n    \"removedSecurity\": \"Wynn Resorts
+        Ltd\",\n    \"date\": \"2015-12-21\",\n    \"symbol\": \"ULTA\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"ULTA\"\n  },\n  {\n    \"dateAdded\": \"December 15, 2015\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"CMCSK\",\n    \"removedSecurity\": \"Comcast
+        Corp Class A Special\",\n    \"date\": \"2015-12-15\",\n    \"symbol\": \"CMCSK\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"November 11, 2015\",\n
+        \   \"addedSecurity\": \"PayPal Holdings Inc\",\n    \"removedTicker\": \"BRCM\",\n
+        \   \"removedSecurity\": \"Broadcom Corp\",\n    \"date\": \"2015-11-11\",\n
+        \   \"symbol\": \"PYPL\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"PYPL\"\n  },\n  {\n    \"dateAdded\":
+        \"October 7, 2015\",\n    \"addedSecurity\": \"Incyte Corp\",\n    \"removedTicker\":
+        \"ALTR\",\n    \"removedSecurity\": \"Altera Corp.\",\n    \"date\": \"2015-10-07\",\n
+        \   \"symbol\": \"INCY\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"INCY\"\n  },\n  {\n    \"dateAdded\":
+        \"August 3, 2015\",\n    \"addedSecurity\": \"Skyworks Solutions Inc\",\n
+        \   \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n    \"date\":
+        \"2015-08-03\",\n    \"symbol\": \"SWKS\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"addition\",\n    \"addedTicker\": \"SWKS\"\n  },\n  {\n
+        \   \"dateAdded\": \"July 31, 2015\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\":
+        \"SIAL\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2015-07-31\",\n
+        \   \"symbol\": \"SIAL\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"removal\",\n    \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"July
+        29, 2015\",\n    \"addedSecurity\": \"JD.com\",\n    \"removedTicker\": \"CTRX\",\n
+        \   \"removedSecurity\": \"Catamaran Corp.\",\n    \"date\": \"2015-07-29\",\n
+        \   \"symbol\": \"JD\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"JD\"\n  },\n  {\n    \"dateAdded\":
+        \"July 27, 2015\",\n    \"addedSecurity\": \"Biomarin Pharmaceutical Inc\",\n
+        \   \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n    \"date\":
+        \"2015-07-27\",\n    \"symbol\": \"BMRN\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"addition\",\n    \"addedTicker\": \"BMRN\"\n  },\n  {\n
+        \   \"dateAdded\": \"July 24, 2015\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\":
+        \"CTRX\",\n    \"removedSecurity\": \"Catamaran Corp.\",\n    \"date\": \"2015-07-24\",\n
+        \   \"symbol\": \"CTRX\",\n    \"reason\": \"Catamaran Corporation went private.\",\n
+        \   \"changeType\": \"removal\",\n    \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\":
+        \"July 24, 2015\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"DTV\",\n
+        \   \"removedSecurity\": \"DIRECTV\",\n    \"date\": \"2015-07-24\",\n    \"symbol\":
+        \"DTV\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"July 6, 2015\",\n
+        \   \"addedSecurity\": \"Kraft Heinz Co\",\n    \"removedTicker\": \"KRFT\",\n
+        \   \"removedSecurity\": \"Kraft Foods\",\n    \"date\": \"2015-07-06\",\n
+        \   \"symbol\": \"KHC\",\n    \"reason\": \"Kraft Foods merged with Heinz,
+        becoming Kraft Heinz\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"KHC\"\n  },\n  {\n    \"dateAdded\": \"July 1, 2015\",\n    \"addedSecurity\":
+        \"Liberty Global plc LiLAC Class A\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2015-07-01\",\n    \"symbol\": \"LILA\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"LILA\"\n  },\n  {\n    \"dateAdded\": \"July 1, 2015\",\n    \"addedSecurity\":
+        \"Liberty Global plc LiLAC Class C\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2015-07-01\",\n    \"symbol\": \"LILAK\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"LILAK\"\n  },\n  {\n    \"dateAdded\": \"March 23, 2015\",\n    \"addedSecurity\":
+        \"Walgreens Boots Alliance Inc\",\n    \"removedTicker\": \"EQIX\",\n    \"removedSecurity\":
+        \"Equinix Inc\",\n    \"date\": \"2015-03-23\",\n    \"symbol\": \"WBA\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"WBA\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2014\",\n    \"addedSecurity\": \"Discovery Communications Series C\",\n    \"removedTicker\":
+        \"\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2014-12-22\",\n    \"symbol\":
+        \"DISCK\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n
+        \   \"addedTicker\": \"DISCK\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2014\",\n    \"addedSecurity\": \"Liberty Global plc Class C\",\n    \"removedTicker\":
+        \"\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2014-12-22\",\n    \"symbol\":
+        \"LBTYK\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n
+        \   \"addedTicker\": \"LBTYK\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2014\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2014-12-22\",\n    \"symbol\": \"FOX\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"FOX\"\n  },\n  {\n    \"dateAdded\": \"December 22, 2014\",\n    \"addedSecurity\":
+        \"Comcast Corp. Class A Special\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2014-12-22\",\n    \"symbol\": \"CMCSK\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"CMCSK\"\n  },\n  {\n    \"dateAdded\": \"December 22, 2014\",\n    \"addedSecurity\":
+        \"Lam Research Corp\",\n    \"removedTicker\": \"MXIM\",\n    \"removedSecurity\":
+        \"Maxim Integrated Products Inc\",\n    \"date\": \"2014-12-22\",\n    \"symbol\":
+        \"LRCX\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"LRCX\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2014\",\n    \"addedSecurity\": \"Electronic Arts Inc\",\n    \"removedTicker\":
+        \"FFIV\",\n    \"removedSecurity\": \"F5 Networks Inc\",\n    \"date\": \"2014-12-22\",\n
+        \   \"symbol\": \"EA\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"EA\"\n  },\n  {\n    \"dateAdded\":
+        \"December 22, 2014\",\n    \"addedSecurity\": \"American Airlines Group Inc\",\n
+        \   \"removedTicker\": \"EXPE\",\n    \"removedSecurity\": \"Expedia Inc\",\n
+        \   \"date\": \"2014-12-22\",\n    \"symbol\": \"AAL\",\n    \"reason\": \"Annual
+        Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"AAL\"\n  },\n  {\n    \"dateAdded\": \"December 22, 2014\",\n    \"addedSecurity\":
+        \"Liberty Media C\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2014-12-22\",\n    \"symbol\": \"LMCK\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"LMCK\"\n  },\n  {\n    \"dateAdded\": \"November 6, 2014\",\n    \"addedSecurity\":
+        \"Liberty Ventures\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2014-11-06\",\n    \"symbol\": \"LVNTA\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"LVNTA\"\n  },\n  {\n    \"dateAdded\": \"April 3, 2014\",\n    \"addedSecurity\":
+        \"Alphabet Inc. C Class\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2014-04-03\",\n    \"symbol\": \"GOOG\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"GOOG\"\n  },\n  {\n    \"dateAdded\": \"December 23, 2013\",\n    \"addedSecurity\":
+        \"Illumina Inc\",\n    \"removedTicker\": \"MCHP\",\n    \"removedSecurity\":
+        \"Microchip Technology Inc\",\n    \"date\": \"2013-12-23\",\n    \"symbol\":
+        \"ILMN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ILMN\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        2013\",\n    \"addedSecurity\": \"NXP Semiconductors NV\",\n    \"removedTicker\":
+        \"NUAN\",\n    \"removedSecurity\": \"Nuance Comm's Inc\",\n    \"date\":
+        \"2013-12-23\",\n    \"symbol\": \"NXPI\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"NXPI\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 23, 2013\",\n    \"addedSecurity\": \"Tractor
+        Supply Co\",\n    \"removedTicker\": \"XRAY\",\n    \"removedSecurity\": \"Dentsply
+        Sirona Inc\",\n    \"date\": \"2013-12-23\",\n    \"symbol\": \"TSCO\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"TSCO\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        2013\",\n    \"addedSecurity\": \"TripAdvisor Inc\",\n    \"removedTicker\":
+        \"SHLD\",\n    \"removedSecurity\": \"Sears Holdings Corp\",\n    \"date\":
+        \"2013-12-23\",\n    \"symbol\": \"TRIP\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"TRIP\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 23, 2013\",\n    \"addedSecurity\": \"DISH
+        Network Corp\",\n    \"removedTicker\": \"FOSL\",\n    \"removedSecurity\":
+        \"Fossil Group\",\n    \"date\": \"2013-12-23\",\n    \"symbol\": \"DISH\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"DISH\"\n  },\n  {\n    \"dateAdded\": \"November 18,
+        2013\",\n    \"addedSecurity\": \"Marriott International Inc\",\n    \"removedTicker\":
+        \"GOLD\",\n    \"removedSecurity\": \"Randgold Resources\",\n    \"date\":
+        \"2013-11-18\",\n    \"symbol\": \"MAR\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MAR\"\n  },\n
+        \ {\n    \"dateAdded\": \"October 29, 2013\",\n    \"addedSecurity\": \"VEON
+        Ltd\",\n    \"removedTicker\": \"DELL\",\n    \"removedSecurity\": \"Dell,
+        Inc.\",\n    \"date\": \"2013-10-29\",\n    \"symbol\": \"VEON\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"VEON\"\n  },\n  {\n    \"dateAdded\": \"August 22, 2013\",\n    \"addedSecurity\":
+        \"Keurig Green Mountain Inc\",\n    \"removedTicker\": \"LIFE\",\n    \"removedSecurity\":
+        \"Life Technologies\",\n    \"date\": \"2013-08-22\",\n    \"symbol\": \"GMCR\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"GMCR\"\n  },\n  {\n    \"dateAdded\": \"July 25, 2013\",\n
+        \   \"addedSecurity\": \"Charter Communications Inc\",\n    \"removedTicker\":
+        \"BMC\",\n    \"removedSecurity\": \"BMC Software Inc\",\n    \"date\": \"2013-07-25\",\n
+        \   \"symbol\": \"CHTR\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"CHTR\"\n  },\n  {\n    \"dateAdded\":
+        \"July 15, 2013\",\n    \"addedSecurity\": \"Tesla Inc\",\n    \"removedTicker\":
+        \"ORCL\",\n    \"removedSecurity\": \"Oracle Corp\",\n    \"date\": \"2013-07-15\",\n
+        \   \"symbol\": \"TSLA\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"TSLA\"\n  },\n  {\n    \"dateAdded\":
+        \"June 6, 2013\",\n    \"addedSecurity\": \"Netflix Inc\",\n    \"removedTicker\":
+        \"PRGO\",\n    \"removedSecurity\": \"Perrigo Company Plc\",\n    \"date\":
+        \"2013-06-06\",\n    \"symbol\": \"NFLX\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"NFLX\"\n  },\n
+        \ {\n    \"dateAdded\": \"June 5, 2013\",\n    \"addedSecurity\": \"Liberty
+        Media Class A\",\n    \"removedTicker\": \"VMED\",\n    \"removedSecurity\":
+        \"Virgin Media Inc\",\n    \"date\": \"2013-06-05\",\n    \"symbol\": \"LMCA\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"LMCA\"\n  },\n  {\n    \"dateAdded\": \"March 18, 2013\",\n
+        \   \"addedSecurity\": \"Kraft Foods Group\",\n    \"removedTicker\": \"STRZA\",\n
+        \   \"removedSecurity\": \"Starz Series\",\n    \"date\": \"2013-03-18\",\n
+        \   \"symbol\": \"KRFT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"KRFT\"\n  },\n  {\n    \"dateAdded\":
+        \"January 15, 2013\",\n    \"addedSecurity\": \"Starz Series\",\n    \"removedTicker\":
+        \"LMCA\",\n    \"removedSecurity\": \"Liberty Media Class A\",\n    \"date\":
+        \"2013-01-15\",\n    \"symbol\": \"STRZA\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"STRZA\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 24, 2012\",\n    \"addedSecurity\": \"SBA
+        Comm's Corp\",\n    \"removedTicker\": \"BB\",\n    \"removedSecurity\": \"BlackBerry
+        Ltd\",\n    \"date\": \"2012-12-24\",\n    \"symbol\": \"SBAC\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"SBAC\"\n  },\n  {\n    \"dateAdded\": \"December 24, 2012\",\n    \"addedSecurity\":
+        \"Western Digital Corp\",\n    \"removedTicker\": \"WCRX\",\n    \"removedSecurity\":
+        \"Warner Chilcott PLC\",\n    \"date\": \"2012-12-24\",\n    \"symbol\": \"WDC\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"WDC\"\n  },\n  {\n    \"dateAdded\": \"December 24,
+        2012\",\n    \"addedSecurity\": \"Analog Devices Inc\",\n    \"removedTicker\":
+        \"APOL\",\n    \"removedSecurity\": \"Apollo Education Group\",\n    \"date\":
+        \"2012-12-24\",\n    \"symbol\": \"ADI\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"ADI\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 24, 2012\",\n    \"addedSecurity\": \"Catamaran
+        Corp.\",\n    \"removedTicker\": \"EA\",\n    \"removedSecurity\": \"Electronic
+        Arts Inc\",\n    \"date\": \"2012-12-24\",\n    \"symbol\": \"CTRX\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"CTRX\"\n  },\n  {\n    \"dateAdded\": \"December 24, 2012\",\n    \"addedSecurity\":
+        \"Discovery Communications Inc Series A\",\n    \"removedTicker\": \"FLEX\",\n
+        \   \"removedSecurity\": \"Flex Ltd\",\n    \"date\": \"2012-12-24\",\n    \"symbol\":
+        \"DISCA\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"DISCA\"\n  },\n  {\n    \"dateAdded\": \"December 24,
+        2012\",\n    \"addedSecurity\": \"Equinix Inc\",\n    \"removedTicker\": \"GMCR\",\n
+        \   \"removedSecurity\": \"Keurig Green Mountain Inc\",\n    \"date\": \"2012-12-24\",\n
+        \   \"symbol\": \"EQIX\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"EQIX\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2012\",\n    \"addedSecurity\": \"Liberty Global PLC Class
+        A\",\n    \"removedTicker\": \"LRCX\",\n    \"removedSecurity\": \"Lam Research
+        Corp\",\n    \"date\": \"2012-12-24\",\n    \"symbol\": \"LBTYA\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"LBTYA\"\n  },\n  {\n    \"dateAdded\": \"December 24, 2012\",\n    \"addedSecurity\":
+        \"Liberty Media Class A\",\n    \"removedTicker\": \"MRVL\",\n    \"removedSecurity\":
+        \"Marvell Technology Group Ltd\",\n    \"date\": \"2012-12-24\",\n    \"symbol\":
+        \"LMCA\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"LMCA\"\n  },\n  {\n    \"dateAdded\": \"December 24,
+        2012\",\n    \"addedSecurity\": \"Regeneron Pharmaceuticals Inc\",\n    \"removedTicker\":
+        \"NFLX\",\n    \"removedSecurity\": \"Netflix Inc\",\n    \"date\": \"2012-12-24\",\n
+        \   \"symbol\": \"REGN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"REGN\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2012\",\n    \"addedSecurity\": \"Verisk Analytics Inc\",\n
+        \   \"removedTicker\": \"VRSN\",\n    \"removedSecurity\": \"Verisign Inc\",\n
+        \   \"date\": \"2012-12-24\",\n    \"symbol\": \"VRSK\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"VRSK\"\n  },\n  {\n    \"dateAdded\": \"December 12, 2012\",\n    \"addedSecurity\":
+        \"Meta Platforms Inc\",\n    \"removedTicker\": \"INFY\",\n    \"removedSecurity\":
+        \"Infosys Ltd\",\n    \"date\": \"2012-12-12\",\n    \"symbol\": \"META\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"META\"\n  },\n  {\n    \"dateAdded\": \"July 23, 2012\",\n
+        \   \"addedSecurity\": \"Mondelez International Inc\",\n    \"removedTicker\":
+        \"TCOM\",\n    \"removedSecurity\": \"Trip.com Group\",\n    \"date\": \"2012-07-23\",\n
+        \   \"symbol\": \"MDLZ\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"MDLZ\"\n  },\n  {\n    \"dateAdded\":
+        \"May 30, 2012\",\n    \"addedSecurity\": \"Viacom Inc Class A\",\n    \"removedTicker\":
+        \"TEVA\",\n    \"removedSecurity\": \"Teva Pharmaceutical Industries Ltd\",\n
+        \   \"date\": \"2012-05-30\",\n    \"symbol\": \"VIAB\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"VIAB\"\n  },\n  {\n    \"dateAdded\": \"April 23, 2012\",\n    \"addedSecurity\":
+        \"Texas Instruments Inc\",\n    \"removedTicker\": \"FSLR\",\n    \"removedSecurity\":
+        \"First Solar Inc\",\n    \"date\": \"2012-04-23\",\n    \"symbol\": \"TXN\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"TXN\"\n  },\n  {\n    \"dateAdded\": \"December 19,
+        2011\",\n    \"addedSecurity\": \"Nuance Comm's Inc\",\n    \"removedTicker\":
+        \"QGEN\",\n    \"removedSecurity\": \"Qiagen NV\",\n    \"date\": \"2011-12-19\",\n
+        \   \"symbol\": \"NUAN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"NUAN\"\n  },\n  {\n    \"dateAdded\":
+        \"December 19, 2011\",\n    \"addedSecurity\": \"Randgold Resources\",\n    \"removedTicker\":
+        \"URBN\",\n    \"removedSecurity\": \"Urban Outfitters Inc\",\n    \"date\":
+        \"2011-12-19\",\n    \"symbol\": \"GOLD\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"GOLD\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 19, 2011\",\n    \"addedSecurity\": \"Broadcom
+        Ltd\",\n    \"removedTicker\": \"FLIR\",\n    \"removedSecurity\": \"FLIR
+        Systems Inc\",\n    \"date\": \"2011-12-19\",\n    \"symbol\": \"AVGO\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"AVGO\"\n  },\n  {\n    \"dateAdded\": \"December 19,
+        2011\",\n    \"addedSecurity\": \"Fossil Group\",\n    \"removedTicker\":
+        \"ILMN\",\n    \"removedSecurity\": \"Illumina Inc\",\n    \"date\": \"2011-12-19\",\n
+        \   \"symbol\": \"FOSL\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"FOSL\"\n  },\n  {\n    \"dateAdded\":
+        \"December 19, 2011\",\n    \"addedSecurity\": \"Monster Beverage Corp\",\n
+        \   \"removedTicker\": \"NIHD\",\n    \"removedSecurity\": \"NII Holdings
+        Inc\",\n    \"date\": \"2011-12-19\",\n    \"symbol\": \"MNST\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"MNST\"\n  },\n  {\n    \"dateAdded\": \"December 6, 2011\",\n    \"addedSecurity\":
+        \"Perrigo Company Plc\",\n    \"removedTicker\": \"JOY\",\n    \"removedSecurity\":
+        \"Joy Global Inc\",\n    \"date\": \"2011-12-06\",\n    \"symbol\": \"PRGO\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"PRGO\"\n  },\n  {\n    \"dateAdded\": \"July 15, 2011\",\n
+        \   \"addedSecurity\": \"Sirius XM Holdings Inc\",\n    \"removedTicker\":
+        \"CEPH\",\n    \"removedSecurity\": \"Cephalon Inc\",\n    \"date\": \"2011-07-15\",\n
+        \   \"symbol\": \"SIRI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"SIRI\"\n  },\n  {\n    \"dateAdded\":
+        \"May 27, 2011\",\n    \"addedSecurity\": \"Keurig Green Mountain Inc\",\n
+        \   \"removedTicker\": \"MICC\",\n    \"removedSecurity\": \"Millicom Int'l
+        Cellular\",\n    \"date\": \"2011-05-27\",\n    \"symbol\": \"GMCR\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"GMCR\"\n  },\n  {\n    \"dateAdded\": \"May 6, 2011\",\n    \"addedSecurity\":
+        \"Alexion Pharmaceuticals Inc\",\n    \"removedTicker\": \"GENZ\",\n    \"removedSecurity\":
+        \"Genzyme Corp\",\n    \"date\": \"2011-05-06\",\n    \"symbol\": \"ALXN\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ALXN\"\n  },\n  {\n    \"dateAdded\": \"April 4, 2011\",\n
+        \   \"addedSecurity\": \"F5 Networks Inc\",\n    \"removedTicker\": \"CTAS\",\n
+        \   \"removedSecurity\": \"Cintas Corp\",\n    \"date\": \"2011-04-04\",\n
+        \   \"symbol\": \"FFIV\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"FFIV\"\n  },\n  {\n    \"dateAdded\":
+        \"December 20, 2010\",\n    \"addedSecurity\": \"Dollar Tree Inc\",\n    \"removedTicker\":
+        \"PDCO\",\n    \"removedSecurity\": \"Patterson Companies\",\n    \"date\":
+        \"2010-12-20\",\n    \"symbol\": \"DLTR\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"DLTR\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 20, 2010\",\n    \"addedSecurity\": \"Akamai
+        Technologies Inc\",\n    \"removedTicker\": \"DISH\",\n    \"removedSecurity\":
+        \"DISH Network Corp\",\n    \"date\": \"2010-12-20\",\n    \"symbol\": \"AKAM\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"AKAM\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        2010\",\n    \"addedSecurity\": \"Netflix Inc\",\n    \"removedTicker\": \"FWLT\",\n
+        \   \"removedSecurity\": \"Foster Wheeler AG\",\n    \"date\": \"2010-12-20\",\n
+        \   \"symbol\": \"NFLX\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"NFLX\"\n  },\n  {\n    \"dateAdded\":
+        \"December 20, 2010\",\n    \"addedSecurity\": \"Micron Technology Inc\",\n
+        \   \"removedTicker\": \"HOLX\",\n    \"removedSecurity\": \"Hologic Inc\",\n
+        \   \"date\": \"2010-12-20\",\n    \"symbol\": \"MU\",\n    \"reason\": \"Annual
+        Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"MU\"\n  },\n  {\n    \"dateAdded\": \"December 20, 2010\",\n    \"addedSecurity\":
+        \"Whole Foods Market Inc\",\n    \"removedTicker\": \"JBHT\",\n    \"removedSecurity\":
+        \"J. B. Hunt Transport Services Inc\",\n    \"date\": \"2010-12-20\",\n    \"symbol\":
+        \"WFM\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"WFM\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        2010\",\n    \"addedSecurity\": \"Ctrip.com International\",\n    \"removedTicker\":
+        \"LOGI\",\n    \"removedSecurity\": \"Logitech International SA\",\n    \"date\":
+        \"2010-12-20\",\n    \"symbol\": \"TCOM\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"TCOM\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 21, 2009\",\n    \"addedSecurity\": \"Qiagen
+        NV\",\n    \"removedTicker\": \"PPDI\",\n    \"removedSecurity\": \"Pharmaceutical
+        Product Development\",\n    \"date\": \"2009-12-21\",\n    \"symbol\": \"QGEN\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"QGEN\"\n  },\n  {\n    \"dateAdded\": \"December 21,
+        2009\",\n    \"addedSecurity\": \"Virgin Media Inc\",\n    \"removedTicker\":
+        \"STLD\",\n    \"removedSecurity\": \"Steel Dynamics Inc\",\n    \"date\":
+        \"2009-12-21\",\n    \"symbol\": \"VMED\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"VMED\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 21, 2009\",\n    \"addedSecurity\": \"SanDisk
+        Corp\",\n    \"removedTicker\": \"RYAAY\",\n    \"removedSecurity\": \"Ryanair
+        Holdings Plc\",\n    \"date\": \"2009-12-21\",\n    \"symbol\": \"SNDK\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SNDK\"\n  },\n  {\n    \"dateAdded\": \"December 21,
+        2009\",\n    \"addedSecurity\": \"BMC Software Inc\",\n    \"removedTicker\":
+        \"IAC\",\n    \"removedSecurity\": \"IAC/InterActiveCorp\",\n    \"date\":
+        \"2009-12-21\",\n    \"symbol\": \"BMC\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"BMC\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 21, 2009\",\n    \"addedSecurity\": \"Mattel
+        Inc\",\n    \"removedTicker\": \"MNST\",\n    \"removedSecurity\": \"Monster
+        Beverage Corp\",\n    \"date\": \"2009-12-21\",\n    \"symbol\": \"MAT\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MAT\"\n  },\n  {\n    \"dateAdded\": \"December 21,
+        2009\",\n    \"addedSecurity\": \"Vodafone Group plc\",\n    \"removedTicker\":
+        \"AKAM\",\n    \"removedSecurity\": \"Akamai Technologies Inc\",\n    \"date\":
+        \"2009-12-21\",\n    \"symbol\": \"VOD\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"VOD\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 21, 2009\",\n    \"addedSecurity\": \"Viatris
+        Inc\",\n    \"removedTicker\": \"LBTYA\",\n    \"removedSecurity\": \"Liberty
+        Global PLC Class A\",\n    \"date\": \"2009-12-21\",\n    \"symbol\": \"VTRS\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"VTRS\"\n  },\n  {\n    \"dateAdded\": \"October 29,
+        2009\",\n    \"addedSecurity\": \"Booking Holdings Inc\",\n    \"removedTicker\":
+        \"JNPR\",\n    \"removedSecurity\": \"Juniper Networks Inc\",\n    \"date\":
+        \"2009-10-29\",\n    \"symbol\": \"BKNG\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"BKNG\"\n  },\n
+        \ {\n    \"dateAdded\": \"July 17, 2009\",\n    \"addedSecurity\": \"Cerner
+        Corp\",\n    \"removedTicker\": \"JAVA\",\n    \"removedSecurity\": \"Sun
+        Microsystems\",\n    \"date\": \"2009-07-17\",\n    \"symbol\": \"CERN\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CERN\"\n  },\n  {\n    \"dateAdded\": \"June 9, 2009\",\n
+        \   \"addedSecurity\": \"Cisco\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2009-06-08\",\n    \"symbol\": \"CSCO\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"CSCO\"\n  },\n  {\n    \"dateAdded\": \"January 20, 2009\",\n    \"addedSecurity\":
+        \"21st Century Fox Class A\",\n    \"removedTicker\": \"FMCN\",\n    \"removedSecurity\":
+        \"Focus Media Holding\",\n    \"date\": \"2009-01-20\",\n    \"symbol\": \"FOXA\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"FOXA\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2008\",\n    \"addedSecurity\": \"Warner Chilcott PLC\",\n    \"removedTicker\":
+        \"WFM\",\n    \"removedSecurity\": \"Whole Foods Market Inc\",\n    \"date\":
+        \"2008-12-22\",\n    \"symbol\": \"WCRX\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"WCRX\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 22, 2008\",\n    \"addedSecurity\": \"Automatic
+        Data Processing Inc\",\n    \"removedTicker\": \"AMLN\",\n    \"removedSecurity\":
+        \"Amylin Pharmaceutical Corp\",\n    \"date\": \"2008-12-22\",\n    \"symbol\":
+        \"ADP\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ADP\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2008\",\n    \"addedSecurity\": \"First Solar Inc\",\n    \"removedTicker\":
+        \"CDNS\",\n    \"removedSecurity\": \"Cadence Design Systems Inc\",\n    \"date\":
+        \"2008-12-22\",\n    \"symbol\": \"FSLR\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"FSLR\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 22, 2008\",\n    \"addedSecurity\": \"Life
+        Technologies\",\n    \"removedTicker\": \"DISCA\",\n    \"removedSecurity\":
+        \"Discovery Communications Inc Series A\",\n    \"date\": \"2008-12-22\",\n
+        \   \"symbol\": \"LIFE\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"LIFE\"\n  },\n  {\n    \"dateAdded\":
+        \"December 22, 2008\",\n    \"addedSecurity\": \"Ross Stores Inc\",\n    \"removedTicker\":
+        \"LAMR\",\n    \"removedSecurity\": \"Lamar Advertising Co\",\n    \"date\":
+        \"2008-12-22\",\n    \"symbol\": \"ROST\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"ROST\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 22, 2008\",\n    \"addedSecurity\": \"Maxim
+        Integrated Products Inc\",\n    \"removedTicker\": \"LWIN\",\n    \"removedSecurity\":
+        \"Leap Wireless Int'l Inc\",\n    \"date\": \"2008-12-22\",\n    \"symbol\":
+        \"MXIM\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MXIM\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2008\",\n    \"addedSecurity\": \"Illumina Inc\",\n    \"removedTicker\":
+        \"LVLT\",\n    \"removedSecurity\": \"Level 3 Comm's Inc\",\n    \"date\":
+        \"2008-12-22\",\n    \"symbol\": \"ILMN\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"ILMN\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 22, 2008\",\n    \"addedSecurity\": \"Pharmaceutical
+        Product Development\",\n    \"removedTicker\": \"PETM\",\n    \"removedSecurity\":
+        \"PetSmart Inc\",\n    \"date\": \"2008-12-22\",\n    \"symbol\": \"PPDI\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"PPDI\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2008\",\n    \"addedSecurity\": \"O'Reilly Automotive Inc\",\n    \"removedTicker\":
+        \"SNDK\",\n    \"removedSecurity\": \"SanDisk Corp\",\n    \"date\": \"2008-12-22\",\n
+        \   \"symbol\": \"ORLY\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ORLY\"\n  },\n  {\n    \"dateAdded\":
+        \"December 22, 2008\",\n    \"addedSecurity\": \"Urban Outfitters Inc\",\n
+        \   \"removedTicker\": \"SIRI\",\n    \"removedSecurity\": \"Sirius XM Holdings
+        Inc\",\n    \"date\": \"2008-12-22\",\n    \"symbol\": \"URBN\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"URBN\"\n  },\n  {\n    \"dateAdded\": \"December 22, 2008\",\n    \"addedSecurity\":
+        \"J. B. Hunt Transport Services Inc\",\n    \"removedTicker\": \"VMED\",\n
+        \   \"removedSecurity\": \"Virgin Media Inc\",\n    \"date\": \"2008-12-22\",\n
+        \   \"symbol\": \"JBHT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"JBHT\"\n  },\n  {\n    \"dateAdded\":
+        \"November 10, 2008\",\n    \"addedSecurity\": \"Seagate Technology plc\",\n
+        \   \"removedTicker\": \"MWW\",\n    \"removedSecurity\": \"Monster Worldwide
+        Inc\",\n    \"date\": \"2008-11-10\",\n    \"symbol\": \"STX\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"STX\"\n  },\n  {\n    \"dateAdded\": \"July 21, 2008\",\n    \"addedSecurity\":
+        \"FLIR Systems Inc\",\n    \"removedTicker\": \"UAL\",\n    \"removedSecurity\":
+        \"UAL Corp.\",\n    \"date\": \"2008-07-21\",\n    \"symbol\": \"FLIR\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"FLIR\"\n  },\n  {\n    \"dateAdded\": \"May 19, 2008\",\n
+        \   \"addedSecurity\": \"CA Inc\",\n    \"removedTicker\": \"TLAB\",\n    \"removedSecurity\":
+        \"Tellabs Inc\",\n    \"date\": \"2008-05-19\",\n    \"symbol\": \"CA\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CA\"\n  },\n  {\n    \"dateAdded\": \"April 30, 2008\",\n
+        \   \"addedSecurity\": \"DIRECTV\",\n    \"removedTicker\": \"BEAS\",\n    \"removedSecurity\":
+        \"BEA Systems Inc\",\n    \"date\": \"2008-04-30\",\n    \"symbol\": \"DTV\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"DTV\"\n  },\n  {\n    \"dateAdded\": \"December 24,
+        2007\",\n    \"addedSecurity\": \"Monster Beverage Corp\",\n    \"removedTicker\":
+        \"PTEN\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2007-12-24\",\n
+        \   \"symbol\": \"MNST\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"MNST\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2007\",\n    \"addedSecurity\": \"Steel Dynamics Inc\",\n    \"removedTicker\":
+        \"XMSR\",\n    \"removedSecurity\": \"XM Satellite Radio Holdings\",\n    \"date\":
+        \"2007-12-24\",\n    \"symbol\": \"STLD\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"STLD\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 24, 2007\",\n    \"addedSecurity\": \"Stericycle
+        Inc\",\n    \"removedTicker\": \"SEPR\",\n    \"removedSecurity\": \"Sepracor
+        Inc\",\n    \"date\": \"2007-12-24\",\n    \"symbol\": \"SRCL\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"SRCL\"\n  },\n  {\n    \"dateAdded\": \"December 24, 2007\",\n    \"addedSecurity\":
+        \"Focus Media Holding\",\n    \"removedTicker\": \"ERIC\",\n    \"removedSecurity\":
+        \"Ericsson Telephone Company\",\n    \"date\": \"2007-12-24\",\n    \"symbol\":
+        \"FMCN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"FMCN\"\n  },\n  {\n    \"dateAdded\": \"December 24,
+        2007\",\n    \"addedSecurity\": \"Hologic Inc\",\n    \"removedTicker\": \"ROST\",\n
+        \   \"removedSecurity\": \"Ross Stores Inc\",\n    \"date\": \"2007-12-24\",\n
+        \   \"symbol\": \"HOLX\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"HOLX\"\n  },\n  {\n    \"dateAdded\":
+        \"December 4, 2007\",\n    \"addedSecurity\": \"Baidu.com, Inc.\",\n    \"removedTicker\":
+        \"CKFR\",\n    \"removedSecurity\": \"Checkfree Corp\",\n    \"date\": \"2007-12-04\",\n
+        \   \"symbol\": \"BIDU\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"BIDU\"\n  },\n  {\n    \"dateAdded\":
+        \"October 8, 2007\",\n    \"addedSecurity\": \"Leap Wireless Int'l Inc\",\n
+        \   \"removedTicker\": \"CDWC\",\n    \"removedSecurity\": \"CDW Corp.\",\n
+        \   \"date\": \"2007-10-08\",\n    \"symbol\": \"LWIN\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"LWIN\"\n  },\n  {\n    \"dateAdded\": \"October 2, 2007\",\n    \"addedSecurity\":
+        \"Henry Schein Inc\",\n    \"removedTicker\": \"MXIM\",\n    \"removedSecurity\":
+        \"Maxim Integrated Products Inc\",\n    \"date\": \"2007-10-02\",\n    \"symbol\":
+        \"HSIC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"HSIC\"\n  },\n  {\n    \"dateAdded\": \"August 27,
+        2007\",\n    \"addedSecurity\": \"Virgin Media Inc\",\n    \"removedTicker\":
+        \"NLTI\",\n    \"removedSecurity\": \"NTL Incorporated\",\n    \"date\": \"2007-08-27\",\n
+        \   \"symbol\": \"VMED\",\n    \"reason\": \"NTL Incorporated was merged into
+        Virgin Media.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"VMED\"\n  },\n  {\n    \"dateAdded\": \"July 12, 2007\",\n    \"addedSecurity\":
+        \"Foster Wheeler AG\",\n    \"removedTicker\": \"BMET\",\n    \"removedSecurity\":
+        \"Biomet Inc\",\n    \"date\": \"2007-07-12\",\n    \"symbol\": \"FWLT\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"FWLT\"\n  },\n  {\n    \"dateAdded\": \"June 1, 2007\",\n
+        \   \"addedSecurity\": \"Cephalon Inc\",\n    \"removedTicker\": \"MEDI\",\n
+        \   \"removedSecurity\": \"Medimmune Inc\",\n    \"date\": \"2007-06-01\",\n
+        \   \"symbol\": \"CEPH\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"CEPH\"\n  },\n  {\n    \"dateAdded\":
+        \"March 8, 2007\",\n    \"addedSecurity\": \"UAL Corp.\",\n    \"removedTicker\":
+        \"AEO\",\n    \"removedSecurity\": \"American Eagle Outfitters Inc\",\n    \"date\":
+        \"2007-03-08\",\n    \"symbol\": \"UAL\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"UAL\"\n  },\n
+        \ {\n    \"dateAdded\": \"February 14, 2007\",\n    \"addedSecurity\": \"Ryanair
+        Holdings Plc\",\n    \"removedTicker\": \"APCC\",\n    \"removedSecurity\":
+        \"American Power Conversion Corp\",\n    \"date\": \"2007-02-14\",\n    \"symbol\":
+        \"RYAAY\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"RYAAY\"\n  },\n  {\n    \"dateAdded\": \"February 1,
+        2007\",\n    \"addedSecurity\": \"Logitech International SA\",\n    \"removedTicker\":
+        \"CMVT\",\n    \"removedSecurity\": \"Comverse Technology Inc\",\n    \"date\":
+        \"2007-02-01\",\n    \"symbol\": \"LOGI\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"LOGI\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 18, 2006\",\n    \"addedSecurity\": \"Infosys
+        Ltd\",\n    \"removedTicker\": \"JDSU\",\n    \"removedSecurity\": \"JDS Uniphase
+        Corp.\",\n    \"date\": \"2006-12-18\",\n    \"symbol\": \"INFY\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"INFY\"\n  },\n  {\n    \"dateAdded\": \"December 18, 2006\",\n    \"addedSecurity\":
+        \"Level 3 Comm's Inc\",\n    \"removedTicker\": \"LNCR\",\n    \"removedSecurity\":
+        \"Lincare Holdings Inc\",\n    \"date\": \"2006-12-18\",\n    \"symbol\":
+        \"LVLT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"LVLT\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        2006\",\n    \"addedSecurity\": \"Vertex Pharmaceuticals Inc\",\n    \"removedTicker\":
+        \"URBN\",\n    \"removedSecurity\": \"Urban Outfitters Inc\",\n    \"date\":
+        \"2006-12-18\",\n    \"symbol\": \"VRTX\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"VRTX\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 12, 2006\",\n    \"addedSecurity\": \"American
+        Eagle Outfitters Inc\",\n    \"removedTicker\": \"RHT\",\n    \"removedSecurity\":
+        \"Red Hat Inc\",\n    \"date\": \"2006-12-12\",\n    \"symbol\": \"AEO\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"AEO\"\n  },\n  {\n    \"dateAdded\": \"October 24,
+        2006\",\n    \"addedSecurity\": \"Qurate Retail, Inc\",\n    \"removedTicker\":
+        \"ATYT\",\n    \"removedSecurity\": \"ATI Technologies Inc.\",\n    \"date\":
+        \"2006-10-24\",\n    \"symbol\": \"QRTEA\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"QRTEA\"\n  },\n
+        \ {\n    \"dateAdded\": \"May 8, 2006\",\n    \"addedSecurity\": \"Millicom
+        Int'l Cellular\",\n    \"removedTicker\": \"PIXR\",\n    \"removedSecurity\":
+        \"Pixar Inc\",\n    \"date\": \"2006-05-08\",\n    \"symbol\": \"MICC\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MICC\"\n  },\n  {\n    \"dateAdded\": \"April 20, 2006\",\n
+        \   \"addedSecurity\": \"Akamai Technologies Inc\",\n    \"removedTicker\":
+        \"CHIR\",\n    \"removedSecurity\": \"Chiron Corp\",\n    \"date\": \"2006-04-20\",\n
+        \   \"symbol\": \"AKAM\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"AKAM\"\n  },\n  {\n    \"dateAdded\":
+        \"February 1, 2006\",\n    \"addedSecurity\": \"Intuitive Surgical Inc\",\n
+        \   \"removedTicker\": \"SEBL\",\n    \"removedSecurity\": \"Siebel Systems
+        Inc\",\n    \"date\": \"2006-02-01\",\n    \"symbol\": \"ISRG\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"ISRG\"\n  },\n  {\n    \"dateAdded\": \"January 9, 2006\",\n    \"addedSecurity\":
+        \"Amylin Pharmaceutical Corp\",\n    \"removedTicker\": \"MCIP\",\n    \"removedSecurity\":
+        \"MCI, Inc.\",\n    \"date\": \"2006-01-09\",\n    \"symbol\": \"AMLN\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"AMLN\"\n  },\n  {\n    \"dateAdded\": \"January 4,
+        2006\",\n    \"addedSecurity\": \"Joy Global Inc\",\n    \"removedTicker\":
+        \"MERQ\",\n    \"removedSecurity\": \"Mercury Interactive Corp\",\n    \"date\":
+        \"2006-01-04\",\n    \"symbol\": \"JOY\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"JOY\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 19, 2005\",\n    \"addedSecurity\": \"Cadence
+        Design Systems Inc\",\n    \"removedTicker\": \"DLTR\",\n    \"removedSecurity\":
+        \"Dollar Tree Inc\",\n    \"date\": \"2005-12-19\",\n    \"symbol\": \"CDNS\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CDNS\"\n  },\n  {\n    \"dateAdded\": \"December 19,
+        2005\",\n    \"addedSecurity\": \"Urban Outfitters Inc\",\n    \"removedTicker\":
+        \"SSCCQ\",\n    \"removedSecurity\": \"Smurfit Stone Corp\",\n    \"date\":
+        \"2005-12-19\",\n    \"symbol\": \"URBN\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"URBN\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 19, 2005\",\n    \"addedSecurity\": \"Red
+        Hat Inc\",\n    \"removedTicker\": \"SNPS\",\n    \"removedSecurity\": \"Synopsys
+        Inc\",\n    \"date\": \"2005-12-19\",\n    \"symbol\": \"RHT\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"RHT\"\n  },\n  {\n    \"dateAdded\": \"December 19, 2005\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"SANM\",\n    \"removedSecurity\": \"Sanmina
+        Corp\",\n    \"date\": \"2005-12-19\",\n    \"symbol\": \"PTEN\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"PTEN\"\n  },\n  {\n    \"dateAdded\": \"December 19, 2005\",\n    \"addedSecurity\":
+        \"NVIDIA Corp\",\n    \"removedTicker\": \"QLGC\",\n    \"removedSecurity\":
+        \"QLogic Corp\",\n    \"date\": \"2005-12-19\",\n    \"symbol\": \"NVDA\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"NVDA\"\n  },\n  {\n    \"dateAdded\": \"December 19,
+        2005\",\n    \"addedSecurity\": \"NII Holdings Inc\",\n    \"removedTicker\":
+        \"NVLS\",\n    \"removedSecurity\": \"Novellus Systems Inc.\",\n    \"date\":
+        \"2005-12-19\",\n    \"symbol\": \"NIHD\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"NIHD\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 19, 2005\",\n    \"addedSecurity\": \"Monster
+        Worldwide Inc\",\n    \"removedTicker\": \"MOLX\",\n    \"removedSecurity\":
+        \"Molex Inc\",\n    \"date\": \"2005-12-19\",\n    \"symbol\": \"MWW\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MWW\"\n  },\n  {\n    \"dateAdded\": \"December 19,
+        2005\",\n    \"addedSecurity\": \"Alphabet Inc. Class A\",\n    \"removedTicker\":
+        \"MLNM\",\n    \"removedSecurity\": \"Millennium Pharmaceuticals Inc\",\n
+        \   \"date\": \"2005-12-19\",\n    \"symbol\": \"GOOGL\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"GOOGL\"\n  },\n  {\n    \"dateAdded\": \"December 19, 2005\",\n    \"addedSecurity\":
+        \"Expedia Inc\",\n    \"removedTicker\": \"LVLT\",\n    \"removedSecurity\":
+        \"Level 3 Comm's Inc\",\n    \"date\": \"2005-12-19\",\n    \"symbol\": \"EXPE\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"EXPE\"\n  },\n  {\n    \"dateAdded\": \"December 19,
+        2005\",\n    \"addedSecurity\": \"Discovery Communications Inc Series A\",\n
+        \   \"removedTicker\": \"LIFE\",\n    \"removedSecurity\": \"Life Technologies\",\n
+        \   \"date\": \"2005-12-19\",\n    \"symbol\": \"DISCA\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"DISCA\"\n  },\n  {\n    \"dateAdded\": \"December 19, 2005\",\n    \"addedSecurity\":
+        \"Activision Blizzard Inc\",\n    \"removedTicker\": \"PRDO\",\n    \"removedSecurity\":
+        \"Perdoceo Education Corp\",\n    \"date\": \"2005-12-19\",\n    \"symbol\":
+        \"ATVI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ATVI\"\n  },\n  {\n    \"dateAdded\": \"December 19,
+        2005\",\n    \"addedSecurity\": \"Checkfree Corp\",\n    \"removedTicker\":
+        \"ISIL\",\n    \"removedSecurity\": \"Intersil Corp\",\n    \"date\": \"2005-12-19\",\n
+        \   \"symbol\": \"CKFR\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"CKFR\"\n  },\n  {\n    \"dateAdded\":
+        \"August 15, 2005\",\n    \"addedSecurity\": \"Sepracor Inc\",\n    \"removedTicker\":
+        \"NXTL\",\n    \"removedSecurity\": \"Nextel Communications Inc\",\n    \"date\":
+        \"2005-08-15\",\n    \"symbol\": \"SEPR\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"SEPR\"\n  },\n
+        \ {\n    \"dateAdded\": \"July 1, 2005\",\n    \"addedSecurity\": \"Celgene
+        Corp\",\n    \"removedTicker\": \"VRTS\",\n    \"removedSecurity\": \"VERITAS
+        Software Corp.\",\n    \"date\": \"2005-07-01\",\n    \"symbol\": \"CELG\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CELG\"\n  },\n  {\n    \"dateAdded\": \"December 29,
+        2004\",\n    \"addedSecurity\": \"Cognizant Technology Solutions Corp\",\n
+        \   \"removedTicker\": \"PSFT\",\n    \"removedSecurity\": \"People Soft Inc\",\n
+        \   \"date\": \"2004-12-29\",\n    \"symbol\": \"CTSH\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"CTSH\"\n  },\n  {\n    \"dateAdded\": \"December 20, 2004\",\n    \"addedSecurity\":
+        \"XM Satellite Radio Holdings\",\n    \"removedTicker\": \"RYAAY\",\n    \"removedSecurity\":
+        \"Ryanair Holdings Plc\",\n    \"date\": \"2004-12-20\",\n    \"symbol\":
+        \"XMSR\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"XMSR\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        2004\",\n    \"addedSecurity\": \"Autodesk Inc\",\n    \"removedTicker\":
+        \"CEPH\",\n    \"removedSecurity\": \"Cephalon Inc\",\n    \"date\": \"2004-12-20\",\n
+        \   \"symbol\": \"ADSK\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ADSK\"\n  },\n  {\n    \"dateAdded\":
+        \"December 20, 2004\",\n    \"addedSecurity\": \"Ericsson Telephone Company\",\n
+        \   \"removedTicker\": \"CPWR\",\n    \"removedSecurity\": \"Compuware Corp\",\n
+        \   \"date\": \"2004-12-20\",\n    \"symbol\": \"ERIC\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"ERIC\"\n  },\n  {\n    \"dateAdded\": \"December 20, 2004\",\n    \"addedSecurity\":
+        \"Liberty Global PLC Class A\",\n    \"removedTicker\": \"FHCC\",\n    \"removedSecurity\":
+        \"First Health Group Corp\",\n    \"date\": \"2004-12-20\",\n    \"symbol\":
+        \"LBTYA\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"LBTYA\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        2004\",\n    \"addedSecurity\": \"MCI, Inc.\",\n    \"removedTicker\": \"GNTX\",\n
+        \   \"removedSecurity\": \"Gentex Corp\",\n    \"date\": \"2004-12-20\",\n
+        \   \"symbol\": \"MCIP\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"MCIP\"\n  },\n  {\n    \"dateAdded\":
+        \"December 20, 2004\",\n    \"addedSecurity\": \"Virgin Media Inc\",\n    \"removedTicker\":
+        \"HSIC\",\n    \"removedSecurity\": \"Henry Schein Inc\",\n    \"date\": \"2004-12-20\",\n
+        \   \"symbol\": \"VMED\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"VMED\"\n  },\n  {\n    \"dateAdded\":
+        \"December 20, 2004\",\n    \"addedSecurity\": \"Sirius XM Holdings Inc\",\n
+        \   \"removedTicker\": \"NVDA\",\n    \"removedSecurity\": \"NVIDIA Corp\",\n
+        \   \"date\": \"2004-12-20\",\n    \"symbol\": \"SIRI\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"SIRI\"\n  },\n  {\n    \"dateAdded\": \"December 20, 2004\",\n    \"addedSecurity\":
+        \"Wynn Resorts Ltd\",\n    \"removedTicker\": \"PTEN\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2004-12-20\",\n    \"symbol\": \"WYNN\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"WYNN\"\n  },\n  {\n    \"dateAdded\": \"August 19, 2004\",\n    \"addedSecurity\":
+        \"Sears Holdings Corp\",\n    \"removedTicker\": \"SPOT\",\n    \"removedSecurity\":
+        \"Panamsat Inc\",\n    \"date\": \"2004-08-19\",\n    \"symbol\": \"SHLD\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SHLD\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2003\",\n    \"addedSecurity\": \"Perdoceo Education Corp\",\n    \"removedTicker\":
+        \"BRCD\",\n    \"removedSecurity\": \"Brocade Comm's Systems Inc\",\n    \"date\":
+        \"2003-12-22\",\n    \"symbol\": \"PRDO\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"PRDO\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 22, 2003\",\n    \"addedSecurity\": \"Intersil
+        Corp\",\n    \"removedTicker\": \"ERIC\",\n    \"removedSecurity\": \"Ericsson
+        Telephone Company\",\n    \"date\": \"2003-12-22\",\n    \"symbol\": \"ISIL\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ISIL\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2003\",\n    \"addedSecurity\": \"Lam Research Corp\",\n    \"removedTicker\":
+        \"HGSI\",\n    \"removedSecurity\": \"Human Genome Sciences\",\n    \"date\":
+        \"2003-12-22\",\n    \"symbol\": \"LRCX\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"LRCX\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 22, 2003\",\n    \"addedSecurity\": \"Garmin
+        Ltd\",\n    \"removedTicker\": \"CIEN\",\n    \"removedSecurity\": \"Ciena
+        Corp\",\n    \"date\": \"2003-12-22\",\n    \"symbol\": \"GRMN\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"GRMN\"\n  },\n  {\n    \"dateAdded\": \"December 22, 2003\",\n    \"addedSecurity\":
+        \"ATI Technologies Inc.\",\n    \"removedTicker\": \"ADCT\",\n    \"removedSecurity\":
+        \"ADC Telecommunications Inc\",\n    \"date\": \"2003-12-22\",\n    \"symbol\":
+        \"ATYT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ATYT\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2003\",\n    \"addedSecurity\": \"BlackBerry Ltd\",\n    \"removedTicker\":
+        \"RFMD\",\n    \"removedSecurity\": \"RF Micro Devices, Inc.\",\n    \"date\":
+        \"2003-12-22\",\n    \"symbol\": \"BB\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"BB\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 22, 2003\",\n    \"addedSecurity\": \"Marvell
+        Technology Group Ltd\",\n    \"removedTicker\": \"MWW\",\n    \"removedSecurity\":
+        \"Monster Worldwide Inc\",\n    \"date\": \"2003-12-22\",\n    \"symbol\":
+        \"MRVL\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MRVL\"\n  },\n  {\n    \"dateAdded\": \"December 22,
+        2003\",\n    \"addedSecurity\": \"Level 3 Comm's Inc\",\n    \"removedTicker\":
+        \"ICOS\",\n    \"removedSecurity\": \"Icos Corp\",\n    \"date\": \"2003-12-22\",\n
+        \   \"symbol\": \"LVLT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"LVLT\"\n  },\n  {\n    \"dateAdded\":
+        \"November 13, 2003\",\n    \"addedSecurity\": \"SanDisk Corp\",\n    \"removedTicker\":
+        \"BGEN\",\n    \"removedSecurity\": \"Biogen NV\",\n    \"date\": \"2003-11-13\",\n
+        \   \"symbol\": \"SNDK\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"SNDK\"\n  },\n  {\n    \"dateAdded\":
+        \"December 23, 2002\",\n    \"addedSecurity\": \"First Health Group Corp\",\n
+        \   \"removedTicker\": \"CHTR\",\n    \"removedSecurity\": \"Charter Communications
+        Inc\",\n    \"date\": \"2002-12-23\",\n    \"symbol\": \"FHCC\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"FHCC\"\n  },\n  {\n    \"dateAdded\": \"December 23, 2002\",\n    \"addedSecurity\":
+        \"Expeditors Int'l of Washington Inc\",\n    \"removedTicker\": \"AMCC\",\n
+        \   \"removedSecurity\": \"Applied Micro Circuits Corp\",\n    \"date\": \"2002-12-23\",\n
+        \   \"symbol\": \"EXPD\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"EXPD\"\n  },\n  {\n    \"dateAdded\":
+        \"December 23, 2002\",\n    \"addedSecurity\": \"C.H. Robinson Worldwide Inc\",\n
+        \   \"removedTicker\": \"ADRX\",\n    \"removedSecurity\": \"Andrx Corp\",\n
+        \   \"date\": \"2002-12-23\",\n    \"symbol\": \"CHRW\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"CHRW\"\n  },\n  {\n    \"dateAdded\": \"December 23, 2002\",\n    \"addedSecurity\":
+        \"American Power Conversion Corp\",\n    \"removedTicker\": \"ABGX\",\n    \"removedSecurity\":
+        \"Abgenix Inc\",\n    \"date\": \"2002-12-23\",\n    \"symbol\": \"APCC\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"APCC\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        2002\",\n    \"addedSecurity\": \"Ross Stores Inc\",\n    \"removedTicker\":
+        \"PMCS\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2002-12-23\",\n
+        \   \"symbol\": \"ROST\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ROST\"\n  },\n  {\n    \"dateAdded\":
+        \"December 23, 2002\",\n    \"addedSecurity\": \"Ryanair Holdings Plc\",\n
+        \   \"removedTicker\": \"RATL\",\n    \"removedSecurity\": \"Rational Software
+        Corp\",\n    \"date\": \"2002-12-23\",\n    \"symbol\": \"RYAAY\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"RYAAY\"\n  },\n  {\n    \"dateAdded\": \"December 23, 2002\",\n    \"addedSecurity\":
+        \"Whole Foods Market Inc\",\n    \"removedTicker\": \"SEPR\",\n    \"removedSecurity\":
+        \"Sepracor Inc\",\n    \"date\": \"2002-12-23\",\n    \"symbol\": \"WFM\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"WFM\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        2002\",\n    \"addedSecurity\": \"Dentsply Sirona Inc\",\n    \"removedTicker\":
+        \"VTSS\",\n    \"removedSecurity\": \"Vitesse Semiconductor Corp\",\n    \"date\":
+        \"2002-12-23\",\n    \"symbol\": \"XRAY\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"XRAY\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 23, 2002\",\n    \"addedSecurity\": \"Gentex
+        Corp\",\n    \"removedTicker\": \"CNXT\",\n    \"removedSecurity\": \"Conexant
+        Systems\",\n    \"date\": \"2002-12-23\",\n    \"symbol\": \"GNTX\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"GNTX\"\n  },\n  {\n    \"dateAdded\": \"December 23, 2002\",\n    \"addedSecurity\":
+        \"Fastenal Co\",\n    \"removedTicker\": \"ATML\",\n    \"removedSecurity\":
+        \"Atmel Corp\",\n    \"date\": \"2002-12-23\",\n    \"symbol\": \"FAST\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"FAST\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        2002\",\n    \"addedSecurity\": \"Henry Schein Inc\",\n    \"removedTicker\":
+        \"CYTC\",\n    \"removedSecurity\": \"Cytyc Corp\",\n    \"date\": \"2002-12-23\",\n
+        \   \"symbol\": \"HSIC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"HSIC\"\n  },\n  {\n    \"dateAdded\":
+        \"December 23, 2002\",\n    \"addedSecurity\": \"Lamar Advertising Co\",\n
+        \   \"removedTicker\": \"IDTI\",\n    \"removedSecurity\": \"Integrated Device
+        Technology Inc\",\n    \"date\": \"2002-12-23\",\n    \"symbol\": \"LAMR\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"LAMR\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        2002\",\n    \"addedSecurity\": \"PetSmart Inc\",\n    \"removedTicker\":
+        \"IMCL\",\n    \"removedSecurity\": \"Imclone Systems Inc\",\n    \"date\":
+        \"2002-12-23\",\n    \"symbol\": \"PETM\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"PETM\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 23, 2002\",\n    \"addedSecurity\": \"Pixar
+        Inc\",\n    \"removedTicker\": \"ITWO\",\n    \"removedSecurity\": \"I2 Technology\",\n
+        \   \"date\": \"2002-12-23\",\n    \"symbol\": \"PIXR\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"PIXR\"\n  },\n  {\n    \"dateAdded\": \"December 23, 2002\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"PDLI\",\n    \"removedSecurity\": \"PDL BioPharma
+        Inc\",\n    \"date\": \"2002-12-23\",\n    \"symbol\": \"PTEN\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"PTEN\"\n  },\n  {\n    \"dateAdded\": \"December 16, 2002\",\n    \"addedSecurity\":
+        \"Patterson Companies\",\n    \"removedTicker\": \"GMST\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2002-12-16\",\n    \"symbol\": \"PDCO\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"PDCO\"\n  },\n  {\n    \"dateAdded\": \"November 19, 2002\",\n    \"addedSecurity\":
+        \"Comcast Corp Class A\",\n    \"removedTicker\": \"CMCSK\",\n    \"removedSecurity\":
+        \"Comcast Corp\",\n    \"date\": \"2002-11-19\",\n    \"symbol\": \"CMCSA\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CMCSA\"\n  },\n  {\n    \"dateAdded\": \"November 7,
+        2002\",\n    \"addedSecurity\": \"Teva Pharmaceutical Industries Ltd\",\n
+        \   \"removedTicker\": \"CE\",\n    \"removedSecurity\": \"Concord EFS, Inc.\",\n
+        \   \"date\": \"2002-11-07\",\n    \"symbol\": \"TEVA\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"TEVA\"\n  },\n  {\n    \"dateAdded\": \"July 24, 2002\",\n    \"addedSecurity\":
+        \"Lincare Holdings Inc\",\n    \"removedTicker\": \"WCOM\",\n    \"removedSecurity\":
+        \"WorldCom Inc\",\n    \"date\": \"2002-07-24\",\n    \"symbol\": \"LNCR\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"LNCR\"\n  },\n  {\n    \"dateAdded\": \"July 15, 2002\",\n
+        \   \"addedSecurity\": \"\",\n    \"removedTicker\": \"IMNX\",\n    \"removedSecurity\":
+        \"Immunex Corp\",\n    \"date\": \"2002-07-15\",\n    \"symbol\": \"SIAL\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SIAL\"\n  },\n  {\n    \"dateAdded\": \"June 3, 2002\",\n
+        \   \"addedSecurity\": \"Dollar Tree Inc\",\n    \"removedTicker\": \"ADLAC\",\n
+        \   \"removedSecurity\": \"Adelphia Comm's Corp\",\n    \"date\": \"2002-06-03\",\n
+        \   \"symbol\": \"DLTR\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"DLTR\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2001\",\n    \"addedSecurity\": \"Express Scripts Holding Co\",\n
+        \   \"removedTicker\": \"COMS\",\n    \"removedSecurity\": \"3Com Corp\",\n
+        \   \"date\": \"2001-12-24\",\n    \"symbol\": \"ESRX\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"ESRX\"\n  },\n  {\n    \"dateAdded\": \"December 24, 2001\",\n    \"addedSecurity\":
+        \"Cephalon Inc\",\n    \"removedTicker\": \"BVSN\",\n    \"removedSecurity\":
+        \"BroadVision Inc\",\n    \"date\": \"2001-12-24\",\n    \"symbol\": \"CEPH\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CEPH\"\n  },\n  {\n    \"dateAdded\": \"December 24,
+        2001\",\n    \"addedSecurity\": \"CDW Corp\",\n    \"removedTicker\": \"ARBA\",\n
+        \   \"removedSecurity\": \"Ariba Inc\",\n    \"date\": \"2001-12-24\",\n    \"symbol\":
+        \"CDWC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CDWC\"\n  },\n  {\n    \"dateAdded\": \"December 24,
+        2001\",\n    \"addedSecurity\": \"Cytyc Corp\",\n    \"removedTicker\": \"CNET\",\n
+        \   \"removedSecurity\": \"CNet Networks Inc\",\n    \"date\": \"2001-12-24\",\n
+        \   \"symbol\": \"CYTC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"CYTC\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2001\",\n    \"addedSecurity\": \"PDL BioPharma Inc\",\n    \"removedTicker\":
+        \"NOVL\",\n    \"removedSecurity\": \"Novell Inc\",\n    \"date\": \"2001-12-24\",\n
+        \   \"symbol\": \"PDLI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"PDLI\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2001\",\n    \"addedSecurity\": \"Sepracor Inc\",\n    \"removedTicker\":
+        \"PALM\",\n    \"removedSecurity\": \"Palm Inc\",\n    \"date\": \"2001-12-24\",\n
+        \   \"symbol\": \"SEPR\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"SEPR\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2001\",\n    \"addedSecurity\": \"Synopsys Inc\",\n    \"removedTicker\":
+        \"PTC\",\n    \"removedSecurity\": \"PTC Inc\",\n    \"date\": \"2001-12-24\",\n
+        \   \"symbol\": \"SNPS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"SNPS\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2001\",\n    \"addedSecurity\": \"NortonLifeLock Inc\",\n    \"removedTicker\":
+        \"RNWK\",\n    \"removedSecurity\": \"RealNetworks Inc\",\n    \"date\": \"2001-12-24\",\n
+        \   \"symbol\": \"NLOK\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"NLOK\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2001\",\n    \"addedSecurity\": \"Icos Corp\",\n    \"removedTicker\":
+        \"INKT\",\n    \"removedSecurity\": \"Inktomi Corp\",\n    \"date\": \"2001-12-24\",\n
+        \   \"symbol\": \"ICOS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ICOS\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2001\",\n    \"addedSecurity\": \"Charter Communications Inc\",\n
+        \   \"removedTicker\": \"STCN\",\n    \"removedSecurity\": \"Steel Connect
+        Inc\",\n    \"date\": \"2001-12-24\",\n    \"symbol\": \"CHTR\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"CHTR\"\n  },\n  {\n    \"dateAdded\": \"December 24, 2001\",\n    \"addedSecurity\":
+        \"Integrated Device Technology Inc\",\n    \"removedTicker\": \"LVLT\",\n
+        \   \"removedSecurity\": \"Level 3 Comm's Inc\",\n    \"date\": \"2001-12-24\",\n
+        \   \"symbol\": \"IDTI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"IDTI\"\n  },\n  {\n    \"dateAdded\":
+        \"December 24, 2001\",\n    \"addedSecurity\": \"Imclone Systems Inc\",\n
+        \   \"removedTicker\": \"MCLD\",\n    \"removedSecurity\": \"McLeodUSA Inc\",\n
+        \   \"date\": \"2001-12-24\",\n    \"symbol\": \"IMCL\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"IMCL\"\n  },\n  {\n    \"dateAdded\": \"December 24, 2001\",\n    \"addedSecurity\":
+        \"Life Technologies\",\n    \"removedTicker\": \"MFNX\",\n    \"removedSecurity\":
+        \"Metromedia Fiber Network Inc\",\n    \"date\": \"2001-12-24\",\n    \"symbol\":
+        \"LIFE\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"LIFE\"\n  },\n  {\n    \"dateAdded\": \"December 17,
+        2001\",\n    \"addedSecurity\": \"Apollo Education Group\",\n    \"removedTicker\":
+        \"XOXO\",\n    \"removedSecurity\": \"XO Communications, Inc.\",\n    \"date\":
+        \"2001-12-17\",\n    \"symbol\": \"APOL\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"APOL\"\n  },\n
+        \ {\n    \"dateAdded\": \"October 5, 2001\",\n    \"addedSecurity\": \"Gilead
+        Sciences Inc\",\n    \"removedTicker\": \"EXDS\",\n    \"removedSecurity\":
+        \"Exodus Comm's Inc\",\n    \"date\": \"2001-10-05\",\n    \"symbol\": \"GILD\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"GILD\"\n  },\n  {\n    \"dateAdded\": \"October 4,
+        2001\",\n    \"addedSecurity\": \"Andrx Corp\",\n    \"removedTicker\": \"ATHMA\",\n
+        \   \"removedSecurity\": \"At Home Corp.\",\n    \"date\": \"2001-10-04\",\n
+        \   \"symbol\": \"ADRX\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ADRX\"\n  },\n  {\n    \"dateAdded\":
+        \"May 31, 2001\",\n    \"addedSecurity\": \"NVIDIA Corp\",\n    \"removedTicker\":
+        \"VSTR\",\n    \"removedSecurity\": \"Voicestream Wireless Corp\",\n    \"date\":
+        \"2001-05-31\",\n    \"symbol\": \"NVDA\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"NVDA\"\n  },\n
+        \ {\n    \"dateAdded\": \"March 13, 2001\",\n    \"addedSecurity\": \"Novellus
+        Systems Inc.\",\n    \"removedTicker\": \"BMC\",\n    \"removedSecurity\":
+        \"BMC Software Inc\",\n    \"date\": \"2001-03-13\",\n    \"symbol\": \"NVLS\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"NVLS\"\n  },\n  {\n    \"dateAdded\": \"February 13,
+        2001\",\n    \"addedSecurity\": \"Brocade Comm's Systems Inc\",\n    \"removedTicker\":
+        \"SDLI\",\n    \"removedSecurity\": \"SDL Inc\",\n    \"date\": \"2001-02-13\",\n
+        \   \"symbol\": \"BRCD\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"BRCD\"\n  },\n  {\n    \"dateAdded\":
+        \"December 18, 2000\",\n    \"addedSecurity\": \"Flex Ltd\",\n    \"removedTicker\":
+        \"LGTO\",\n    \"removedSecurity\": \"Legato Systems\",\n    \"date\": \"2000-12-18\",\n
+        \   \"symbol\": \"FLEX\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"FLEX\"\n  },\n  {\n    \"dateAdded\":
+        \"December 18, 2000\",\n    \"addedSecurity\": \"Human Genome Sciences\",\n
+        \   \"removedTicker\": \"MLKN\",\n    \"removedSecurity\": \"MillerKnoll Inc\",\n
+        \   \"date\": \"2000-12-18\",\n    \"symbol\": \"HGSI\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"HGSI\"\n  },\n  {\n    \"dateAdded\": \"December 18, 2000\",\n    \"addedSecurity\":
+        \"Biogen Idec Inc\",\n    \"removedTicker\": \"MFE\",\n    \"removedSecurity\":
+        \"McAfee Inc\",\n    \"date\": \"2000-12-18\",\n    \"symbol\": \"BIIB\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"BIIB\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        2000\",\n    \"addedSecurity\": \"Inktomi Corp\",\n    \"removedTicker\":
+        \"NWA\",\n    \"removedSecurity\": \"Nortwest Airlines\",\n    \"date\": \"2000-12-18\",\n
+        \   \"symbol\": \"INKT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"INKT\"\n  },\n  {\n    \"dateAdded\":
+        \"December 18, 2000\",\n    \"addedSecurity\": \"Mercury Interactive Corp\",\n
+        \   \"removedTicker\": \"PHSYB\",\n    \"removedSecurity\": \"Pacificare Health
+        Systems Inc Share\",\n    \"date\": \"2000-12-18\",\n    \"symbol\": \"MERQ\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MERQ\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        2000\",\n    \"addedSecurity\": \"Millennium Pharmaceuticals Inc\",\n    \"removedTicker\":
+        \"QTRN\",\n    \"removedSecurity\": \"Quintiles Transnational Corp\",\n    \"date\":
+        \"2000-12-18\",\n    \"symbol\": \"MLNM\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MLNM\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 18, 2000\",\n    \"addedSecurity\": \"Rational
+        Software Corp\",\n    \"removedTicker\": \"SIAL\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2000-12-18\",\n    \"symbol\": \"RATL\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"RATL\"\n  },\n  {\n    \"dateAdded\": \"December 18, 2000\",\n    \"addedSecurity\":
+        \"Monster Worldwide Inc\",\n    \"removedTicker\": \"SNPS\",\n    \"removedSecurity\":
+        \"Synopsys Inc\",\n    \"date\": \"2000-12-18\",\n    \"symbol\": \"MWW\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MWW\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        2000\",\n    \"addedSecurity\": \"Exodus Comm's Inc\",\n    \"removedTicker\":
+        \"DLTR\",\n    \"removedSecurity\": \"Dollar Tree Inc\",\n    \"date\": \"2000-12-18\",\n
+        \   \"symbol\": \"EXDS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"EXDS\"\n  },\n  {\n    \"dateAdded\":
+        \"December 18, 2000\",\n    \"addedSecurity\": \"Check Point Ltd.\",\n    \"removedTicker\":
+        \"APOL\",\n    \"removedSecurity\": \"Apollo Education Group\",\n    \"date\":
+        \"2000-12-18\",\n    \"symbol\": \"CHKP\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"CHKP\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 18, 2000\",\n    \"addedSecurity\": \"BEA
+        Systems Inc\",\n    \"removedTicker\": \"APCC\",\n    \"removedSecurity\":
+        \"American Power Conversion Corp\",\n    \"date\": \"2000-12-18\",\n    \"symbol\":
+        \"BEAS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"BEAS\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        2000\",\n    \"addedSecurity\": \"Abgenix Inc\",\n    \"removedTicker\": \"SXCL\",\n
+        \   \"removedSecurity\": \"Steel Excel Inc\",\n    \"date\": \"2000-12-18\",\n
+        \   \"symbol\": \"ABGX\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ABGX\"\n  },\n  {\n    \"dateAdded\":
+        \"November 6, 2000\",\n    \"addedSecurity\": \"Palm Inc\",\n    \"removedTicker\":
+        \"GLBC\",\n    \"removedSecurity\": \"Global Crossing Ltd.\",\n    \"date\":
+        \"2000-11-06\",\n    \"symbol\": \"PALM\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"PALM\"\n  },\n
+        \ {\n    \"dateAdded\": \"October 30, 2000\",\n    \"addedSecurity\": \"Broadcom
+        Corp\",\n    \"removedTicker\": \"LCOS\",\n    \"removedSecurity\": \"Lycos
+        Inc\",\n    \"date\": \"2000-10-30\",\n    \"symbol\": \"BRCM\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"BRCM\"\n  },\n  {\n    \"dateAdded\": \"October 27, 2000\",\n    \"addedSecurity\":
+        \"Ariba Inc\",\n    \"removedTicker\": \"NLI\",\n    \"removedSecurity\":
+        \"NTL Inc\",\n    \"date\": \"2000-10-27\",\n    \"symbol\": \"ARBA\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"ARBA\"\n  },\n  {\n    \"dateAdded\": \"September 7, 2000\",\n    \"addedSecurity\":
+        \"Juniper Networks Inc\",\n    \"removedTicker\": \"EYE\",\n    \"removedSecurity\":
+        \"VISX, Inc.\",\n    \"date\": \"2000-09-07\",\n    \"symbol\": \"JNPR\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"JNPR\"\n  },\n  {\n    \"dateAdded\": \"June 9, 2000\",\n
+        \   \"addedSecurity\": \"Verisign Inc\",\n    \"removedTicker\": \"NSOL\",\n
+        \   \"removedSecurity\": \"Network Solutions Inc\",\n    \"date\": \"2000-06-09\",\n
+        \   \"symbol\": \"VRSN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"VRSN\"\n  },\n  {\n    \"dateAdded\":
+        \"December 30, 1999\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\":
+        \"Q\",\n    \"removedSecurity\": \"Qwest Communications Int'l\",\n    \"date\":
+        \"1999-12-30\",\n    \"symbol\": \"GMST\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"GMST\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 20, 1999\",\n    \"addedSecurity\": \"Legato
+        Systems\",\n    \"removedTicker\": \"ANDW\",\n    \"removedSecurity\": \"Andrew
+        Corp\",\n    \"date\": \"1999-12-20\",\n    \"symbol\": \"LGTO\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"LGTO\"\n  },\n  {\n    \"dateAdded\": \"December 20, 1999\",\n    \"addedSecurity\":
+        \"Medimmune Inc\",\n    \"removedTicker\": \"EFII\",\n    \"removedSecurity\":
+        \"Electronics for Imaging Inc\",\n    \"date\": \"1999-12-20\",\n    \"symbol\":
+        \"MEDI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MEDI\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        1999\",\n    \"addedSecurity\": \"Metromedia Fiber Network Inc\",\n    \"removedTicker\":
+        \"TRI\",\n    \"removedSecurity\": \"Thomson Reuters Corp\",\n    \"date\":
+        \"1999-12-20\",\n    \"symbol\": \"MFNX\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MFNX\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 20, 1999\",\n    \"addedSecurity\": \"NetApp
+        Inc\",\n    \"removedTicker\": \"ADSK\",\n    \"removedSecurity\": \"Autodesk
+        Inc\",\n    \"date\": \"1999-12-20\",\n    \"symbol\": \"NTAP\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"NTAP\"\n  },\n  {\n    \"dateAdded\": \"December 20, 1999\",\n    \"addedSecurity\":
+        \"Adelphia Comm's Corp\",\n    \"removedTicker\": \"WOR\",\n    \"removedSecurity\":
+        \"Worthington Industries Inc\",\n    \"date\": \"1999-12-20\",\n    \"symbol\":
+        \"ADLAC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ADLAC\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        1999\",\n    \"addedSecurity\": \"Applied Micro Circuits Corp\",\n    \"removedTicker\":
+        \"CBRL\",\n    \"removedSecurity\": \"Cracker Barrel Old Country Store Inc\",\n
+        \   \"date\": \"1999-12-20\",\n    \"symbol\": \"AMCC\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"AMCC\"\n  },\n  {\n    \"dateAdded\": \"December 20, 1999\",\n    \"addedSecurity\":
+        \"BroadVision Inc\",\n    \"removedTicker\": \"FHCC\",\n    \"removedSecurity\":
+        \"First Health Group Corp\",\n    \"date\": \"1999-12-20\",\n    \"symbol\":
+        \"BVSN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"BVSN\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        1999\",\n    \"addedSecurity\": \"DISH Network Corp\",\n    \"removedTicker\":
+        \"ROST\",\n    \"removedSecurity\": \"Ross Stores Inc\",\n    \"date\": \"1999-12-20\",\n
+        \   \"symbol\": \"DISH\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"DISH\"\n  },\n  {\n    \"dateAdded\":
+        \"December 20, 1999\",\n    \"addedSecurity\": \"I2 Technology\",\n    \"removedTicker\":
+        \"FAST\",\n    \"removedSecurity\": \"Fastenal Co\",\n    \"date\": \"1999-12-20\",\n
+        \   \"symbol\": \"ITWO\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ITWO\"\n  },\n  {\n    \"dateAdded\":
+        \"December 20, 1999\",\n    \"addedSecurity\": \"Network Solutions Inc\",\n
+        \   \"removedTicker\": \"CATP\",\n    \"removedSecurity\": \"Cambridge Technology
+        Partners Inc\",\n    \"date\": \"1999-12-20\",\n    \"symbol\": \"NSOL\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"NSOL\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        1999\",\n    \"addedSecurity\": \"RF Micro Devices, Inc.\",\n    \"removedTicker\":
+        \"RXSD\",\n    \"removedSecurity\": \"Rexall Sundown Inc\",\n    \"date\":
+        \"1999-12-20\",\n    \"symbol\": \"RFMD\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"RFMD\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 20, 1999\",\n    \"addedSecurity\": \"SDL
+        Inc\",\n    \"removedTicker\": \"TECD\",\n    \"removedSecurity\": \"Tech
+        Data Corp\",\n    \"date\": \"1999-12-20\",\n    \"symbol\": \"SDLI\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"SDLI\"\n  },\n  {\n    \"dateAdded\": \"December 20, 1999\",\n    \"addedSecurity\":
+        \"QLogic Corp\",\n    \"removedTicker\": \"STEI\",\n    \"removedSecurity\":
+        \"Stewart Enterprises Inc\",\n    \"date\": \"1999-12-20\",\n    \"symbol\":
+        \"QLGC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"QLGC\"\n  },\n  {\n    \"dateAdded\": \"December 20,
+        1999\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"LNCR\",\n
+        \   \"removedSecurity\": \"Lincare Holdings Inc\",\n    \"date\": \"1999-12-20\",\n
+        \   \"symbol\": \"PMCS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"PMCS\"\n  },\n  {\n    \"dateAdded\":
+        \"December 20, 1999\",\n    \"addedSecurity\": \"XO Communications, Inc.\",\n
+        \   \"removedTicker\": \"MU\",\n    \"removedSecurity\": \"Micron Technology
+        Inc\",\n    \"date\": \"1999-12-20\",\n    \"symbol\": \"XOXO\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"XOXO\"\n  },\n  {\n    \"dateAdded\": \"November 22, 1999\",\n    \"addedSecurity\":
+        \"RealNetworks Inc\",\n    \"removedTicker\": \"COMR\",\n    \"removedSecurity\":
+        \"Comair Holdings Inc\",\n    \"date\": \"1999-11-22\",\n    \"symbol\": \"RNWK\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"RNWK\"\n  },\n  {\n    \"dateAdded\": \"October 27,
+        1999\",\n    \"addedSecurity\": \"Voicestream Wireless Corp\",\n    \"removedTicker\":
+        \"CEXP\",\n    \"removedSecurity\": \"Corporate Express Inc\",\n    \"date\":
+        \"1999-10-27\",\n    \"symbol\": \"VSTR\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"VSTR\"\n  },\n
+        \ {\n    \"dateAdded\": \"October 6, 1999\",\n    \"addedSecurity\": \"eBay
+        Inc\",\n    \"removedTicker\": \"CNTO\",\n    \"removedSecurity\": \"Centocor
+        Inc\",\n    \"date\": \"1999-10-06\",\n    \"symbol\": \"EBAY\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"EBAY\"\n  },\n  {\n    \"dateAdded\": \"September 9, 1999\",\n    \"addedSecurity\":
+        \"Global Crossing Ltd.\",\n    \"removedTicker\": \"DZB\",\n    \"removedSecurity\":
+        \"Delhaize America Inc\",\n    \"date\": \"1999-09-09\",\n    \"symbol\":
+        \"GLBC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"GLBC\"\n  },\n  {\n    \"dateAdded\": \"August 4, 1999\",\n
+        \   \"addedSecurity\": \"Ciena Corp\",\n    \"removedTicker\": \"QMCO\",\n
+        \   \"removedSecurity\": \"Quantum Corp\",\n    \"date\": \"1999-08-04\",\n
+        \   \"symbol\": \"CIEN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"CIEN\"\n  },\n  {\n    \"dateAdded\":
+        \"July 14, 1999\",\n    \"addedSecurity\": \"Conexant Systems\",\n    \"removedTicker\":
+        \"AMFM\",\n    \"removedSecurity\": \"Chancellor Media Corp.\",\n    \"date\":
+        \"1999-07-14\",\n    \"symbol\": \"CNXT\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"CNXT\"\n  },\n
+        \ {\n    \"dateAdded\": \"June 25, 1999\",\n    \"addedSecurity\": \"Siebel
+        Systems Inc\",\n    \"removedTicker\": \"ASND\",\n    \"removedSecurity\":
+        \"Ascend Comm's Inc\",\n    \"date\": \"1999-06-25\",\n    \"symbol\": \"SEBL\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SEBL\"\n  },\n  {\n    \"dateAdded\": \"June 10, 1999\",\n
+        \   \"addedSecurity\": \"VISX, Inc.\",\n    \"removedTicker\": \"JWN\",\n
+        \   \"removedSecurity\": \"Nordstrom Inc\",\n    \"date\": \"1999-06-10\",\n
+        \   \"symbol\": \"EYE\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"EYE\"\n  },\n  {\n    \"dateAdded\":
+        \"May 28, 1999\",\n    \"addedSecurity\": \"Lycos Inc\",\n    \"removedTicker\":
+        \"FORE\",\n    \"removedSecurity\": \"Fore Systems Inc\",\n    \"date\": \"1999-05-28\",\n
+        \   \"symbol\": \"LCOS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"LCOS\"\n  },\n  {\n    \"dateAdded\":
+        \"May 25, 1999\",\n    \"addedSecurity\": \"CNet Networks Inc\",\n    \"removedTicker\":
+        \"MKC\",\n    \"removedSecurity\": \"McCormick & Company Inc\",\n    \"date\":
+        \"1999-05-25\",\n    \"symbol\": \"CNET\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"CNET\"\n  },\n
+        \ {\n    \"dateAdded\": \"May 5, 1999\",\n    \"addedSecurity\": \"JDS Uniphase
+        Corp.\",\n    \"removedTicker\": \"JCOR\",\n    \"removedSecurity\": \"Jacor
+        Comm's Inc\",\n    \"date\": \"1999-05-05\",\n    \"symbol\": \"JDSU\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"JDSU\"\n  },\n  {\n    \"dateAdded\": \"March 18, 1999\",\n
+        \   \"addedSecurity\": \"Steel Connect Inc\",\n    \"removedTicker\": \"NSCP\",\n
+        \   \"removedSecurity\": \"Netscape Communications Corp\",\n    \"date\":
+        \"1999-03-18\",\n    \"symbol\": \"STCN\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"STCN\"\n  },\n
+        \ {\n    \"dateAdded\": \"March 10, 1999\",\n    \"addedSecurity\": \"At Home
+        Corp.\",\n    \"removedTicker\": \"TCOMA\",\n    \"removedSecurity\": \"Tele
+        Communications Inc\",\n    \"date\": \"1999-03-10\",\n    \"symbol\": \"ATHMA\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ATHMA\"\n  },\n  {\n    \"dateAdded\": \"January 13,
+        1999\",\n    \"addedSecurity\": \"Comverse Technology Inc\",\n    \"removedTicker\":
+        \"HBOC\",\n    \"removedSecurity\": \"HBO & Co\",\n    \"date\": \"1999-01-13\",\n
+        \   \"symbol\": \"CMVT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"CMVT\"\n  },\n  {\n    \"dateAdded\":
+        \"December 30, 1998\",\n    \"addedSecurity\": \"Sanmina Corp\",\n    \"removedTicker\":
+        \"AW\",\n    \"removedSecurity\": \"Allied Waste Industries Inc\",\n    \"date\":
+        \"1998-12-30\",\n    \"symbol\": \"SANM\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"SANM\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 21, 1998\",\n    \"addedSecurity\": \"VERITAS
+        Software Corp.\",\n    \"removedTicker\": \"WCLX\",\n    \"removedSecurity\":
+        \"Wisconsin Central Transportation Corp\",\n    \"date\": \"1998-12-21\",\n
+        \   \"symbol\": \"VRTS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"VRTS\"\n  },\n  {\n    \"dateAdded\":
+        \"December 21, 1998\",\n    \"addedSecurity\": \"Vitesse Semiconductor Corp\",\n
+        \   \"removedTicker\": \"PAIR\",\n    \"removedSecurity\": \"Pairgain Technologies
+        Inc\",\n    \"date\": \"1998-12-21\",\n    \"symbol\": \"VTSS\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"VTSS\"\n  },\n  {\n    \"dateAdded\": \"December 21, 1998\",\n    \"addedSecurity\":
+        \"McLeodUSA Inc\",\n    \"removedTicker\": \"DURA\",\n    \"removedSecurity\":
+        \"Dura Pharmaceuticals Inc\",\n    \"date\": \"1998-12-21\",\n    \"symbol\":
+        \"MCLD\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MCLD\"\n  },\n  {\n    \"dateAdded\": \"December 21,
+        1998\",\n    \"addedSecurity\": \"NTL Inc\",\n    \"removedTicker\": \"OHP\",\n
+        \   \"removedSecurity\": \"Oxford Health Plans Inc\",\n    \"date\": \"1998-12-21\",\n
+        \   \"symbol\": \"NLI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"NLI\"\n  },\n  {\n    \"dateAdded\":
+        \"December 21, 1998\",\n    \"addedSecurity\": \"Lincare Holdings Inc\",\n
+        \   \"removedTicker\": \"PHYC\",\n    \"removedSecurity\": \"Phycor Inc\",\n
+        \   \"date\": \"1998-12-21\",\n    \"symbol\": \"LNCR\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"LNCR\"\n  },\n  {\n    \"dateAdded\": \"December 21, 1998\",\n    \"addedSecurity\":
+        \"Amazon.com Inc\",\n    \"removedTicker\": \"GNCI\",\n    \"removedSecurity\":
+        \"General Nutrition Cos Inc\",\n    \"date\": \"1998-12-21\",\n    \"symbol\":
+        \"AMZN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"AMZN\"\n  },\n  {\n    \"dateAdded\": \"December 21,
+        1998\",\n    \"addedSecurity\": \"Comair Holdings Inc\",\n    \"removedTicker\":
+        \"OFIS\",\n    \"removedSecurity\": \"US Office Products Co\",\n    \"date\":
+        \"1998-12-21\",\n    \"symbol\": \"COMR\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"COMR\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 21, 1998\",\n    \"addedSecurity\": \"Dollar
+        Tree Inc\",\n    \"removedTicker\": \"SY\",\n    \"removedSecurity\": \"Sybase
+        Inc\",\n    \"date\": \"1998-12-21\",\n    \"symbol\": \"DLTR\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"DLTR\"\n  },\n  {\n    \"dateAdded\": \"December 21, 1998\",\n    \"addedSecurity\":
+        \"Intuit Inc\",\n    \"removedTicker\": \"ADTN\",\n    \"removedSecurity\":
+        \"Adtran Inc\",\n    \"date\": \"1998-12-21\",\n    \"symbol\": \"INTU\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"INTU\"\n  },\n  {\n    \"dateAdded\": \"September 16,
+        1998\",\n    \"addedSecurity\": \"Yahoo! Inc\",\n    \"removedTicker\": \"MCIC\",\n
+        \   \"removedSecurity\": \"MCI Communications Corp\",\n    \"date\": \"1998-09-16\",\n
+        \   \"symbol\": \"YHOO\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"YHOO\"\n  },\n  {\n    \"dateAdded\":
+        \"September 15, 1998\",\n    \"addedSecurity\": \"IAC/InterActiveCorp\",\n
+        \   \"removedTicker\": \"IT\",\n    \"removedSecurity\": \"Gartner Inc\",\n
+        \   \"date\": \"1998-09-15\",\n    \"symbol\": \"IAC\",\n    \"reason\": \"Annual
+        Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"IAC\"\n  },\n  {\n    \"dateAdded\": \"August 28, 1998\",\n    \"addedSecurity\":
+        \"Qwest Communications Int'l\",\n    \"removedTicker\": \"DIGI\",\n    \"removedSecurity\":
+        \"DSC Communications Corp\",\n    \"date\": \"1998-08-28\",\n    \"symbol\":
+        \"Q\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"Q\"\n  },\n  {\n    \"dateAdded\": \"August 27, 1998\",\n
+        \   \"addedSecurity\": \"Level 3 Comm's Inc\",\n    \"removedTicker\": \"VKNG\",\n
+        \   \"removedSecurity\": \"Viking Office Products Inc\",\n    \"date\": \"1998-08-27\",\n
+        \   \"symbol\": \"LVLT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"LVLT\"\n  },\n  {\n    \"dateAdded\":
+        \"February 11, 1998\",\n    \"addedSecurity\": \"Rexall Sundown Inc\",\n    \"removedTicker\":
+        \"AM\",\n    \"removedSecurity\": \"American Greetings Corp\",\n    \"date\":
+        \"1998-02-11\",\n    \"symbol\": \"RXSD\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"RXSD\"\n  },\n
+        \ {\n    \"dateAdded\": \"January 7, 1998\",\n    \"addedSecurity\": \"Apollo
+        Education Group\",\n    \"removedTicker\": \"ASCL\",\n    \"removedSecurity\":
+        \"Ascential Software\",\n    \"date\": \"1998-01-07\",\n    \"symbol\": \"APOL\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"APOL\"\n  },\n  {\n    \"dateAdded\": \"January 7,
+        1998\",\n    \"addedSecurity\": \"Tech Data Corp\",\n    \"removedTicker\":
+        \"CRUS\",\n    \"removedSecurity\": \"Cirrus Logic Inc\",\n    \"date\": \"1998-01-07\",\n
+        \   \"symbol\": \"TECD\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"TECD\"\n  },\n  {\n    \"dateAdded\":
+        \"January 7, 1998\",\n    \"addedSecurity\": \"Allied Waste Industries Inc\",\n
+        \   \"removedTicker\": \"PETM\",\n    \"removedSecurity\": \"PetSmart Inc\",\n
+        \   \"date\": \"1998-01-07\",\n    \"symbol\": \"AW\",\n    \"reason\": \"Annual
+        Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"AW\"\n  },\n  {\n    \"dateAdded\": \"January 7, 1998\",\n    \"addedSecurity\":
+        \"Cambridge Technology Partners Inc\",\n    \"removedTicker\": \"BOST\",\n
+        \   \"removedSecurity\": \"Boston Chicken Inc\",\n    \"date\": \"1998-01-07\",\n
+        \   \"symbol\": \"CATP\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"CATP\"\n  },\n  {\n    \"dateAdded\":
+        \"January 7, 1998\",\n    \"addedSecurity\": \"Citrix Systems Inc\",\n    \"removedTicker\":
+        \"EDCI\",\n    \"removedSecurity\": \"EDCI Holdings Inc\",\n    \"date\":
+        \"1998-01-07\",\n    \"symbol\": \"CTXS\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"CTXS\"\n  },\n
+        \ {\n    \"dateAdded\": \"January 7, 1998\",\n    \"addedSecurity\": \"Dura
+        Pharmaceuticals Inc\",\n    \"removedTicker\": \"KMAG\",\n    \"removedSecurity\":
+        \"Komag Inc\",\n    \"date\": \"1998-01-07\",\n    \"symbol\": \"DURA\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"DURA\"\n  },\n  {\n    \"dateAdded\": \"January 7,
+        1998\",\n    \"addedSecurity\": \"Ericsson Telephone Company\",\n    \"removedTicker\":
+        \"INTU\",\n    \"removedSecurity\": \"Intuit Inc\",\n    \"date\": \"1998-01-07\",\n
+        \   \"symbol\": \"ERIC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ERIC\"\n  },\n  {\n    \"dateAdded\":
+        \"January 7, 1998\",\n    \"addedSecurity\": \"Immunex Corp\",\n    \"removedTicker\":
+        \"PAGE\",\n    \"removedSecurity\": \"Paging Network Inc\",\n    \"date\":
+        \"1998-01-07\",\n    \"symbol\": \"IMNX\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"IMNX\"\n  },\n
+        \ {\n    \"dateAdded\": \"January 7, 1998\",\n    \"addedSecurity\": \"Jacor
+        Comm's Inc\",\n    \"removedTicker\": \"IDXX\",\n    \"removedSecurity\":
+        \"IDEXX Laboratories Inc\",\n    \"date\": \"1998-01-07\",\n    \"symbol\":
+        \"JCOR\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"JCOR\"\n  },\n  {\n    \"dateAdded\": \"January 7,
+        1998\",\n    \"addedSecurity\": \"Thomson Reuters Corp\",\n    \"removedTicker\":
+        \"RPM\",\n    \"removedSecurity\": \"RPM Int'l Inc\",\n    \"date\": \"1998-01-07\",\n
+        \   \"symbol\": \"TRI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"TRI\"\n  },\n  {\n    \"dateAdded\":
+        \"January 7, 1998\",\n    \"addedSecurity\": \"Chancellor Media Corp.\",\n
+        \   \"removedTicker\": \"OSI\",\n    \"removedSecurity\": \"OSI Restaurant
+        Partners\",\n    \"date\": \"1998-01-07\",\n    \"symbol\": \"AMFM\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"AMFM\"\n  },\n  {\n    \"dateAdded\": \"October 15, 1997\",\n    \"addedSecurity\":
+        \"Panamsat Inc\",\n    \"removedTicker\": \"TSN\",\n    \"removedSecurity\":
+        \"Tyson Foods Inc Class A\",\n    \"date\": \"1997-10-15\",\n    \"symbol\":
+        \"SPOT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SPOT\"\n  },\n  {\n    \"dateAdded\": \"August 13,
+        1997\",\n    \"addedSecurity\": \"Stewart Enterprises Inc\",\n    \"removedTicker\":
+        \"FORT\",\n    \"removedSecurity\": \"Fort Howard Corp\",\n    \"date\": \"1997-08-13\",\n
+        \   \"symbol\": \"STEI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"STEI\"\n  },\n  {\n    \"dateAdded\":
+        \"July 24, 1997\",\n    \"addedSecurity\": \"Smurfit Stone Corp\",\n    \"removedTicker\":
+        \"SYK\",\n    \"removedSecurity\": \"Stryker Corp\",\n    \"date\": \"1997-07-24\",\n
+        \   \"symbol\": \"SSCCQ\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"SSCCQ\"\n  },\n  {\n    \"dateAdded\":
+        \"July 1, 1997\",\n    \"addedSecurity\": \"US Office Products Co\",\n    \"removedTicker\":
+        \"CSCC\",\n    \"removedSecurity\": \"Cascade Communications Corp\",\n    \"date\":
+        \"1997-07-01\",\n    \"symbol\": \"OFIS\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"OFIS\"\n  },\n
+        \ {\n    \"dateAdded\": \"June 12, 1997\",\n    \"addedSecurity\": \"MillerKnoll
+        Inc\",\n    \"removedTicker\": \"USRX\",\n    \"removedSecurity\": \"US Robotics
+        Corp\",\n    \"date\": \"1997-06-12\",\n    \"symbol\": \"MLKN\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"MLKN\"\n  },\n  {\n    \"dateAdded\": \"June 12, 1997\",\n    \"addedSecurity\":
+        \"Ross Stores Inc\",\n    \"removedTicker\": \"RWIN\",\n    \"removedSecurity\":
+        \"Republic Industries, Inc.\",\n    \"date\": \"1997-06-12\",\n    \"symbol\":
+        \"ROST\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ROST\"\n  },\n  {\n    \"dateAdded\": \"June 4, 1997\",\n
+        \   \"addedSecurity\": \"Microchip Technology Inc\",\n    \"removedTicker\":
+        \"SDS\",\n    \"removedSecurity\": \"Sungard Data Systems Inc\",\n    \"date\":
+        \"1997-06-04\",\n    \"symbol\": \"MCHP\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MCHP\"\n  },\n
+        \ {\n    \"dateAdded\": \"May 22, 1997\",\n    \"addedSecurity\": \"Netscape
+        Communications Corp\",\n    \"removedTicker\": \"GTW\",\n    \"removedSecurity\":
+        \"Gateway Inc\",\n    \"date\": \"1997-05-22\",\n    \"symbol\": \"NSCP\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"NSCP\"\n  },\n  {\n    \"dateAdded\": \"December 31,
+        1996\",\n    \"addedSecurity\": \"Fastenal Co\",\n    \"removedTicker\": \"MFST\",\n
+        \   \"removedSecurity\": \"MFS Communications Inc\",\n    \"date\": \"1996-12-31\",\n
+        \   \"symbol\": \"FAST\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"FAST\"\n  },\n  {\n    \"dateAdded\":
+        \"December 23, 1996\",\n    \"addedSecurity\": \"Synopsys Inc\",\n    \"removedTicker\":
+        \"VCELA\",\n    \"removedSecurity\": \"Vanguard Cellular Systems Inc\",\n
+        \   \"date\": \"1996-12-23\",\n    \"symbol\": \"SNPS\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"SNPS\"\n  },\n  {\n    \"dateAdded\": \"December 23, 1996\",\n    \"addedSecurity\":
+        \"Adtran Inc\",\n    \"removedTicker\": \"AKLM\",\n    \"removedSecurity\":
+        \"Acclaim Entertainment Inc\",\n    \"date\": \"1996-12-23\",\n    \"symbol\":
+        \"ADTN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ADTN\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        1996\",\n    \"addedSecurity\": \"Bed Bath & Beyond Inc\",\n    \"removedTicker\":
+        \"ASAI\",\n    \"removedSecurity\": \"Atlantic Southeast Airlines, Inc.\",\n
+        \   \"date\": \"1996-12-23\",\n    \"symbol\": \"BBBY\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"BBBY\"\n  },\n  {\n    \"dateAdded\": \"December 23, 1996\",\n    \"addedSecurity\":
+        \"Corporate Express Inc\",\n    \"removedTicker\": \"BOBE\",\n    \"removedSecurity\":
+        \"Bob Evans Farms Inc\",\n    \"date\": \"1996-12-23\",\n    \"symbol\": \"CEXP\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CEXP\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        1996\",\n    \"addedSecurity\": \"Concord EFS, Inc.\",\n    \"removedTicker\":
+        \"GIDL\",\n    \"removedSecurity\": \"Giddings & Lewis Inc\",\n    \"date\":
+        \"1996-12-23\",\n    \"symbol\": \"CE\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"CE\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 23, 1996\",\n    \"addedSecurity\": \"Electronics
+        for Imaging Inc\",\n    \"removedTicker\": \"JBHT\",\n    \"removedSecurity\":
+        \"J. B. Hunt Transport Services Inc\",\n    \"date\": \"1996-12-23\",\n    \"symbol\":
+        \"EFII\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"EFII\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        1996\",\n    \"addedSecurity\": \"Phycor Inc\",\n    \"removedTicker\": \"RDRT\",\n
+        \   \"removedSecurity\": \"Read Rite Corp\",\n    \"date\": \"1996-12-23\",\n
+        \   \"symbol\": \"PHYC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"PHYC\"\n  },\n  {\n    \"dateAdded\":
+        \"December 23, 1996\",\n    \"addedSecurity\": \"Quintiles Transnational Corp\",\n
+        \   \"removedTicker\": \"SHLM\",\n    \"removedSecurity\": \"A Schulman Inc\",\n
+        \   \"date\": \"1996-12-23\",\n    \"symbol\": \"QTRN\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"QTRN\"\n  },\n  {\n    \"dateAdded\": \"December 23, 1996\",\n    \"addedSecurity\":
+        \"Sungard Data Systems Inc\",\n    \"removedTicker\": \"SVC\",\n    \"removedSecurity\":
+        \"Stewart & Stevenson Services, Inc.\",\n    \"date\": \"1996-12-23\",\n    \"symbol\":
+        \"SDS\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SDS\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        1996\",\n    \"addedSecurity\": \"Wisconsin Central Transportation Corp\",\n
+        \   \"removedTicker\": \"WLL\",\n    \"removedSecurity\": \"Willamette Industries,
+        Inc.\",\n    \"date\": \"1996-12-23\",\n    \"symbol\": \"WCLX\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"WCLX\"\n  },\n  {\n    \"dateAdded\": \"December 23, 1996\",\n    \"addedSecurity\":
+        \"Fiserv Inc\",\n    \"removedTicker\": \"KELYA\",\n    \"removedSecurity\":
+        \"Kelly Services Inc\",\n    \"date\": \"1996-12-23\",\n    \"symbol\": \"FISV\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"FISV\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        1996\",\n    \"addedSecurity\": \"Fort Howard Corp\",\n    \"removedTicker\":
+        \"LRCX\",\n    \"removedSecurity\": \"Lam Research Corp\",\n    \"date\":
+        \"1996-12-23\",\n    \"symbol\": \"FORT\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"FORT\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 23, 1996\",\n    \"addedSecurity\": \"Komag
+        Inc\",\n    \"removedTicker\": \"MLKN\",\n    \"removedSecurity\": \"MillerKnoll
+        Inc\",\n    \"date\": \"1996-12-23\",\n    \"symbol\": \"KMAG\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"KMAG\"\n  },\n  {\n    \"dateAdded\": \"December 23, 1996\",\n    \"addedSecurity\":
+        \"McAfee Inc\",\n    \"removedTicker\": \"SKYT\",\n    \"removedSecurity\":
+        \"Skytel Comm's Inc\",\n    \"date\": \"1996-12-23\",\n    \"symbol\": \"MFE\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"MFE\"\n  },\n  {\n    \"dateAdded\": \"December 23,
+        1996\",\n    \"addedSecurity\": \"Pairgain Technologies Inc\",\n    \"removedTicker\":
+        \"PRGO\",\n    \"removedSecurity\": \"Perrigo Company Plc\",\n    \"date\":
+        \"1996-12-23\",\n    \"symbol\": \"PAIR\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"PAIR\"\n  },\n
+        \ {\n    \"dateAdded\": \"November 25, 1996\",\n    \"addedSecurity\": \"Starbucks
+        Corp\",\n    \"removedTicker\": \"STJ\",\n    \"removedSecurity\": \"St. Jude
+        Medical Inc\",\n    \"date\": \"1996-11-25\",\n    \"symbol\": \"SBUX\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SBUX\"\n  },\n  {\n    \"dateAdded\": \"September 30,
+        1996\",\n    \"addedSecurity\": \"Fore Systems Inc\",\n    \"removedTicker\":
+        \"AES\",\n    \"removedSecurity\": \"AES Corp\",\n    \"date\": \"1996-09-30\",\n
+        \   \"symbol\": \"FORE\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"FORE\"\n  },\n  {\n    \"dateAdded\":
+        \"August 2, 1996\",\n    \"addedSecurity\": \"Republic Industries, Inc.\",\n
+        \   \"removedTicker\": \"TWX\",\n    \"removedSecurity\": \"Time Warner Inc\",\n
+        \   \"date\": \"1996-08-02\",\n    \"symbol\": \"RWIN\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"RWIN\"\n  },\n  {\n    \"dateAdded\": \"July 17, 1996\",\n    \"addedSecurity\":
+        \"Cascade Communications Corp\",\n    \"removedTicker\": \"USHC\",\n    \"removedSecurity\":
+        \"United States Healthcare Inc\",\n    \"date\": \"1996-07-17\",\n    \"symbol\":
+        \"CSCC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"CSCC\"\n  },\n  {\n    \"dateAdded\": \"July 10, 1996\",\n
+        \   \"addedSecurity\": \"Ascend Comm's Inc\",\n    \"removedTicker\": \"STRM\",\n
+        \   \"removedSecurity\": \"StrataCom, Inc.\",\n    \"date\": \"1996-07-10\",\n
+        \   \"symbol\": \"ASND\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"ASND\"\n  },\n  {\n    \"dateAdded\":
+        \"February 29, 1996\",\n    \"addedSecurity\": \"Oxford Health Plans Inc\",\n
+        \   \"removedTicker\": \"BAY\",\n    \"removedSecurity\": \"Bay Networks Inc\",\n
+        \   \"date\": \"1996-02-29\",\n    \"symbol\": \"OHP\",\n    \"reason\": \"Annual
+        Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"OHP\"\n  },\n  {\n    \"dateAdded\": \"December 18, 1995\",\n    \"addedSecurity\":
+        \"Read Rite Corp\",\n    \"removedTicker\": \"YRCW\",\n    \"removedSecurity\":
+        \"YRC Worldwide Inc\",\n    \"date\": \"1995-12-18\",\n    \"symbol\": \"RDRT\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"RDRT\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        1995\",\n    \"addedSecurity\": \"IDEXX Laboratories Inc\",\n    \"removedTicker\":
+        \"CHRS\",\n    \"removedSecurity\": \"Charming Shoppes, Inc.\",\n    \"date\":
+        \"1995-12-18\",\n    \"symbol\": \"IDXX\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"IDXX\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 18, 1995\",\n    \"addedSecurity\": \"General
+        Nutrition Cos Inc\",\n    \"removedTicker\": \"ASTA\",\n    \"removedSecurity\":
+        \"AST Research Inc\",\n    \"date\": \"1995-12-18\",\n    \"symbol\": \"GNCI\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"GNCI\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        1995\",\n    \"addedSecurity\": \"Boston Chicken Inc\",\n    \"removedTicker\":
+        \"ACCOB\",\n    \"removedSecurity\": \"Adolph Coors Company\",\n    \"date\":
+        \"1995-12-18\",\n    \"symbol\": \"BOST\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"BOST\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 18, 1995\",\n    \"addedSecurity\": \"Gartner
+        Inc\",\n    \"removedTicker\": \"ALEX\",\n    \"removedSecurity\": \"Alexander
+        & Baldwin Inc\",\n    \"date\": \"1995-12-18\",\n    \"symbol\": \"IT\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"IT\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        1995\",\n    \"addedSecurity\": \"Maxim Integrated Products Inc\",\n    \"removedTicker\":
+        \"INEL\",\n    \"removedSecurity\": \"Intelligent Electronics Inc\",\n    \"date\":
+        \"1995-12-18\",\n    \"symbol\": \"MXIM\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MXIM\"\n  },\n
+        \ {\n    \"dateAdded\": \"December 18, 1995\",\n    \"addedSecurity\": \"PetSmart
+        Inc\",\n    \"removedTicker\": \"NDSN\",\n    \"removedSecurity\": \"Nordson
+        Corp\",\n    \"date\": \"1995-12-18\",\n    \"symbol\": \"PETM\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"PETM\"\n  },\n  {\n    \"dateAdded\": \"December 18, 1995\",\n    \"addedSecurity\":
+        \"People Soft Inc\",\n    \"removedTicker\": \"TECUA\",\n    \"removedSecurity\":
+        \"Tecumseh Products Co\",\n    \"date\": \"1995-12-18\",\n    \"symbol\":
+        \"PSFT\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"PSFT\"\n  },\n  {\n    \"dateAdded\": \"December 18,
+        1995\",\n    \"addedSecurity\": \"Micron Technology Inc\",\n    \"removedTicker\":
+        \"HONI\",\n    \"removedSecurity\": \"Hon Industries Inc.\",\n    \"date\":
+        \"1995-12-18\",\n    \"symbol\": \"MU\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MU\"\n  },\n
+        \ {\n    \"dateAdded\": \"November 27, 1995\",\n    \"addedSecurity\": \"Gateway
+        Inc\",\n    \"removedTicker\": \"ROAD\",\n    \"removedSecurity\": \"Roadway
+        Services, Inc.\",\n    \"date\": \"1995-11-27\",\n    \"symbol\": \"GTW\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"GTW\"\n  },\n  {\n    \"dateAdded\": \"November 27,
+        1995\",\n    \"addedSecurity\": \"Intuit Inc\",\n    \"removedTicker\": \"MMED\",\n
+        \   \"removedSecurity\": \"MultiMedia Inc\",\n    \"date\": \"1995-11-27\",\n
+        \   \"symbol\": \"INTU\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"INTU\"\n  },\n  {\n    \"dateAdded\":
+        \"November 6, 1995\",\n    \"addedSecurity\": \"Time Warner Inc\",\n    \"removedTicker\":
+        \"PHB\",\n    \"removedSecurity\": \"Pioneer HI Bred International Inc\",\n
+        \   \"date\": \"1995-11-06\",\n    \"symbol\": \"TWX\",\n    \"reason\": \"Annual
+        Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"TWX\"\n  },\n  {\n    \"dateAdded\": \"October 3, 1995\",\n    \"addedSecurity\":
+        \"EDCI Holdings Inc\",\n    \"removedTicker\": \"LINB\",\n    \"removedSecurity\":
+        \"LIN Broadcasting Corp\",\n    \"date\": \"1995-10-03\",\n    \"symbol\":
+        \"EDCI\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"EDCI\"\n  },\n  {\n    \"dateAdded\": \"September 27,
+        1995\",\n    \"addedSecurity\": \"US Robotics Corp\",\n    \"removedTicker\":
+        \"PTCM\",\n    \"removedSecurity\": \"Pacific Telecom Inc\",\n    \"date\":
+        \"1995-09-27\",\n    \"symbol\": \"USRX\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"USRX\"\n  },\n
+        \ {\n    \"dateAdded\": \"August 18, 1995\",\n    \"addedSecurity\": \"Nortwest
+        Airlines\",\n    \"removedTicker\": \"BRNO\",\n    \"removedSecurity\": \"Brunos
+        Inc\",\n    \"date\": \"1995-08-18\",\n    \"symbol\": \"NWA\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"NWA\"\n  },\n  {\n    \"dateAdded\": \"July 19, 1995\",\n    \"addedSecurity\":
+        \"Altera Corp.\",\n    \"removedTicker\": \"LGNT\",\n    \"removedSecurity\":
+        \"Legent Corp\",\n    \"date\": \"1995-07-19\",\n    \"symbol\": \"ALTR\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"ALTR\"\n  },\n  {\n    \"dateAdded\": \"July 5, 1995\",\n
+        \   \"addedSecurity\": \"MFS Communications Inc\",\n    \"removedTicker\":
+        \"LOTS\",\n    \"removedSecurity\": \"Lotus Development Corp\",\n    \"date\":
+        \"1995-07-05\",\n    \"symbol\": \"MFST\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"MFST\"\n  },\n
+        \ {\n    \"dateAdded\": \"March 6, 1995\",\n    \"addedSecurity\": \"HBO &
+        Co\",\n    \"removedTicker\": \"SON\",\n    \"removedSecurity\": \"Sonoco
+        Products Co\",\n    \"date\": \"1995-03-06\",\n    \"symbol\": \"HBOC\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"HBOC\"\n  },\n  {\n    \"dateAdded\": \"February 27,
+        1995\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"SMLS\",\n
+        \   \"removedSecurity\": \"SciMed Life Systems, Inc\",\n    \"date\": \"1995-02-27\",\n
+        \   \"symbol\": \"KLAC\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"KLAC\"\n  },\n  {\n    \"dateAdded\":
+        \"February 13, 1995\",\n    \"addedSecurity\": \"A Schulman Inc\",\n    \"removedTicker\":
+        \"QVCN\",\n    \"removedSecurity\": \"QVC, Inc.\",\n    \"date\": \"1995-02-13\",\n
+        \   \"symbol\": \"SHLM\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\":
+        \"replacement\",\n    \"addedTicker\": \"SHLM\"\n  },\n  {\n    \"dateAdded\":
+        \"January 27, 1995\",\n    \"addedSecurity\": \"RPM Int'l Inc\",\n    \"removedTicker\":
+        \"DG\",\n    \"removedSecurity\": \"Dollar General Corp\",\n    \"date\":
+        \"1995-01-27\",\n    \"symbol\": \"RPM\",\n    \"reason\": \"Annual Re-ranking\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"RPM\"\n  },\n
+        \ {\n    \"dateAdded\": \"January 27, 1995\",\n    \"addedSecurity\": \"StrataCom,
+        Inc.\",\n    \"removedTicker\": \"MGMA\",\n    \"removedSecurity\": \"Magma
+        Power Company\",\n    \"date\": \"1995-01-27\",\n    \"symbol\": \"STRM\",\n
+        \   \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"STRM\"\n  },\n  {\n    \"dateAdded\": \"January 01,
+        1994\",\n    \"addedSecurity\": \"Paychex\",\n    \"removedTicker\": \"\",\n
+        \   \"removedSecurity\": \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\":
+        \"PAYX\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n
+        \   \"addedTicker\": \"PAYX\"\n  },\n  {\n    \"dateAdded\": \"January 31,
+        1989\",\n    \"addedSecurity\": \"Amgen\",\n    \"removedTicker\": \"\",\n
+        \   \"removedSecurity\": \"\",\n    \"date\": \"1989-01-31\",\n    \"symbol\":
+        \"AMGN\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n
+        \   \"addedTicker\": \"AMGN\"\n  },\n  {\n    \"dateAdded\": \"January 1,
+        1989\",\n    \"addedSecurity\": \"Costco\",\n    \"removedTicker\": \"\",\n
+        \   \"removedSecurity\": \"\",\n    \"date\": \"1989-01-01\",\n    \"symbol\":
+        \"COST\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n
+        \   \"addedTicker\": \"COST\"\n  },\n  {\n    \"dateAdded\": \"August 20,
+        1986\",\n    \"addedSecurity\": \"Adobe Inc.\",\n    \"removedTicker\": \"\",\n
+        \   \"removedSecurity\": \"\",\n    \"date\": \"1986-08-20\",\n    \"symbol\":
+        \"ADBE\",\n    \"reason\": \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n
+        \   \"addedTicker\": \"ADBE\"\n  },\n  {\n    \"dateAdded\": \"March 13, 1986\",\n
+        \   \"addedSecurity\": \"Microsoft\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1986-03-13\",\n    \"symbol\": \"MSFT\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"MSFT\"\n  },\n  {\n    \"dateAdded\": \"July 01, 1985\",\n    \"addedSecurity\":
+        \"Qualcomm\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1985-07-01\",\n    \"symbol\": \"QCOM\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"QCOM\"\n  },\n  {\n    \"dateAdded\": \"January 31, 1985\",\n    \"addedSecurity\":
+        \"Apple Inc.\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1985-01-31\",\n    \"symbol\": \"AAPL\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"AAPL\"\n  },\n  {\n    \"dateAdded\": \"January 31, 1985\",\n    \"addedSecurity\":
+        \"Intel\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1985-01-31\",\n    \"symbol\": \"INTC\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"INTC\"\n  },\n  {\n    \"dateAdded\": \"January 31, 1985\",\n    \"addedSecurity\":
+        \"Paccar\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1985-01-31\",\n    \"symbol\": \"PCAR\",\n    \"reason\":
+        \"Annual Re-ranking\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"PCAR\"\n  },\n  {\n    \"dateAdded\": \"January 31, 1985\",\n    \"addedSecurity\":
+        \"Applied Materials\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1985-01-31\",\n    \"symbol\": \"AMAT\",\n    \"reason\":
+        \"\",\n    \"changeType\": \"addition\",\n    \"addedTicker\": \"AMAT\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:39:08 GMT
+      Etag:
+      - W/"21abf-zadiQo6qPhO8cd/4+5odY6s6O9k"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '137919'
+    status:
+      code: 200
+      message: OK
+version: 1

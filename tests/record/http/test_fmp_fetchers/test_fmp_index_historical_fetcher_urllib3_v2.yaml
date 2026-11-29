@@ -12,48 +12,61 @@ interactions:
     uri: https://financialmodelingprep.com/stable/historical-price-eod/full?apikey=MOCK_API_KEY&from=2023-01-01&symbol=%5EDJI&to=2023-01-10
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA52UT2/bMAzF7/0UQc6NwH8ixZ136U67DxuQdUFTIE2KtlsxDPvuo51IjuPksBiw
-        D3qgJf70Hr/czGZ/4p3N5q+/n77vNvMPs/m3j5/u5rf71R/Lt1W3RkC8AFwgVGX3vNqGwpxRk5Br
-        KQdl/fiw7hUjTZkdlA/KZvfeC0KYCoAVPAj3m93ral8DkhAwt5pfu83Pp04jLaQQT61ZL7cPnYDF
-        khq2/ffC59XL/Wr7FjqknN2l/u99+dzvpGhJSiz+vf1fCuATCqqSulYpn1JwztGRs1WlUejOrV2v
-        Ewo5zqZShGtPjQKTFTlHYYGiyYKsX8CwgCScqzpgiLKC12HQCQbIOfHxzQ5mQBh3e8BA7jYmN2BQ
-        jppjdAMGBTuLIVt3gJIvUcBgdIpAAgHRdQjyBAF67BGenBjhVKgAClLqvxMA5AGgg0lTAGxOZ31A
-        iuGd4HnZB1YK2QkFcisJ5DoKMqWg4Xo5lwcBHye85gGYI5Ag2u6uGYHUk6lnrrYaOJj3PphOhRgk
-        SsVxJBxPBcYsLV/VC8QxFfJ1FHhKQUoqfpTjRoEj/BmPOmpuyDGvDBgrnoECsqYuR8MsaxRiwvH5
-        qUApk7GMhJEZgM0c23aNBJKk0qfi5us/+WOoJCgGAAA=
+      string: "[\n  {\n    \"symbol\": \"^DJI\",\n    \"date\": \"2023-01-10\",\n
+        \   \"open\": 33516.429688,\n    \"high\": 33726.539063,\n    \"low\": 33421.800781,\n
+        \   \"close\": 33704.101563,\n    \"volume\": 268260000,\n    \"change\":
+        187.67188,\n    \"changePercent\": 0.55994,\n    \"vwap\": 33617.48\n  },\n
+        \ {\n    \"symbol\": \"^DJI\",\n    \"date\": \"2023-01-09\",\n    \"open\":
+        33664.390625,\n    \"high\": 33935.109375,\n    \"low\": 33487.660156,\n    \"close\":
+        33517.648438,\n    \"volume\": 327840000,\n    \"change\": -146.74219,\n    \"changePercent\":
+        -0.4359,\n    \"vwap\": 33646.81\n  },\n  {\n    \"symbol\": \"^DJI\",\n    \"date\":
+        \"2023-01-06\",\n    \"open\": 33055.300781,\n    \"high\": 33710.660156,\n
+        \   \"low\": 32997.390625,\n    \"close\": 33630.609375,\n    \"volume\":
+        360740000,\n    \"change\": 575.30859,\n    \"changePercent\": 1.74,\n    \"vwap\":
+        33446.22\n  },\n  {\n    \"symbol\": \"^DJI\",\n    \"date\": \"2023-01-05\",\n
+        \   \"open\": 33191.71875,\n    \"high\": 33191.71875,\n    \"low\": 32812.328125,\n
+        \   \"close\": 32930.078125,\n    \"volume\": 337920000,\n    \"change\":
+        -261.64062,\n    \"changePercent\": -0.78827,\n    \"vwap\": 32978.04\n  },\n
+        \ {\n    \"symbol\": \"^DJI\",\n    \"date\": \"2023-01-04\",\n    \"open\":
+        33165.140625,\n    \"high\": 33409.101563,\n    \"low\": 33033.480469,\n    \"close\":
+        33269.769531,\n    \"volume\": 379400000,\n    \"change\": 104.62891,\n    \"changePercent\":
+        0.31548,\n    \"vwap\": 33237.45\n  },\n  {\n    \"symbol\": \"^DJI\",\n    \"date\":
+        \"2023-01-03\",\n    \"open\": 33148.898438,\n    \"high\": 33387.519531,\n
+        \   \"low\": 32850.570313,\n    \"close\": 33136.371094,\n    \"volume\":
+        355930000,\n    \"change\": -12.52734,\n    \"changePercent\": -0.03779113,\n
+        \   \"vwap\": 33124.82\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:17 GMT
+      - Sun, 29 Nov 2026 09:37:56 GMT
       Etag:
       - W/"628-486AP08bM9lX6CEjhe+wwHfkyh8"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '1576'
     status:
       code: 200
       message: OK

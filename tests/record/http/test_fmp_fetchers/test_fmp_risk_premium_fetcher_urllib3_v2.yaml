@@ -12,80 +12,364 @@ interactions:
     uri: https://financialmodelingprep.com/stable/market-risk-premium?apikey=MOCK_API_KEY
   response:
     body:
-      string: !!binary |
-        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
-        EzQbAmAAAA==
+      string: "[\n  {\n    \"country\": \"Zimbabwe\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 11.66,\n    \"totalEquityRiskPremium\": 15.89\n
+        \ },\n  {\n    \"country\": \"Zambia\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 11.66,\n    \"totalEquityRiskPremium\": 15.89\n
+        \ },\n  {\n    \"country\": \"Yemen\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        15.54,\n    \"totalEquityRiskPremium\": 19.77\n  },\n  {\n    \"country\":
+        \"Vietnam\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\": 3.9,\n
+        \   \"totalEquityRiskPremium\": 8.13\n  },\n  {\n    \"country\": \"Venezuela\",\n
+        \   \"continent\": \"South America\",\n    \"countryRiskPremium\": 26.66,\n
+        \   \"totalEquityRiskPremium\": 30.89\n  },\n  {\n    \"country\": \"Uzbekistan\",\n
+        \   \"continent\": \"Asia\",\n    \"countryRiskPremium\": 4.66,\n    \"totalEquityRiskPremium\":
+        8.89\n  },\n  {\n    \"country\": \"Uruguay\",\n    \"continent\": \"South
+        America\",\n    \"countryRiskPremium\": 2.07,\n    \"totalEquityRiskPremium\":
+        6.3\n  },\n  {\n    \"country\": \"United States\",\n    \"continent\": \"North
+        America\",\n    \"countryRiskPremium\": 0.23,\n    \"totalEquityRiskPremium\":
+        4.46\n  },\n  {\n    \"country\": \"United Kingdom\",\n    \"continent\":
+        \"Europe\",\n    \"countryRiskPremium\": 0.78,\n    \"totalEquityRiskPremium\":
+        5.01\n  },\n  {\n    \"country\": \"United Arab Emirates\",\n    \"continent\":
+        \"Asia\",\n    \"countryRiskPremium\": 0.64,\n    \"totalEquityRiskPremium\":
+        4.87\n  },\n  {\n    \"country\": \"Ukraine\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 15.54,\n    \"totalEquityRiskPremium\": 19.77\n
+        \ },\n  {\n    \"country\": \"Uganda\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 8.41,\n    \"totalEquityRiskPremium\": 12.64\n
+        \ },\n  {\n    \"country\": \"Turks & Caicos Islands\",\n    \"continent\":
+        \"North America\",\n    \"countryRiskPremium\": 2.07,\n    \"totalEquityRiskPremium\":
+        6.3\n  },\n  {\n    \"country\": \"Turkey\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 4.66,\n    \"totalEquityRiskPremium\": 8.89\n
+        \ },\n  {\n    \"country\": \"Tunisia\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 9.71,\n    \"totalEquityRiskPremium\": 13.94\n
+        \ },\n  {\n    \"country\": \"Trinidad and Tobago\",\n    \"continent\": \"North
+        America\",\n    \"countryRiskPremium\": 3.9,\n    \"totalEquityRiskPremium\":
+        8.13\n  },\n  {\n    \"country\": \"Togo\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 8.41,\n    \"totalEquityRiskPremium\": 12.64\n
+        \ },\n  {\n    \"country\": \"Thailand\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 2.07,\n    \"totalEquityRiskPremium\": 6.3\n  },\n
+        \ {\n    \"country\": \"Tanzania\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\":
+        5.83,\n    \"totalEquityRiskPremium\": 10.06\n  },\n  {\n    \"country\":
+        \"Tajikistan\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        8.41,\n    \"totalEquityRiskPremium\": 12.64\n  },\n  {\n    \"country\":
+        \"Taiwan\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\": 0.78,\n
+        \   \"totalEquityRiskPremium\": 5.01\n  },\n  {\n    \"country\": \"Syria\",\n
+        \   \"continent\": \"Asia\",\n    \"countryRiskPremium\": 15.54,\n    \"totalEquityRiskPremium\":
+        19.77\n  },\n  {\n    \"country\": \"Switzerland\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 0,\n    \"totalEquityRiskPremium\": 4.23\n  },\n
+        \ {\n    \"country\": \"Sweden\",\n    \"continent\": \"Europe\",\n    \"countryRiskPremium\":
+        0,\n    \"totalEquityRiskPremium\": 4.23\n  },\n  {\n    \"country\": \"Swaziland\",\n
+        \   \"continent\": \"Africa\",\n    \"countryRiskPremium\": 7.12,\n    \"totalEquityRiskPremium\":
+        11.35\n  },\n  {\n    \"country\": \"Suriname\",\n    \"continent\": \"South
+        America\",\n    \"countryRiskPremium\": 9.71,\n    \"totalEquityRiskPremium\":
+        13.94\n  },\n  {\n    \"country\": \"Sudan\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 26.66,\n    \"totalEquityRiskPremium\": 30.89\n
+        \ },\n  {\n    \"country\": \"St. Maarten\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 3.9,\n    \"totalEquityRiskPremium\": 8.13\n  },\n
+        \ {\n    \"country\": \"Sri Lanka\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        15.54,\n    \"totalEquityRiskPremium\": 19.77\n  },\n  {\n    \"country\":
+        \"Spain\",\n    \"continent\": \"Europe\",\n    \"countryRiskPremium\": 1.55,\n
+        \   \"totalEquityRiskPremium\": 5.78\n  },\n  {\n    \"country\": \"South
+        Korea\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\": 0.64,\n
+        \   \"totalEquityRiskPremium\": 4.87\n  },\n  {\n    \"country\": \"South
+        Africa\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\": 3.9,\n
+        \   \"totalEquityRiskPremium\": 8.13\n  },\n  {\n    \"country\": \"Somalia\",\n
+        \   \"continent\": \"Africa\",\n    \"countryRiskPremium\": 12.95,\n    \"totalEquityRiskPremium\":
+        17.18\n  },\n  {\n    \"country\": \"Solomon Islands\",\n    \"continent\":
+        \"Oceania\",\n    \"countryRiskPremium\": 9.71,\n    \"totalEquityRiskPremium\":
+        13.94\n  },\n  {\n    \"country\": \"Slovenia\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 1.55,\n    \"totalEquityRiskPremium\": 5.78\n
+        \ },\n  {\n    \"country\": \"Slovakia\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 1.55,\n    \"totalEquityRiskPremium\": 5.78\n
+        \ },\n  {\n    \"country\": \"Singapore\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 0,\n    \"totalEquityRiskPremium\": 4.23\n  },\n
+        \ {\n    \"country\": \"Sierra Leone\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 8.41,\n    \"totalEquityRiskPremium\": 12.64\n
+        \ },\n  {\n    \"country\": \"Serbia\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 3.9,\n    \"totalEquityRiskPremium\": 8.13\n  },\n
+        \ {\n    \"country\": \"Senegal\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\":
+        9.71,\n    \"totalEquityRiskPremium\": 13.94\n  },\n  {\n    \"country\":
+        \"Saudi Arabia\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        0.78,\n    \"totalEquityRiskPremium\": 5.01\n  },\n  {\n    \"country\": \"Rwanda\",\n
+        \   \"continent\": \"Africa\",\n    \"countryRiskPremium\": 7.12,\n    \"totalEquityRiskPremium\":
+        11.35\n  },\n  {\n    \"country\": \"Russia\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 3.9,\n    \"totalEquityRiskPremium\": 8.13\n  },\n
+        \ {\n    \"country\": \"Romania\",\n    \"continent\": \"Europe\",\n    \"countryRiskPremium\":
+        2.85,\n    \"totalEquityRiskPremium\": 7.08\n  },\n  {\n    \"country\": \"Qatar\",\n
+        \   \"continent\": \"Asia\",\n    \"countryRiskPremium\": 0.64,\n    \"totalEquityRiskPremium\":
+        4.87\n  },\n  {\n    \"country\": \"Portugal\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 1.55,\n    \"totalEquityRiskPremium\": 5.78\n
+        \ },\n  {\n    \"country\": \"Poland\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 1.1,\n    \"totalEquityRiskPremium\": 5.33\n  },\n
+        \ {\n    \"country\": \"Philippines\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        2.46,\n    \"totalEquityRiskPremium\": 6.69\n  },\n  {\n    \"country\": \"Peru\",\n
+        \   \"continent\": \"South America\",\n    \"countryRiskPremium\": 2.07,\n
+        \   \"totalEquityRiskPremium\": 6.3\n  },\n  {\n    \"country\": \"Paraguay\",\n
+        \   \"continent\": \"South America\",\n    \"countryRiskPremium\": 2.85,\n
+        \   \"totalEquityRiskPremium\": 7.08\n  },\n  {\n    \"country\": \"Papua
+        New Guinea\",\n    \"continent\": \"Oceania\",\n    \"countryRiskPremium\":
+        7.12,\n    \"totalEquityRiskPremium\": 11.35\n  },\n  {\n    \"country\":
+        \"Panama\",\n    \"continent\": \"North America\",\n    \"countryRiskPremium\":
+        2.85,\n    \"totalEquityRiskPremium\": 7.08\n  },\n  {\n    \"country\": \"Pakistan\",\n
+        \   \"continent\": \"Asia\",\n    \"countryRiskPremium\": 9.71,\n    \"totalEquityRiskPremium\":
+        13.94\n  },\n  {\n    \"country\": \"Oman\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 2.85,\n    \"totalEquityRiskPremium\": 7.08\n
+        \ },\n  {\n    \"country\": \"Norway\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 0,\n    \"totalEquityRiskPremium\": 4.23\n  },\n
+        \ {\n    \"country\": \"Nigeria\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\":
+        8.41,\n    \"totalEquityRiskPremium\": 12.64\n  },\n  {\n    \"country\":
+        \"Niger\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\": 12.95,\n
+        \   \"totalEquityRiskPremium\": 17.18\n  },\n  {\n    \"country\": \"Nicaragua\",\n
+        \   \"continent\": \"North America\",\n    \"countryRiskPremium\": 7.12,\n
+        \   \"totalEquityRiskPremium\": 11.35\n  },\n  {\n    \"country\": \"New Zealand\",\n
+        \   \"continent\": \"Oceania\",\n    \"countryRiskPremium\": 0,\n    \"totalEquityRiskPremium\":
+        4.23\n  },\n  {\n    \"country\": \"Netherlands\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 0,\n    \"totalEquityRiskPremium\": 4.23\n  },\n
+        \ {\n    \"country\": \"Nepal\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        4.66,\n    \"totalEquityRiskPremium\": 8.89\n  },\n  {\n    \"country\": \"Namibia\",\n
+        \   \"continent\": \"Africa\",\n    \"countryRiskPremium\": 5.83,\n    \"totalEquityRiskPremium\":
+        10.06\n  },\n  {\n    \"country\": \"Myanmar\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 15.54,\n    \"totalEquityRiskPremium\": 19.77\n
+        \ },\n  {\n    \"country\": \"Mozambique\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 12.95,\n    \"totalEquityRiskPremium\": 17.18\n
+        \ },\n  {\n    \"country\": \"Morocco\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 3.24,\n    \"totalEquityRiskPremium\": 7.47\n
+        \ },\n  {\n    \"country\": \"Montserrat\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 2.85,\n    \"totalEquityRiskPremium\": 7.08\n
+        \ },\n  {\n    \"country\": \"Montenegro\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 5.83,\n    \"totalEquityRiskPremium\": 10.06\n
+        \ },\n  {\n    \"country\": \"Mongolia\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 5.83,\n    \"totalEquityRiskPremium\": 10.06\n
+        \ },\n  {\n    \"country\": \"Moldova\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 8.41,\n    \"totalEquityRiskPremium\": 12.64\n
+        \ },\n  {\n    \"country\": \"Mexico\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 2.46,\n    \"totalEquityRiskPremium\": 6.69\n
+        \ },\n  {\n    \"country\": \"Mauritius\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 2.85,\n    \"totalEquityRiskPremium\": 7.08\n
+        \ },\n  {\n    \"country\": \"Malta\",\n    \"continent\": \"Europe\",\n    \"countryRiskPremium\":
+        1.1,\n    \"totalEquityRiskPremium\": 5.33\n  },\n  {\n    \"country\": \"Mali\",\n
+        \   \"continent\": \"Africa\",\n    \"countryRiskPremium\": 11.66,\n    \"totalEquityRiskPremium\":
+        15.89\n  },\n  {\n    \"country\": \"Maldives\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 11.66,\n    \"totalEquityRiskPremium\": 15.89\n
+        \ },\n  {\n    \"country\": \"Malaysia\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 1.55,\n    \"totalEquityRiskPremium\": 5.78\n
+        \ },\n  {\n    \"country\": \"Malawi\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 12.95,\n    \"totalEquityRiskPremium\": 17.18\n
+        \ },\n  {\n    \"country\": \"Madagascar\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 8.41,\n    \"totalEquityRiskPremium\": 12.64\n
+        \ },\n  {\n    \"country\": \"Macedonia\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 4.66,\n    \"totalEquityRiskPremium\": 8.89\n
+        \ },\n  {\n    \"country\": \"Macau\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        0.78,\n    \"totalEquityRiskPremium\": 5.01\n  },\n  {\n    \"country\": \"Luxembourg\",\n
+        \   \"continent\": \"Europe\",\n    \"countryRiskPremium\": 0,\n    \"totalEquityRiskPremium\":
+        4.23\n  },\n  {\n    \"country\": \"Lithuania\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 1.1,\n    \"totalEquityRiskPremium\": 5.33\n  },\n
+        \ {\n    \"country\": \"Liechtenstein\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 0,\n    \"totalEquityRiskPremium\": 4.23\n  },\n
+        \ {\n    \"country\": \"Libya\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\":
+        3.9,\n    \"totalEquityRiskPremium\": 8.13\n  },\n  {\n    \"country\": \"Liberia\",\n
+        \   \"continent\": \"Africa\",\n    \"countryRiskPremium\": 11.66,\n    \"totalEquityRiskPremium\":
+        15.89\n  },\n  {\n    \"country\": \"Lebanon\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 26.66,\n    \"totalEquityRiskPremium\": 30.89\n
+        \ },\n  {\n    \"country\": \"Latvia\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 1.55,\n    \"totalEquityRiskPremium\": 5.78\n
+        \ },\n  {\n    \"country\": \"Laos\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        11.66,\n    \"totalEquityRiskPremium\": 15.89\n  },\n  {\n    \"country\":
+        \"Kyrgyzstan\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        8.41,\n    \"totalEquityRiskPremium\": 12.64\n  },\n  {\n    \"country\":
+        \"Kuwait\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\": 0.91,\n
+        \   \"totalEquityRiskPremium\": 5.14\n  },\n  {\n    \"country\": \"Korea,
+        D.P.R.\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\": 15.54,\n
+        \   \"totalEquityRiskPremium\": 19.77\n  },\n  {\n    \"country\": \"Kenya\",\n
+        \   \"continent\": \"Africa\",\n    \"countryRiskPremium\": 9.71,\n    \"totalEquityRiskPremium\":
+        13.94\n  },\n  {\n    \"country\": \"Kazakhstan\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 2.07,\n    \"totalEquityRiskPremium\": 6.3\n  },\n
+        \ {\n    \"country\": \"Jordan\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        4.66,\n    \"totalEquityRiskPremium\": 8.89\n  },\n  {\n    \"country\": \"Jersey
+        (States of)\",\n    \"continent\": \"Europe\",\n    \"countryRiskPremium\":
+        0.78,\n    \"totalEquityRiskPremium\": 5.01\n  },\n  {\n    \"country\": \"Japan\",\n
+        \   \"continent\": \"Asia\",\n    \"countryRiskPremium\": 0.91,\n    \"totalEquityRiskPremium\":
+        5.14\n  },\n  {\n    \"country\": \"Jamaica\",\n    \"continent\": \"North
+        America\",\n    \"countryRiskPremium\": 4.66,\n    \"totalEquityRiskPremium\":
+        8.89\n  },\n  {\n    \"country\": \"Ivory Coast\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 3.9,\n    \"totalEquityRiskPremium\": 8.13\n  },\n
+        \ {\n    \"country\": \"Italy\",\n    \"continent\": \"Europe\",\n    \"countryRiskPremium\":
+        2.46,\n    \"totalEquityRiskPremium\": 6.69\n  },\n  {\n    \"country\": \"Israel\",\n
+        \   \"continent\": \"Asia\",\n    \"countryRiskPremium\": 2.07,\n    \"totalEquityRiskPremium\":
+        6.3\n  },\n  {\n    \"country\": \"Isle of Man\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 0.78,\n    \"totalEquityRiskPremium\": 5.01\n
+        \ },\n  {\n    \"country\": \"Ireland\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 0.78,\n    \"totalEquityRiskPremium\": 5.01\n
+        \ },\n  {\n    \"country\": \"Iraq\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        9.71,\n    \"totalEquityRiskPremium\": 13.94\n  },\n  {\n    \"country\":
+        \"Iran\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\": 9.71,\n
+        \   \"totalEquityRiskPremium\": 13.94\n  },\n  {\n    \"country\": \"Indonesia\",\n
+        \   \"continent\": \"Asia\",\n    \"countryRiskPremium\": 2.46,\n    \"totalEquityRiskPremium\":
+        6.69\n  },\n  {\n    \"country\": \"India\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 2.85,\n    \"totalEquityRiskPremium\": 7.08\n
+        \ },\n  {\n    \"country\": \"Iceland\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 0.91,\n    \"totalEquityRiskPremium\": 5.14\n
+        \ },\n  {\n    \"country\": \"Hungary\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 2.46,\n    \"totalEquityRiskPremium\": 6.69\n
+        \ },\n  {\n    \"country\": \"Hong Kong\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 0.78,\n    \"totalEquityRiskPremium\": 5.01\n
+        \ },\n  {\n    \"country\": \"Honduras\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 5.83,\n    \"totalEquityRiskPremium\": 10.06\n
+        \ },\n  {\n    \"country\": \"Haiti\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 12.95,\n    \"totalEquityRiskPremium\": 17.18\n
+        \ },\n  {\n    \"country\": \"Guyana\",\n    \"continent\": \"South America\",\n
+        \   \"countryRiskPremium\": 2.07,\n    \"totalEquityRiskPremium\": 6.3\n  },\n
+        \ {\n    \"country\": \"Guinea-Bissau\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 9.71,\n    \"totalEquityRiskPremium\": 13.94\n
+        \ },\n  {\n    \"country\": \"Guinea\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 11.66,\n    \"totalEquityRiskPremium\": 15.89\n
+        \ },\n  {\n    \"country\": \"Guernsey\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 0.91,\n    \"totalEquityRiskPremium\": 5.14\n
+        \ },\n  {\n    \"country\": \"Guatemala\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 3.24,\n    \"totalEquityRiskPremium\": 7.47\n
+        \ },\n  {\n    \"country\": \"Greece\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 2.85,\n    \"totalEquityRiskPremium\": 7.08\n
+        \ },\n  {\n    \"country\": \"Ghana\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\":
+        9.71,\n    \"totalEquityRiskPremium\": 13.94\n  },\n  {\n    \"country\":
+        \"Germany\",\n    \"continent\": \"Europe\",\n    \"countryRiskPremium\":
+        0,\n    \"totalEquityRiskPremium\": 4.23\n  },\n  {\n    \"country\": \"Georgia\",\n
+        \   \"continent\": \"Asia\",\n    \"countryRiskPremium\": 3.9,\n    \"totalEquityRiskPremium\":
+        8.13\n  },\n  {\n    \"country\": \"Gambia\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 7.12,\n    \"totalEquityRiskPremium\": 11.35\n
+        \ },\n  {\n    \"country\": \"Gabon\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\":
+        11.66,\n    \"totalEquityRiskPremium\": 15.89\n  },\n  {\n    \"country\":
+        \"France\",\n    \"continent\": \"Europe\",\n    \"countryRiskPremium\": 0.78,\n
+        \   \"totalEquityRiskPremium\": 5.01\n  },\n  {\n    \"country\": \"Finland\",\n
+        \   \"continent\": \"Europe\",\n    \"countryRiskPremium\": 0.36,\n    \"totalEquityRiskPremium\":
+        4.59\n  },\n  {\n    \"country\": \"Fiji\",\n    \"continent\": \"Oceania\",\n
+        \   \"countryRiskPremium\": 5.83,\n    \"totalEquityRiskPremium\": 10.06\n
+        \ },\n  {\n    \"country\": \"Ethiopia\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 11.66,\n    \"totalEquityRiskPremium\": 15.89\n
+        \ },\n  {\n    \"country\": \"Estonia\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 0.91,\n    \"totalEquityRiskPremium\": 5.14\n
+        \ },\n  {\n    \"country\": \"El Salvador\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 8.41,\n    \"totalEquityRiskPremium\": 12.64\n
+        \ },\n  {\n    \"country\": \"Egypt\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\":
+        9.71,\n    \"totalEquityRiskPremium\": 13.94\n  },\n  {\n    \"country\":
+        \"Ecuador\",\n    \"continent\": \"South America\",\n    \"countryRiskPremium\":
+        12.95,\n    \"totalEquityRiskPremium\": 17.18\n  },\n  {\n    \"country\":
+        \"Dominican Republic\",\n    \"continent\": \"North America\",\n    \"countryRiskPremium\":
+        3.9,\n    \"totalEquityRiskPremium\": 8.13\n  },\n  {\n    \"country\": \"Denmark\",\n
+        \   \"continent\": \"Europe\",\n    \"countryRiskPremium\": 0,\n    \"totalEquityRiskPremium\":
+        4.23\n  },\n  {\n    \"country\": \"Czech Republic\",\n    \"continent\":
+        \"Europe\",\n    \"countryRiskPremium\": 0.78,\n    \"totalEquityRiskPremium\":
+        5.01\n  },\n  {\n    \"country\": \"Cyprus\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 1.55,\n    \"totalEquityRiskPremium\": 5.78\n
+        \ },\n  {\n    \"country\": \"Cura\xE7ao\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 2.85,\n    \"totalEquityRiskPremium\": 7.08\n
+        \ },\n  {\n    \"country\": \"Cuba\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 15.54,\n    \"totalEquityRiskPremium\": 19.77\n
+        \ },\n  {\n    \"country\": \"Croatia\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 1.55,\n    \"totalEquityRiskPremium\": 5.78\n
+        \ },\n  {\n    \"country\": \"Costa Rica\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 3.9,\n    \"totalEquityRiskPremium\": 8.13\n  },\n
+        \ {\n    \"country\": \"Cook Islands\",\n    \"continent\": \"Oceania\",\n
+        \   \"countryRiskPremium\": 5.83,\n    \"totalEquityRiskPremium\": 10.06\n
+        \ },\n  {\n    \"country\": \"Congo (Republic of)\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 11.66,\n    \"totalEquityRiskPremium\": 15.89\n
+        \ },\n  {\n    \"country\": \"Congo (Democratic Republic of)\",\n    \"continent\":
+        \"Africa\",\n    \"countryRiskPremium\": 8.41,\n    \"totalEquityRiskPremium\":
+        12.64\n  },\n  {\n    \"country\": \"Colombia\",\n    \"continent\": \"South
+        America\",\n    \"countryRiskPremium\": 2.85,\n    \"totalEquityRiskPremium\":
+        7.08\n  },\n  {\n    \"country\": \"China\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 0.91,\n    \"totalEquityRiskPremium\": 5.14\n
+        \ },\n  {\n    \"country\": \"Chile\",\n    \"continent\": \"South America\",\n
+        \   \"countryRiskPremium\": 1.1,\n    \"totalEquityRiskPremium\": 5.33\n  },\n
+        \ {\n    \"country\": \"Cayman Islands\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 0.78,\n    \"totalEquityRiskPremium\": 5.01\n
+        \ },\n  {\n    \"country\": \"Cape Verde\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 7.12,\n    \"totalEquityRiskPremium\": 11.35\n
+        \ },\n  {\n    \"country\": \"Canada\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 0,\n    \"totalEquityRiskPremium\": 4.23\n  },\n
+        \ {\n    \"country\": \"Cameroon\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\":
+        9.71,\n    \"totalEquityRiskPremium\": 13.94\n  },\n  {\n    \"country\":
+        \"Cambodia\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\": 7.12,\n
+        \   \"totalEquityRiskPremium\": 11.35\n  },\n  {\n    \"country\": \"Burkina
+        Faso\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\": 9.71,\n
+        \   \"totalEquityRiskPremium\": 13.94\n  },\n  {\n    \"country\": \"Bulgaria\",\n
+        \   \"continent\": \"Europe\",\n    \"countryRiskPremium\": 2.07,\n    \"totalEquityRiskPremium\":
+        6.3\n  },\n  {\n    \"country\": \"Brunei\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 0.78,\n    \"totalEquityRiskPremium\": 5.01\n
+        \ },\n  {\n    \"country\": \"Brazil\",\n    \"continent\": \"South America\",\n
+        \   \"countryRiskPremium\": 3.24,\n    \"totalEquityRiskPremium\": 7.47\n
+        \ },\n  {\n    \"country\": \"Botswana\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 2.07,\n    \"totalEquityRiskPremium\": 6.3\n  },\n
+        \ {\n    \"country\": \"Bosnia and Herzegovina\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 8.41,\n    \"totalEquityRiskPremium\": 12.64\n
+        \ },\n  {\n    \"country\": \"Bolivia\",\n    \"continent\": \"South America\",\n
+        \   \"countryRiskPremium\": 15.54,\n    \"totalEquityRiskPremium\": 19.77\n
+        \ },\n  {\n    \"country\": \"Bermuda\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 1.1,\n    \"totalEquityRiskPremium\": 5.33\n  },\n
+        \ {\n    \"country\": \"Benin\",\n    \"continent\": \"Africa\",\n    \"countryRiskPremium\":
+        5.83,\n    \"totalEquityRiskPremium\": 10.06\n  },\n  {\n    \"country\":
+        \"Belize\",\n    \"continent\": \"North America\",\n    \"countryRiskPremium\":
+        9.71,\n    \"totalEquityRiskPremium\": 13.94\n  },\n  {\n    \"country\":
+        \"Belgium\",\n    \"continent\": \"Europe\",\n    \"countryRiskPremium\":
+        0.78,\n    \"totalEquityRiskPremium\": 5.01\n  },\n  {\n    \"country\": \"Belarus\",\n
+        \   \"continent\": \"Europe\",\n    \"countryRiskPremium\": 26.66,\n    \"totalEquityRiskPremium\":
+        30.89\n  },\n  {\n    \"country\": \"Barbados\",\n    \"continent\": \"North
+        America\",\n    \"countryRiskPremium\": 7.12,\n    \"totalEquityRiskPremium\":
+        11.35\n  },\n  {\n    \"country\": \"Bangladesh\",\n    \"continent\": \"Asia\",\n
+        \   \"countryRiskPremium\": 7.12,\n    \"totalEquityRiskPremium\": 11.35\n
+        \ },\n  {\n    \"country\": \"Bahrain\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        7.12,\n    \"totalEquityRiskPremium\": 11.35\n  },\n  {\n    \"country\":
+        \"Bahamas\",\n    \"continent\": \"North America\",\n    \"countryRiskPremium\":
+        5.83,\n    \"totalEquityRiskPremium\": 10.06\n  },\n  {\n    \"country\":
+        \"Azerbaijan\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        2.85,\n    \"totalEquityRiskPremium\": 7.08\n  },\n  {\n    \"country\": \"Austria\",\n
+        \   \"continent\": \"Europe\",\n    \"countryRiskPremium\": 0.36,\n    \"totalEquityRiskPremium\":
+        4.59\n  },\n  {\n    \"country\": \"Australia\",\n    \"continent\": \"Oceania\",\n
+        \   \"countryRiskPremium\": 0,\n    \"totalEquityRiskPremium\": 4.23\n  },\n
+        \ {\n    \"country\": \"Aruba\",\n    \"continent\": \"North America\",\n
+        \   \"countryRiskPremium\": 2.85,\n    \"totalEquityRiskPremium\": 7.08\n
+        \ },\n  {\n    \"country\": \"Armenia\",\n    \"continent\": \"Asia\",\n    \"countryRiskPremium\":
+        4.66,\n    \"totalEquityRiskPremium\": 8.89\n  },\n  {\n    \"country\": \"Argentina\",\n
+        \   \"continent\": \"South America\",\n    \"countryRiskPremium\": 9.71,\n
+        \   \"totalEquityRiskPremium\": 13.94\n  },\n  {\n    \"country\": \"Angola\",\n
+        \   \"continent\": \"Africa\",\n    \"countryRiskPremium\": 8.41,\n    \"totalEquityRiskPremium\":
+        12.64\n  },\n  {\n    \"country\": \"Andorra (Principality of)\",\n    \"continent\":
+        \"Europe\",\n    \"countryRiskPremium\": 2.07,\n    \"totalEquityRiskPremium\":
+        6.3\n  },\n  {\n    \"country\": \"Algeria\",\n    \"continent\": \"Africa\",\n
+        \   \"countryRiskPremium\": 5.83,\n    \"totalEquityRiskPremium\": 10.06\n
+        \ },\n  {\n    \"country\": \"Albania\",\n    \"continent\": \"Europe\",\n
+        \   \"countryRiskPremium\": 4.66,\n    \"totalEquityRiskPremium\": 8.89\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:36 GMT
+      - Sun, 29 Nov 2026 09:38:19 GMT
       Etag:
-      - W/"6002-Hj44+5OQmy/FSxCCfYkYNrTUmq0"
+      - W/"5970-2nEPCVQCcbFa8V/w9eaK/d6Erpk"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '22896'
     status:
       code: 200
       message: OK

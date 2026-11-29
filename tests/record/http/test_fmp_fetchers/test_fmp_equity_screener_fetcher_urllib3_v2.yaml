@@ -12,45 +12,52 @@ interactions:
     uri: https://financialmodelingprep.com/stable/company-screener?apikey=MOCK_API_KEY&betaLowerThan=0.5&includeAllShareClasses=false&industry=Oil+%26+Gas+Midstream&isActivelyTrading=true&isEtf=false&isFund=false&limit=2&sector=Energy
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA9WRPU/DMBiE9/4KKwNTiZq2oRVbKAExkCIlAxJicOy3qVXHjvxRESH+O04aBwGC
-        GQYvd4+tO9/TBKFXdxAKdFuXkgeXKEizq/OHJCy2wfRkEVk3WLQZrqH3RakYrQDdCeKRGqsDmA1u
-        HDAbNA3ESHW6AapqPcsEtdqotnO2jKMzdIs1umfUiYBrj5VgcPdauIgGpVGMdAnmy3A9SBxrkwhh
-        Mb9mR0ZBUOdH4WIVD8BRctvHjmOfC17IHouq71JIJYWRKDeSHFDqnS9kvpfK+PpF/vjxMVYMRTbJ
-        WE+nZuekHeYaRu3G9tE+iwkx7Ai8LRSmTFTON8qCc9+mPw6T/Zlhvq8SLX+f5WLlgXGW+Xr2n3aZ
-        PL8DZ/rENTMDAAA=
+      string: "[\n  {\n    \"symbol\": \"EPD\",\n    \"companyName\": \"Enterprise
+        Products Partners L.P.\",\n    \"marketCap\": 78241624248,\n    \"sector\":
+        \"Energy\",\n    \"industry\": \"Oil & Gas Midstream\",\n    \"beta\": 0.459,\n
+        \   \"price\": 36.28,\n    \"lastAnnualDividend\": 2.22,\n    \"volume\":
+        1342741,\n    \"avgVolume\": 3430374,\n    \"exchange\": \"New York Stock
+        Exchange\",\n    \"exchangeShortName\": \"NYSE\",\n    \"country\": \"US\",\n
+        \   \"isEtf\": false,\n    \"isFund\": false,\n    \"isActivelyTrading\":
+        true\n  },\n  {\n    \"symbol\": \"LNG\",\n    \"companyName\": \"Cheniere
+        Energy, Inc.\",\n    \"marketCap\": 62290388160,\n    \"sector\": \"Energy\",\n
+        \   \"industry\": \"Oil & Gas Midstream\",\n    \"beta\": -0.008,\n    \"price\":
+        305.04,\n    \"lastAnnualDividend\": 2.29,\n    \"volume\": 1255665,\n    \"avgVolume\":
+        2064415,\n    \"exchange\": \"New York Stock Exchange\",\n    \"exchangeShortName\":
+        \"NYSE\",\n    \"country\": \"US\",\n    \"isEtf\": false,\n    \"isFund\":
+        false,\n    \"isActivelyTrading\": true\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:39 GMT
+      - Sun, 29 Nov 2026 09:38:22 GMT
       Etag:
-      - W/"333-qXQUkRxytzxamHIGMrPaI4swz08"
+      - W/"39e-5rHB3gwtBmBjSSMLlRyP+mKDHV0"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '926'
     status:
       code: 200
       message: OK

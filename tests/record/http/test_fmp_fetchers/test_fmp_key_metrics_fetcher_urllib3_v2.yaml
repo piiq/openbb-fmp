@@ -12,55 +12,64 @@ interactions:
     uri: https://financialmodelingprep.com/stable/key-metrics-ttm?apikey=MOCK_API_KEY&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA42VW2/bRhCF3/MrBD/HxOzOXvsmy3YRoK1TRyhQFH2gpI1NmBeVSykRivz3HElc
-        lpQdoLQEGOI3u7Nzzsz+9W42+xff2ewqHqpVU179NLuazz/+cvX+/GuVty+hW+RbvGBHxNKSFZKo
-        fx/qLrTbtojhj7zcheXy1xNohTY0BffL5lNehnhGfKasMqRIOsPSiBH1sA1t3hX10yKPz/dl86Vf
-        VGfGCCmsYqeIvB6F3LchTGlFmdTCkHDshGJtRvTdzYfl7fzMSZuxZAKnrfLWqp6rQ3cbVt0UpkyT
-        tMKSU8pgecE9vd61LSrxiLSbhDpjvRcWNVOatUjpFvW6qcLvu7wsusOZFRl51pLZOCyqUi2e2vw5
-        r37bVavQ9snqzDIAVAzn8prNFA0dPmf0WohMa01eYW2nNVvbs13+9WbXbkKdErXGKGbrJFuthHdD
-        olA2xG4Ke68sliPjWVl2soe/NO3LSbFt0eVlSsEZ6en0DGvusWLYTDjpnZ1ibeh2bf1Qz2MMXUxb
-        S+zthfEGDuShSk1yy+ObQeylN4w8YEWnzMUGy7x+KlZl+D8bpZi7f3Yj5bTyUjqryEh79MQF/OGt
-        AxO8D+t7lgoCeeEGbVJYj99V27I5hE0KMxDdGfyRZAO1kqfztkYB4p9FKAeWJMyvYCdjHBQTJtGf
-        R71yEaH56BfSaEgmk4q1zrfh6w/bkjIhFCkprXPC49+hl/u427Btw7o4tkY9+B1u80YZRdhHGzuN
-        eAz7UKdZgryY5LGTFGmYDqZPeDyOk59DjbzKeb2Zb6qiLmJ3zHIfLpcZKhxRrvUz+Fu8L2GfCp37
-        elN3mgjKWSPIeUpGj12zfrnJIyRtqm2o4/lcb+QMsdh5JbSVjJP+11W95+KyWTYQeeK9nsr3ONNT
-        eAzrUOzz1TA1lWMIOW6VnvyYH0aYlvIMXWJHO9Zd0/b2NeTtBNvkh/jw+TSmH3ZdRKobCN7vLTLH
-        qAfDuWhsKDEJShm8inMqwwA66WdYk5hEDQm9CvOZl1o5zBoMJlg47Tb0++KwLvt6a4EhRmww7x0a
-        Siax1nDqosEWbYRIo4BrlhmaFY/1mLnkXDL7uDsw/Ee9LpXXYlKtKXtftFWfOgY0K3KaXSYZo2eY
-        vKNpM7oujXY8lQu3z+J8pVyy17jMjqU8PYC/vfv7O1jV/7LEBwAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"marketCap\": 5210374988000,\n
+        \   \"enterpriseValueTTM\": 5254180988000,\n    \"evToSalesTTM\": 10.97286531031631,\n
+        \   \"evToOperatingCashFlowTTM\": 36.21150670241287,\n    \"evToFreeCashFlowTTM\":
+        38.61778229552537,\n    \"evToEBITDATTM\": 30.43079455577435,\n    \"netDebtToEBITDATTM\":
+        0.2537124985520676,\n    \"currentRatioTTM\": 1.0231998352117235,\n    \"incomeQualityTTM\":
+        1.09776432759599,\n    \"grahamNumberTTM\": 39.6268727862239,\n    \"grahamNetNetTTM\":
+        -11.371004300216985,\n    \"taxBurdenTTM\": 0.830052060764772,\n    \"interestBurdenTTM\":
+        1,\n    \"workingCapitalTTM\": 3942000000,\n    \"investedCapitalTTM\": 76304000000,\n
+        \   \"returnOnAssetsTTM\": 0.3267226633180735,\n    \"operatingReturnOnAssetsTTM\":
+        0.4012698428816954,\n    \"returnOnTangibleAssetsTTM\": 0.34396387956384833,\n
+        \   \"returnOnEquityTTM\": 1.2761468908552864,\n    \"returnOnInvestedCapitalTTM\":
+        0.5321759048603942,\n    \"returnOnCapitalEmployedTTM\": 0.6736605677803208,\n
+        \   \"earningsYieldTTM\": 0.025301504174262364,\n    \"freeCashFlowYieldTTM\":
+        0.026112515953909305,\n    \"capexToOperatingCashFlowTTM\": 0.06231004086921163,\n
+        \   \"capexToDepreciationTTM\": 0.6735454071370036,\n    \"capexToRevenueTTM\":
+        0.01888128244861476,\n    \"salesGeneralAndAdministrativeToRevenueTTM\": 0.062180212766846134,\n
+        \   \"researchAndDevelopementToRevenueTTM\": 0.09557591983860796,\n    \"stockBasedCompensationToRevenueTTM\":
+        0.02879703613360789,\n    \"intangiblesToTotalAssetsTTM\": 0.050125077864678604,\n
+        \   \"averageReceivablesTTM\": 71310000000,\n    \"averagePayablesTTM\": 73388500000,\n
+        \   \"averageInventoryTTM\": 12816500000,\n    \"daysOfSalesOutstandingTTM\":
+        63.81176984090519,\n    \"daysOfPayablesOutstandingTTM\": 122.42276701246166,\n
+        \   \"daysOfInventoryOutstandingTTM\": 21.642628205128204,\n    \"operatingCycleTTM\":
+        85.45439804603339,\n    \"cashConversionCycleTTM\": -36.96836896642827,\n
+        \   \"freeCashFlowToEquityTTM\": 117749000000,\n    \"freeCashFlowToFirmTTM\":
+        136056000000,\n    \"tangibleAssetValueTTM\": 91815000000,\n    \"netCurrentAssetValueTTM\":
+        -118598000000\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:32 GMT
+      - Sun, 29 Nov 2026 09:38:15 GMT
       Etag:
-      - W/"7c4-3BbTUQh+pETJURCS01ul2gzeoSw"
+      - W/"7d5-vIRD6jGCLjPPBdvy8HmFZnWlHro"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '2005'
     status:
       code: 200
       message: OK
@@ -77,56 +86,63 @@ interactions:
     uri: https://financialmodelingprep.com/stable/key-metrics?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA42VTW/jNhCG7/srjJxrgRx+9+bYSbFA0WyzboGg6IGWmUSIPlxJ9q5R7H/vS9nU
-        Wt4caiQX8ZnhfLwz/OvDbPYv/mezm+5YbZry5ufZzWLx6debn05ft74P8RsxknPm5mTTyXPR5b58
-        Cr5N5+lkF9qi2cav90/pWxt2TduH7XLftqHOj/H0j8+rdFz59i30S7/DdyGd4poJcsqw83mo+9Du
-        2qILf/pyHyMSykoyekod1s1nX4YO5y7jWnPSWhhumeXqgnlAhL4v6pel717vy+ZL9McywZwzTnOt
-        mJD6gr9vQ7hEKXOSK6etZkRMuAv07vbjerUARDrT3DAhhCZmiGtzpurQr8Kmv0BZhkiNRcYkhROc
-        pbvzoVj9I2JtBs5qIzgpo5WQzAo6c0WdN1X4fe/Loo+V5RlprnR0hmw4F/IMvrT+1Ve/7atNiF0j
-        ypQ1jBvSBqAVYsqFHn/g5pwyoUgaq0gxeBYpwt5/vd2321AP4RnlmLVcWjSHM8bH8NC80PUjyTPG
-        iFvBFZLmkmSK70vTvg1t2RW9j1qcExJVbPiN3g7wBSWNEBGZKdOGft/WD/Wi60LfDbGR0hbB405m
-        lVE2pdokLTz+aCOkkOSYiTXibEw6eV/7+qXYlOF/3JJM7v7ZpxZpqZwACnHAv1NX5Mcf0mSZlKCh
-        ZW4gfUf8yuSM3lW7sjmG7UlZCgJkEAwmgVlKIsTU1si5eypCeQIZacutcVCVIeZIJPT5QvwXuICs
-        4JcZiUCMSh3M/S58fX/CYAT31kCTnEmmJb8yWoVdG/Iiqv2kJ5RSknKQnNPK0RX+GA6hHnZBjB4D
-        aZ2GEEg7aVLwXdwGv4Qa0ZSLervYVkVddH2M7RAmLsZadqhN/gp4hcMS8qgwgle3Wcw9xWUheaxu
-        Cqzrm/zt1nfoWlPtQt0NqVxHiho4iEopgYkfRxNDcpZTt27WDfr4XVZnxB+Qxkt4DHkoDn5z2nOY
-        RS4n4j9jn/xxZBQmV73DRJHVfdNGRWpsyQmz9cfu4XnYpw/7vkN4WzQ0kjyDSpRyRipy37fLySDd
-        O7Xh3EGLFp0hDhNYTozGQK6sCGOCfceUtJALs6mv49Quj3kZC2tkJo2CJMmJiKfBy6G/ZQPvbYdW
-        JHouVYb9gy3vIDGBx+sdsWNDj9PqtOOTIk/B+6KthiQNd2SZImsz5vAAjWvyYlOkF0xpd95aySme
-        htP72E/AOUfzMPrDD+S3D3//BwPuvra4BwAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-09-26\",\n
+        \   \"fiscalYear\": \"2026\",\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"marketCap\": 5000746170450,\n    \"enterpriseValue\": 5044552170450,\n
+        \   \"evToSales\": 10.535075141802796,\n    \"evToOperatingCashFlow\": 34.766757206902966,\n
+        \   \"evToFreeCashFlow\": 37.07702835927853,\n    \"evToEBITDA\": 29.216681167902237,\n
+        \   \"netDebtToEBITDA\": 0.2537124985520676,\n    \"currentRatio\": 1.0231998352117235,\n
+        \   \"incomeQuality\": 1.09776432759599,\n    \"grahamNumber\": 39.37892670615956,\n
+        \   \"grahamNetNet\": -11.299855714815267,\n    \"taxBurden\": 0.830052060764772,\n
+        \   \"interestBurden\": 1,\n    \"workingCapital\": 3942000000,\n    \"investedCapital\":
+        76304000000,\n    \"returnOnAssets\": 0.3267226633180735,\n    \"operatingReturnOnAssets\":
+        0.4138917947234118,\n    \"returnOnTangibleAssets\": 0.34396387956384833,\n
+        \   \"returnOnEquity\": 1.17915480895328,\n    \"returnOnInvestedCapital\":
+        0.5321759048603942,\n    \"returnOnCapitalEmployed\": 0.6736605677803208,\n
+        \   \"earningsYield\": 0.026431055585471964,\n    \"freeCashFlowYield\": 0.02720713976725533,\n
+        \   \"capexToOperatingCashFlow\": 0.06231004086921163,\n    \"capexToDepreciation\":
+        0.6735454071370036,\n    \"capexToRevenue\": 0.01888128244861476,\n    \"salesGeneralAndAdministrativeToRevenue\":
+        0.062180212766846134,\n    \"researchAndDevelopementToRevenue\": 0.09557591983860796,\n
+        \   \"stockBasedCompensationToRevenue\": 0.02879703613360789,\n    \"intangiblesToTotalAssets\":
+        0.050125077864678604,\n    \"averageReceivables\": 78335000000,\n    \"averagePayables\":
+        76056000000,\n    \"averageInventory\": 10129500000,\n    \"daysOfSalesOutstanding\":
+        63.81176984090519,\n    \"daysOfPayablesOutstanding\": 122.42276701246166,\n
+        \   \"daysOfInventoryOutstanding\": 21.642628205128204,\n    \"operatingCycle\":
+        85.45439804603339,\n    \"cashConversionCycle\": -36.96836896642827,\n    \"freeCashFlowToEquity\":
+        117749000000,\n    \"freeCashFlowToFirm\": 136056000000,\n    \"tangibleAssetValue\":
+        91815000000,\n    \"netCurrentAssetValue\": -118598000000\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:33 GMT
+      - Sun, 29 Nov 2026 09:38:16 GMT
       Etag:
-      - W/"7b8-5du7kGWYHgtQcXFG7C9a3/O3CAU"
+      - W/"7c2-ypmq12NRV0Z4QhJ/aJwFcyKtQQg"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '1986'
     status:
       code: 200
       message: OK

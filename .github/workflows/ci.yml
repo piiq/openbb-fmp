@@ -29,7 +29,7 @@ jobs:
           enable-cache: true
           cache-dependency-glob: uv.lock
           python-version: ${{ matrix.python }}
-      - run: uv sync --locked --extra api --extra cli --extra routers
+      - run: uv sync --locked --all-extras
       - run: uv run --locked ruff check .
       - run: uv run --locked ruff format --check .
       - run: uv run --locked ty check

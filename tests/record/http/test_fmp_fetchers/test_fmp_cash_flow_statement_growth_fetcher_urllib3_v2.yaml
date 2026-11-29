@@ -12,55 +12,64 @@ interactions:
     uri: https://financialmodelingprep.com/stable/cash-flow-statement-growth?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA5VVXW/bRhB8z68Q/FwLt/d9fZM/BAhIIyFOUARFH2jyJB1iHVXy5Fgt+t87J4mO
-        KapFasiwxbuZ3Z2dXf72bjT6C7+j0VW73zzWT1c/j64mk8X7q5+OT6si+fyMMy6vmbvmtjtZhrYs
-        nr74ounOu5Otb0Jd5afTL92zxm/rJvnqdtc0Ppb7fPr54a47XjX1t7T+4NMslvUmR7xmYyaEck4b
-        xqzGx5Hs3b7z28aXoUihjpNYTTYIEP48fD3hmZZckrZGSy2dYe4Mv/RIpjqG/FS8AMV6Nx5SXX69
-        KVqkXW+2PrYdObiNdVwppiRjpDXpHvB2XcSVn8Vf6+ZriKvbYhtSkbWlsVKKSAuSkjtmqAeblGW9
-        i6n96EsfnovHJ9/mSojGUMIAQ9JqS0z1ULP47GOqm/0hMaGE4txqY4Rx0l4OsCj2HbscEzgNCc0U
-        s5ypPvk8rX0zKIOPpWRcoQzADBdGDEEf6nhbtOtZ8pv21A8yiriQViKSQPH9fqL7GbBo6udQ+epm
-        P4eRoHhcTcoUnkM65Asa7YxSWuOvAJ2TAzXatIEi7SyCCxxpv3gqYoJH7v/YhW0+OxARFELpjkMr
-        pgUXZ1rhchtyx1ukNjDHYteUa3ijnS/fxDxWqtEn7iTqlWgBM31XFVD+lyLtGpAP4WihdmgEN1CJ
-        kVM01PaIGCrDSTsmFCkhuBXSXNL3M+w8rS9TIHUOZ3PDNZPK2nNx7/xj+ui3xf6k4aGpXGuuEJoY
-        CmZk+5NQbzZ1PAzSrG13vhro+OYGqE+iVqdkuBTKSmMlIybOhuwuZJ/ECm4OVZeMcMQIs66QjHKX
-        fDkNsYjlUDshnch4k2fAWvtv2n335zlT6DQkpO0w5AaJW2wg3uO6Xy59meZLNMG/HDdFOz/MykCb
-        HPa0Sk7n15RtC0n4609fTVybpPtYzZeLbg1nYbiyAoU5Zgm1cXsBdONXIUaU8waKFmA0iOeN5aCO
-        dP1wryOaKaZP9bcfmNDTGrl/wUatAsbA/8A0Thvv+zEc16S4cQqTZvm5bNmp2XBo0JEeWWCmsOQM
-        XIH/e4D3dVx98s1mCMzDbNFPBBPY9bBj34QPa7x1LkNp7JySWHkEETiZQY6vU/E91n8aftGc3lj/
-        3/mv7zjfYbIiEMKSNFpxCcOeAZJvsCC6CITDv9/9/g9YRR6uMAgAAA==
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-09-26\",\n
+        \   \"fiscalYear\": \"2026\",\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"growthNetIncome\": 0.18002856887777877,\n    \"growthDepreciationAndAmortization\":
+        0.14746110446230123,\n    \"growthDeferredIncomeTax\": 0,\n    \"growthStockBasedCompensation\":
+        0.07198942703879344,\n    \"growthChangeInWorkingCapital\": 0.40568,\n    \"growthAccountsReceivables\":
+        0.43178261488120645,\n    \"growthInventory\": -7.360714285714286,\n    \"growthAccountsPayables\":
+        12.493348115299336,\n    \"growthOtherWorkingCapital\": 0.3030138608000789,\n
+        \   \"growthOtherNonCashItems\": 7.382022471910112,\n    \"growthNetCashProvidedByOperatingActivites\":
+        0.30152849787409625,\n    \"growthInvestmentsInPropertyPlantAndEquipment\":
+        0.28895005898545023,\n    \"growthAcquisitionsNet\": 0,\n    \"growthPurchasesOfInvestments\":
+        -1.2511984266808702,\n    \"growthSalesMaturitiesOfInvestments\": -0.08740264327007082,\n
+        \   \"growthOtherInvestingActivites\": -0.6141891891891892,\n    \"growthNetCashUsedForInvestingActivites\":
+        -2.1372161895360318,\n    \"growthDebtRepayment\": -1.9089566929133859,\n
+        \   \"growthCommonStockIssued\": 0,\n    \"growthCommonStockRepurchased\":
+        0.04763479622096548,\n    \"growthDividendsPaid\": -0.019453991310550547,\n
+        \   \"growthOtherFinancingActivites\": -0.15763465656399275,\n    \"growthNetCashUsedProvidedByFinancingActivities\":
+        -0.05601312496892763,\n    \"growthEffectOfForexChangesOnCash\": 0,\n    \"growthNetChangeInCash\":
+        -0.9380737773326656,\n    \"growthCashAtEndOfPeriod\": 0.01032448377581121,\n
+        \   \"growthCashAtBeginningOfPeriod\": 0.20008015228934978,\n    \"growthOperatingCashFlow\":
+        0.30152849787409625,\n    \"growthCapitalExpenditure\": 0.28895005898545023,\n
+        \   \"growthFreeCashFlow\": 0.3775451314710379,\n    \"growthNetDebtIssuance\":
+        -1.1580808676175882,\n    \"growthLongTermNetDebtIssuance\": -0.921562548442102,\n
+        \   \"growthShortTermNetDebtIssuance\": -1.9089566929133859,\n    \"growthNetStockIssuance\":
+        0.04763479622096548,\n    \"growthCommonDividendsPaid\": -0.019453991310550547,\n
+        \   \"growthPreferredDividendsPaid\": 0,\n    \"growthIncomeTaxesPaid\": -1,\n
+        \   \"growthInterestPaid\": 0\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:22 GMT
+      - Sun, 29 Nov 2026 09:38:02 GMT
       Etag:
-      - W/"830-TPf4GX+pFQtFls0fmAS0JwxRYGw"
+      - W/"834-155k4opPaD5v983UjtMhYevFbfQ"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '2100'
     status:
       code: 200
       message: OK

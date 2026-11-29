@@ -12,49 +12,56 @@ interactions:
     uri: https://financialmodelingprep.com/stable/income-statement?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA4VUXW+bMBR9769AeV4mGxM+8kZLO03qkmrtHqqpDwRuEq9gI9tk6ab9911DaOIm
-        TZEQ4Z5zzz0+Nvl54Xl/8fa8UZkbGE29kU/8YEySsR+PPvWIfqkXsrJYmt7dDlUFjVQGyqtWKRDF
-        i8V/3GcDXPBnWyF4MZ/QhA3AkldcrLLDaZSOCR3wvCigQd1jhkfCKaFTFu6ldJFXj5CrgTggDSgu
-        S1u9edwb3oBorSZLKGET0l2DXanNfPn9leJbhu9QVkpqfafkkhsk0JiEMXMICjRaKdapKDMUqmRT
-        gzDX2waEBm3nUhYRVxMEqLzCjrSsueDaqNzwDRw0DVQNlQ0Oqd9y9QwGf7/P+vKxrh+SJHLMSLMG
-        dUJTYpr5m3mTKAjdbpsgznMmRDFNHJIA81UYwKTwWcgaDsbwj4Cd9AFSQqOg4GhOCrvWGk8k/9O9
-        2i2iQeDuMiy4KXMLsSAM6RFmEZ/5NHRNSzEfIujNXW+Lqi27197aqbRe13FC0kiTV3Ob9yDYpzYD
-        0wXnpsY7ziUspYKHfNtLBvHkBAnhfUx+EgUn8re8GyXrKynQZ4tWd8uTwm5bwiIWvt+V4UfXN0Lp
-        9DnHKC1/tdrY868f5AyON1Uc1M5MzKBsi7cTFtIYWd9yAbOzKtDYrvAzpftCxqsW/126Ool39d/A
-        V2usphtczwru13redodhwgIWdZ/5OSZqduSAxCSxu4LcfxdP/wGAh3d+XQUAAA==
+      string: "[\n  {\n    \"date\": \"2026-09-26\",\n    \"symbol\": \"AAPL\",\n
+        \   \"reportedCurrency\": \"USD\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2026-11-03\",\n    \"acceptedDate\": \"2026-11-03 08:05:15\",\n    \"fiscalYear\":
+        \"2026\",\n    \"period\": \"FY\",\n    \"revenue\": 478834000000,\n    \"costOfRevenue\":
+        245232000000,\n    \"grossProfit\": 233602000000,\n    \"researchAndDevelopmentExpenses\":
+        45765000000,\n    \"generalAndAdministrativeExpenses\": 8640000000,\n    \"sellingAndMarketingExpenses\":
+        21134000000,\n    \"sellingGeneralAndAdministrativeExpenses\": 29774000000,\n
+        \   \"otherExpenses\": 0,\n    \"operatingExpenses\": 75539000000,\n    \"costAndExpenses\":
+        320771000000,\n    \"netInterestIncome\": 0,\n    \"interestIncome\": 0,\n
+        \   \"interestExpense\": 0,\n    \"depreciationAndAmortization\": 13423000000,\n
+        \   \"ebitda\": 172660000000,\n    \"ebit\": 159237000000,\n    \"nonOperatingIncomeExcludingInterest\":
+        -1174000000,\n    \"operatingIncome\": 158063000000,\n    \"totalOtherIncomeExpensesNet\":
+        1174000000,\n    \"incomeBeforeTax\": 159237000000,\n    \"incomeTaxExpense\":
+        27062000000,\n    \"netIncomeFromContinuingOperations\": 132175000000,\n    \"netIncomeFromDiscontinuedOperations\":
+        0,\n    \"otherAdjustmentsToNetIncome\": 0,\n    \"netIncome\": 132175000000,\n
+        \   \"netIncomeDeductions\": 0,\n    \"bottomLineNetIncome\": 132175000000,\n
+        \   \"eps\": 9.01,\n    \"epsDiluted\": 8.98,\n    \"weightedAverageShsOut\":
+        14661935000,\n    \"weightedAverageShsOutDil\": 14720306000\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:20 GMT
+      - Sun, 29 Nov 2026 09:37:59 GMT
       Etag:
-      - W/"55d-0tMhWNUPuOKjf2I1u6avVqzUPec"
+      - W/"57e-xsfz8Pg3VNWn0yoApkQxbDl50JI"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '1406'
     status:
       code: 200
       message: OK

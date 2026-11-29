@@ -12,44 +12,54 @@ interactions:
     uri: https://financialmodelingprep.com/stable/etf/sector-weightings?apikey=MOCK_API_KEY&symbol=IOO
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA52STU/DMAyG7/sVUc+T1bK03TgyhtgBDfFxQjuEzGstpY6UpEMV4r8TEFzDwiEX
-        x3psvY9fZkK8xydE4afh1ZriUhTb3a6Y/xRRB+u+ilfKkxZ3KqAjZfxvwxtS14d7dBo5qA5jawVN
-        Ez8/5mez13YYRiatAlkWj+hOpDE1Ygm1zB3BfhzQifWkTZxkEvQVVP+lX+MR2dMJE/gGmlUefsPo
-        uimBXEDb5iFviBXraPKcuKsS6kylt6hM6LVyqSSWIOs87JYPow9/XaCENlPgQ1xXbHyI553glnCR
-        ae4Jdc/W2KQ9WUO7yOM+BzIUKGmtBPmdwmz/CYYUDGTmAwAA
+      string: "[\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Technology\",\n
+        \   \"weightPercentage\": 46.8\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\":
+        \"Healthcare\",\n    \"weightPercentage\": 10.14\n  },\n  {\n    \"symbol\":
+        \"IOO\",\n    \"sector\": \"Financial Services\",\n    \"weightPercentage\":
+        9.69\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Communication
+        Services\",\n    \"weightPercentage\": 8.32\n  },\n  {\n    \"symbol\": \"IOO\",\n
+        \   \"sector\": \"Consumer Cyclical\",\n    \"weightPercentage\": 7.62\n  },\n
+        \ {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Consumer Defensive\",\n    \"weightPercentage\":
+        6.21\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Energy\",\n    \"weightPercentage\":
+        4.63\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Industrials\",\n
+        \   \"weightPercentage\": 4.3\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\":
+        \"Basic Materials\",\n    \"weightPercentage\": 1.63\n  },\n  {\n    \"symbol\":
+        \"IOO\",\n    \"sector\": \"Utilities\",\n    \"weightPercentage\": 0.44\n
+        \ },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Real Estate\",\n    \"weightPercentage\":
+        0.22\n  },\n  {\n    \"symbol\": \"IOO\",\n    \"sector\": \"Cash & Others\",\n
+        \   \"weightPercentage\": 1.4210854715202004e-14\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:43 GMT
+      - Sun, 29 Nov 2026 09:38:28 GMT
       Etag:
-      - W/"3e6-mX9CPZ79gCzyKisUhJmCIafXKs4"
+      - W/"450-VqQj2455njGhXbWPa+Fr3qqtK44"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '1104'
     status:
       code: 200
       message: OK

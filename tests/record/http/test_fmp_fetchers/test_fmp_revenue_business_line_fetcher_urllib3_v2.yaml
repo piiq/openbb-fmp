@@ -12,54 +12,116 @@ interactions:
     uri: https://financialmodelingprep.com/stable/revenue-product-segmentation?apikey=MOCK_API_KEY&period=annual&structure=flat&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA62X32vbMBDH3/tXmDynoNNv7S2sjD5sLKwdo5Q9qLZKzdI42M5GGf3fJ8t200l2
-        nGClJFCfTtZ99NXd6f4iSf7ab5Isqpfnh2Kz+JAsVqv158WyffqYV6ne3BldWgtGmHbPd6bMi6wZ
-        /emuH1uaXVHWJvu4L0uzTV8a6/ebq96c6do0j5pZLpG6xPKdRVtLuxD7/xedNm9TSlLkPsvecmPK
-        33naTKM4cOVZf9hl6oeNqZbJdfFsEr3NklWamqoqytxU1osIhJjnla91EwjmXPmvy9dPxda4yAEk
-        aa3O+Gp/X5fn0iNR6JGGHkFT9AgTo/QkwwidT89uyBi9ns4wPcQi0MNR6GGnPXqcHkUgxukJCfh8
-        7VHAFEboKfs3To9RqWbTgyj0wNFjx+kRBsoXw4EelxT7KpqmRyTh/o509AhIPkoPFCgxX3soCj3k
-        6PGJk2uj8cM50GNEcHk+PdQTCrVHBB7Ne0CEFftceqBi0AN1UtVggvqRHuhRjpV/BqfpYUplKLCW
-        HmAZgu3pUUwi0JNR6ElHT03Ro0dqLhHhue44gJQDhbXnwG1tnZ3BQEThIE6qnkwyP9IDh6YzGeOg
-        cHB43+kBCMznwKNw4KfUQWzr+ljNsilFjkb6lqyHAVJC5WwOLAoHdlJOZlSMcSAYh4Wp58AYCor+
-        gQPYUzFfD1F6cmh7cjHBgSJxfufDkSLD8Ah6axwH4NmUH2TrfO1CtMLkvuV2v20WcVM81n90aZKV
-        Xcg71hLx2X0AROnggRyvZNNEbWsfhN83Q0O5qSOqAAfb120s0IGNcBFSCsEmTKDmiM0vezgKany8
-        7PXUMB1vgiSiwWWgY8M4+FWv42mzwnwEUXp2gOOZ/spUv+pi5w4qJb48vtZPpkye91WeJqXZ2Fmz
-        ZFcW2T6tKyfMqt12507Ah7i2K9/ZGfSmHd1Od63LrNGNA9VfHA8+Ni4n/0ZKjNCgIelUt+zf7WYu
-        3MxbUyeVbn2xYr7rbVHrTWK36P+BIAbErzM371TQGBEmA+dGOie5U4GCe3onLkHZ/ISFokgIHb/2
-        fTO1zpulKNFnn8OSL37+A1v114pmEgAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2026,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2026-09-26\",\n
+        \   \"data\": {\n      \"Mac\": 37929000000,\n      \"Service\": 123301000000,\n
+        \     \"Wearables, Home and Accessories\": 35577000000,\n      \"iPad\": 27929000000,\n
+        \     \"iPhone\": 254098000000\n    }\n  },\n  {\n    \"symbol\": \"AAPL\",\n
+        \   \"fiscalYear\": 2025,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2025-09-27\",\n    \"data\": {\n      \"Mac\": 33708000000,\n
+        \     \"Service\": 109158000000,\n      \"Wearables, Home and Accessories\":
+        35686000000,\n      \"iPad\": 28023000000,\n      \"iPhone\": 209586000000\n
+        \   }\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2024,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2024-09-28\",\n
+        \   \"data\": {\n      \"Mac\": 29984000000,\n      \"Service\": 96169000000,\n
+        \     \"Wearables, Home and Accessories\": 37005000000,\n      \"iPad\": 26694000000,\n
+        \     \"iPhone\": 201183000000\n    }\n  },\n  {\n    \"symbol\": \"AAPL\",\n
+        \   \"fiscalYear\": 2023,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2023-09-30\",\n    \"data\": {\n      \"Mac\": 29357000000,\n
+        \     \"Service\": 85200000000,\n      \"Wearables, Home and Accessories\":
+        39845000000,\n      \"iPad\": 28300000000,\n      \"iPhone\": 200583000000\n
+        \   }\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2022,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2022-09-24\",\n
+        \   \"data\": {\n      \"Mac\": 40177000000,\n      \"Service\": 78129000000,\n
+        \     \"Wearables, Home and Accessories\": 41241000000,\n      \"iPad\": 29292000000,\n
+        \     \"iPhone\": 205489000000\n    }\n  },\n  {\n    \"symbol\": \"AAPL\",\n
+        \   \"fiscalYear\": 2021,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2021-09-25\",\n    \"data\": {\n      \"Mac\": 35190000000,\n
+        \     \"Service\": 68425000000,\n      \"Wearables, Home and Accessories\":
+        38367000000,\n      \"iPad\": 31862000000,\n      \"iPhone\": 191973000000\n
+        \   }\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2020,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2020-09-26\",\n
+        \   \"data\": {\n      \"Mac\": 28622000000,\n      \"Service\": 53768000000,\n
+        \     \"Wearables, Home and Accessories\": 30620000000,\n      \"iPad\": 23724000000,\n
+        \     \"iPhone\": 137781000000\n    }\n  },\n  {\n    \"symbol\": \"AAPL\",\n
+        \   \"fiscalYear\": 2019,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2019-09-28\",\n    \"data\": {\n      \"Mac\": 25740000000,\n
+        \     \"Service\": 46291000000,\n      \"Wearables, Home and Accessories\":
+        24482000000,\n      \"iPad\": 21280000000,\n      \"iPhone\": 142381000000\n
+        \   }\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2018,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2018-09-29\",\n
+        \   \"data\": {\n      \"Mac\": 25484000000,\n      \"Service\": 37190000000,\n
+        \     \"iPad\": 18805000000,\n      \"iPhone\": 166699000000\n    }\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2017,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2017-09-30\",\n
+        \   \"data\": {\n      \"Mac\": 25850000000,\n      \"Service\": 29980000000,\n
+        \     \"iPad\": 19222000000,\n      \"iPhone\": 141319000000\n    }\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2016,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2016-09-24\",\n
+        \   \"data\": {\n      \"Mac\": 22831000000,\n      \"iPad\": 20628000000,\n
+        \     \"iPhone\": 136700000000,\n      \"Service\": 24348000000\n    }\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2015,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2015-09-26\",\n
+        \   \"data\": {\n      \"Mac\": 25471000000,\n      \"iPad\": 23227000000,\n
+        \     \"iPhone\": 155041000000,\n      \"Service\": 19909000000\n    }\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\": 2014,\n    \"period\":
+        \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\": \"2014-09-27\",\n
+        \   \"data\": {\n      \"Mac\": 24079000000,\n      \"Wearables, Home and
+        Accessories\": 6093000000,\n      \"iPad\": 30283000000,\n      \"iPhone\":
+        101991000000,\n      \"iPod\": 2286000000,\n      \"iTunes, Software And Service\":
+        18063000000\n    }\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"fiscalYear\":
+        2013,\n    \"period\": \"FY\",\n    \"reportedCurrency\": \"USD\",\n    \"date\":
+        \"2013-09-28\",\n    \"data\": {\n      \"Wearables, Home and Accessories\":
+        5706000000,\n      \"iPad\": 31980000000,\n      \"iPhone\": 91279000000,\n
+        \     \"Mac\": 21483000000,\n      \"iPod\": 4411000000,\n      \"iTunes,
+        Software And Service\": 16051000000\n    }\n  },\n  {\n    \"symbol\": \"AAPL\",\n
+        \   \"fiscalYear\": 2012,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2012-09-29\",\n    \"data\": {\n      \"iPad\":
+        32424000000,\n      \"iPhone\": 80477000000,\n      \"iPod\": 5615000000,\n
+        \     \"Mac\": 23221000000\n    }\n  },\n  {\n    \"symbol\": \"AAPL\",\n
+        \   \"fiscalYear\": 2011,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2011-09-24\",\n    \"data\": {\n      \"Desktops\":
+        6439000000,\n      \"Other music related products and services\": 6314000000,\n
+        \     \"Peripherals and Other Hardware\": 2330000000,\n      \"Portables\":
+        15344000000,\n      \"Software, service and other net sales\": 2954000000,\n
+        \     \"Total Mac net sales\": 21783000000,\n      \"iPad and related products
+        and services\": 20358000000,\n      \"iPhone and related products and services\":
+        47057000000,\n      \"iPod\": 7453000000\n    }\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"fiscalYear\": 2010,\n    \"period\": \"FY\",\n    \"reportedCurrency\":
+        \"USD\",\n    \"date\": \"2010-09-25\",\n    \"data\": {\n      \"Retail\":
+        9798000000\n    }\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:24 GMT
+      - Sun, 29 Nov 2026 09:38:04 GMT
       Etag:
-      - W/"1266-AYXo9YHzChSQiL1Mdq6NIKwSGFc"
+      - W/"14e4-uxsmomCpyrXEb9eDMS0dBrTcDHA"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '5348'
     status:
       code: 200
       message: OK

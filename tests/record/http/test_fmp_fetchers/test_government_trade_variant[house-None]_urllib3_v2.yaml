@@ -1,0 +1,1818 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/house-latest?apikey=MOCK_API_KEY&limit=250&page=0
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"ABT\",\n    \"senateID\": \"H001096\",\n
+        \   \"disclosureDate\": \"2026-11-24\",\n    \"transactionDate\": \"2026-09-08\",\n
+        \   \"firstName\": \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\":
+        \"Harriet Hageman\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Abbott Laboratories\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ACN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-17\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Accenture PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ACN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-17\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Accenture PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ACN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-13\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Accenture PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ACN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-13\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Accenture PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ACN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-13\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Accenture
+        PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ACN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-13\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Accenture PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ACN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Accenture PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ACN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Accenture PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ADBE\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Adobe Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AMD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Advanced Micro Devices Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"APD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Air Products and Chemicals Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"APD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Air Products and Chemicals Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ABNB\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Airbnb Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ABNB\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-07-02\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Airbnb Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ABNB\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-24\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Airbnb Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GOOGL\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Alphabet Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GOOGL\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-07-02\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Alphabet Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AMZN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-07-02\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Amazon.com Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AMZN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Amazon.com Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AEP\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"American Electric Power Co Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AME\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-06-01\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"AMETEK Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AMGN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Amgen Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ADI\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Analog Devices Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ASML\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ASML Holding NV\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AZN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Astrazeneca PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AZN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-09-16\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Astrazeneca PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"T\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"AT&T Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"BAC\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Bank of America Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"BAC\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Bank of America Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"BAC\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Bank of America Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"BAC\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Bank of America Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"BLK\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Blackrock Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"BA\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-06-01\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Boeing Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"BSX\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Boston Scientific Corp\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AVGO\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-07-02\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Broadcom Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AVGO\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Broadcom Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AVGO\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-09-16\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Broadcom Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"SCHW\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Schwab (Charles) Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CVX\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Chevron Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CSCO\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Cisco Systems Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CSCO\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Cisco Systems Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"C\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Citigroup Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"C\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Citigroup Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CLX\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-05-06\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Clorox Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CLX\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-05-06\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Clorox Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CME\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"CME Group Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"KO\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Coca-Cola Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"KO\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Coca-Cola Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"COST\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Costco Wholesale Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CRWD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"CrowdStrike Holdings Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CCI\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Crown Castle International Corp\",\n    \"assetType\": \"REIT\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CVS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"CVS Health Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CVS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"CVS Health Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CVS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-13\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"CVS Health Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CVS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-13\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"CVS Health Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"FANG\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-07-02\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Diamondback Energy Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"DG\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-06-01\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Dollar General Corporation\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"DG\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-06-01\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Dollar General Corporation\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"DG\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Dollar General Corporation\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"LLY\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Eli Lilly and Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"EME\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-06-01\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"EMCOR Group Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"XOM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Exxon Mobil Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"FLEX\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-20\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Flex Ltd\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"FLEX\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Flex Ltd\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"FLEX\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Flex Ltd\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GNRC\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-06-01\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Generac Holdings Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"General Dynamics Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GIS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"General Mills Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GIS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-05-06\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"General Mills Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GIS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-05-06\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"General Mills Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GIS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"General Mills Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GSK\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Glaxosmithkline PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"HD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Home Depot Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"HONA\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-09-08\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"HONEYWELL AEROSPACE INC\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"HON\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-24\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Honeywell International Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"IBM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"International Business Machines Corp\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"INTU\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Intuit Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ISRG\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-09-16\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Intuitive Surgical Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"JPM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"JPMorgan Chase & Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"JPM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"JPMorgan Chase & Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"JPM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"JPMorgan Chase & Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"KLAC\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"KLA Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"LMT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Lockheed Martin Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"LOW\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Lowe's Cos Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"LYB\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"LyondellBasell Industries NV\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"LYB\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"LyondellBasell Industries NV\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MRSH\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Marsh & McLennan Companies Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MRSH\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Marsh & McLennan Companies Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MRVL\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-09-16\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Marvell Technology Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MCD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"McDonald's Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MCD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"McDonald's Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MCD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"McDonald's Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MDT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Medtronic PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MRK\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Merck & Co Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MRK\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Merck & Co Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MU\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-07-02\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Micron Technology Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-07-02\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Microsoft Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Microsoft Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Microsoft Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Morgan Stanley\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Morgan Stanley\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-22\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Morgan Stanley\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NKE\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Nike Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NKE\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Nike Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NVDA\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"NVIDIA Corporation\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NVDA\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"NVIDIA Corporation\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ORCL\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-09-16\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Oracle Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ORCL\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Oracle Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PLTR\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Palantir Technologies Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PANW\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Palo Alto Networks Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PEP\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"PepsiCo Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PFE\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Pfizer Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PNC\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The PNC Financial Services Group Inc\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PG\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Procter & Gamble Co\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PG\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-17\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Procter & Gamble Co\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PG\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-17\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Procter & Gamble Co\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PG\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-13\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Procter & Gamble Co\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PLD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Prologis Inc\",\n    \"assetType\": \"REIT\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PLD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Prologis Inc\",\n    \"assetType\": \"REIT\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PLD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-05-18\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Prologis Inc\",\n    \"assetType\": \"REIT\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PLD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-05-18\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Prologis Inc\",\n    \"assetType\": \"REIT\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PLD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Prologis Inc\",\n    \"assetType\": \"REIT\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PLD\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Prologis Inc\",\n    \"assetType\": \"REIT\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PSA\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Public Storage\",\n    \"assetType\": \"REIT\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"QSR\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Restaurant Brands International Inc\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"R\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-06-01\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Ryder System Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CRM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"salesforce.com Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NOW\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ServiceNow Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NOW\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-20\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ServiceNow Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NOW\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"ServiceNow Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"SHOP\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-09-16\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Shopify Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"SNOW\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Snowflake Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"SNOW\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Snowflake Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"SO\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Southern Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"SBUX\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Starbucks Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"TSM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Taiwan Semiconductor Manufacturing Co Ltd\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"TSM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-07-02\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Taiwan Semiconductor Manufacturing Co Ltd\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"TGT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Target Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"TGT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Target Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"TSLA\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Tesla Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"TXN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Texas Instruments Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"TXN\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Texas Instruments Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"USB\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"U.S. Bancorp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"UBER\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-07-02\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Uber Technologies Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"UNP\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Union Pacific Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"UNP\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Union Pacific Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"UPS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"United Parcel Service Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"UPS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-13\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"United Parcel Service Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"UPS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-13\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"United Parcel Service Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"VZ\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Verizon Communications Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"VZ\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Verizon Communications Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"VZ\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Verizon Communications Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"VZ\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Verizon Communications Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"V\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Visa Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WMT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-26\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Walmart Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WMT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Walmart Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WMT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Walmart Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WMT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Walmart Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WMT\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-08-27\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Walmart Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"DIS\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-03-31\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Walt Disney Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-17\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Waste Management Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Waste Management Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-01-21\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Waste Management Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WM\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-13\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Waste Management Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WMB\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-04-29\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Williams Cos Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WDAY\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-02-24\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Workday Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"XYL\",\n    \"senateID\": \"H001096\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-06-01\",\n    \"firstName\":
+        \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\": \"Harriet Hageman\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Xylem Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NVDA\",\n    \"senateID\": \"M001204\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-27\",\n    \"firstName\":
+        \"Daniel\",\n    \"lastName\": \"Meuser\",\n    \"office\": \"Daniel Meuser\",\n
+        \   \"district\": \"PA09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"NVIDIA Corporation\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ACLLY\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-10\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"ACCELLERON INDS U/ADR\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale
+        (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ROK\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-16\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Rockwell Automation, Inc. Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$100,001 - $250,000\",\n
+        \   \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-27\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"ROYAL BK CDA MTN ZERO CPN 0.00000% 01/10/2031\",\n    \"assetType\": \"Corporate
+        Bond\",\n    \"type\": \"Sale (Full)\",\n    \"amount\": \"$250,001 - $500,000\",\n
+        \   \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"STX\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-10\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Seagate Technology Holdings PLC - Ordinary Shares\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 -
+        $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ASML\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-09\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"ASML Holding N.V. - New York Registry Shares\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n
+        \   \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CMI\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-16\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Cummins Inc. Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ETN\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-10\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Eaton Corporation, PLC Ordinary Shares\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n
+        \   \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"INTC\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-09\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Intel Corporation - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-06\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"MARSHALL CNTY OKLA EDL FACS AUTH EDL 05.00000% 09/01/2031\",\n    \"assetType\":
+        \"Government Securities\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$15,001
+        - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PSX\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-10\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Phillips 66 Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ROK\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-17\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Rockwell Automation, Inc. Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$50,001 - $100,000\",\n
+        \   \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ROK\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-11-17\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Rockwell Automation, Inc. Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$50,001 - $100,000\",\n
+        \   \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AMP\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Ameriprise
+        Financial Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"CMCSA\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Comcast
+        Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"DUK\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Duke
+        Energy Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GEHC\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"GE
+        HEALTHCARE TECHNOLOGI INC\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"HPQ\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"HP
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MDT\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Medtronic
+        PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MDLZ\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Mondelez
+        International Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PEP\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"PepsiCo
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PG\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"The
+        Procter & Gamble Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"USB\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"U.S.
+        Bancorp\",\n    \"assetType\": \"preferred-shares\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"VZ\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Verizon
+        Communications Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"DIS\",\n    \"senateID\": \"O000177\",\n    \"disclosureDate\":
+        \"2026-11-24\",\n    \"transactionDate\": \"2026-10-29\",\n    \"firstName\":
+        \"Robert\",\n    \"lastName\": \"Onder\",\n    \"office\": \"Robert Onder\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"The
+        Walt Disney Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"VZ\",\n    \"senateID\": \"M001227\",\n    \"disclosureDate\":
+        \"2026-11-23\",\n    \"transactionDate\": \"2026-11-19\",\n    \"firstName\":
+        \"Jennifer\",\n    \"lastName\": \"McClellan\",\n    \"office\": \"Jennifer
+        McClellan\",\n    \"district\": \"VA04\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Verizon Communications Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-11-23\",\n    \"transactionDate\": \"2026-11-16\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc\",\n
+        \   \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WBD\",\n    \"senateID\": \"C001068\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Steve\",\n    \"lastName\": \"Cohen\",\n    \"office\": \"Steve Cohen\",\n
+        \   \"district\": \"TN09\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Warner Bros Discover Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GOOGL\",\n    \"senateID\": \"R000619\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-11-04\",\n    \"firstName\":
+        \"Michael\",\n    \"lastName\": \"Rulli\",\n    \"office\": \"Michael Rulli\",\n
+        \   \"district\": \"OH06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Alphabet Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"COST\",\n    \"senateID\": \"R000619\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-11-12\",\n    \"firstName\":
+        \"Michael\",\n    \"lastName\": \"Rulli\",\n    \"office\": \"Michael Rulli\",\n
+        \   \"district\": \"OH06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Costco Wholesale Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"LLY\",\n    \"senateID\": \"R000619\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-11-04\",\n    \"firstName\":
+        \"Michael\",\n    \"lastName\": \"Rulli\",\n    \"office\": \"Michael Rulli\",\n
+        \   \"district\": \"OH06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Eli Lilly and Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"LITE\",\n    \"senateID\": \"R000619\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-11-04\",\n    \"firstName\":
+        \"Michael\",\n    \"lastName\": \"Rulli\",\n    \"office\": \"Michael Rulli\",\n
+        \   \"district\": \"OH06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Lumentum Holdings Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"senateID\": \"R000619\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-11-04\",\n    \"firstName\":
+        \"Michael\",\n    \"lastName\": \"Rulli\",\n    \"office\": \"Michael Rulli\",\n
+        \   \"district\": \"OH06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Microsoft Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NVDA\",\n    \"senateID\": \"R000619\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-28\",\n    \"firstName\":
+        \"Michael\",\n    \"lastName\": \"Rulli\",\n    \"office\": \"Michael Rulli\",\n
+        \   \"district\": \"OH06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"NVIDIA Corporation\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"TPR\",\n    \"senateID\": \"S001185\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-11-05\",\n    \"firstName\":
+        \"Terri\",\n    \"lastName\": \"Sewell\",\n    \"office\": \"Terri Sewell\",\n
+        \   \"district\": \"AL07\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Tapestry Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036864.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ADSK\",\n    \"senateID\": \"D000032\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-02\",\n    \"firstName\":
+        \"Byron\",\n    \"lastName\": \"Donalds\",\n    \"office\": \"Byron Donalds\",\n
+        \   \"district\": \"FL19\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"AUTODESK Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ADSK\",\n    \"senateID\": \"D000032\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-02\",\n    \"firstName\":
+        \"Byron\",\n    \"lastName\": \"Donalds\",\n    \"office\": \"Byron Donalds\",\n
+        \   \"district\": \"FL19\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"AUTODESK Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"IBKR\",\n    \"senateID\": \"D000032\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-02\",\n    \"firstName\":
+        \"Byron\",\n    \"lastName\": \"Donalds\",\n    \"office\": \"Byron Donalds\",\n
+        \   \"district\": \"FL19\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Interactive Brokers Group Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"IBKR\",\n    \"senateID\": \"D000032\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-02\",\n    \"firstName\":
+        \"Byron\",\n    \"lastName\": \"Donalds\",\n    \"office\": \"Byron Donalds\",\n
+        \   \"district\": \"FL19\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Interactive Brokers Group Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NFLX\",\n    \"senateID\": \"D000032\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-02\",\n    \"firstName\":
+        \"Byron\",\n    \"lastName\": \"Donalds\",\n    \"office\": \"Byron Donalds\",\n
+        \   \"district\": \"FL19\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Netflix Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"NFLX\",\n    \"senateID\": \"D000032\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-02\",\n    \"firstName\":
+        \"Byron\",\n    \"lastName\": \"Donalds\",\n    \"office\": \"Byron Donalds\",\n
+        \   \"district\": \"FL19\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Netflix Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ZTS\",\n    \"senateID\": \"D000032\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-02\",\n    \"firstName\":
+        \"Byron\",\n    \"lastName\": \"Donalds\",\n    \"office\": \"Byron Donalds\",\n
+        \   \"district\": \"FL19\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Zoetis Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ZTS\",\n    \"senateID\": \"D000032\",\n    \"disclosureDate\":
+        \"2026-11-20\",\n    \"transactionDate\": \"2026-10-02\",\n    \"firstName\":
+        \"Byron\",\n    \"lastName\": \"Donalds\",\n    \"office\": \"Byron Donalds\",\n
+        \   \"district\": \"FL19\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Zoetis Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"JNJ\",\n    \"senateID\": \"K000398\",\n    \"disclosureDate\":
+        \"2026-11-19\",\n    \"transactionDate\": \"2026-10-27\",\n    \"firstName\":
+        \"Thomas\",\n    \"lastName\": \"Kean\",\n    \"office\": \"Thomas Kean\",\n
+        \   \"district\": \"NJ07\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Johnson & Johnson Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"senateID\": \"K000398\",\n    \"disclosureDate\":
+        \"2026-11-19\",\n    \"transactionDate\": \"2026-10-27\",\n    \"firstName\":
+        \"Thomas\",\n    \"lastName\": \"Kean\",\n    \"office\": \"Thomas Kean\",\n
+        \   \"district\": \"NJ07\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Microsoft Corporation - Common Stock\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n
+        \   \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"SYK\",\n    \"senateID\": \"K000398\",\n    \"disclosureDate\":
+        \"2026-11-19\",\n    \"transactionDate\": \"2026-10-27\",\n    \"firstName\":
+        \"Thomas\",\n    \"lastName\": \"Kean\",\n    \"office\": \"Thomas Kean\",\n
+        \   \"district\": \"NJ07\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Stryker Corporation Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"K000398\",\n    \"disclosureDate\":
+        \"2026-11-19\",\n    \"transactionDate\": \"2026-10-20\",\n    \"firstName\":
+        \"Thomas\",\n    \"lastName\": \"Kean\",\n    \"office\": \"Thomas Kean\",\n
+        \   \"district\": \"NJ07\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"U.S. Treasury Note\",\n    \"assetType\": \"Government Securities\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WBD\",\n    \"senateID\": \"K000398\",\n    \"disclosureDate\":
+        \"2026-11-19\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Thomas\",\n    \"lastName\": \"Kean\",\n    \"office\": \"Thomas Kean\",\n
+        \   \"district\": \"NJ07\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Warner Bros. Discovery, Inc. - Series A Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"WBD\",\n    \"senateID\": \"K000398\",\n    \"disclosureDate\":
+        \"2026-11-19\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Thomas\",\n    \"lastName\": \"Kean\",\n    \"office\": \"Thomas Kean\",\n
+        \   \"district\": \"NJ07\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Warner Bros. Discovery, Inc. - Series A Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"BP\",\n    \"senateID\": \"J000309\",\n    \"disclosureDate\":
+        \"2026-11-16\",\n    \"transactionDate\": \"2026-10-01\",\n    \"firstName\":
+        \"Jonathan\",\n    \"lastName\": \"Jackson\",\n    \"office\": \"Jonathan
+        Jackson\",\n    \"district\": \"IL01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"BP PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"DDOG\",\n    \"senateID\": \"J000309\",\n    \"disclosureDate\":
+        \"2026-11-16\",\n    \"transactionDate\": \"2026-10-22\",\n    \"firstName\":
+        \"Jonathan\",\n    \"lastName\": \"Jackson\",\n    \"office\": \"Jonathan
+        Jackson\",\n    \"district\": \"IL01\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Datadog Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"EL\",\n    \"senateID\": \"J000309\",\n    \"disclosureDate\":
+        \"2026-11-16\",\n    \"transactionDate\": \"2026-10-12\",\n    \"firstName\":
+        \"Jonathan\",\n    \"lastName\": \"Jackson\",\n    \"office\": \"Jonathan
+        Jackson\",\n    \"district\": \"IL01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"The Estee Lauder Cos Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"MSGE\",\n    \"senateID\": \"J000309\",\n    \"disclosureDate\":
+        \"2026-11-16\",\n    \"transactionDate\": \"2026-10-12\",\n    \"firstName\":
+        \"Jonathan\",\n    \"lastName\": \"Jackson\",\n    \"office\": \"Jonathan
+        Jackson\",\n    \"district\": \"IL01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Madison Square Garden Entertainment Corp\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"JBGS\",\n    \"senateID\": \"H001072\",\n    \"disclosureDate\":
+        \"2026-11-16\",\n    \"transactionDate\": \"2026-11-09\",\n    \"firstName\":
+        \"James French\",\n    \"lastName\": \"Hill\",\n    \"office\": \"James French
+        Hill\",\n    \"district\": \"AR02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"JBG SMITH Properties\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GOOGL\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Alphabet Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"GOOGL\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Alphabet Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AMGN\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Amgen Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AMGN\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Amgen Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"T\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"AT&T Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"T\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"AT&T Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AVGO\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-05\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Broadcom Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ETN\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Eaton Corp PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"ETN\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Eaton Corp PLC\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"LLY\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Eli Lilly and Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"LLY\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Eli Lilly and Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"HD\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-05\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"The Home Depot Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"IBP\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Installed Building Products Inc\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"KR\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"The Kroger Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"KR\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"The Kroger Co\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"LRCX\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-05\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Lam Research Corp\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"PG\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-05\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"The Procter & Gamble Co\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"V\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Visa Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"V\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-11-03\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Visa Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"D000617\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-10-28\",\n    \"firstName\":
+        \"Suzan K.\",\n    \"lastName\": \"DelBene\",\n    \"office\": \"Suzan K.
+        DelBene\",\n    \"district\": \"WA01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026
+        M-1\",\n    \"assetType\": \"Government Securities\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"D000617\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-10-30\",\n    \"firstName\":
+        \"Suzan K.\",\n    \"lastName\": \"DelBene\",\n    \"office\": \"Suzan K.
+        DelBene\",\n    \"district\": \"WA01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026
+        M-1\",\n    \"assetType\": \"Government Securities\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"D000617\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-10-19\",\n    \"firstName\":
+        \"Suzan K.\",\n    \"lastName\": \"DelBene\",\n    \"office\": \"Suzan K.
+        DelBene\",\n    \"district\": \"WA01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Central VY Energy Auth Calif Commodity 5.00% Due Aug 1, 2034\",\n    \"assetType\":
+        \"Government Securities\",\n    \"type\": \"Sale (Full)\",\n    \"amount\":
+        \"$250,001 - $500,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"D000617\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-10-19\",\n    \"firstName\":
+        \"Suzan K.\",\n    \"lastName\": \"DelBene\",\n    \"office\": \"Suzan K.
+        DelBene\",\n    \"district\": \"WA01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"San Joaquin VY Calif Clean Energy Auth 5.50% Due Jan 1, 2056\",\n    \"assetType\":
+        \"Government Securities\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$250,001
+        - $500,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"D000617\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-10-26\",\n    \"firstName\":
+        \"Suzan K.\",\n    \"lastName\": \"DelBene\",\n    \"office\": \"Suzan K.
+        DelBene\",\n    \"district\": \"WA01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051\",\n    \"assetType\":
+        \"Government Securities\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001
+        - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"D000617\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-10-20\",\n    \"firstName\":
+        \"Suzan K.\",\n    \"lastName\": \"DelBene\",\n    \"office\": \"Suzan K.
+        DelBene\",\n    \"district\": \"WA01\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Wisconsin ST Go BDS Ser. 2025 A 5.00% Due May 1, 2036\",\n    \"assetType\":
+        \"Government Securities\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$15,001
+        - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"P000608\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-10-07\",\n    \"firstName\":
+        \"Scott H.\",\n    \"lastName\": \"Peters\",\n    \"office\": \"Scott H. Peters\",\n
+        \   \"district\": \"CA50\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Allocate Alpha Fund II LP\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035786.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"\",\n    \"senateID\": \"P000608\",\n    \"disclosureDate\":
+        \"2026-11-13\",\n    \"transactionDate\": \"2026-10-01\",\n    \"firstName\":
+        \"Scott H.\",\n    \"lastName\": \"Peters\",\n    \"office\": \"Scott H. Peters\",\n
+        \   \"district\": \"CA50\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Allocate Premier Access Fund\",\n    \"assetType\": \"Other\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035786.pdf\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:39:10 GMT
+      Etag:
+      - W/"20c08-zOU1TC9VVS8klrRYYQUmoxjpndw"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '134152'
+    status:
+      code: 200
+      message: OK
+version: 1

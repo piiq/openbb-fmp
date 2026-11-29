@@ -12,47 +12,54 @@ interactions:
     uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=MSFT&year=2025
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA3VTvW7bMBDe8xSC51rg8Uge2dVA0A5tjNRb0UGR2FioQgUi3aAo+u6lklCmbEmA
-        Fn5/d8fj95ui+Bv/otj4P08Pfbf5WGy+fLs9bD68ndbtr/GIxY+0YWAS0FTBjghnXG6Z2iJLSOt+
-        Wx/6wX/qu6Z1j5ElDZfvaFf58HmBEc1X9Ltj5R7HLEwe7vT0YIe7n4C3/lgN1kdQgSKMNXKRBX1d
-        IEquhBYMNFtzmwIN40KREsky9KHq3oq3TcQ5SQRhjCBAymIPFzwwhFoKhUrIRa8pkchwE02Z0vhO
-        7F+cHfyxfd7bobYuRJbmpSGeBd5dc4iVGkCtmEyBwEtQLBXl7Mu+921oezeOiuNsmHMwyhZU506S
-        tHX1YCtvm5kzSZgtxCJHyVWPKWcLKaju+ksHwCxkd40TW9ae3WW618E2p/pCLlV+6/dLDNIr+qyB
-        NInXldhVXTdKDZJUHPMGDjlOXAEwc62djDmAkCB4ztifwqtYciRUV+YTjExrNJfKc80EgtJuPZ/C
-        GHxfxb4iFveOzV77fo5DyXBa3lx7dudYxncnI+XfzY//uDYCoKMEAAA=
+      string: "[\n  {\n    \"symbol\": \"MSFT\",\n    \"cik\": \"0000789019\",\n    \"date\":
+        \"2025-06-30\",\n    \"investorsHolding\": 6073,\n    \"lastInvestorsHolding\":
+        6002,\n    \"investorsHoldingChange\": 71,\n    \"numberOf13Fshares\": 6182931095,\n
+        \   \"lastNumberOf13Fshares\": 5386490863,\n    \"numberOf13FsharesChange\":
+        796440232,\n    \"totalInvested\": 2672784652178,\n    \"lastTotalInvested\":
+        2019362537381,\n    \"totalInvestedChange\": 653422114797,\n    \"ownershipPercent\":
+        83.1822,\n    \"lastOwnershipPercent\": 72.4575,\n    \"ownershipPercentChange\":
+        10.7247,\n    \"newPositions\": 243,\n    \"lastNewPositions\": 162,\n    \"newPositionsChange\":
+        81,\n    \"increasedPositions\": 2832,\n    \"lastIncreasedPositions\": 2819,\n
+        \   \"increasedPositionsChange\": 13,\n    \"closedPositions\": 185,\n    \"lastClosedPositions\":
+        261,\n    \"closedPositionsChange\": -76,\n    \"reducedPositions\": 2618,\n
+        \   \"lastReducedPositions\": 2625,\n    \"reducedPositionsChange\": -7,\n
+        \   \"totalCalls\": 93836453,\n    \"lastTotalCalls\": 72634641,\n    \"totalCallsChange\":
+        21201812,\n    \"totalPuts\": 75237863,\n    \"lastTotalPuts\": 75314939,\n
+        \   \"totalPutsChange\": -77076,\n    \"putCallRatio\": 0.8018,\n    \"lastPutCallRatio\":
+        1.0369,\n    \"putCallRatioChange\": -23.5103\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:24 GMT
+      - Sun, 29 Nov 2026 09:38:05 GMT
       Etag:
-      - W/"4a3-1BsiS3WF4qzOyoS0zRLp3y5sNuE"
+      - W/"4a2-TrubSM1JmIJZkd8cdpkaV3RhUaw"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '1186'
     status:
       code: 200
       message: OK
@@ -69,47 +76,54 @@ interactions:
     uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=AAPL&year=2025
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA3VTS2vcMBC+51eYPXfNaEbP3sJCSKAkJuRWenBsNWvq2MHSNpTS/155s7a1jtbg
-        i77XaDTz/SrL/oY/yzbuz+tz326+Zpvr6+Lb5svHadX8Go8gfITADE1AXXo7IggotiC3BBPSdL+t
-        8/3gbvu2brqXwBKK9AltS+fvUgwlLuh3+7J7GbO2pE6U7vD6bIeHn4xu3L4crAuoAW5QkxAmSrpP
-        EZmSggPgRbclkaFCIbmcqve9L9uP8m0dCMxwFkqXSjEFUe7TiodAXBotRehg0muJNMQQjOJqDu3f
-        Ozu4ffNW2KGynQ8sCblCpqLEhwSJ5eHJ2AWXJRFyrgyfmmHfi941vuk7d7xgHHK/AmVKNRsTzS9a
-        DbZ0to7FSJxH1ndJDtP8osecw+TU+qrt1w48rn+XwHVaG83AiTDY+lCt1Jowsn/8zCCYi1vrlwTE
-        s5nYlW17bC8SC3OD8UA/nREkEdcK6ZN68eaAXOD8vEdKcfAnf0JJhq39J1yQkkga19poI4GTMLPD
-        28GP8Y9luOBokAOwePGLcxzysD6U0M4BMg9brQPh39WP//ez3IasBAAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"date\":
+        \"2025-06-30\",\n    \"investorsHolding\": 5902,\n    \"lastInvestorsHolding\":
+        5889,\n    \"investorsHoldingChange\": 13,\n    \"numberOf13Fshares\": 9417455867,\n
+        \   \"lastNumberOf13Fshares\": 9390492333,\n    \"numberOf13FsharesChange\":
+        26963534,\n    \"totalInvested\": 1929518846633,\n    \"lastTotalInvested\":
+        2080664049750,\n    \"totalInvestedChange\": -151145203117,\n    \"ownershipPercent\":
+        63.1922,\n    \"lastOwnershipPercent\": 62.628,\n    \"ownershipPercentChange\":
+        0.5642,\n    \"newPositions\": 206,\n    \"lastNewPositions\": 166,\n    \"newPositionsChange\":
+        40,\n    \"increasedPositions\": 2415,\n    \"lastIncreasedPositions\": 2234,\n
+        \   \"increasedPositionsChange\": 181,\n    \"closedPositions\": 212,\n    \"lastClosedPositions\":
+        239,\n    \"closedPositionsChange\": -27,\n    \"reducedPositions\": 2912,\n
+        \   \"lastReducedPositions\": 3113,\n    \"reducedPositionsChange\": -201,\n
+        \   \"totalCalls\": 161031729,\n    \"lastTotalCalls\": 163386137,\n    \"totalCallsChange\":
+        -2354408,\n    \"totalPuts\": 159993091,\n    \"lastTotalPuts\": 153775682,\n
+        \   \"totalPutsChange\": 6217409,\n    \"putCallRatio\": 0.9936,\n    \"lastPutCallRatio\":
+        0.9412,\n    \"putCallRatioChange\": 5.2371\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:24 GMT
+      - Sun, 29 Nov 2026 09:38:05 GMT
       Etag:
-      - W/"4ac-ofWkQv9J03bj6nEFp6jSpN0chug"
+      - W/"4a6-WZSRfOEq3OnTXy6hv/XhNIPrz7E"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '1190'
     status:
       code: 200
       message: OK

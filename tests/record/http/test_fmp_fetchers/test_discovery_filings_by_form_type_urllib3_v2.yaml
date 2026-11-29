@@ -1,0 +1,55 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/sec-filings-search/form-type?apikey=MOCK_API_KEY&formType=8-K&from=2025-01-02&limit=1&page=0&to=2025-01-03
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"CNVS\",\n    \"cik\": \"0001173204\",\n    \"filingDate\":
+        \"2025-01-06 00:00:00\",\n    \"acceptedDate\": \"2025-01-03 22:52:23\",\n
+        \   \"formType\": \"8-K\",\n    \"link\": \"https://www.sec.gov/Archives/edgar/data/1173204/000095017025001415/0000950170-25-001415-index.htm\",\n
+        \   \"finalLink\": \"https://www.sec.gov/Archives/edgar/data/1173204/000095017025001415/cnvs-20241230.htm\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:39:20 GMT
+      Etag:
+      - W/"17e-P91ps711HgIoDgFGdVH+jnQk4fA"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '382'
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -4,10 +4,10 @@ Report bugs and request features through [GitHub issues](https://github.com/piiq
 
 ## Development
 
-Fork the repository and create a branch from `main`. The development interpreter is Python 3.13.
+Create a branch from `main`. Use Python 3.13 for development.
 
 ```bash
-uv sync --locked --extra api --extra cli --extra routers
+uv sync --locked --all-extras
 uv run ruff check .
 uv run ruff format --check .
 uv run ty check
@@ -15,9 +15,19 @@ uv run pytest
 uv build
 ```
 
-Include tests and documentation for behavior changes. Use `uv add` or `uv lock --upgrade-package <name>` for dependency changes and commit the resulting `pyproject.toml` and `uv.lock` changes.
+Include tests and documentation for behavior changes. Manage dependencies with `uv add` or `uv lock --upgrade-package <name>` and commit `pyproject.toml` and `uv.lock`.
 
-Tests replay recorded responses with a mock key and do not make live HTTP requests. Keep tests deterministic and remove credentials from recordings.
+Tests replay cassettes with a mock key. Live requests require `--record-http`.
+
+Record live FMP responses:
+
+```bash
+uv run pytest -m record_http --record-http
+```
+
+Recording reads `FMP_API_KEY` or `credentials.fmp_api_key` in `~/.openbb_platform/user_settings.json`. Successful tests replace their cassettes; failed tests keep the previous recordings. The recorder decompresses bodies and replaces keys in request URLs and response content with `MOCK_API_KEY`. Run `uv run pytest` to check replay.
+
+Error cassettes cover invalid keys, invalid queries, missing endpoints, and subscription access. Recording the subscription case requires a key without the TipRanks add-on. Rate and bandwidth tests use synthetic responses based on FMP documentation. Do not exhaust an account to record limit errors.
 
 ## Pull requests
 

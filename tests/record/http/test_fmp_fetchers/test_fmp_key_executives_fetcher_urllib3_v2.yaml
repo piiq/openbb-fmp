@@ -12,49 +12,74 @@ interactions:
     uri: https://financialmodelingprep.com/stable/key-executives?apikey=MOCK_API_KEY&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA72W32/aMBDH3/tXnHjoXhBa+BHK3lroupVVsLKtD9MeLOdCTjg2uth00bT/fQ6U
-        UdqkGlvYQyTnbEf++Hv3vXw9AfjhH4CGJauw8QYaM9RkGL6QRJgyZhShtmBiuDOsonv/CjeCF2hJ
-        zxvNzWYt0vXeG27BFeMc4Npk9yQW2wVLkft57ZR6CEjHjFrm0/VE4/NstF06Rx0hF8FU+BM9RHMU
-        fGFY739lfegZaYn7cSEtrYqYZYc+9LNZAjpMCGOYolkqhEkce2CGU6jkv0UrSD1DzlowQuKIEWDy
-        6oIJ9T51Nww6nXBwAHiMFejBIOzXgV7OeAqbK3lLWmhJQm1vpUzmMa6EBpgKxkVyDJmDQb9dI+uI
-        GKX1A6/k0PDSsLAI51Iap6tSeZgwZQBjoyNzDMS6Mvl5ru4IR7hCZZapnyhDPI+Y1joikxTHgPQ6
-        duuAfCzge73CrBjfohKWjM6ess1cIjLSBF5EoSMWqXGK/onvvwq4M9uhSVOnvTilnIX9jH2W+hSG
-        d27u0MJHJ/KdEn+FWmlAdQFvjGayRJ+jvvheMpprjGPGHC5bcEdKkUizfbZu2On3znoH4FW7ay2Z
-        WuquTbhC7XGVF9TpDNW61Uj2TYXzUlWFTXxRaoQPRZmWYAdnr38f+E+wX2ortYBvVL38jtIVqx81
-        1W3xlgn8iVJjkxxG3nCNefLLEITtzqAXtg/ArIYMDoU8+fYLDfRoWiIJAAA=
+      string: "[\n  {\n    \"title\": \"Senior Vice President of Worldwide Marketing\",\n
+        \   \"name\": \"Greg Joswiak\",\n    \"pay\": null,\n    \"currencyPay\":
+        \"USD\",\n    \"gender\": \"male\",\n    \"yearBorn\": null,\n    \"titleSince\":
+        null,\n    \"active\": true\n  },\n  {\n    \"title\": \"Chief Executive Officer
+        & Director\",\n    \"name\": \"John Ternus\",\n    \"pay\": null,\n    \"currencyPay\":
+        \"USD\",\n    \"gender\": \"male\",\n    \"yearBorn\": 1976,\n    \"titleSince\":
+        null,\n    \"active\": true\n  },\n  {\n    \"title\": \"Senior Vice President
+        & Chief Financial Officer\",\n    \"name\": \"Kevan Parekh\",\n    \"pay\":
+        4034174,\n    \"currencyPay\": \"USD\",\n    \"gender\": \"male\",\n    \"yearBorn\":
+        1972,\n    \"titleSince\": null,\n    \"active\": true\n  },\n  {\n    \"title\":
+        \"Executive Chairman of the Board\",\n    \"name\": \"Timothy D. Cook\",\n
+        \   \"pay\": 16759518,\n    \"currencyPay\": \"USD\",\n    \"gender\": \"male\",\n
+        \   \"yearBorn\": 1961,\n    \"titleSince\": null,\n    \"active\": true\n
+        \ },\n  {\n    \"title\": \"Senior VP of Government Affairs & General Counsel\",\n
+        \   \"name\": \"Jennifer G. Newstead\",\n    \"pay\": null,\n    \"currencyPay\":
+        \"USD\",\n    \"gender\": \"female\",\n    \"yearBorn\": 1970,\n    \"titleSince\":
+        null,\n    \"active\": true\n  },\n  {\n    \"title\": \"Secretary\",\n    \"name\":
+        \"Katherine L. Adams\",\n    \"pay\": 5022482,\n    \"currencyPay\": \"USD\",\n
+        \   \"gender\": \"female\",\n    \"yearBorn\": 1964,\n    \"titleSince\":
+        null,\n    \"active\": true\n  },\n  {\n    \"title\": \"Vice President of
+        Worldwide Communications\",\n    \"name\": \"Kristin Huguet Quayle\",\n    \"pay\":
+        null,\n    \"currencyPay\": \"USD\",\n    \"gender\": \"female\",\n    \"yearBorn\":
+        null,\n    \"titleSince\": null,\n    \"active\": true\n  },\n  {\n    \"title\":
+        \"Director of Investor Relations\",\n    \"name\": \"Suhasini Chandramouli\",\n
+        \   \"pay\": null,\n    \"currencyPay\": \"USD\",\n    \"gender\": null,\n
+        \   \"yearBorn\": null,\n    \"titleSince\": null,\n    \"active\": true\n
+        \ },\n  {\n    \"title\": \"Principal Accounting Officer\",\n    \"name\":
+        \"Ben Borders\",\n    \"pay\": null,\n    \"currencyPay\": \"USD\",\n    \"gender\":
+        \"male\",\n    \"yearBorn\": 1981,\n    \"titleSince\": null,\n    \"active\":
+        true\n  },\n  {\n    \"title\": \"Senior VP & Chief Operating Officer\",\n
+        \   \"name\": \"Sabih Khan\",\n    \"pay\": 5021905,\n    \"currencyPay\":
+        \"USD\",\n    \"gender\": \"male\",\n    \"yearBorn\": 1967,\n    \"titleSince\":
+        null,\n    \"active\": true\n  },\n  {\n    \"title\": \"Senior Vice President
+        of Retail & People\",\n    \"name\": \"Deirdre O'Brien\",\n    \"pay\": 5037867,\n
+        \   \"currencyPay\": \"USD\",\n    \"gender\": \"female\",\n    \"yearBorn\":
+        1967,\n    \"titleSince\": null,\n    \"active\": true\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:21 GMT
+      - Sun, 29 Nov 2026 09:38:00 GMT
       Etag:
-      - W/"922-nfaK9C8pWUf7lA9Re8An07lGMy0"
+      - W/"9a7-Cj72N0K77t/rTEG+er49xuannPI"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '2471'
     status:
       code: 200
       message: OK

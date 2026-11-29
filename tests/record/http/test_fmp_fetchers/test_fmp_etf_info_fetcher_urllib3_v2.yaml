@@ -12,51 +12,68 @@ interactions:
     uri: https://financialmodelingprep.com/stable/etf/info?apikey=MOCK_API_KEY&symbol=IOO
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA5VUTVPbMBC98ys0OWP5I/4gubUhtMyUYYaEHspwEPIm0aBIrlZOSDv975XsOHDA
-        1D1krOw+vd19b+2HM0J+ux8hIzxsn7QcTcno+vZ2dN4GFduCD4nFhhlA8kXqJyZJHEVkvrzqUCUg
-        N6KyQisPXm6AvH+BIMAzEquJNYw/E+uRagdot6AscRdqaZHoFWHKJUp4IVxvK41Q+qBnkcysIeCs
-        EpZJ8Yv5omTdVoGftbACkHaNCRRNR/eLNE+TiyIrkqTLMUSwM+keHjH3Vw9dDoHXxv2f1Sgqnz5d
-        P42st4ILCS17F93DEwrbBDfWVjgNw/1+TwU2YlA3S8g3YWX0ChBd40xiCMoHyppbDJPxpBgX4REf
-        tGMFbuwA7Kor4o4zJwpTh8asVuhT8qUChXDndXHpiKZvx8V7p6m5YYqtwSvuEEWST8ZZPMnzDrhb
-        f9eybnx3/UR50YmpODQeX7J2xCRyjcVJEGWv67JziTie0Kh4Dc1qY0DxQ6vVZQfeaFkKtcaZrptO
-        4ig5ZuqqdCXKT7atkmRBNAmSZBln0yibxhmN8uTHG6+sNvhNoIc/NMFuqY99lzVa05T/zFBwcuPY
-        jXDiHzk65TTWxk8W0zw/Jv6cf0zonNjWSvB2DxdgdoJDH+8FzdLBvAqdB4bMDlw6etlDOaHxf1Ne
-        wsrtiNhBD2dO88lAzrkCsz708IxpUQzkuRKKKe4s+ZeEcUSzod58BSbthrvXo9ePNBvIdd2eP1ia
-        lBZDnbhzjZE5Wv8evU8W0WSoBUvgG6Wl7rUhzWgxHkh2b4VsPqG9faWnIZvn45k/Pf4FVlx6+0gG
-        AAA=
+      string: "[\n  {\n    \"symbol\": \"IOO\",\n    \"name\": \"iShares Global 100
+        ETF\",\n    \"description\": \"IOO seeks to deliver cap-weighted exposure
+        to 100 of the world's largest multinational companies from its parent index,
+        the S&P Global 1200, and lands squarely in the mega-cap rather than the large-cap
+        domain. The fund avoids midcaps altogether. Its focus on mega-caps, and its
+        avoidance of emerging markets outside Korea, introduces some sector and geographic
+        tilts. The index measures the performance of blue-chip companies of major
+        importance that have global exposure. For companies to be considered global
+        in nature, they must derive a substantial portion of revenue and assets from
+        multiple countries. The index is rebalanced quarterly starting every March.\",\n
+        \   \"isin\": \"US4642875722\",\n    \"assetClass\": \"Equity\",\n    \"securityCusip\":
+        \"464287572\",\n    \"domicile\": \"US\",\n    \"website\": \"https://www.ishares.com/us/products/239737/ishares-global-100-etf\",\n
+        \   \"etfCompany\": \"IShares\",\n    \"expenseRatio\": 0.4,\n    \"assetsUnderManagement\":
+        8584259727,\n    \"avgVolume\": 199014,\n    \"inceptionDate\": \"2000-12-05\",\n
+        \   \"nav\": 134.13,\n    \"navCurrency\": \"USD\",\n    \"holdingsCount\":
+        102,\n    \"isActivelyTrading\": true,\n    \"updatedAt\": \"2026-11-29T07:08:50.004Z\",\n
+        \   \"sectorsList\": [\n      {\n        \"industry\": \"Technology\",\n        \"exposure\":
+        46.8\n      },\n      {\n        \"industry\": \"Healthcare\",\n        \"exposure\":
+        10.14\n      },\n      {\n        \"industry\": \"Financial Services\",\n
+        \       \"exposure\": 9.69\n      },\n      {\n        \"industry\": \"Communication
+        Services\",\n        \"exposure\": 8.32\n      },\n      {\n        \"industry\":
+        \"Consumer Cyclical\",\n        \"exposure\": 7.62\n      },\n      {\n        \"industry\":
+        \"Consumer Defensive\",\n        \"exposure\": 6.21\n      },\n      {\n        \"industry\":
+        \"Energy\",\n        \"exposure\": 4.63\n      },\n      {\n        \"industry\":
+        \"Industrials\",\n        \"exposure\": 4.3\n      },\n      {\n        \"industry\":
+        \"Basic Materials\",\n        \"exposure\": 1.63\n      },\n      {\n        \"industry\":
+        \"Utilities\",\n        \"exposure\": 0.44\n      },\n      {\n        \"industry\":
+        \"Real Estate\",\n        \"exposure\": 0.22\n      },\n      {\n        \"industry\":
+        \"Cash & Others\",\n        \"exposure\": 1.4210854715202004e-14\n      }\n
+        \   ]\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:42 GMT
+      - Sun, 29 Nov 2026 09:38:27 GMT
       Etag:
-      - W/"648-WeMcFFuxsFW70AT4IZ8DRchPbqc"
+      - W/"8ca-etuRJnhUUTvkdDNuLQ1v0NS7PA8"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '2250'
     status:
       code: 200
       message: OK

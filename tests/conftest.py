@@ -1,5 +1,6 @@
-"""Replay the upstream HTTP cassettes without using personal credentials."""
+"""HTTP cassette replay and recording."""
 
+import json
 import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -9,26 +10,98 @@ import pytest
 import vcr
 
 _test_directory = TemporaryDirectory(prefix="openbb-fmp-tests-")
-_credential_patch = patch.dict(os.environ, {"FMP_API_KEY": "MOCK_API_KEY"})
 _home_patch = patch("pathlib.Path.home", return_value=Path(_test_directory.name))
+_credential_patch = None
+_recording_key = ""
 
 
-def pytest_configure():
-    """Keep OpenBB settings and generated files inside a temporary directory."""
+def pytest_addoption(parser):
+    """Add the --record-http option."""
+    parser.addoption(
+        "--record-http",
+        action="store_true",
+        help="Refresh FMP cassettes with live requests.",
+    )
+
+
+def pytest_configure(config):
+    """Load credentials and isolate OpenBB settings."""
+    global _credential_patch, _recording_key
+    if config.getoption("--record-http"):
+        settings = Path.home() / ".openbb_platform/user_settings.json"
+        data = json.loads(settings.read_text()) if settings.exists() else {}
+        _recording_key = os.getenv("FMP_API_KEY") or data.get("credentials", {}).get(
+            "fmp_api_key", ""
+        )
+        if not _recording_key:
+            raise pytest.UsageError(
+                "Recording requires FMP_API_KEY or fmp_api_key in OpenBB user_settings.json."
+            )
+    _credential_patch = patch.dict(
+        os.environ, {"FMP_API_KEY": _recording_key or "MOCK_API_KEY"}
+    )
     _home_patch.start()
     _credential_patch.start()
 
 
 def pytest_unconfigure():
-    """Restore the normal home path after the test session."""
-    _credential_patch.stop()
+    """Restore paths and credentials after the test session."""
+    if _credential_patch is not None:
+        _credential_patch.stop()
     _home_patch.stop()
     _test_directory.cleanup()
 
 
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_makereport(item, call):
+    """Track test results for cassette replacement."""
+    outcome = yield
+    report = outcome.get_result()
+    if report.when == "call":
+        item.call_passed = report.passed
+
+
+def redact_response(value, secret):
+    """Replace credentials in response headers and bodies."""
+    if isinstance(value, str):
+        return value.replace(secret, "MOCK_API_KEY")
+    if isinstance(value, bytes):
+        return value.replace(secret.encode(), b"MOCK_API_KEY")
+    if isinstance(value, dict):
+        return {key: redact_response(item, secret) for key, item in value.items()}
+    if isinstance(value, list):
+        return [redact_response(item, secret) for item in value]
+    return value
+
+
+def recording_vcr(config, secret):
+    """Create a recorder with decompression and key redaction."""
+    config = config.copy()
+    original_filter = config.pop("before_record_response", lambda response: response)
+
+    def filter_response(response):
+        response = original_filter(response)
+        if response is None:
+            return None
+        response = redact_response(response, secret)
+        body = response["body"]["string"]
+        length = len(body.encode() if isinstance(body, str) else body)
+        for header in response["headers"]:
+            if header.lower() == "content-length":
+                response["headers"][header] = [str(length)]
+        return response
+
+    return vcr.VCR(
+        record_mode="all",
+        decode_compressed_response=True,
+        before_record_response=filter_response,
+        **config,
+    )
+
+
 @pytest.fixture(autouse=True)
-def replay_http(request):
-    """Replay existing recordings and prohibit recording new HTTP requests."""
+def replay_http(request, monkeypatch):
+    """Replay cassettes or record successful HTTP tests."""
     if request.node.get_closest_marker("record_http") is None:
         yield
         return
@@ -37,6 +110,35 @@ def replay_http(request):
         / "record/http/test_fmp_fetchers"
         / f"{request.node.name}_urllib3_v2.yaml"
     )
-    config = request.getfixturevalue("vcr_config")
-    with vcr.VCR(record_mode="none", **config).use_cassette(str(cassette)):
+    recording = request.config.getoption("--record-http")
+    config = request.getfixturevalue("vcr_config").copy()
+    target = cassette
+    if recording:
+        monkeypatch.setitem(
+            request.module.test_credentials, "fmp_api_key", _recording_key
+        )
+        target = request.getfixturevalue("tmp_path") / cassette.name
+    recorder = (
+        recording_vcr(config, _recording_key)
+        if recording
+        else vcr.VCR(record_mode="none", **config)
+    )
+    with recorder.use_cassette(str(target)):
+        yield
+    if recording and getattr(request.node, "call_passed", False):
+        cassette.write_bytes(target.read_bytes())
+
+
+@pytest.fixture
+def quote_recording():
+    cassette = (
+        Path(__file__).parent
+        / "record/http/test_fmp_fetchers"
+        / "test_fmp_equity_quote_fetcher_urllib3_v2.yaml"
+    )
+    with vcr.VCR(
+        record_mode="none",
+        ignore_hosts=["fastapi", "testserver"],
+        filter_query_parameters=[("apikey", "MOCK_API_KEY")],
+    ).use_cassette(str(cassette)):
         yield

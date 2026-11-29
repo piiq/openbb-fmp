@@ -1,0 +1,103 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-chart/15min?apikey=MOCK_API_KEY&from=2026-11-23&symbol=AAPL&to=2026-11-23
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-11-23 15:45:00\",\n    \"open\": 351.45,\n
+        \   \"low\": 348.79,\n    \"high\": 351.48,\n    \"close\": 349.69,\n    \"volume\":
+        4897906\n  },\n  {\n    \"date\": \"2026-11-23 15:30:00\",\n    \"open\":
+        351.38,\n    \"low\": 350.72,\n    \"high\": 351.71,\n    \"close\": 351.47,\n
+        \   \"volume\": 1371284\n  },\n  {\n    \"date\": \"2026-11-23 15:15:00\",\n
+        \   \"open\": 350.67,\n    \"low\": 350.54,\n    \"high\": 351.45,\n    \"close\":
+        351.4,\n    \"volume\": 1286583\n  },\n  {\n    \"date\": \"2026-11-23 15:00:00\",\n
+        \   \"open\": 350.26,\n    \"low\": 349.71,\n    \"high\": 350.7,\n    \"close\":
+        350.63,\n    \"volume\": 1136911\n  },\n  {\n    \"date\": \"2026-11-23 14:45:00\",\n
+        \   \"open\": 349.61,\n    \"low\": 349.27,\n    \"high\": 350.47,\n    \"close\":
+        350.27,\n    \"volume\": 756528\n  },\n  {\n    \"date\": \"2026-11-23 14:30:00\",\n
+        \   \"open\": 350.18,\n    \"low\": 349.45,\n    \"high\": 350.55,\n    \"close\":
+        349.54,\n    \"volume\": 730908\n  },\n  {\n    \"date\": \"2026-11-23 14:15:00\",\n
+        \   \"open\": 350.11,\n    \"low\": 349.78,\n    \"high\": 350.38,\n    \"close\":
+        350.16,\n    \"volume\": 1444114\n  },\n  {\n    \"date\": \"2026-11-23 14:00:00\",\n
+        \   \"open\": 348.61,\n    \"low\": 348.54,\n    \"high\": 350.19,\n    \"close\":
+        350.11,\n    \"volume\": 746239\n  },\n  {\n    \"date\": \"2026-11-23 13:45:00\",\n
+        \   \"open\": 348.61,\n    \"low\": 348.17,\n    \"high\": 348.99,\n    \"close\":
+        348.6,\n    \"volume\": 753834\n  },\n  {\n    \"date\": \"2026-11-23 13:30:00\",\n
+        \   \"open\": 349.28,\n    \"low\": 348.54,\n    \"high\": 349.63,\n    \"close\":
+        348.63,\n    \"volume\": 611730\n  },\n  {\n    \"date\": \"2026-11-23 13:15:00\",\n
+        \   \"open\": 349.49,\n    \"low\": 349.23,\n    \"high\": 350.33,\n    \"close\":
+        349.25,\n    \"volume\": 758660\n  },\n  {\n    \"date\": \"2026-11-23 13:00:00\",\n
+        \   \"open\": 348.74,\n    \"low\": 348.56,\n    \"high\": 349.53,\n    \"close\":
+        349.49,\n    \"volume\": 881665\n  },\n  {\n    \"date\": \"2026-11-23 12:45:00\",\n
+        \   \"open\": 348.27,\n    \"low\": 348,\n    \"high\": 348.87,\n    \"close\":
+        348.71,\n    \"volume\": 1283315\n  },\n  {\n    \"date\": \"2026-11-23 12:30:00\",\n
+        \   \"open\": 348.6,\n    \"low\": 348.17,\n    \"high\": 348.94,\n    \"close\":
+        348.26,\n    \"volume\": 553835\n  },\n  {\n    \"date\": \"2026-11-23 12:15:00\",\n
+        \   \"open\": 348.58,\n    \"low\": 348.37,\n    \"high\": 348.95,\n    \"close\":
+        348.58,\n    \"volume\": 1035161\n  },\n  {\n    \"date\": \"2026-11-23 12:00:00\",\n
+        \   \"open\": 348.07,\n    \"low\": 347.5,\n    \"high\": 348.68,\n    \"close\":
+        348.58,\n    \"volume\": 635256\n  },\n  {\n    \"date\": \"2026-11-23 11:45:00\",\n
+        \   \"open\": 348.06,\n    \"low\": 347.4,\n    \"high\": 348.26,\n    \"close\":
+        348.08,\n    \"volume\": 1007671\n  },\n  {\n    \"date\": \"2026-11-23 11:30:00\",\n
+        \   \"open\": 348.4,\n    \"low\": 347.22,\n    \"high\": 348.67,\n    \"close\":
+        348.02,\n    \"volume\": 814712\n  },\n  {\n    \"date\": \"2026-11-23 11:15:00\",\n
+        \   \"open\": 349.05,\n    \"low\": 347.92,\n    \"high\": 349.18,\n    \"close\":
+        348.38,\n    \"volume\": 849702\n  },\n  {\n    \"date\": \"2026-11-23 11:00:00\",\n
+        \   \"open\": 349.38,\n    \"low\": 348.55,\n    \"high\": 349.47,\n    \"close\":
+        348.98,\n    \"volume\": 1164924.17258\n  },\n  {\n    \"date\": \"2026-11-23
+        10:45:00\",\n    \"open\": 351.6,\n    \"low\": 349.22,\n    \"high\": 351.65,\n
+        \   \"close\": 349.37,\n    \"volume\": 1482825\n  },\n  {\n    \"date\":
+        \"2026-11-23 10:30:00\",\n    \"open\": 351.23,\n    \"low\": 351.23,\n    \"high\":
+        352.6,\n    \"close\": 351.61,\n    \"volume\": 1188937\n  },\n  {\n    \"date\":
+        \"2026-11-23 10:15:00\",\n    \"open\": 348.62,\n    \"low\": 348.54,\n    \"high\":
+        351.63,\n    \"close\": 351.22,\n    \"volume\": 2056073\n  },\n  {\n    \"date\":
+        \"2026-11-23 10:00:00\",\n    \"open\": 348.11,\n    \"low\": 347.77,\n    \"high\":
+        349.45,\n    \"close\": 348.64,\n    \"volume\": 1832156\n  },\n  {\n    \"date\":
+        \"2026-11-23 09:45:00\",\n    \"open\": 346.93,\n    \"low\": 346.03,\n    \"high\":
+        349.66,\n    \"close\": 348.03,\n    \"volume\": 2356748\n  },\n  {\n    \"date\":
+        \"2026-11-23 09:30:00\",\n    \"open\": 347.78,\n    \"low\": 345.49,\n    \"high\":
+        349.76,\n    \"close\": 347.06,\n    \"volume\": 6642181\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:43 GMT
+      Etag:
+      - W/"ec5-/qC10mQG/HjpabrogtyCVWEk3ZY"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '3781'
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -1,0 +1,58 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/news/forex-latest?apikey=MOCK_API_KEY&from=None&limit=1&page=0&to=None
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AUDUSD\",\n    \"publishedDate\": \"2026-11-29
+        01:10:48\",\n    \"publisher\": \"FXEmpire\",\n    \"title\": \"RBA Interest
+        Rate Forecast: Inflation Rises as Australian Growth Slows\",\n    \"image\":
+        \"https://images.financialmodelingprep.com/news/rba-interest-rate-forecast-inflation-rises-as-australian-growth-20261129.jpg\",\n
+        \   \"site\": \"fxempire.com\",\n    \"text\": \"AUD/USD rebounds from support,
+        but weak Australian growth and a strong US dollar may limit the recovery.\",\n
+        \   \"url\": \"https://www.fxempire.com/forecasts/article/rba-interest-rate-forecast-inflation-rises-as-australian-growth-slows-1648000\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:57 GMT
+      Etag:
+      - W/"268-X3q1nj1VKzXH4zJE0Zt/N+fZibM"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '616'
+    status:
+      code: 200
+      message: OK
+version: 1

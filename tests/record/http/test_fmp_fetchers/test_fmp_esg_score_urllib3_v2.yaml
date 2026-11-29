@@ -12,122 +12,694 @@ interactions:
     uri: https://financialmodelingprep.com/stable/esg-disclosures?apikey=MOCK_API_KEY&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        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
+      string: "[\n  {\n    \"date\": \"2026-09-26\",\n    \"acceptedDate\": \"2026-11-03\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        69.94,\n    \"socialScore\": 47.51,\n    \"governanceScore\": 60.65,\n    \"ESGScore\":
+        59.37,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2026-06-27\",\n    \"acceptedDate\": \"2026-07-31\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        68.41,\n    \"socialScore\": 47.36,\n    \"governanceScore\": 61.32,\n    \"ESGScore\":
+        59.03,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/0000320193-26-000020-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2026-03-28\",\n    \"acceptedDate\": \"2026-05-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        61.24,\n    \"socialScore\": 47.64,\n    \"governanceScore\": 59.71,\n    \"ESGScore\":
+        56.2,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/0000320193-26-000013-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2025-12-27\",\n    \"acceptedDate\": \"2026-01-30\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        55.36,\n    \"socialScore\": 49.8,\n    \"governanceScore\": 62.18,\n    \"ESGScore\":
+        55.78,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/0000320193-26-000006-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2025-09-27\",\n    \"acceptedDate\": \"2025-10-31\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.82,\n    \"socialScore\": 47.27,\n    \"governanceScore\": 61.39,\n    \"ESGScore\":
+        59.16,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/0000320193-25-000079-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2025-06-28\",\n    \"acceptedDate\": \"2025-08-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        63.7,\n    \"socialScore\": 50.12,\n    \"governanceScore\": 62.89,\n    \"ESGScore\":
+        58.91,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019325000073/0000320193-25-000073-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2025-03-29\",\n    \"acceptedDate\": \"2025-05-02\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        62.71,\n    \"socialScore\": 39.68,\n    \"governanceScore\": 62.22,\n    \"ESGScore\":
+        54.87,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019325000057/0000320193-25-000057-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2024-12-28\",\n    \"acceptedDate\": \"2025-01-31\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        73.21,\n    \"socialScore\": 51.01,\n    \"governanceScore\": 62.36,\n    \"ESGScore\":
+        62.19,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019325000008/0000320193-25-000008-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2024-09-28\",\n    \"acceptedDate\": \"2024-11-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.47,\n    \"socialScore\": 47.02,\n    \"governanceScore\": 60.8,\n    \"ESGScore\":
+        58.76,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/0000320193-24-000123-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2024-06-29\",\n    \"acceptedDate\": \"2024-08-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        70.72,\n    \"socialScore\": 50.19,\n    \"governanceScore\": 62.44,\n    \"ESGScore\":
+        61.12,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019324000081/0000320193-24-000081-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2024-03-30\",\n    \"acceptedDate\": \"2024-05-02\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.07,\n    \"socialScore\": 49.55,\n    \"governanceScore\": 61.63,\n    \"ESGScore\":
+        61.08,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019324000069/0000320193-24-000069-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2023-12-30\",\n    \"acceptedDate\": \"2024-02-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.07,\n    \"socialScore\": 49.38,\n    \"governanceScore\": 61.51,\n    \"ESGScore\":
+        60.99,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019324000006/0000320193-24-000006-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2023-09-30\",\n    \"acceptedDate\": \"2023-11-02\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.71,\n    \"socialScore\": 47.3,\n    \"governanceScore\": 60.72,\n    \"ESGScore\":
+        58.91,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/0000320193-23-000106-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2023-07-01\",\n    \"acceptedDate\": \"2023-08-03\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.79,\n    \"socialScore\": 55.16,\n    \"governanceScore\": 66.14,\n    \"ESGScore\":
+        64.7,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019323000077/0000320193-23-000077-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2023-04-01\",\n    \"acceptedDate\": \"2023-05-04\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.79,\n    \"socialScore\": 55.23,\n    \"governanceScore\": 65.73,\n    \"ESGScore\":
+        64.59,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019323000064/0000320193-23-000064-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2022-12-31\",\n    \"acceptedDate\": \"2023-02-02\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.39,\n    \"socialScore\": 53.49,\n    \"governanceScore\": 65.62,\n    \"ESGScore\":
+        63.83,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019323000006/0000320193-23-000006-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2022-09-24\",\n    \"acceptedDate\": \"2022-10-27\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.8,\n    \"socialScore\": 47.73,\n    \"governanceScore\": 61.26,\n    \"ESGScore\":
+        59.26,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/0000320193-22-000108-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2022-06-25\",\n    \"acceptedDate\": \"2022-07-28\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.39,\n    \"socialScore\": 53.89,\n    \"governanceScore\": 66,\n    \"ESGScore\":
+        64.09,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019322000070/0000320193-22-000070-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2022-03-26\",\n    \"acceptedDate\": \"2022-04-28\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.39,\n    \"socialScore\": 54.17,\n    \"governanceScore\": 65.05,\n    \"ESGScore\":
+        63.87,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019322000059/0000320193-22-000059-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2021-12-25\",\n    \"acceptedDate\": \"2022-01-27\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.39,\n    \"socialScore\": 54.32,\n    \"governanceScore\": 65.28,\n    \"ESGScore\":
+        63.99,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019322000007/0000320193-22-000007-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2021-09-25\",\n    \"acceptedDate\": \"2021-10-28\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        69.91,\n    \"socialScore\": 48.36,\n    \"governanceScore\": 61.47,\n    \"ESGScore\":
+        59.91,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/0000320193-21-000105-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2021-06-26\",\n    \"acceptedDate\": \"2021-07-27\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.93,\n    \"socialScore\": 51.8,\n    \"governanceScore\": 63.02,\n    \"ESGScore\":
+        62.58,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019321000065/0000320193-21-000065-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2021-03-27\",\n    \"acceptedDate\": \"2021-04-28\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.93,\n    \"socialScore\": 51.62,\n    \"governanceScore\": 62.23,\n    \"ESGScore\":
+        62.26,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019321000056/0000320193-21-000056-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2020-12-26\",\n    \"acceptedDate\": \"2021-01-27\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.83,\n    \"socialScore\": 52.18,\n    \"governanceScore\": 62.05,\n    \"ESGScore\":
+        62.35,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019321000010/0000320193-21-000010-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2020-09-26\",\n    \"acceptedDate\": \"2020-10-29\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.91,\n    \"socialScore\": 48.19,\n    \"governanceScore\": 61.04,\n    \"ESGScore\":
+        59.38,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/0000320193-20-000096-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2020-06-27\",\n    \"acceptedDate\": \"2020-07-30\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        73.13,\n    \"socialScore\": 51.29,\n    \"governanceScore\": 62,\n    \"ESGScore\":
+        62.14,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019320000062/0000320193-20-000062-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2020-03-28\",\n    \"acceptedDate\": \"2020-04-30\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        71.99,\n    \"socialScore\": 50.18,\n    \"governanceScore\": 61.63,\n    \"ESGScore\":
+        61.27,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019320000052/0000320193-20-000052-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2019-12-28\",\n    \"acceptedDate\": \"2020-01-28\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        71.83,\n    \"socialScore\": 50.23,\n    \"governanceScore\": 61.64,\n    \"ESGScore\":
+        61.23,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019320000010/0000320193-20-000010-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2019-09-28\",\n    \"acceptedDate\": \"2019-10-30\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.43,\n    \"socialScore\": 48.01,\n    \"governanceScore\": 60.96,\n    \"ESGScore\":
+        59.13,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/0000320193-19-000119-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2019-06-29\",\n    \"acceptedDate\": \"2019-07-31\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.43,\n    \"socialScore\": 46.49,\n    \"governanceScore\": 61.19,\n    \"ESGScore\":
+        58.37,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019319000076/0000320193-19-000076-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2019-03-30\",\n    \"acceptedDate\": \"2019-05-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.43,\n    \"socialScore\": 46.73,\n    \"governanceScore\": 61.02,\n    \"ESGScore\":
+        58.4,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019319000066/0000320193-19-000066-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2018-12-29\",\n    \"acceptedDate\": \"2019-01-30\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.06,\n    \"socialScore\": 47.1,\n    \"governanceScore\": 61.26,\n    \"ESGScore\":
+        58.47,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019319000010/0000320193-19-000010-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2018-09-29\",\n    \"acceptedDate\": \"2018-11-05\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.07,\n    \"socialScore\": 48.68,\n    \"governanceScore\": 61.56,\n    \"ESGScore\":
+        59.44,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/0000320193-18-000145-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2018-06-30\",\n    \"acceptedDate\": \"2018-08-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.66,\n    \"socialScore\": 46.52,\n    \"governanceScore\": 61.23,\n    \"ESGScore\":
+        58.14,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019318000100/0000320193-18-000100-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2018-03-31\",\n    \"acceptedDate\": \"2018-05-02\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.63,\n    \"socialScore\": 47.42,\n    \"governanceScore\": 61.35,\n    \"ESGScore\":
+        58.47,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019318000070/0000320193-18-000070-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2017-12-30\",\n    \"acceptedDate\": \"2018-02-02\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.7,\n    \"socialScore\": 47.77,\n    \"governanceScore\": 61.61,\n    \"ESGScore\":
+        58.69,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019318000007/0000320193-18-000007-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2017-09-30\",\n    \"acceptedDate\": \"2017-11-03\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        67.8,\n    \"socialScore\": 49.72,\n    \"governanceScore\": 62.14,\n    \"ESGScore\":
+        59.89,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/0000320193-17-000070-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2017-07-01\",\n    \"acceptedDate\": \"2017-08-02\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.34,\n    \"socialScore\": 47.68,\n    \"governanceScore\": 61.94,\n    \"ESGScore\":
+        58.99,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019317000009/0000320193-17-000009-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2017-04-01\",\n    \"acceptedDate\": \"2017-05-03\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.33,\n    \"socialScore\": 47.77,\n    \"governanceScore\": 61.81,\n    \"ESGScore\":
+        58.97,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000162828017004790/0001628280-17-004790-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2016-12-31\",\n    \"acceptedDate\": \"2017-02-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.53,\n    \"socialScore\": 48.08,\n    \"governanceScore\": 61.73,\n    \"ESGScore\":
+        59.11,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000162828017000717/0001628280-17-000717-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2016-09-24\",\n    \"acceptedDate\": \"2016-10-26\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.3,\n    \"socialScore\": 49.76,\n    \"governanceScore\": 62.04,\n    \"ESGScore\":
+        60.03,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/0001628280-16-020309-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2016-06-25\",\n    \"acceptedDate\": \"2016-07-27\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.19,\n    \"socialScore\": 47.83,\n    \"governanceScore\": 61.79,\n    \"ESGScore\":
+        58.61,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000162828016017809/0001628280-16-017809-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2016-03-26\",\n    \"acceptedDate\": \"2016-04-27\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.03,\n    \"socialScore\": 47.24,\n    \"governanceScore\": 61.66,\n    \"ESGScore\":
+        58.31,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312516559625/0001193125-16-559625-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2015-12-26\",\n    \"acceptedDate\": \"2016-01-27\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.03,\n    \"socialScore\": 47.38,\n    \"governanceScore\": 61.69,\n    \"ESGScore\":
+        58.37,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312516439878/0001193125-16-439878-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2015-09-26\",\n    \"acceptedDate\": \"2015-10-28\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.12,\n    \"socialScore\": 49.21,\n    \"governanceScore\": 61.38,\n    \"ESGScore\":
+        59.57,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/0001193125-15-356351-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2015-06-27\",\n    \"acceptedDate\": \"2015-07-22\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.37,\n    \"socialScore\": 47.93,\n    \"governanceScore\": 61.37,\n    \"ESGScore\":
+        58.56,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312515259935/0001193125-15-259935-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2015-03-28\",\n    \"acceptedDate\": \"2015-04-28\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.37,\n    \"socialScore\": 48.21,\n    \"governanceScore\": 61.35,\n    \"ESGScore\":
+        58.64,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312515153166/0001193125-15-153166-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2014-12-27\",\n    \"acceptedDate\": \"2015-01-28\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.48,\n    \"socialScore\": 48.59,\n    \"governanceScore\": 61.7,\n    \"ESGScore\":
+        58.93,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312515023697/0001193125-15-023697-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2014-09-27\",\n    \"acceptedDate\": \"2014-10-27\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.01,\n    \"socialScore\": 49.4,\n    \"governanceScore\": 61.8,\n    \"ESGScore\":
+        59.74,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/0001193125-14-383437-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2014-06-28\",\n    \"acceptedDate\": \"2014-07-23\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.69,\n    \"socialScore\": 47.86,\n    \"governanceScore\": 61.84,\n    \"ESGScore\":
+        58.8,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312514277160/0001193125-14-277160-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2014-03-29\",\n    \"acceptedDate\": \"2014-04-24\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.19,\n    \"socialScore\": 47.61,\n    \"governanceScore\": 61.83,\n    \"ESGScore\":
+        58.54,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312514157311/0001193125-14-157311-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2013-12-28\",\n    \"acceptedDate\": \"2014-01-28\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.05,\n    \"socialScore\": 47.42,\n    \"governanceScore\": 61.25,\n    \"ESGScore\":
+        58.24,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312514024487/0001193125-14-024487-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2013-09-28\",\n    \"acceptedDate\": \"2013-10-29\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.07,\n    \"socialScore\": 48.56,\n    \"governanceScore\": 62.08,\n    \"ESGScore\":
+        59.57,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/0001193125-13-416534-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2013-06-29\",\n    \"acceptedDate\": \"2013-07-24\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.98,\n    \"socialScore\": 48.15,\n    \"governanceScore\": 61.41,\n    \"ESGScore\":
+        58.51,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312513300670/0001193125-13-300670-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2013-03-30\",\n    \"acceptedDate\": \"2013-04-23\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        64.58,\n    \"socialScore\": 48.19,\n    \"governanceScore\": 61.54,\n    \"ESGScore\":
+        58.1,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312513168288/0001193125-13-168288-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2012-12-29\",\n    \"acceptedDate\": \"2013-01-24\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        64.47,\n    \"socialScore\": 48.05,\n    \"governanceScore\": 61.48,\n    \"ESGScore\":
+        58,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312513022339/0001193125-13-022339-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2012-09-29\",\n    \"acceptedDate\": \"2012-10-31\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        67.26,\n    \"socialScore\": 49.01,\n    \"governanceScore\": 62.16,\n    \"ESGScore\":
+        59.48,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/0001193125-12-444068-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2012-06-30\",\n    \"acceptedDate\": \"2012-07-25\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.12,\n    \"socialScore\": 47.91,\n    \"governanceScore\": 61.43,\n    \"ESGScore\":
+        58.16,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312512314552/0001193125-12-314552-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2012-03-31\",\n    \"acceptedDate\": \"2012-04-25\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.09,\n    \"socialScore\": 48.08,\n    \"governanceScore\": 61.31,\n    \"ESGScore\":
+        58.16,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312512182321/0001193125-12-182321-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2011-12-31\",\n    \"acceptedDate\": \"2012-01-25\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        63.82,\n    \"socialScore\": 47.74,\n    \"governanceScore\": 61.03,\n    \"ESGScore\":
+        57.53,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312512023398/0001193125-12-023398-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2011-09-24\",\n    \"acceptedDate\": \"2011-10-26\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        65.97,\n    \"socialScore\": 48.94,\n    \"governanceScore\": 61.91,\n    \"ESGScore\":
+        58.94,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/0001193125-11-282113-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2011-06-25\",\n    \"acceptedDate\": \"2011-07-20\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.44,\n    \"socialScore\": 47.84,\n    \"governanceScore\": 61.33,\n    \"ESGScore\":
+        58.21,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312511192493/0001193125-11-192493-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2011-03-26\",\n    \"acceptedDate\": \"2011-04-21\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.49,\n    \"socialScore\": 48.06,\n    \"governanceScore\": 61.3,\n    \"ESGScore\":
+        58.29,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312511104388/0001193125-11-104388-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2010-12-25\",\n    \"acceptedDate\": \"2011-01-19\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.4,\n    \"socialScore\": 48.55,\n    \"governanceScore\": 61.6,\n    \"ESGScore\":
+        58.52,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312511010144/0001193125-11-010144-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2010-09-25\",\n    \"acceptedDate\": \"2010-10-27\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        67.21,\n    \"socialScore\": 49.53,\n    \"governanceScore\": 62.2,\n    \"ESGScore\":
+        59.65,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/0001193125-10-238044-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2010-06-26\",\n    \"acceptedDate\": \"2010-07-21\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.57,\n    \"socialScore\": 48.08,\n    \"governanceScore\": 61.81,\n    \"ESGScore\":
+        59.15,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312510162840/0001193125-10-162840-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2010-03-27\",\n    \"acceptedDate\": \"2010-04-21\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.1,\n    \"socialScore\": 48.28,\n    \"governanceScore\": 62.38,\n    \"ESGScore\":
+        59.25,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312510088957/0001193125-10-088957-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2009-12-26\",\n    \"acceptedDate\": \"2010-01-25\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.85,\n    \"socialScore\": 47.68,\n    \"governanceScore\": 61.84,\n    \"ESGScore\":
+        58.79,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312510012085/0001193125-10-012085-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2009-09-26\",\n    \"acceptedDate\": \"2009-10-27\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.31,\n    \"socialScore\": 49.37,\n    \"governanceScore\": 61.39,\n    \"ESGScore\":
+        59.69,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/0001193125-09-214859-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2009-06-27\",\n    \"acceptedDate\": \"2009-07-22\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.34,\n    \"socialScore\": 47.69,\n    \"governanceScore\": 60.56,\n    \"ESGScore\":
+        58.53,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312509153165/0001193125-09-153165-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2009-03-28\",\n    \"acceptedDate\": \"2009-04-23\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.93,\n    \"socialScore\": 47.69,\n    \"governanceScore\": 60.75,\n    \"ESGScore\":
+        58.79,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312509085781/0001193125-09-085781-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2008-12-27\",\n    \"acceptedDate\": \"2009-01-22\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.29,\n    \"socialScore\": 47.58,\n    \"governanceScore\": 60.56,\n    \"ESGScore\":
+        57.81,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312509009937/0001193125-09-009937-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2008-09-27\",\n    \"acceptedDate\": \"2008-11-05\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        67.01,\n    \"socialScore\": 48.85,\n    \"governanceScore\": 60.75,\n    \"ESGScore\":
+        58.87,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/0001193125-08-224958-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2008-06-28\",\n    \"acceptedDate\": \"2008-07-23\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.29,\n    \"socialScore\": 47.64,\n    \"governanceScore\": 59.8,\n    \"ESGScore\":
+        57.91,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312508156421/0001193125-08-156421-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2008-03-29\",\n    \"acceptedDate\": \"2008-05-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.36,\n    \"socialScore\": 47.53,\n    \"governanceScore\": 60.23,\n    \"ESGScore\":
+        57.71,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312508097759/0001193125-08-097759-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2007-12-29\",\n    \"acceptedDate\": \"2008-02-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.04,\n    \"socialScore\": 47.05,\n    \"governanceScore\": 59.59,\n    \"ESGScore\":
+        57.23,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000119312508017426/0001193125-08-017426-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2007-09-29\",\n    \"acceptedDate\": \"2007-11-15\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        67.91,\n    \"socialScore\": 48.85,\n    \"governanceScore\": 61.75,\n    \"ESGScore\":
+        59.5,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/0001047469-07-009340-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2007-06-30\",\n    \"acceptedDate\": \"2007-08-07\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.06,\n    \"socialScore\": 45.89,\n    \"governanceScore\": 60.04,\n    \"ESGScore\":
+        57,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465907059873/0001104659-07-059873-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2007-03-31\",\n    \"acceptedDate\": \"2007-05-09\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.66,\n    \"socialScore\": 46.24,\n    \"governanceScore\": 59.32,\n    \"ESGScore\":
+        57.07,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465907037745/0001104659-07-037745-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2006-12-30\",\n    \"acceptedDate\": \"2007-02-02\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.74,\n    \"socialScore\": 46.43,\n    \"governanceScore\": 59.55,\n    \"ESGScore\":
+        57.24,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465907006648/0001104659-07-006648-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2006-09-30\",\n    \"acceptedDate\": \"2006-12-29\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        68.41,\n    \"socialScore\": 48.65,\n    \"governanceScore\": 61.47,\n    \"ESGScore\":
+        59.51,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465906084288/0001104659-06-084288-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2006-07-01\",\n    \"acceptedDate\": \"2006-12-29\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.91,\n    \"socialScore\": 46.56,\n    \"governanceScore\": 61.14,\n    \"ESGScore\":
+        57.87,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465906084286/0001104659-06-084286-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2006-04-01\",\n    \"acceptedDate\": \"2006-05-04\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.88,\n    \"socialScore\": 46.73,\n    \"governanceScore\": 60.15,\n    \"ESGScore\":
+        58.25,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465906031303/0001104659-06-031303-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2005-12-31\",\n    \"acceptedDate\": \"2006-02-03\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.69,\n    \"socialScore\": 46.7,\n    \"governanceScore\": 60.09,\n    \"ESGScore\":
+        58.16,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465906005910/0001104659-06-005910-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2005-09-24\",\n    \"acceptedDate\": \"2005-11-30\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        70.24,\n    \"socialScore\": 48.37,\n    \"governanceScore\": 61.61,\n    \"ESGScore\":
+        60.07,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465905058421/0001104659-05-058421-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2005-06-25\",\n    \"acceptedDate\": \"2005-08-02\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        65.69,\n    \"socialScore\": 46.74,\n    \"governanceScore\": 60.06,\n    \"ESGScore\":
+        57.5,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465905035792/0001104659-05-035792-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2005-03-26\",\n    \"acceptedDate\": \"2005-05-04\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.64,\n    \"socialScore\": 46.9,\n    \"governanceScore\": 60.6,\n    \"ESGScore\":
+        58.05,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465905020421/0001104659-05-020421-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2004-12-25\",\n    \"acceptedDate\": \"2005-02-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.09,\n    \"socialScore\": 47.18,\n    \"governanceScore\": 60.3,\n    \"ESGScore\":
+        57.85,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465905003520/0001104659-05-003520-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2004-09-25\",\n    \"acceptedDate\": \"2004-12-02\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        70.11,\n    \"socialScore\": 49.93,\n    \"governanceScore\": 62.26,\n    \"ESGScore\":
+        60.77,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000104746904035975/0001047469-04-035975-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2004-06-26\",\n    \"acceptedDate\": \"2004-08-04\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        69.41,\n    \"socialScore\": 47.39,\n    \"governanceScore\": 61.08,\n    \"ESGScore\":
+        59.29,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465904022384/0001104659-04-022384-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2004-03-27\",\n    \"acceptedDate\": \"2004-05-06\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        70.12,\n    \"socialScore\": 47.33,\n    \"governanceScore\": 60.97,\n    \"ESGScore\":
+        59.47,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465904013021/0001104659-04-013021-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2003-12-27\",\n    \"acceptedDate\": \"2004-02-09\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        70.57,\n    \"socialScore\": 47.69,\n    \"governanceScore\": 60.99,\n    \"ESGScore\":
+        59.75,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465904003080/0001104659-04-003080-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2003-09-27\",\n    \"acceptedDate\": \"2003-12-19\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        71.35,\n    \"socialScore\": 49.57,\n    \"governanceScore\": 62.46,\n    \"ESGScore\":
+        61.13,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000104746903041604/0001047469-03-041604-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2003-06-28\",\n    \"acceptedDate\": \"2003-08-12\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        69.82,\n    \"socialScore\": 49.07,\n    \"governanceScore\": 61.92,\n    \"ESGScore\":
+        60.27,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465903017766/0001104659-03-017766-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2003-03-29\",\n    \"acceptedDate\": \"2003-05-13\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        69.21,\n    \"socialScore\": 49.34,\n    \"governanceScore\": 61.88,\n    \"ESGScore\":
+        60.14,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000110465903009489/0001104659-03-009489-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2002-12-28\",\n    \"acceptedDate\": \"2003-02-10\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        68.69,\n    \"socialScore\": 49.8,\n    \"governanceScore\": 62.19,\n    \"ESGScore\":
+        60.23,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000104746903004566/0001047469-03-004566-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2002-09-28\",\n    \"acceptedDate\": \"2002-12-19\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        69.98,\n    \"socialScore\": 50.57,\n    \"governanceScore\": 61.99,\n    \"ESGScore\":
+        60.85,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000104746902007674/0001047469-02-007674-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2002-06-29\",\n    \"acceptedDate\": \"2002-08-09\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        68.33,\n    \"socialScore\": 48.8,\n    \"governanceScore\": 62.23,\n    \"ESGScore\":
+        59.79,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205702030796/0000912057-02-030796-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2002-03-30\",\n    \"acceptedDate\": \"2002-05-14\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        69.93,\n    \"socialScore\": 51.85,\n    \"governanceScore\": 62.56,\n    \"ESGScore\":
+        61.45,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205702020280/0000912057-02-020280-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2001-12-29\",\n    \"acceptedDate\": \"2002-02-11\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        74.73,\n    \"socialScore\": 51.39,\n    \"governanceScore\": 63.57,\n    \"ESGScore\":
+        63.23,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205702004945/0000912057-02-004945-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2001-09-29\",\n    \"acceptedDate\": \"2001-12-21\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K405\",\n    \"environmentalScore\":
+        68.85,\n    \"socialScore\": 51.44,\n    \"governanceScore\": 62.15,\n    \"ESGScore\":
+        60.81,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205701544436/0000912057-01-544436-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2001-06-30\",\n    \"acceptedDate\": \"2001-08-13\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.02,\n    \"socialScore\": 48.59,\n    \"governanceScore\": 63.36,\n    \"ESGScore\":
+        59.32,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205701528148/0000912057-01-528148-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2001-03-31\",\n    \"acceptedDate\": \"2001-05-14\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        67.96,\n    \"socialScore\": 50.96,\n    \"governanceScore\": 62.87,\n    \"ESGScore\":
+        60.6,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205701515409/0000912057-01-515409-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2000-12-30\",\n    \"acceptedDate\": \"2001-02-12\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        68.93,\n    \"socialScore\": 49.24,\n    \"governanceScore\": 63.55,\n    \"ESGScore\":
+        60.58,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205701004642/0000912057-01-004642-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2000-09-30\",\n    \"acceptedDate\": \"2000-12-14\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        71.15,\n    \"socialScore\": 51.1,\n    \"governanceScore\": 61.9,\n    \"ESGScore\":
+        61.39,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205700053623/0000912057-00-053623-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2000-07-01\",\n    \"acceptedDate\": \"2000-07-31\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        62.7,\n    \"socialScore\": 51.16,\n    \"governanceScore\": 63.1,\n    \"ESGScore\":
+        58.99,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205700033901/0000912057-00-033901-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2000-04-01\",\n    \"acceptedDate\": \"2000-05-11\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        62.7,\n    \"socialScore\": 51.95,\n    \"governanceScore\": 65.11,\n    \"ESGScore\":
+        59.92,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205700023442/0000912057-00-023442-index.htm\"\n
+        \ },\n  {\n    \"date\": \"2000-01-01\",\n    \"acceptedDate\": \"2000-02-01\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        62.7,\n    \"socialScore\": 51.13,\n    \"governanceScore\": 62.71,\n    \"ESGScore\":
+        58.85,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205700003201/0000912057-00-003201-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1999-09-25\",\n    \"acceptedDate\": \"1999-12-22\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        72.73,\n    \"socialScore\": 52.23,\n    \"governanceScore\": 63.12,\n    \"ESGScore\":
+        62.69,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000091205799010244/0000912057-99-010244-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1999-06-26\",\n    \"acceptedDate\": \"1999-08-06\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        70.77,\n    \"socialScore\": 53.61,\n    \"governanceScore\": 63.66,\n    \"ESGScore\":
+        62.68,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019399000009/0000320193-99-000009-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1999-03-27\",\n    \"acceptedDate\": \"1999-05-11\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        69.33,\n    \"socialScore\": 53.67,\n    \"governanceScore\": 63.79,\n    \"ESGScore\":
+        62.26,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019399000004/0000320193-99-000004-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1998-12-26\",\n    \"acceptedDate\": \"1999-02-08\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        69.22,\n    \"socialScore\": 50.76,\n    \"governanceScore\": 63.25,\n    \"ESGScore\":
+        61.08,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019399000002/0000320193-99-000002-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1998-09-25\",\n    \"acceptedDate\": \"1998-12-23\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K405\",\n    \"environmentalScore\":
+        70.99,\n    \"socialScore\": 51.96,\n    \"governanceScore\": 62.65,\n    \"ESGScore\":
+        61.87,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000104746998044981/0001047469-98-044981-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1998-06-26\",\n    \"acceptedDate\": \"1998-08-10\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        69.86,\n    \"socialScore\": 51.78,\n    \"governanceScore\": 63.89,\n    \"ESGScore\":
+        61.84,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019398000008/0000320193-98-000008-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1998-03-27\",\n    \"acceptedDate\": \"1998-05-11\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.46,\n    \"socialScore\": 50.39,\n    \"governanceScore\": 63.25,\n    \"ESGScore\":
+        60.03,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019398000006/0000320193-98-000006-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1997-12-26\",\n    \"acceptedDate\": \"1998-02-09\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        73.8,\n    \"socialScore\": 50.26,\n    \"governanceScore\": 63.97,\n    \"ESGScore\":
+        62.68,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019398000003/0000320193-98-000003-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1997-09-26\",\n    \"acceptedDate\": \"1997-12-05\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        72.06,\n    \"socialScore\": 51.84,\n    \"governanceScore\": 64.06,\n    \"ESGScore\":
+        62.65,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000104746997006960/0001047469-97-006960-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1997-06-27\",\n    \"acceptedDate\": \"1997-08-11\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        73.2,\n    \"socialScore\": 52.08,\n    \"governanceScore\": 65.59,\n    \"ESGScore\":
+        63.62,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019397000014/0000320193-97-000014-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1997-03-28\",\n    \"acceptedDate\": \"1997-05-12\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.88,\n    \"socialScore\": 54.11,\n    \"governanceScore\": 65.01,\n    \"ESGScore\":
+        64,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019397000011/0000320193-97-000011-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1996-12-27\",\n    \"acceptedDate\": \"1997-02-10\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        69.15,\n    \"socialScore\": 52.93,\n    \"governanceScore\": 66.29,\n    \"ESGScore\":
+        62.79,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019397000002/0000320193-97-000002-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1996-09-27\",\n    \"acceptedDate\": \"1996-12-19\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        70.53,\n    \"socialScore\": 51.26,\n    \"governanceScore\": 63.04,\n    \"ESGScore\":
+        61.61,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019396000023/0000320193-96-000023-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1996-06-28\",\n    \"acceptedDate\": \"1996-08-12\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        72.99,\n    \"socialScore\": 52.05,\n    \"governanceScore\": 65.08,\n    \"ESGScore\":
+        63.37,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019396000018/0000320193-96-000018-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1996-03-29\",\n    \"acceptedDate\": \"1996-05-13\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        73.05,\n    \"socialScore\": 52.56,\n    \"governanceScore\": 64.11,\n    \"ESGScore\":
+        63.24,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019396000011/0000320193-96-000011-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1995-12-29\",\n    \"acceptedDate\": \"1996-02-12\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        68.56,\n    \"socialScore\": 51.93,\n    \"governanceScore\": 63.55,\n    \"ESGScore\":
+        61.35,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019396000002/0000320193-96-000002-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1995-09-29\",\n    \"acceptedDate\": \"1995-12-19\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        70.2,\n    \"socialScore\": 53.3,\n    \"governanceScore\": 62.86,\n    \"ESGScore\":
+        62.12,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019395000016/0000320193-95-000016-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1995-06-30\",\n    \"acceptedDate\": \"1995-08-11\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        69.35,\n    \"socialScore\": 52.66,\n    \"governanceScore\": 65.15,\n    \"ESGScore\":
+        62.39,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019395000011/0000320193-95-000011-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1995-03-31\",\n    \"acceptedDate\": \"1995-05-15\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        69.35,\n    \"socialScore\": 52.7,\n    \"governanceScore\": 63.21,\n    \"ESGScore\":
+        61.75,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019395000008/0000320193-95-000008-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1994-12-30\",\n    \"acceptedDate\": \"1995-02-09\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.8,\n    \"socialScore\": 52.34,\n    \"governanceScore\": 63.96,\n    \"ESGScore\":
+        61.03,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019395000003/0000320193-95-000003-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1994-09-30\",\n    \"acceptedDate\": \"1994-12-13\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-K\",\n    \"environmentalScore\":
+        69.05,\n    \"socialScore\": 51.3,\n    \"governanceScore\": 62.88,\n    \"ESGScore\":
+        61.08,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019394000016/0000320193-94-000016-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1994-07-01\",\n    \"acceptedDate\": \"1994-08-12\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        66.8,\n    \"socialScore\": 51.81,\n    \"governanceScore\": 64.26,\n    \"ESGScore\":
+        60.96,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019394000013/0000320193-94-000013-index.htm\"\n
+        \ },\n  {\n    \"date\": \"1993-12-31\",\n    \"acceptedDate\": \"1994-01-26\",\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"companyName\":
+        \"Apple Inc.\",\n    \"formType\": \"10-Q\",\n    \"environmentalScore\":
+        70.4,\n    \"socialScore\": 54.96,\n    \"governanceScore\": 66.91,\n    \"ESGScore\":
+        64.09,\n    \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019394000002/0000320193-94-000002-index.htm\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:54 GMT
+      - Sun, 29 Nov 2026 09:38:40 GMT
       Etag:
-      - W/"c231-g2rX75uD/XUI/ohIFfBw34ppmxU"
+      - W/"c9ea-m7rYw5kok0Rt61b9/0E9XJvbW9M"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '51690'
     status:
       code: 200
       message: OK

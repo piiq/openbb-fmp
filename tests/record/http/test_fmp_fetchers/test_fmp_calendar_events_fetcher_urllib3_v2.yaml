@@ -9,57 +9,1362 @@ interactions:
       Connection:
       - keep-alive
     method: GET
-    uri: https://financialmodelingprep.com/api/v4/earning-calendar-confirmed?apikey=MOCK_API_KEY&from=2025-01-07&limit=1000&to=2025-01-10
+    uri: https://financialmodelingprep.com/stable/earnings-calendar?apikey=MOCK_API_KEY&from=2025-01-07&to=2025-01-10
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA72WX2/aMBTF3/spLJ65JQkpaXijLYytLW0HWltNezBgitVgI8cpQ9O++66dEFJI
-        K/qHSYCQHbjnnp+P7Z8HhPzBNyGVeDkbyqjSJJX218tKNR1kv0dTKh6YGe7d99utfEbzmR11g6bj
-        rAYXUybM4FzGmsyoemR6NTWm2j7vOd4ROC444WpmngwjPqKaS3G2fsgH1wPXWZfTkZ1qUy0F+UHF
-        iJHLRPARn9OInEgxJp0EP1pCyAQnY3IqZzOG3/BDEzkhAybGTJGryYSp1d8mynY81XoeN2u1xWJx
-        OExiLlgcL7hihyM5qwm2iGtTOWM1I8v1XKfu+WHo15ioWTVg1UCuBowaMGogVwNFNSAnkKoBq6ZW
-        QTV/q6UsBrdXL8H4vyi8bRSenDNBtCTf2VwqTTo8HiGMwZSrMblJqNLot6mCD8RJpOMP2e55x+j9
-        kbXdVgYtIa0MaWWwlSGrDLa/rPIrFnfbF+1Si1v9s9bNpslOWGayYp/hsVff8rjLIrTYrF4ll+SC
-        z7hmxUXepkpw8RCjwxGjMSPmP6u49gWuK7PeyCmNoiqhGI1bNhxRXA0TqTYYZeA+C5VX90Mn8B2D
-        yjZgFzw2AFkDhVysGoCsATANwFo/GP2A8iGTDyh/A3RGf0fe/d7drolyGvuDXRKowRnp3/d67TuT
-        qZVFBTg+bnFRRO4ZVRZoRyZKT3OKWesE98dvVODgkoRVC/UjMF0vcOph3W53gzNIBZrorQQW7PfB
-        CAQj0CJLBeacMoGAW2YmEEJL7RVa5yfdXWm5fgmtcaJweX0KsHAL2PkJ6aJT6RaY5i/F9ByMZZWT
-        yyP7yZxCx6+HR4HhdH4CRle6QaaxSuk852ER5cDyJL4Fz2DQ6u2+ee6b0PEWoT5TT3zEBlxTUZaq
-        krOqwwWe5xwn9xSoIHADt+EZUEV5ZZkqOdByee+KU+d05zS99zZxvAup7Sx1FBWPERd4dj2x5bNb
-        hcKiezqq3BBfQdAwMFYKwCp4drtABe88ba7bvS9vCEijWd+f6Y0t06+ZeEjQ876MEvOTuHC1eNn3
-        dUI27hkfItHAG4Pr23MmkwW5rMKF4WUY62RsXB9SPAe//gF/IBOC7gwAAA==
+      string: "[\n  {\n    \"symbol\": \"VICP\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": -0.0069,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-11-15\"\n
+        \ },\n  {\n    \"symbol\": \"3454.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        65.24,\n    \"epsEstimated\": null,\n    \"revenueActual\": 8956688000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"7035.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        -5.1,\n    \"epsEstimated\": null,\n    \"revenueActual\": 760000000,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9982.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 106.59,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 18415000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"BARI.TA\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"BMNR\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": -0.00476,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        1200830,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2025-11-10\"\n
+        \ },\n  {\n    \"symbol\": \"1418.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        12.74,\n    \"epsEstimated\": null,\n    \"revenueActual\": 4923324000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"3550.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        0.2974,\n    \"epsEstimated\": null,\n    \"revenueActual\": 893250000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"4429.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        15,\n    \"epsEstimated\": null,\n    \"revenueActual\": 2289000000,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"4645.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -20.74,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4310000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"6572.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -1.95,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1808739000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9716.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 12.41,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 36289000000,\n    \"revenueEstimated\": 35583000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"CLRI\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.00129,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 943038,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"EAWD\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": null,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-07-07\"\n
+        \ },\n  {\n    \"symbol\": \"TATAMETALI.NS\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": null,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-07-07\"\n
+        \ },\n  {\n    \"symbol\": \"2292.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        8.25,\n    \"epsEstimated\": null,\n    \"revenueActual\": 109167000000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"2471.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        13.32,\n    \"epsEstimated\": null,\n    \"revenueActual\": 7375000000,\n
+        \   \"revenueEstimated\": 5690000000,\n    \"lastUpdated\": \"2026-03-13\"\n
+        \ },\n  {\n    \"symbol\": \"2683.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        -10.8,\n    \"epsEstimated\": null,\n    \"revenueActual\": 2313000000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"2734.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        19.76,\n    \"epsEstimated\": null,\n    \"revenueActual\": 64073000000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"2747.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        4.52,\n    \"epsEstimated\": null,\n    \"revenueActual\": 8853576000,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"2930.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 2.88,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2753000000,\n    \"revenueEstimated\": 3450000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3030.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 8.82,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2670000000,\n    \"revenueEstimated\": 2900000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3048.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 16.39,\n    \"epsEstimated\":
+        6.6,\n    \"revenueActual\": 224169000000,\n    \"revenueEstimated\": 248100000000,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"3063.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.71,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2614000000,\n    \"revenueEstimated\": 2670000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3065.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 36.02,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2440000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3073.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 24.95,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 9317000000,\n    \"revenueEstimated\": 10560000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3083.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -10.79,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1325000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3087.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 35.79,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 37168000000,\n    \"revenueEstimated\": 34920000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3093.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 34.73,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 10901000000,\n    \"revenueEstimated\": 11300000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3139.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 60.45,\n    \"epsEstimated\":
+        67.9,\n    \"revenueActual\": 42729000000,\n    \"revenueEstimated\": 41800000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3198.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 14.44,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 7273000000,\n    \"revenueEstimated\": 7930000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3201.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 32.89,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 34780000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3267.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 32.56,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3319417000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3353.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 77.04,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 12425000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3543.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 31.57,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 11607000000,\n    \"revenueEstimated\": 11674750000,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"3562.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 10.97,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3428000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3608.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 13.26,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 40821000000,\n    \"revenueEstimated\": 42200000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3627.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 4.72,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3146409000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3647.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -5.35,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 32000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3760.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 4.27,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3392000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3967.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 5.06,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1841000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3987.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -10.02,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3990.T\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": null,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2025-11-25\"\n
+        \ },\n  {\n    \"symbol\": \"3994.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        -48.04,\n    \"epsEstimated\": -19.13,\n    \"revenueActual\": 10689437000,\n
+        \   \"revenueEstimated\": 11723500000,\n    \"lastUpdated\": \"2026-03-13\"\n
+        \ },\n  {\n    \"symbol\": \"4317.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        18.57,\n    \"epsEstimated\": null,\n    \"revenueActual\": 2859000000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"4343.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        -77.01,\n    \"epsEstimated\": null,\n    \"revenueActual\": 20048000000,\n
+        \   \"revenueEstimated\": 20524000000,\n    \"lastUpdated\": \"2026-03-13\"\n
+        \ },\n  {\n    \"symbol\": \"4434.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        19.1,\n    \"epsEstimated\": null,\n    \"revenueActual\": 8904693000,\n    \"revenueEstimated\":
+        9403000000,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\":
+        \"4992.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\": 11.07,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 6934000000,\n    \"revenueEstimated\": 6639000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"5271.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -13.85,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4301000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"5900.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 2.01,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2729000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"5942.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -5.5,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 6909691000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"6048.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -5.56,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 378000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-11-10\"\n  },\n  {\n    \"symbol\": \"6182.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 20.74,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 986396000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"6199.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 35.61,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 6200156000,\n    \"revenueEstimated\": 5800000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"6312.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 13.76,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 5607000000,\n    \"revenueEstimated\": 9681000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"6432.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 138,\n    \"epsEstimated\":
+        138.25,\n    \"revenueActual\": 56797000000,\n    \"revenueEstimated\": 51475500000,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"6543.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 30.35,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1416000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"6578.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 20.93,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1861000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7512.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 2.16,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 91163000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7599.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 33.03,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 130864000000,\n    \"revenueEstimated\": 112321000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7603.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -22.05394,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3197000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7719.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -1.99,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 638000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7807.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 19.72,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1570000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8095.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -91.07,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 15916269000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8125.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 34.95,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 25756000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8185.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 18.61,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 23766000000,\n    \"revenueEstimated\": 23399000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8198.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 53.61,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 92077000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8200.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 13.93,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 10926000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8203.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 12.71,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 32703000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8237.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 5.73,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 11960000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8289.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -14.02,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 23955000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8940.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 31.18,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 12217579000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9275.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 41.24,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 9860000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"9778.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -55.8671,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 769481000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9837.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 24.8,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 12911770000,\n    \"revenueEstimated\": 13590000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9601.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -24.52,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 19833000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"BLK.SW\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"HGGE.TA\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": 0.06353,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        3927938,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2025-09-16\"\n
+        \ },\n  {\n    \"symbol\": \"0QZ4.L\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        1.85,\n    \"epsEstimated\": 1.76,\n    \"revenueActual\": 14437000000,\n
+        \   \"revenueEstimated\": 13386000000,\n    \"lastUpdated\": \"2025-04-25\"\n
+        \ },\n  {\n    \"symbol\": \"DGT.AX\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        -0.22,\n    \"epsEstimated\": null,\n    \"revenueActual\": 4703944,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-07-29\"\n  },\n  {\n    \"symbol\": \"MINR\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.0007,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"ASII\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": null,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2025-09-09\"\n
+        \ },\n  {\n    \"symbol\": \"CCA.TO\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        2.38,\n    \"epsEstimated\": 2.04,\n    \"revenueActual\": 738695000,\n    \"revenueEstimated\":
+        732435430,\n    \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\":
+        \"CGEAF\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\": 1.7,\n    \"epsEstimated\":
+        1.47,\n    \"revenueActual\": 528129990,\n    \"revenueEstimated\": 514306486,\n
+        \   \"lastUpdated\": \"2026-01-23\"\n  },\n  {\n    \"symbol\": \"CGO.TO\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 3.09,\n    \"epsEstimated\":
+        2.88,\n    \"revenueActual\": 764960000,\n    \"revenueEstimated\": 770400000,\n
+        \   \"lastUpdated\": \"2026-03-05\"\n  },\n  {\n    \"symbol\": \"1407.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -3.08,\n    \"epsEstimated\":
+        40.34,\n    \"revenueActual\": 5265000000,\n    \"revenueEstimated\": 7140000000,\n
+        \   \"lastUpdated\": \"2026-03-23\"\n  },\n  {\n    \"symbol\": \"BAC.BA\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"JUSTDIAL.BO\",\n    \"date\":
+        \"2025-01-10\",\n    \"epsActual\": 15.4,\n    \"epsEstimated\": 16.51,\n
+        \   \"revenueActual\": 2873000000,\n    \"revenueEstimated\": 2911333000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"JUSTDIAL.NS\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 15.4,\n    \"epsEstimated\":
+        16.51,\n    \"revenueActual\": 2873000000,\n    \"revenueEstimated\": 2911333000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"INFOMEDIA.BO\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.18,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"INFOMEDIA.NS\",\n    \"date\":
+        \"2025-01-10\",\n    \"epsActual\": -0.18,\n    \"epsEstimated\": null,\n
+        \   \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"2HQ.DE\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": -0.09456,\n    \"epsEstimated\": -0.03191,\n    \"revenueActual\":
+        199478000,\n    \"revenueEstimated\": 204573800,\n    \"lastUpdated\": \"2026-08-17\"\n
+        \ },\n  {\n    \"symbol\": \"CJR-B.TO\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": 70.02,\n    \"epsEstimated\": 51,\n    \"revenueActual\":
+        327250400,\n    \"revenueEstimated\": 329557700,\n    \"lastUpdated\": \"2026-10-16\"\n
+        \ },\n  {\n    \"symbol\": \"NEOG\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        -2.1,\n    \"epsEstimated\": 0.09,\n    \"revenueActual\": 231300000,\n    \"revenueEstimated\":
+        228328500,\n    \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\":
+        \"TLRY\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\": -1,\n    \"epsEstimated\":
+        -0.04,\n    \"revenueActual\": 210950000,\n    \"revenueEstimated\": 216338800,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"STZ-B\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 3.25,\n    \"epsEstimated\":
+        3.31,\n    \"revenueActual\": 2463800000,\n    \"revenueEstimated\": 2530659000,\n
+        \   \"lastUpdated\": \"2026-08-07\"\n  },\n  {\n    \"symbol\": \"2HQ0.DE\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.94562,\n    \"epsEstimated\":
+        -0.31915,\n    \"revenueActual\": 199478000,\n    \"revenueEstimated\": 204573800,\n
+        \   \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\": \"TLRY.TO\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -1.40154,\n    \"epsEstimated\":
+        -0.47302,\n    \"revenueActual\": 295655200,\n    \"revenueEstimated\": 303207900,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"0HKD.L\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.07,\n    \"epsEstimated\":
+        0.006,\n    \"revenueActual\": 48644000,\n    \"revenueEstimated\": 47068590,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"0LSZ.L\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.51,\n    \"epsEstimated\":
+        0.3784,\n    \"revenueActual\": 39459000000,\n    \"revenueEstimated\": 37402370000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"274A.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4239000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-18\"\n  },\n  {\n    \"symbol\": \"7434.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 68.15,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 8550542000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-30\"\n  },\n  {\n    \"symbol\": \"EMBDL.BO\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.71,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1005500000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"EMBDL.NS\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.35,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2785000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-30\"\n  },\n  {\n    \"symbol\": \"FRMO\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.3,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2464651,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\": \"QRC.TO\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 1.7,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 8057911,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-11-12\"\n  },\n  {\n    \"symbol\": \"W8A.DE\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.4823,\n    \"epsEstimated\":
+        0.3578,\n    \"revenueActual\": 37313120000,\n    \"revenueEstimated\": 35368340000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"000728.SZ\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.1539,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2661077754,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"CORS.TO\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 70,\n    \"epsEstimated\":
+        51,\n    \"revenueActual\": 327171000,\n    \"revenueEstimated\": 329557700,\n
+        \   \"lastUpdated\": \"2026-11-04\"\n  },\n  {\n    \"symbol\": \"FPF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 1.84,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 59598334,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"IBULLSLTD.BO\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.55,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": -331000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"IBULLSLTD.NS\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.55,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": -335800000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"JEQ\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.2032,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1003031,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"JSAIY\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.551,\n    \"epsEstimated\":
+        0.564,\n    \"revenueActual\": 22578390000,\n    \"revenueEstimated\": 22183050000,\n
+        \   \"lastUpdated\": \"2026-07-30\"\n  },\n  {\n    \"symbol\": \"JSNSF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.1417,\n    \"epsEstimated\":
+        0.1488,\n    \"revenueActual\": 23227160000,\n    \"revenueEstimated\": 23400130000,\n
+        \   \"lastUpdated\": \"2026-07-30\"\n  },\n  {\n    \"symbol\": \"LCOMF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"SHAH.BO\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": 0.06,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        398586000,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-09-04\"\n
+        \ },\n  {\n    \"symbol\": \"VIVIMEDLAB.NS\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": -0.72,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        365100000,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-09-08\"\n
+        \ },\n  {\n    \"symbol\": \"YAARI.BO\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": -0.55,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-09-03\"\n
+        \ },\n  {\n    \"symbol\": \"YAARI.NS\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": -0.55,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-09-08\"\n
+        \ },\n  {\n    \"symbol\": \"PCBL.BO\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        2.5,\n    \"epsEstimated\": 2.85,\n    \"revenueActual\": 20100000000,\n    \"revenueEstimated\":
+        20778000000,\n    \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\":
+        \"PCBL.NS\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\": 2.5,\n    \"epsEstimated\":
+        2.85,\n    \"revenueActual\": 20100000000,\n    \"revenueEstimated\": 20778000000,\n
+        \   \"lastUpdated\": \"2026-09-08\"\n  },\n  {\n    \"symbol\": \"601139.SS\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.124,\n    \"epsEstimated\":
+        0.14,\n    \"revenueActual\": 7627536079,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"CNBX\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.0011,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-08-27\"\n  },\n  {\n    \"symbol\": \"RKR.V\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": null,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2025-06-17\"\n
+        \ },\n  {\n    \"symbol\": \"SAHRF\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        -0.00042,\n    \"epsEstimated\": null,\n    \"revenueActual\": 72540.61,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2025-06-17\"\n  },\n
+        \ {\n    \"symbol\": \"GNA.BO\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        5.9,\n    \"epsEstimated\": null,\n    \"revenueActual\": 4000000000,\n    \"revenueEstimated\":
+        3876000000,\n    \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\":
+        \"GNA.NS\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\": 5.9,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4000000000,\n    \"revenueEstimated\": 1670010000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"CESC.BO\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 2,\n    \"epsEstimated\":
+        2.1,\n    \"revenueActual\": 35610000000,\n    \"revenueEstimated\": 38571140000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"CESC.NS\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 2,\n    \"epsEstimated\":
+        2.1,\n    \"revenueActual\": 35610000000,\n    \"revenueEstimated\": 38571140000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"603877.SS\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.321,\n    \"epsEstimated\":
+        0.51,\n    \"revenueActual\": 2260799456,\n    \"revenueEstimated\": 2289000000,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"6664.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -55.34,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1741399000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3557.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -3.71,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1573000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"8267.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -8.23667,\n    \"epsEstimated\":
+        -10.52,\n    \"revenueActual\": 2471140000000,\n    \"revenueEstimated\":
+        2443235000000,\n    \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\":
+        \"AONNF\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\": -0.05498,\n
+        \   \"epsEstimated\": -0.02341,\n    \"revenueActual\": 16494860000,\n    \"revenueEstimated\":
+        16308590000,\n    \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\":
+        \"AONNY\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\": -0.03,\n    \"epsEstimated\":
+        -0.02358,\n    \"revenueActual\": 15687290000,\n    \"revenueEstimated\":
+        15921210000,\n    \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\":
+        \"0MRM.L\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\": -0.1,\n    \"epsEstimated\":
+        0.025,\n    \"revenueActual\": 698000000,\n    \"revenueEstimated\": 673000000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"BGOUF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.01418,\n    \"epsEstimated\":
+        0.00354,\n    \"revenueActual\": 98959650,\n    \"revenueEstimated\": 92389440,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"5578.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -1.21333,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2964000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"9270.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -20.05,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 18823673000,\n    \"revenueEstimated\": 20200000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"CHRY.L\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.0623,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": -19226000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"2338.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -2.55,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 63000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"3046.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 56.44,\n    \"epsEstimated\":
+        48.13,\n    \"revenueActual\": 21056000000,\n    \"revenueEstimated\": 20952110000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"3678.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 25.84,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 24385000000,\n    \"revenueEstimated\": 24727500000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"4173.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 2.48,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 436000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"4735.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -13.79,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 6325000000,\n    \"revenueEstimated\": 6495000000,\n
+        \   \"lastUpdated\": \"2026-08-14\"\n  },\n  {\n    \"symbol\": \"4829.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.06,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1085000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"5129.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -17.6,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1010000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"6506.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 106.11,\n    \"epsEstimated\":
+        80.5,\n    \"revenueActual\": 132116000000,\n    \"revenueEstimated\": 131531400000,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"7725.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 26.93,\n    \"epsEstimated\":
+        16.8,\n    \"revenueActual\": 1691000000,\n    \"revenueEstimated\": 1447000000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"9765.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 23.47,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4418000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"IACYF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.1798,\n    \"epsEstimated\":
+        0.1121,\n    \"revenueActual\": 11287430,\n    \"revenueEstimated\": 9658725,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"JNDOF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.3767,\n    \"epsEstimated\":
+        0.3119,\n    \"revenueActual\": 140548800,\n    \"revenueEstimated\": 139855400,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"MDDCF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.1725,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 162769900,\n    \"revenueEstimated\": 165056100,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"MINI.L\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.044,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 361000,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-07-31\"\n  },\n  {\n    \"symbol\": \"YASKF\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": 0.707,\n    \"epsEstimated\": 0.618,\n    \"revenueActual\":
+        881874300,\n    \"revenueEstimated\": 877972300,\n    \"lastUpdated\": \"2026-06-04\"\n
+        \ },\n  {\n    \"symbol\": \"2769.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        -79.27,\n    \"epsEstimated\": null,\n    \"revenueActual\": 5379000000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-07-07\"\n  },\n
+        \ {\n    \"symbol\": \"6159.T\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        48.27,\n    \"epsEstimated\": null,\n    \"revenueActual\": 928000000,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"189A.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 21.55,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 333000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-30\"\n  },\n  {\n    \"symbol\": \"2153.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -37.32,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4511000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"2186.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 22.1,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2245000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"244A.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 31.36,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1094000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-18\"\n  },\n  {\n    \"symbol\": \"2735.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 14.57,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 14995000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"2999.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -19.31,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2901000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-31\"\n  },\n  {\n    \"symbol\": \"3089.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 79.67,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1317449000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3192.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.15,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1641000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-29\"\n  },\n  {\n    \"symbol\": \"3349.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 79.31,\n    \"epsEstimated\":
+        73.42,\n    \"revenueActual\": 244095000000,\n    \"revenueEstimated\": 245805700000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"3377.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -5.85,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 8753952000,\n    \"revenueEstimated\": 7210000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3490.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 282.59,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4688000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-31\"\n  },\n  {\n    \"symbol\": \"3541.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 3.21,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1944000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-29\"\n  },\n  {\n    \"symbol\": \"3560.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 264.94,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3336000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"3607.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 64.45,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4085000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"3791.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 12.68,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3210000000,\n    \"revenueEstimated\": 3468000000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"4370.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -3.63,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 395000000,\n    \"revenueEstimated\": 402000000,\n
+        \   \"lastUpdated\": \"2026-07-31\"\n  },\n  {\n    \"symbol\": \"4394.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 8.03,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 359000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"4577.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 9.49,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 11906000000,\n    \"revenueEstimated\": 12678000000,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"6255.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 11.78,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1588368000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"6289.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 13.69,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 5532000000,\n    \"revenueEstimated\": 30000000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"6323.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 21.86,\n    \"epsEstimated\":
+        28.85,\n    \"revenueActual\": 29007000000,\n    \"revenueEstimated\": 30175000000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"6492.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 147.08,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2460000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-14\"\n  },\n  {\n    \"symbol\": \"6522.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -8.32,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 391000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"6552.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -3.45,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 863000000,\n    \"revenueEstimated\": 843000000,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"6668.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 43.37,\n    \"epsEstimated\":
+        44,\n    \"revenueActual\": 2772000000,\n    \"revenueEstimated\": 3000000000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"7219.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 58.48,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2119000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7360.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 84.56,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 832000000,\n    \"revenueEstimated\": 316000,\n
+        \   \"lastUpdated\": \"2026-07-31\"\n  },\n  {\n    \"symbol\": \"7373.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 27.18,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3023000000,\n    \"revenueEstimated\": 3250000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7453.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 28.25,\n    \"epsEstimated\":
+        39.35,\n    \"revenueActual\": 197690000000,\n    \"revenueEstimated\": 192314600000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"7463.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 157.48,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 5091000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"7487.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 13.94,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2740000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"7673.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 47.95,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 5641000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"8127.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 4.34,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4938000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"8908.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 2.65,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4359000000,\n    \"revenueEstimated\": 23500000,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"9216.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 21.45,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 9297000000,\n    \"revenueEstimated\": 9081000000,\n
+        \   \"lastUpdated\": \"2026-07-31\"\n  },\n  {\n    \"symbol\": \"9278.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 16.94,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 28489000000,\n    \"revenueEstimated\": 28238000000,\n
+        \   \"lastUpdated\": \"2026-07-31\"\n  },\n  {\n    \"symbol\": \"CSMYF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.529,\n    \"epsEstimated\":
+        0.4273,\n    \"revenueActual\": 1629334000,\n    \"revenueEstimated\": 1640753000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"RYKKF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.1885,\n    \"epsEstimated\":
+        0.1574,\n    \"revenueActual\": 1319581000,\n    \"revenueEstimated\": 1283700000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"RYKKY\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.08965,\n    \"epsEstimated\":
+        0.07641,\n    \"revenueActual\": 1254975000,\n    \"revenueEstimated\": 1237106000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"2300.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -9.48,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1150000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"2736.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -22.29,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2077000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"3815.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -3.94,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 476000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"4076.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 36.9,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1720000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-31\"\n  },\n  {\n    \"symbol\": \"6489.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 21.59,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 8367000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"6897.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 1.26,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2236000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-30\"\n  },\n  {\n    \"symbol\": \"7450.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -27.72,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 10985000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"8194.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 41.67,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 211000000000,\n    \"revenueEstimated\": 212052500000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"8923.T\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 7.74,\n    \"epsEstimated\":
+        8.9,\n    \"revenueActual\": 12772000000,\n    \"revenueEstimated\": 13087000000,\n
+        \   \"lastUpdated\": \"2026-11-23\"\n  },\n  {\n    \"symbol\": \"JWTXF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.2195,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 232156500,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"LWSOF\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-09-10\"\n  },\n  {\n    \"symbol\": \"9313.T\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": 98.54,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        1269998000,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n
+        \ },\n  {\n    \"symbol\": \"ANIX\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        -0.09,\n    \"epsEstimated\": -0.11,\n    \"revenueActual\": null,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"DAL\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 1.85,\n    \"epsEstimated\":
+        1.74,\n    \"revenueActual\": 15559000000,\n    \"revenueEstimated\": 14192514092,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"ETCC\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.14,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": -11306000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"ETWO\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.05,\n    \"epsEstimated\":
+        0.05,\n    \"revenueActual\": 151655000,\n    \"revenueEstimated\": 153010760,\n
+        \   \"lastUpdated\": \"2025-05-30\"\n  },\n  {\n    \"symbol\": \"HURC\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.23,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 53702000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"LEDS\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.08,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1261000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-12-01\"\n  },\n  {\n    \"symbol\": \"LEXX\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -2.4,\n    \"epsEstimated\":
+        -1.8,\n    \"revenueActual\": 184000,\n    \"revenueEstimated\": 100000,\n
+        \   \"lastUpdated\": \"2026-08-14\"\n  },\n  {\n    \"symbol\": \"PCMC\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": -0.0009,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-08-27\"\n  },\n  {\n    \"symbol\": \"SNX\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": 3.09,\n    \"epsEstimated\": 3.07,\n    \"revenueActual\":
+        15844563000,\n    \"revenueEstimated\": 15220144661,\n    \"lastUpdated\":
+        \"2025-04-24\"\n  },\n  {\n    \"symbol\": \"STZ\",\n    \"date\": \"2025-01-10\",\n
+        \   \"epsActual\": 3.25,\n    \"epsEstimated\": 3.31,\n    \"revenueActual\":
+        2463800000,\n    \"revenueEstimated\": 2530658907,\n    \"lastUpdated\": \"2025-04-25\"\n
+        \ },\n  {\n    \"symbol\": \"VICP\",\n    \"date\": \"2025-01-10\",\n    \"epsActual\":
+        -0.01,\n    \"epsEstimated\": null,\n    \"revenueActual\": null,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-11-15\"\n  },\n  {\n    \"symbol\": \"WBA\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 0.51,\n    \"epsEstimated\":
+        0.37,\n    \"revenueActual\": 39459000000,\n    \"revenueEstimated\": 37388600000,\n
+        \   \"lastUpdated\": \"2025-09-03\"\n  },\n  {\n    \"symbol\": \"WDFC\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 1.39,\n    \"epsEstimated\":
+        1.29,\n    \"revenueActual\": 153495000,\n    \"revenueEstimated\": 149000000,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"YASKY\",\n
+        \   \"date\": \"2025-01-10\",\n    \"epsActual\": 1.45,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 882903483,\n    \"revenueEstimated\": 940531862,\n
+        \   \"lastUpdated\": \"2025-10-03\"\n  },\n  {\n    \"symbol\": \"3892.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 58.5,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3015000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"4440.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 21.65,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1052000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"BO.CO\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -0.4,\n    \"epsEstimated\":
+        -0.15,\n    \"revenueActual\": 676000000,\n    \"revenueEstimated\": 663000000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"3008.TW\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 65.51,\n    \"epsEstimated\":
+        48.97,\n    \"revenueActual\": 18209987000,\n    \"revenueEstimated\": 17520050305,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"ATZAF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.507,\n    \"epsEstimated\":
+        0.4431,\n    \"revenueActual\": 519928200,\n    \"revenueEstimated\": 499912100,\n
+        \   \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\": \"ATZ.TO\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.71,\n    \"epsEstimated\":
+        0.63,\n    \"revenueActual\": 728701000,\n    \"revenueEstimated\": 700647600,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"7544.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 6.21,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3495000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7607.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 47.56,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 19269687000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9861.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 17.28,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 52438000000,\n    \"revenueEstimated\": 55600000000,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"ACCD\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -1.5,\n    \"epsEstimated\":
+        -0.32,\n    \"revenueActual\": 105061000,\n    \"revenueEstimated\": 105991700,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"CLMPF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -0.01805,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-03-09\"\n  },\n  {\n    \"symbol\": \"CLSH.CN\",\n    \"date\": \"2025-01-09\",\n
+        \   \"epsActual\": -0.00169,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        5820368.35,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2025-09-12\"\n
+        \ },\n  {\n    \"symbol\": \"CPS.V\",\n    \"date\": \"2025-01-09\",\n    \"epsActual\":
+        -0.01805,\n    \"epsEstimated\": null,\n    \"revenueActual\": null,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"CWL.TO\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.01566,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 21360000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"2686.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -12.9,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 14562000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"2872.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 8.6,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1055000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"2918.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 47.63,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 55647000000,\n    \"revenueEstimated\": 58098000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3922.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 27.74,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2093169000,\n    \"revenueEstimated\": 2072000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"4187.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 58.26,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 8914213000,\n    \"revenueEstimated\": 8516000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"4397.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 2.3,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1147514000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"4494.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 17.16,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 652978000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"4728.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 28.2,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1719000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"4763.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 26.57,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 12266000000,\n    \"revenueEstimated\": 13300000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7427.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 16.92,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 27324000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7513.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 5.21,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 62305000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7516.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 85.99,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 122117000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7713.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 36.5,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2896000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8016.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 12.32,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 54838000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8181.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 58.56,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1240562000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8247.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -5.99,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3751000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8570.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 16.43,\n    \"epsEstimated\":
+        29.52,\n    \"revenueActual\": 128749000000,\n    \"revenueEstimated\": 128000000000,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"8886.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -321.06,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 6480000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"8905.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 14.07,\n    \"epsEstimated\":
+        16.4,\n    \"revenueActual\": 110498000000,\n    \"revenueEstimated\": 107795500000,\n
+        \   \"lastUpdated\": \"2025-11-10\"\n  },\n  {\n    \"symbol\": \"8918.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.08,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1496000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9876.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 9.35,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 3803000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9903.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 7.83,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 8752569000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9946.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -40.33,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 22068000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9983.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 452.74,\n    \"epsEstimated\":
+        369.59,\n    \"revenueActual\": 895192000000,\n    \"revenueEstimated\": 939746788912,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"9993.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -27.36,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 24927000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"6288.HK\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.2222,\n    \"epsEstimated\":
+        0.1926,\n    \"revenueActual\": 46317234080,\n    \"revenueEstimated\": 45781224191,\n
+        \   \"lastUpdated\": \"2026-01-08\"\n  },\n  {\n    \"symbol\": \"MKSEF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -0.17234,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 48995,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-10-23\"\n  },\n  {\n    \"symbol\": \"QNBK.QA\",\n    \"date\": \"2025-01-09\",\n
+        \   \"epsActual\": 0.4028,\n    \"epsEstimated\": 0.42,\n    \"revenueActual\":
+        10635094000,\n    \"revenueEstimated\": 10317536261,\n    \"lastUpdated\":
+        \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"GOLD.TA\",\n    \"date\": \"2025-01-09\",\n
+        \   \"epsActual\": 2.69,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        55794000,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-08-05\"\n
+        \ },\n  {\n    \"symbol\": \"EOT\",\n    \"date\": \"2025-01-09\",\n    \"epsActual\":
+        0.809,\n    \"epsEstimated\": null,\n    \"revenueActual\": 7825240,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"EVV\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"IREDA.BO\",\n    \"date\": \"2025-01-09\",\n
+        \   \"epsActual\": 1.6,\n    \"epsEstimated\": 1.3,\n    \"revenueActual\":
+        6223000000,\n    \"revenueEstimated\": 5919000000,\n    \"lastUpdated\": \"2026-09-05\"\n
+        \ },\n  {\n    \"symbol\": \"IREDA.NS\",\n    \"date\": \"2025-01-09\",\n
+        \   \"epsActual\": 1.6,\n    \"epsEstimated\": 1.3,\n    \"revenueActual\":
+        6223000000,\n    \"revenueEstimated\": 5919000000,\n    \"lastUpdated\": \"2026-09-05\"\n
+        \ },\n  {\n    \"symbol\": \"TIGBUR.TA\",\n    \"date\": \"2025-01-09\",\n
+        \   \"epsActual\": 0.05,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        336158000,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-08-13\"\n
+        \ },\n  {\n    \"symbol\": \"NTIC\",\n    \"date\": \"2025-01-09\",\n    \"epsActual\":
+        0.07,\n    \"epsEstimated\": 0.12,\n    \"revenueActual\": 21338390,\n    \"revenueEstimated\":
+        21000000,\n    \"lastUpdated\": \"2026-10-23\"\n  },\n  {\n    \"symbol\":
+        \"GTPL.BO\",\n    \"date\": \"2025-01-09\",\n    \"epsActual\": 0.9,\n    \"epsEstimated\":
+        2.99,\n    \"revenueActual\": 8872700000,\n    \"revenueEstimated\": 6604860000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"GTPL.NS\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.9,\n    \"epsEstimated\":
+        2.99,\n    \"revenueActual\": 9816220000,\n    \"revenueEstimated\": 6604860000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"TAALEEM.AE\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 309450000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-10-21\"\n  },\n  {\n    \"symbol\": \"8353.HK\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -0.00351,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 42782610,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-09-09\"\n  },\n  {\n    \"symbol\": \"BMRPF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.09651,\n    \"epsEstimated\":
+        0.08616,\n    \"revenueActual\": 3695206000,\n    \"revenueEstimated\": 3695475000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"BMRRY\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.857,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4733332000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"MISHKA.BO\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.1,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 14945000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\": \"PADAMCO.BO\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 6.59,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 11071000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"SHRENIK.NS\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -0.0011,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 46476000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-08\"\n  },\n  {\n    \"symbol\": \"TPHQ.BO\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.0043,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 944539000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-08\"\n  },\n  {\n    \"symbol\": \"TPHQ.NS\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.0043,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 944539000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-08\"\n  },\n  {\n    \"symbol\": \"TATAELXSI.BO\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 31.94,\n    \"epsEstimated\":
+        32.05,\n    \"revenueActual\": 9392000000,\n    \"revenueEstimated\": 9735991000,\n
+        \   \"lastUpdated\": \"2026-09-08\"\n  },\n  {\n    \"symbol\": \"TATAELXSI.NS\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 31.94,\n    \"epsEstimated\":
+        32.05,\n    \"revenueActual\": 9392000000,\n    \"revenueEstimated\": 9735991000,\n
+        \   \"lastUpdated\": \"2026-09-08\"\n  },\n  {\n    \"symbol\": \"GGGSY\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.2013,\n    \"epsEstimated\":
+        0.2021,\n    \"revenueActual\": 1369821000,\n    \"revenueEstimated\": 1388486000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"FEEXY\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -0.71733,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 384728000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-10-06\"\n  },\n  {\n    \"symbol\": \"JJFINCOR.BO\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 1.24,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 5763000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-06\"\n  },\n  {\n    \"symbol\": \"TCS.BO\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 34.21,\n    \"epsEstimated\":
+        34.29,\n    \"revenueActual\": 639730000000,\n    \"revenueEstimated\": 644824600000,\n
+        \   \"lastUpdated\": \"2026-06-04\"\n  },\n  {\n    \"symbol\": \"TCS.NS\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 34.21,\n    \"epsEstimated\":
+        34.69,\n    \"revenueActual\": 643789700000,\n    \"revenueEstimated\": 644824600000,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"4018.SR\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 1.22,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 332110700,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\": \"2459.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -1.92,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 71000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"4668.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 12.64,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 5698000000,\n    \"revenueEstimated\": 5480000000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"FRCOY\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.273,\n    \"epsEstimated\":
+        0.2477,\n    \"revenueActual\": 5680873000,\n    \"revenueEstimated\": 5890158000,\n
+        \   \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\": \"2303.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 8.44,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 279252000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-05-28\"\n  },\n  {\n    \"symbol\": \"2337.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 8.09,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 17932000000,\n    \"revenueEstimated\": 19855000000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"2341.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 3.21,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1060000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"2698.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -19.82,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 20671000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"2830.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -5.2,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 4649912000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3382.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 4.62,\n    \"epsEstimated\":
+        27.73,\n    \"revenueActual\": 3034058000000,\n    \"revenueEstimated\": 2997311000000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"4530.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 62.31,\n    \"epsEstimated\":
+        53.5,\n    \"revenueActual\": 35797000000,\n    \"revenueEstimated\": 39000000000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"5932.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.32,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 93713000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"6136.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 42.23,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 40191000000,\n    \"revenueEstimated\": 40700000000,\n
+        \   \"lastUpdated\": \"2026-07-16\"\n  },\n  {\n    \"symbol\": \"7649.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 16.57,\n    \"epsEstimated\":
+        16.46,\n    \"revenueActual\": 220810000000,\n    \"revenueEstimated\": 209183300000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"7888.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 41.13,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 24420000000,\n    \"revenueEstimated\": 24943000000,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"AEOJF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.1097,\n    \"epsEstimated\":
+        0.1328,\n    \"revenueActual\": 887654900,\n    \"revenueEstimated\": 854400000,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"HTSUF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.4159,\n    \"epsEstimated\":
+        0.3729,\n    \"revenueActual\": 238945000,\n    \"revenueEstimated\": 271829800,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"ICHIF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.054,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 119696100,\n    \"revenueEstimated\": 132532100,\n
+        \   \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\": \"OVH.PA\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.01418,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 263496000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"SGIPF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.1106,\n    \"epsEstimated\":
+        0.1348,\n    \"revenueActual\": 1473907000,\n    \"revenueEstimated\": 1396298000,\n
+        \   \"lastUpdated\": \"2026-11-23\"\n  },\n  {\n    \"symbol\": \"SVNDF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.0293,\n    \"epsEstimated\":
+        0.1851,\n    \"revenueActual\": 20252330000,\n    \"revenueEstimated\": 20007050000,\n
+        \   \"lastUpdated\": \"2026-06-04\"\n  },\n  {\n    \"symbol\": \"YOU.DE\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": -0.02,\n    \"epsEstimated\":
+        -0.04831,\n    \"revenueActual\": 558900000,\n    \"revenueEstimated\": 584318300,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"9414.T\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 20.51,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2892000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"AMLLF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.09397,\n    \"epsEstimated\":
+        0.1095,\n    \"revenueActual\": 738434929,\n    \"revenueEstimated\": 719534962,\n
+        \   \"lastUpdated\": \"2025-09-10\"\n  },\n  {\n    \"symbol\": \"FRCOF\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 2.87,\n    \"epsEstimated\":
+        2.49,\n    \"revenueActual\": 5982380145,\n    \"revenueEstimated\": 5957190421,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"HTSUY\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.1045,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 240538182,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"BKSC\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.33,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 5870031,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\": \"SVNDY\",\n
+        \   \"date\": \"2025-01-09\",\n    \"epsActual\": 0.02934,\n    \"epsEstimated\":
+        0.1795,\n    \"revenueActual\": 19254070000,\n    \"revenueEstimated\": 19657440000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"CAML3.SA\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.13,\n    \"epsEstimated\":
+        0.18,\n    \"revenueActual\": 3104600000,\n    \"revenueEstimated\": 3066500000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"KGH.L\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.0687,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 84271000,\n    \"revenueEstimated\": 166700000,\n
+        \   \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\": \"OSGCF\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.255,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 268588012,\n    \"revenueEstimated\": 247226460,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"VSMO.ME\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"YOU.F\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": -0.02,\n    \"epsEstimated\": -0.05,\n    \"revenueActual\":
+        558900000,\n    \"revenueEstimated\": 584318300,\n    \"lastUpdated\": \"2026-09-08\"\n
+        \ },\n  {\n    \"symbol\": \"PDO.CN\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        -0.0003,\n    \"epsEstimated\": null,\n    \"revenueActual\": 948554,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"PDPTF\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": -0.00022,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 678168.68,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"ECXJ\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": -0.0007,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 100875,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"3222.T\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": -6.05,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        177194000000,\n    \"revenueEstimated\": 247145000000,\n    \"lastUpdated\":
+        \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"SAR\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": 0.9,\n    \"epsEstimated\": 0.82,\n    \"revenueActual\":
+        35878640,\n    \"revenueEstimated\": 35256470,\n    \"lastUpdated\": \"2026-07-09\"\n
+        \ },\n  {\n    \"symbol\": \"SAJ\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        0.9,\n    \"epsEstimated\": 0.865,\n    \"revenueActual\": 35878640,\n    \"revenueEstimated\":
+        35256470,\n    \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\":
+        \"SAT\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\": 0.9,\n    \"epsEstimated\":
+        0.865,\n    \"revenueActual\": 35878640,\n    \"revenueEstimated\": 35256470,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"SAX\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.9,\n    \"epsEstimated\":
+        0.865,\n    \"revenueActual\": 35878640,\n    \"revenueEstimated\": 35256470,\n
+        \   \"lastUpdated\": \"2026-10-06\"\n  },\n  {\n    \"symbol\": \"SAY\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.9,\n    \"epsEstimated\":
+        0.865,\n    \"revenueActual\": 35878640,\n    \"revenueEstimated\": 35256470,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"SAZ\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.9,\n    \"epsEstimated\":
+        0.865,\n    \"revenueActual\": 35878640,\n    \"revenueEstimated\": 35256470,\n
+        \   \"lastUpdated\": \"2026-09-08\"\n  },\n  {\n    \"symbol\": \"ACRG\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": -0.18818,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-11-10\"\n  },\n  {\n    \"symbol\": \"FC\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": 0.09,\n    \"epsEstimated\": 0.29,\n    \"revenueActual\":
+        69086000,\n    \"revenueEstimated\": 70150000,\n    \"lastUpdated\": \"2026-07-07\"\n
+        \ },\n  {\n    \"symbol\": \"2157.T\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        5.79,\n    \"epsEstimated\": null,\n    \"revenueActual\": 15095172000,\n
+        \   \"revenueEstimated\": 19220000000,\n    \"lastUpdated\": \"2026-03-13\"\n
+        \ },\n  {\n    \"symbol\": \"2687.T\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        20.97,\n    \"epsEstimated\": null,\n    \"revenueActual\": 2057000000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"2882.T\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        26.36,\n    \"epsEstimated\": null,\n    \"revenueActual\": 9512000000,\n
+        \   \"revenueEstimated\": 9740000000,\n    \"lastUpdated\": \"2026-03-13\"\n
+        \ },\n  {\n    \"symbol\": \"3280.T\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        45.26,\n    \"epsEstimated\": null,\n    \"revenueActual\": 5440000000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"3396.T\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        -12.49,\n    \"epsEstimated\": null,\n    \"revenueActual\": 7226000000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"3546.T\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        20.58,\n    \"epsEstimated\": null,\n    \"revenueActual\": 33430000000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"4745.T\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        5.47,\n    \"epsEstimated\": null,\n    \"revenueActual\": 5043000000,\n    \"revenueEstimated\":
+        6400000000,\n    \"lastUpdated\": \"2026-01-13\"\n  },\n  {\n    \"symbol\":
+        \"6183.T\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\": 22.53,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 35903000000,\n    \"revenueEstimated\": 39630000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7581.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 54.06,\n    \"epsEstimated\":
+        51.23,\n    \"revenueActual\": 61275000000,\n    \"revenueEstimated\": 58703333333,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"8244.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 7.42,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 27380000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8278.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 6.66,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 196490000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"9369.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 8.69,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 49977000000,\n    \"revenueEstimated\": 47900000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9787.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 59.27,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 86406000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9835.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": -15.07134,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 10646772000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9974.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 117.72,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 96157000000,\n    \"revenueEstimated\": 101550000000,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"7601.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 5.08,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2943000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"SCHN\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": -1.29244,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 656537000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"SAHN.SW\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"GABR.CO\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": -10.9,\n    \"epsEstimated\": -4.7,\n    \"revenueActual\":
+        -216408000,\n    \"revenueEstimated\": 215110000,\n    \"lastUpdated\": \"2025-06-17\"\n
+        \ },\n  {\n    \"symbol\": \"0QJY.L\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        null,\n    \"epsEstimated\": null,\n    \"revenueActual\": null,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"JFIL\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": -0.07,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-09-09\"\n  },\n  {\n    \"symbol\": \"2809.T\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": 11.97,\n    \"epsEstimated\": 16.6,\n    \"revenueActual\":
+        123074000000,\n    \"revenueEstimated\": 126544500000,\n    \"lastUpdated\":
+        \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"STEC\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": null,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-07-07\"\n
+        \ },\n  {\n    \"symbol\": \"UNF\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        2.4,\n    \"epsEstimated\": 2.22,\n    \"revenueActual\": 604908000,\n    \"revenueEstimated\":
+        606603200,\n    \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\":
+        \"BRAGF\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        -0.39932,\n    \"revenueActual\": null,\n    \"revenueEstimated\": 336769700,\n
+        \   \"lastUpdated\": \"2026-10-23\"\n  },\n  {\n    \"symbol\": \"TCCO\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"AEONTS.BK\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": 3.15,\n    \"epsEstimated\": 2.81,\n    \"revenueActual\":
+        4926000000,\n    \"revenueEstimated\": 5007000000,\n    \"lastUpdated\": \"2026-08-06\"\n
+        \ },\n  {\n    \"symbol\": \"AEONTS-R.BK\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": 3.15,\n    \"epsEstimated\": 2.81,\n    \"revenueActual\":
+        4926000000,\n    \"revenueEstimated\": 5007000000,\n    \"lastUpdated\": \"2026-08-06\"\n
+        \ },\n  {\n    \"symbol\": \"066570.KS\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": -3970.19565,\n    \"epsEstimated\": 1295.01,\n    \"revenueActual\":
+        22761475000000,\n    \"revenueEstimated\": 21949732920000,\n    \"lastUpdated\":
+        \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"BOTY\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": -0.52166,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        23533,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-02-04\"\n
+        \ },\n  {\n    \"symbol\": \"BOTYD\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        -0.52166,\n    \"epsEstimated\": null,\n    \"revenueActual\": 23533,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-02-04\"\n  },\n  {\n    \"symbol\": \"CPML.BO\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.23,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 5871000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"KRZ.IR\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"MARK\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": -0.19,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        320000,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-07-30\"\n
+        \ },\n  {\n    \"symbol\": \"RHFL.NS\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        0.56,\n    \"epsEstimated\": null,\n    \"revenueActual\": 233000,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-09-08\"\n  },\n  {\n    \"symbol\": \"CHSCO\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"CHSCP\",\n    \"date\": \"2025-01-08\",\n
+        \   \"epsActual\": 19.92,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        9294112000,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n
+        \ },\n  {\n    \"symbol\": \"PCDAF\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        -0.17675,\n    \"epsEstimated\": null,\n    \"revenueActual\": 78837536,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2025-06-17\"\n  },\n
+        \ {\n    \"symbol\": \"PNC-B.TO\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        -0.24722,\n    \"epsEstimated\": null,\n    \"revenueActual\": 110270000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2025-06-17\"\n  },\n
+        \ {\n    \"symbol\": \"601918.SS\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        0.2195,\n    \"epsEstimated\": 0.34,\n    \"revenueActual\": 3538059065,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2025-06-17\"\n  },\n
+        \ {\n    \"symbol\": \"TARIL.NS\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\":
+        1.8,\n    \"epsEstimated\": null,\n    \"revenueActual\": 5594000000,\n    \"revenueEstimated\":
+        5513000000,\n    \"lastUpdated\": \"2026-09-08\"\n  },\n  {\n    \"symbol\":
+        \"DUSXF\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\": -0.00595,\n
+        \   \"epsEstimated\": -0.00216,\n    \"revenueActual\": 437074800,\n    \"revenueEstimated\":
+        427683500,\n    \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\":
+        \"2670.T\",\n    \"date\": \"2025-01-08\",\n    \"epsActual\": 40.43,\n    \"epsEstimated\":
+        36.48,\n    \"revenueActual\": 88698000000,\n    \"revenueEstimated\": 89103480000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"2792.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 35.84,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 15180000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"3141.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 14.76,\n    \"epsEstimated\":
+        16.92,\n    \"revenueActual\": 321331000000,\n    \"revenueEstimated\": 321829300000,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"3612.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 53.79,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 56923000000,\n    \"revenueEstimated\": 61000000000,\n
+        \   \"lastUpdated\": \"2026-07-29\"\n  },\n  {\n    \"symbol\": \"6734.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 12.7,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1027000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-07-07\"\n  },\n  {\n    \"symbol\": \"7730.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 16.23,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 7655000000,\n    \"revenueEstimated\": 7675000000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"9846.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 26.02,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 14234000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"AMKYF\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.2699,\n    \"epsEstimated\":
+        0.2548,\n    \"revenueActual\": 592059200,\n    \"revenueEstimated\": 594765700,\n
+        \   \"lastUpdated\": \"2026-08-06\"\n  },\n  {\n    \"symbol\": \"WLCGF\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.09852,\n    \"epsEstimated\":
+        0.1076,\n    \"revenueActual\": 2144884000,\n    \"revenueEstimated\": 2148211000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"2659.T\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 35.78,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 55970000000,\n    \"revenueEstimated\": 56750000000,\n
+        \   \"lastUpdated\": \"2026-08-17\"\n  },\n  {\n    \"symbol\": \"ACI\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.71,\n    \"epsEstimated\":
+        0.66,\n    \"revenueActual\": 18774500000,\n    \"revenueEstimated\": 18779073020,\n
+        \   \"lastUpdated\": \"2025-09-09\"\n  },\n  {\n    \"symbol\": \"ANGO\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": -0.04,\n    \"epsEstimated\":
+        -0.11,\n    \"revenueActual\": 72845000,\n    \"revenueEstimated\": 70566670,\n
+        \   \"lastUpdated\": \"2025-04-24\"\n  },\n  {\n    \"symbol\": \"AXIL\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.08,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 7732574,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"AYI\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 3.97,\n    \"epsEstimated\":
+        3.87,\n    \"revenueActual\": 951600000,\n    \"revenueEstimated\": 1025800000,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"BBCP\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.16,\n    \"epsEstimated\":
+        0.16,\n    \"revenueActual\": 111482000,\n    \"revenueEstimated\": 89858200,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"EACO\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 1.41,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 93920000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-03\"\n  },\n  {\n    \"symbol\": \"GBX\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 1.72,\n    \"epsEstimated\":
+        1.16,\n    \"revenueActual\": 875900000,\n    \"revenueEstimated\": 877079820,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"HELE\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 2.67,\n    \"epsEstimated\":
+        2.61,\n    \"revenueActual\": 530706000,\n    \"revenueEstimated\": 481546150,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"JEF\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 1.05,\n    \"epsEstimated\":
+        0.85,\n    \"revenueActual\": 2851242000,\n    \"revenueEstimated\": 1832138197,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"MSM\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.86,\n    \"epsEstimated\":
+        0.73,\n    \"revenueActual\": 928484000,\n    \"revenueEstimated\": 906855670,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"PCYO\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.16,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 5752000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"PENG\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.49,\n    \"epsEstimated\":
+        0.39,\n    \"revenueActual\": 341102000,\n    \"revenueEstimated\": 319991500,\n
+        \   \"lastUpdated\": \"2026-03-17\"\n  },\n  {\n    \"symbol\": \"PSMT\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 1.21,\n    \"epsEstimated\":
+        1.25,\n    \"revenueActual\": 1257944000,\n    \"revenueEstimated\": 1342515000,\n
+        \   \"lastUpdated\": \"2026-02-25\"\n  },\n  {\n    \"symbol\": \"SMPL\",\n
+        \   \"date\": \"2025-01-08\",\n    \"epsActual\": 0.49,\n    \"epsEstimated\":
+        0.46,\n    \"revenueActual\": 341268000,\n    \"revenueEstimated\": 353823020,\n
+        \   \"lastUpdated\": \"2025-04-24\"\n  },\n  {\n    \"symbol\": \"MDC.AX\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"CHSCL\",\n    \"date\": \"2025-01-07\",\n
+        \   \"epsActual\": 19.92,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        9294112000,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-11-09\"\n
+        \ },\n  {\n    \"symbol\": \"CHSCM\",\n    \"date\": \"2025-01-07\",\n    \"epsActual\":
+        null,\n    \"epsEstimated\": null,\n    \"revenueActual\": null,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"CHSCN\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"DUST.ST\",\n    \"date\": \"2025-01-07\",\n
+        \   \"epsActual\": -0.06514,\n    \"epsEstimated\": 0.07,\n    \"revenueActual\":
+        4782000000,\n    \"revenueEstimated\": 4679250000,\n    \"lastUpdated\": \"2026-08-17\"\n
+        \ },\n  {\n    \"symbol\": \"MSVT.TA\",\n    \"date\": \"2025-01-07\",\n    \"epsActual\":
+        null,\n    \"epsEstimated\": null,\n    \"revenueActual\": null,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"AZZ\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 1.39,\n    \"epsEstimated\":
+        1.24,\n    \"revenueActual\": 403654000,\n    \"revenueEstimated\": 394443000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"5982.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 73.03,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 16194000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8008.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 15.7,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 9733000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"ARGO.TA\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 2.98,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 35645190,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-08-19\"\n  },\n  {\n    \"symbol\": \"GNLN\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": -136.8,\n    \"epsEstimated\":
+        -1761.54,\n    \"revenueActual\": 4038000,\n    \"revenueEstimated\": 25668000,\n
+        \   \"lastUpdated\": \"2026-08-18\"\n  },\n  {\n    \"symbol\": \"2305.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 103.72,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 11472000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"3186.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 13.41,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 151366000000,\n    \"revenueEstimated\": 148588000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"4714.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 2.66,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 8143255000,\n    \"revenueEstimated\": 8900000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"6093.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 2.46,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 1179000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"6496.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 70.84,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 6015000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7520.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 59.91,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 34803000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"7975.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 55.26,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2074000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8166.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 4.5,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2414485000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"8931.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 143.48,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 13597120000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"9948.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 37.88,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 146894000000,\n    \"revenueEstimated\": 156625000000,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"COV.V\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 0.02,\n    \"epsEstimated\":
+        0.05,\n    \"revenueActual\": 8867558,\n    \"revenueEstimated\": 9820000,\n
+        \   \"lastUpdated\": \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"MOBIKWIK.BO\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": -0.6,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2906000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"MOBIKWIK.NS\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": -0.6,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 2906000000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"AGZNF\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"CLC.L\",\n    \"date\": \"2025-01-07\",\n
+        \   \"epsActual\": null,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-07-07\"\n
+        \ },\n  {\n    \"symbol\": \"CWBR\",\n    \"date\": \"2025-01-07\",\n    \"epsActual\":
+        null,\n    \"epsEstimated\": null,\n    \"revenueActual\": null,\n    \"revenueEstimated\":
+        null,\n    \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"DARSHANORNA.BO\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 0.02,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 23980000,\n    \"revenueEstimated\": null,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"GMBREW.BO\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 9.61,\n    \"epsEstimated\":
+        7.86,\n    \"revenueActual\": 1658400000,\n    \"revenueEstimated\": 4464410000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"GMBREW.NS\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 9.61,\n    \"epsEstimated\":
+        7.86,\n    \"revenueActual\": 1658400000,\n    \"revenueEstimated\": 4464410000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"NXGPF\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 3.54,\n    \"epsEstimated\":
+        3.66,\n    \"revenueActual\": 3676945000,\n    \"revenueEstimated\": 3494168000,\n
+        \   \"lastUpdated\": \"2026-07-30\"\n  },\n  {\n    \"symbol\": \"SGH\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 0.09606,\n    \"epsEstimated\":
+        0.4,\n    \"revenueActual\": 341102000,\n    \"revenueEstimated\": 325000000,\n
+        \   \"lastUpdated\": \"2026-03-13\"\n  },\n  {\n    \"symbol\": \"SDXOF\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 1.66,\n    \"epsEstimated\":
+        2.16,\n    \"revenueActual\": 12921090000,\n    \"revenueEstimated\": 12946580000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"SW.PA\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 1.54,\n    \"epsEstimated\":
+        2,\n    \"revenueActual\": 11697000000,\n    \"revenueEstimated\": 11720070000,\n
+        \   \"lastUpdated\": \"2026-09-04\"\n  },\n  {\n    \"symbol\": \"7445.T\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": -17.05,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": 7755000000,\n    \"revenueEstimated\": 37600000,\n
+        \   \"lastUpdated\": \"2026-09-03\"\n  },\n  {\n    \"symbol\": \"GGS.DE\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": null,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2025-06-17\"\n  },\n  {\n    \"symbol\": \"9842.T\",\n    \"date\": \"2025-01-07\",\n
+        \   \"epsActual\": 55.63,\n    \"epsEstimated\": null,\n    \"revenueActual\":
+        78660000000,\n    \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-07-30\"\n
+        \ },\n  {\n    \"symbol\": \"1997.T\",\n    \"date\": \"2025-01-07\",\n    \"epsActual\":
+        68.41,\n    \"epsEstimated\": null,\n    \"revenueActual\": 2046536000,\n
+        \   \"revenueEstimated\": null,\n    \"lastUpdated\": \"2026-03-13\"\n  },\n
+        \ {\n    \"symbol\": \"AIR\",\n    \"date\": \"2025-01-07\",\n    \"epsActual\":
+        0.9,\n    \"epsEstimated\": 0.83,\n    \"revenueActual\": 686100000,\n    \"revenueEstimated\":
+        679948000,\n    \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\":
+        \"APOG\",\n    \"date\": \"2025-01-07\",\n    \"epsActual\": 1.19,\n    \"epsEstimated\":
+        1.14,\n    \"revenueActual\": 341344000,\n    \"revenueEstimated\": 331815000,\n
+        \   \"lastUpdated\": \"2025-10-03\"\n  },\n  {\n    \"symbol\": \"CALM\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 4.47,\n    \"epsEstimated\":
+        3.68,\n    \"revenueActual\": 954671000,\n    \"revenueEstimated\": 689245000,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"KRUS\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": -0.08,\n    \"epsEstimated\":
+        -0.19713,\n    \"revenueActual\": 64456000,\n    \"revenueEstimated\": 66593770,\n
+        \   \"lastUpdated\": \"2026-03-17\"\n  },\n  {\n    \"symbol\": \"LNN\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 1.57,\n    \"epsEstimated\":
+        1.34,\n    \"revenueActual\": 166281000,\n    \"revenueEstimated\": 166286000,\n
+        \   \"lastUpdated\": \"2025-04-24\"\n  },\n  {\n    \"symbol\": \"RDUS\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": -1.33,\n    \"epsEstimated\":
+        -0.66,\n    \"revenueActual\": 656537000,\n    \"revenueEstimated\": 668622500,\n
+        \   \"lastUpdated\": \"2025-09-05\"\n  },\n  {\n    \"symbol\": \"RELL\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": -0.05,\n    \"epsEstimated\":
+        -0.02,\n    \"revenueActual\": 49491000,\n    \"revenueEstimated\": 57100000,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"RPM\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 1.39,\n    \"epsEstimated\":
+        1.34,\n    \"revenueActual\": 1845318000,\n    \"revenueEstimated\": 1788977383,\n
+        \   \"lastUpdated\": \"2025-04-25\"\n  },\n  {\n    \"symbol\": \"SLP\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 0.17,\n    \"epsEstimated\":
+        0.18,\n    \"revenueActual\": 18924000,\n    \"revenueEstimated\": 18804710,\n
+        \   \"lastUpdated\": \"2025-04-23\"\n  },\n  {\n    \"symbol\": \"SPAL\",\n
+        \   \"date\": \"2025-01-07\",\n    \"epsActual\": 59.16,\n    \"epsEstimated\":
+        null,\n    \"revenueActual\": null,\n    \"revenueEstimated\": null,\n    \"lastUpdated\":
+        \"2026-09-14\"\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:52 GMT
+      - Sun, 29 Nov 2026 09:38:38 GMT
       Etag:
-      - W/"cee-/lugJH6O+1+Voy658pgVQ0Oh1kc"
+      - W/"16962-stCPJoIyQZiswumliF9rwax4IUk"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '92514'
     status:
       code: 200
       message: OK

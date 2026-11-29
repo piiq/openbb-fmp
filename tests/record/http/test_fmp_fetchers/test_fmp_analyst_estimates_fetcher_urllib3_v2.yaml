@@ -12,45 +12,48 @@ interactions:
     uri: https://financialmodelingprep.com/stable/analyst-estimates?apikey=MOCK_API_KEY&limit=1&page=0&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA2WRT0/CQBDF73yKhrOQ+bu7460HEk04GK/GQ9ENkkAhtqDE+N1dbAstHPYyv5f3
-        3sy+jLLsJ70sG1fHzWK7Ht9n4zx/mo/vmul7UcfTjIBsAjah0JHPeIjlPs63X4mLqTPngzOFIX9Y
-        LT+SQAkMHDsIYkNBflieOAQGVM8GnUFcrOr3ovFHRz4khTnCAW7t0SM4nzIIhrxxR+eMvFcTpB5u
-        vcWDE0fOq/Rg56yiwmkxUdejrW+qDUISELSFZawfy7ftJnbFUQIRBRG+Vpy7B0HwJqR2LenqJwsU
-        QuAuploWs+9dLKs2h0kJNS0ZbhVtDgt6VQ7MdiNpcphZgjpVd77SrmorwNTQe77Mu/Y4VW/QA+3i
-        MJVw6VvuN3lZrI9VXT03//5/+Vs621Unwgn8jl7/AMrJfR6gAgAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2031-09-26\",\n
+        \   \"revenueLow\": 576878812583,\n    \"revenueHigh\": 700018419508,\n    \"revenueAvg\":
+        645206000000,\n    \"ebitdaLow\": 214303244805,\n    \"ebitdaHigh\": 271693216212,\n
+        \   \"ebitdaAvg\": 246147594185,\n    \"ebitLow\": 199465351299,\n    \"ebitHigh\":
+        256855322706,\n    \"ebitAvg\": 231309700679,\n    \"netIncomeLow\": 164511195794,\n
+        \   \"netIncomeHigh\": 211844192534,\n    \"netIncomeAvg\": 190775165760,\n
+        \   \"sgaExpenseLow\": 37373319258,\n    \"sgaExpenseHigh\": 45350966803,\n
+        \   \"sgaExpenseAvg\": 41799922790,\n    \"epsAvg\": 12.96,\n    \"epsHigh\":
+        14.39129,\n    \"epsLow\": 11.1758,\n    \"numAnalystsRevenue\": 9,\n    \"numAnalystsEps\":
+        11\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:27 GMT
+      - Sun, 29 Nov 2026 09:39:54 GMT
       Etag:
-      - W/"2a0-I1anxfg2eggiJ4IMVRNvDG34V34"
+      - W/"29b-/JUtJwAVKycRvK1Oz5CPc85TOaM"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '667'
     status:
       code: 200
       message: OK
@@ -67,45 +70,48 @@ interactions:
     uri: https://financialmodelingprep.com/stable/analyst-estimates?apikey=MOCK_API_KEY&limit=1&page=0&period=annual&symbol=MSFT
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA2WRwU4CMRCG7zzFZs+SdDo7Mx1uHDCa6EW9GQ+LNEgCC7ELSozv7uCWhGWb9PJ/
-        068z7euoKH5sF0WZjpv5dl1OivLx+falvOnSRd3GU+YdurHjMboz+YyH2Ozjw/bLOKF6FlIfKPT5
-        3Wr5cSoQH3xgdkLSL5gelidOgqjuf2Ue56t2UXd+O0yuYkQP2sNZj3YsMIgIQI93dq+gAkxgDVzg
-        7EbxrhJG8HIBs9kTKItT8BwuaPZWBISCLOAzbGJ737xvN/lh3HWctYO8E57jtKxn37vYpKwRrGxC
-        G0JxUJGNIsrBIQXlQUknFwqk4tVe8TzJLvXvteCqQUuuJtlvpk29PqY2PXU/aBCqIZ3tkhG2/Hf0
-        9geXNClbaQIAAA==
+      string: "[\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2031-06-30\",\n
+        \   \"revenueLow\": 842937205670,\n    \"revenueHigh\": 945611051134,\n    \"revenueAvg\":
+        900712500000,\n    \"ebitdaLow\": 489007405010,\n    \"ebitdaHigh\": 550974746768,\n
+        \   \"ebitdaAvg\": 523876869545,\n    \"ebitLow\": 386084607719,\n    \"ebitHigh\":
+        448051949477,\n    \"ebitAvg\": 420954072254,\n    \"netIncomeLow\": 316333343280,\n
+        \   \"netIncomeHigh\": 367475083980,\n    \"netIncomeAvg\": 345111165000,\n
+        \   \"sgaExpenseLow\": 107045425819,\n    \"sgaExpenseHigh\": 120084078561,\n
+        \   \"sgaExpenseAvg\": 114382367339,\n    \"epsAvg\": 46.305,\n    \"epsHigh\":
+        49.30566,\n    \"epsLow\": 42.44376,\n    \"numAnalystsRevenue\": 28,\n    \"numAnalystsEps\":
+        15\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:27 GMT
+      - Sun, 29 Nov 2026 09:39:54 GMT
       Etag:
-      - W/"269-OAUWIQNPja+I5NrvyE30WTB+teY"
+      - W/"2a1-8Yo+Kja5vhKf3j+zBXXPkHtAxgc"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '673'
     status:
       code: 200
       message: OK

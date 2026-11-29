@@ -1,0 +1,762 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/senate-trades?apikey=MOCK_API_KEY&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n
+        \   \"disclosureDate\": \"2026-11-04\",\n    \"transactionDate\": \"2026-10-21\",\n
+        \   \"firstName\": \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\":
+        \"Shelley Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Apple Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Sale (Partial)\",\n    \"amount\": \"$1,001 -
+        $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2026-08-05\",\n    \"transactionDate\": \"2024-08-26\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/2758f09a-fda9-4fb4-a465-270173a8125d/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2026-08-05\",\n    \"transactionDate\": \"2025-01-10\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2026-08-05\",\n    \"transactionDate\": \"2024-03-12\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2026-08-05\",\n    \"transactionDate\": \"2025-12-17\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/57cf1745-e3dd-4afd-8685-228153848631/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2026-08-05\",\n    \"transactionDate\": \"2025-04-15\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2026-08-05\",\n    \"transactionDate\": \"2025-10-07\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2026-08-05\",\n    \"transactionDate\": \"2024-10-29\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/2b076d77-6bc1-4b67-8be9-8f45a787479f/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2026-08-04\",\n    \"transactionDate\": \"2026-07-21\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/60c01547-0cf9-46c6-9ce6-f0102f5941f6/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-07-21\",\n    \"transactionDate\": \"2026-03-30\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"A000383\",\n    \"disclosureDate\":
+        \"2026-07-21\",\n    \"transactionDate\": \"2026-03-27\",\n    \"firstName\":
+        \"Alan\",\n    \"lastName\": \"Armstrong\",\n    \"office\": \"Armstrong,
+        Alan (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-07-08\",\n    \"transactionDate\": \"2026-06-24\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/5d9b1b8e-2ae1-442b-860c-e79b8a701dc6/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2026-07-08\",\n    \"transactionDate\": \"2026-06-24\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/5d9b1b8e-2ae1-442b-860c-e79b8a701dc6/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2026-05-07\",\n    \"transactionDate\": \"2026-04-17\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/029f67f3-121a-406c-bddf-a9a7e7d6267b/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000805\",\n    \"disclosureDate\":
+        \"2026-05-01\",\n    \"transactionDate\": \"2026-03-20\",\n    \"firstName\":
+        \"Mark\",\n    \"lastName\": \"Warner\",\n    \"office\": \"Mark Warner\",\n
+        \   \"district\": \"VA\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e8a9cd50-e2c7-4cc3-a4f8-310aa734a85c/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-02-15\",\n    \"transactionDate\": \"2026-01-15\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/135ebfe9-099e-4d58-ba46-f739b90d61da/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"B001319\",\n    \"disclosureDate\":
+        \"2026-01-26\",\n    \"transactionDate\": \"2025-04-14\",\n    \"firstName\":
+        \"Katie Boyd\",\n    \"lastName\": \"Britt\",\n    \"office\": \"Katie Britt\",\n
+        \   \"district\": \"AL\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/28e79480-3dcb-4793-86ed-48e7fd214587/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"B001319\",\n    \"disclosureDate\":
+        \"2026-01-26\",\n    \"transactionDate\": \"2025-11-07\",\n    \"firstName\":
+        \"Katie Boyd\",\n    \"lastName\": \"Britt\",\n    \"office\": \"Katie Britt\",\n
+        \   \"district\": \"AL\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/28e79480-3dcb-4793-86ed-48e7fd214587/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"B001319\",\n    \"disclosureDate\":
+        \"2026-01-26\",\n    \"transactionDate\": \"2025-04-30\",\n    \"firstName\":
+        \"Katie Boyd\",\n    \"lastName\": \"Britt\",\n    \"office\": \"Katie Britt\",\n
+        \   \"district\": \"AL\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/28e79480-3dcb-4793-86ed-48e7fd214587/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001190\",\n    \"disclosureDate\":
+        \"2026-01-16\",\n    \"transactionDate\": \"2025-12-29\",\n    \"firstName\":
+        \"Markwayne\",\n    \"lastName\": \"Mullin\",\n    \"office\": \"Markwayne
+        Mullin\",\n    \"district\": \"OK\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b195126e-7bb2-4d54-baf5-e6fc8e7a0165/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2026-01-15\",\n    \"transactionDate\": \"2025-12-17\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2026-01-13\",\n    \"transactionDate\": \"2025-12-17\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/0677bd3f-167e-4cae-8f1d-05eb4340fcdc/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2026-01-06\",\n    \"transactionDate\": \"2025-12-16\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/439c1ac8-2955-486b-9f9c-4f1c6524671a/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2025-11-15\",\n    \"transactionDate\": \"2025-10-07\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/c20df8d3-0160-4a0c-a515-a7b1d2956f87/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2025-10-05\",\n    \"transactionDate\": \"2025-09-18\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/8bf1954e-5a3d-4258-a57d-cdc73c0ff1f4/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2025-10-03\",\n    \"transactionDate\": \"2025-09-04\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"S001150\",\n    \"disclosureDate\":
+        \"2025-09-30\",\n    \"transactionDate\": \"2025-09-22\",\n    \"firstName\":
+        \"Adam\",\n    \"lastName\": \"Schiff\",\n    \"office\": \"Schiff,  Adam
+        B. (Senator)\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e8371653-d5d0-4150-abca-15cb5e6f1b2c/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001190\",\n    \"disclosureDate\":
+        \"2025-08-12\",\n    \"transactionDate\": \"2024-01-02\",\n    \"firstName\":
+        \"Markwayne\",\n    \"lastName\": \"Mullin\",\n    \"office\": \"Markwayne
+        Mullin\",\n    \"district\": \"OK\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/5b2ca943-b150-4679-92d0-843c127e6064/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2025-08-04\",\n    \"transactionDate\": \"2025-07-18\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/1e086831-c7e8-43cd-a11d-dd366a27f400/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2025-05-15\",\n    \"transactionDate\": \"2025-04-15\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2025-05-13\",\n    \"transactionDate\": \"2025-04-14\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2025-03-06\",\n    \"transactionDate\": \"2025-02-05\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/2f191d07-0340-4367-ba29-a81216bb20e3/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2025-02-14\",\n    \"transactionDate\": \"2025-01-10\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2025-02-13\",\n    \"transactionDate\": \"2025-01-17\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e80feabd-db9d-4949-bc5b-3c847028076e/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000802\",\n    \"disclosureDate\":
+        \"2025-01-08\",\n    \"transactionDate\": \"2024-12-19\",\n    \"firstName\":
+        \"Sheldon\",\n    \"lastName\": \"Whitehouse\",\n    \"office\": \"Sheldon
+        Whitehouse\",\n    \"district\": \"RI\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/70c80513-d89a-4382-afa6-d80f6c1fcbf1/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2024-11-15\",\n    \"transactionDate\": \"2024-10-29\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/fb8e7c07-ad6c-48e0-a6af-de9bf58827d6/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2024-10-05\",\n    \"transactionDate\": \"2024-09-20\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/1489e003-c0e6-4370-9068-7c42946e5555/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2024-09-13\",\n    \"transactionDate\": \"2024-08-26\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/ff447117-d7c4-47fd-83c7-a34d39192b71/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2024-05-13\",\n    \"transactionDate\": \"2024-04-23\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/d079ab57-5156-4bf5-93a8-bbb556cf3a69/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2024-05-13\",\n    \"transactionDate\": \"2024-04-09\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/d079ab57-5156-4bf5-93a8-bbb556cf3a69/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2024-04-15\",\n    \"transactionDate\": \"2024-03-12\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Tommy
+        Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/35ffbe5d-3eb2-475c-a18b-68ebedb5bc3b/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C000174\",\n    \"disclosureDate\":
+        \"2024-03-29\",\n    \"transactionDate\": \"2024-03-07\",\n    \"firstName\":
+        \"Thomas Richard\",\n    \"lastName\": \"Carper\",\n    \"office\": \"Thomas
+        R Carper\",\n    \"district\": \"DE\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/cef7e9b3-a592-4044-80bc-4c2100a0e5cc/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2024-02-14\",\n    \"transactionDate\": \"2024-01-03\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3dabcae6-b7fd-4dd0-9ece-e936d07def11/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2024-02-14\",\n    \"transactionDate\": \"2024-01-19\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3dabcae6-b7fd-4dd0-9ece-e936d07def11/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2024-02-14\",\n    \"transactionDate\": \"2024-01-10\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock Option\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3dabcae6-b7fd-4dd0-9ece-e936d07def11/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001190\",\n    \"disclosureDate\":
+        \"2024-01-26\",\n    \"transactionDate\": \"2024-01-02\",\n    \"firstName\":
+        \"Markwayne\",\n    \"lastName\": \"Mullin\",\n    \"office\": \"Markwayne
+        Mullin\",\n    \"district\": \"OK\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3b2aaa94-9d74-4a18-8319-539e4f2e92f4/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M000934\",\n    \"disclosureDate\":
+        \"2024-01-17\",\n    \"transactionDate\": \"2023-12-14\",\n    \"firstName\":
+        \"Jerry\",\n    \"lastName\": \"Moran\",\n    \"office\": \"Jerry Moran\",\n
+        \   \"district\": \"KS\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b08cdf32-a5e7-4767-97b1-20c8750638ca/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M000934\",\n    \"disclosureDate\":
+        \"2024-01-17\",\n    \"transactionDate\": \"2023-12-14\",\n    \"firstName\":
+        \"Jerry\",\n    \"lastName\": \"Moran\",\n    \"office\": \"Jerry Moran\",\n
+        \   \"district\": \"KS\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b08cdf32-a5e7-4767-97b1-20c8750638ca/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2024-01-12\",\n    \"transactionDate\": \"2023-12-19\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/09ad11ea-1ccd-488f-b0b4-d545f6571714/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001190\",\n    \"disclosureDate\":
+        \"2023-11-01\",\n    \"transactionDate\": \"2023-10-03\",\n    \"firstName\":
+        \"Markwayne\",\n    \"lastName\": \"Mullin\",\n    \"office\": \"Markwayne
+        Mullin\",\n    \"district\": \"OK\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9767e5d2-9e46-4987-bd76-27d75d67647b/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2023-10-13\",\n    \"transactionDate\": \"2023-09-07\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3eb948ba-1409-4224-86d9-1236de63d137/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001190\",\n    \"disclosureDate\":
+        \"2023-10-12\",\n    \"transactionDate\": \"2023-09-13\",\n    \"firstName\":
+        \"Markwayne\",\n    \"lastName\": \"Mullin\",\n    \"office\": \"Markwayne
+        Mullin\",\n    \"district\": \"OK\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/7810aff4-67d6-44e9-8464-9267478cbe5f/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"S001198\",\n    \"disclosureDate\":
+        \"2023-09-22\",\n    \"transactionDate\": \"2023-08-22\",\n    \"firstName\":
+        \"Daniel Scott\",\n    \"lastName\": \"Sullivan\",\n    \"office\": \"Daniel
+        S Sullivan\",\n    \"district\": \"AK\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"Sale part of investment strategy of 3rd party investment
+        professional to exchange individual stocks received after death of filer\u2019s
+        parents for EIFs.\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/f9252211-a695-4c37-869a-0e223fce8d88/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"S001198\",\n    \"disclosureDate\":
+        \"2023-09-18\",\n    \"transactionDate\": \"2023-08-22\",\n    \"firstName\":
+        \"Daniel Scott\",\n    \"lastName\": \"Sullivan\",\n    \"office\": \"Daniel
+        S Sullivan\",\n    \"district\": \"AK\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/58c402ff-7995-4e0a-809d-b08544832300/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2023-09-15\",\n    \"transactionDate\": \"2023-08-22\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/905a4b13-f6e9-4edf-8558-ddc5122e8062/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2023-07-17\",\n    \"transactionDate\": \"2023-06-14\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/8af46e43-23ee-40b9-8018-b8a2f90de99b/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2023-07-12\",\n    \"transactionDate\": \"2023-06-29\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/paper/ab1c52c9-9881-4142-81a1-4081210c40a0/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2023-07-12\",\n    \"transactionDate\": \"2023-06-23\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/paper/ab1c52c9-9881-4142-81a1-4081210c40a0/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2023-06-15\",\n    \"transactionDate\": \"2023-05-19\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock Option\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/da5e8124-07be-4e4a-8bb8-82dc7331e90c/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C000174\",\n    \"disclosureDate\":
+        \"2023-04-03\",\n    \"transactionDate\": \"2023-03-07\",\n    \"firstName\":
+        \"Thomas Richard\",\n    \"lastName\": \"Carper\",\n    \"office\": \"Thomas
+        R Carper\",\n    \"district\": \"DE\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/83caeb49-28d0-4805-8599-c6d92c3afdd7/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2023-02-14\",\n    \"transactionDate\": \"2023-01-11\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock Option\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/9e661d3e-df11-49a3-b66d-3dc83761229d/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"S001198\",\n    \"disclosureDate\":
+        \"2022-12-21\",\n    \"transactionDate\": \"2022-11-22\",\n    \"firstName\":
+        \"Daniel Scott\",\n    \"lastName\": \"Sullivan\",\n    \"office\": \"Daniel
+        S Sullivan\",\n    \"district\": \"AK\",\n    \"owner\": \"Dependent\",\n
+        \   \"assetDescription\": \"Apple Inc. - Common Stock\",\n    \"assetType\":
+        \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n
+        \   \"capitalGainsOver200USD\": \"False\",\n    \"comment\": \"\",\n    \"link\":
+        \"https://efdsearch.senate.gov/search/view/ptr/91384996-f2d2-4cb1-b261-43afd6b8c465/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2022-11-13\",\n    \"transactionDate\": \"2022-10-17\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3e37ef80-caff-4b2a-a6dd-ba4f557fd3f4/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2022-11-13\",\n    \"transactionDate\": \"2022-10-17\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/dc79907d-3b7a-4a2e-9a3d-e8f1625c70f6/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"B001236\",\n    \"disclosureDate\":
+        \"2022-04-07\",\n    \"transactionDate\": \"2022-03-14\",\n    \"firstName\":
+        \"John\",\n    \"lastName\": \"Boozman\",\n    \"office\": \"John Boozman\",\n
+        \   \"district\": \"AR\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/paper/008c8224-f7ef-4a01-8cd2-8b92ca71d0c5/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000779\",\n    \"disclosureDate\":
+        \"2022-03-23\",\n    \"transactionDate\": \"2022-02-24\",\n    \"firstName\":
+        \"Ronald Lee\",\n    \"lastName\": \"Wyden\",\n    \"office\": \"Ron L Wyden\",\n
+        \   \"district\": \"OR\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e1ecd5de-aabb-4dfc-ae6e-3862b8df2673/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000779\",\n    \"disclosureDate\":
+        \"2022-03-23\",\n    \"transactionDate\": \"2022-02-24\",\n    \"firstName\":
+        \"Ronald Lee\",\n    \"lastName\": \"Wyden\",\n    \"office\": \"Ron L Wyden\",\n
+        \   \"district\": \"OR\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"The shares of AAPL were purchased in error
+        and immediately sold on the same date, with no gain.\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e1ecd5de-aabb-4dfc-ae6e-3862b8df2673/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2022-03-11\",\n    \"transactionDate\": \"2022-02-24\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/e7893c34-0761-4c2b-ac52-e303f166517f/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2022-02-14\",\n    \"transactionDate\": \"2022-01-14\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/c9da6bea-fa14-4a3a-9d8b-1745e834da59/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C000174\",\n    \"disclosureDate\":
+        \"2022-02-03\",\n    \"transactionDate\": \"2022-01-18\",\n    \"firstName\":
+        \"Thomas Richard\",\n    \"lastName\": \"Carper\",\n    \"office\": \"Thomas
+        R Carper\",\n    \"district\": \"DE\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a6c73206-244d-439c-8887-e977b545b901/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M000934\",\n    \"disclosureDate\":
+        \"2022-01-21\",\n    \"transactionDate\": \"2021-12-21\",\n    \"firstName\":
+        \"Jerry\",\n    \"lastName\": \"Moran\",\n    \"office\": \"Jerry Moran\",\n
+        \   \"district\": \"KS\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a8e388bc-72c5-4227-b6f3-64b7bb779883/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M000934\",\n    \"disclosureDate\":
+        \"2022-01-21\",\n    \"transactionDate\": \"2021-12-21\",\n    \"firstName\":
+        \"Jerry\",\n    \"lastName\": \"Moran\",\n    \"office\": \"Jerry Moran\",\n
+        \   \"district\": \"KS\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a8e388bc-72c5-4227-b6f3-64b7bb779883/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2022-01-12\",\n    \"transactionDate\": \"2021-12-22\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/0985f3bb-3c7d-4c95-984e-5acfa9541f94/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2021-12-10\",\n    \"transactionDate\": \"2021-11-22\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock Option\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/149541b8-9421-4598-9709-0dc7caea0595/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H000273\",\n    \"disclosureDate\":
+        \"2021-12-10\",\n    \"transactionDate\": \"2021-10-29\",\n    \"firstName\":
+        \"John Wright\",\n    \"lastName\": \"Hickenlooper\",\n    \"office\": \"John
+        W Hickenlooper\",\n    \"district\": \"CO\",\n    \"owner\": \"Self\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3ca89f70-6cd2-4b06-a15d-44fd54fc58fa/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C000174\",\n    \"disclosureDate\":
+        \"2021-10-04\",\n    \"transactionDate\": \"2021-09-28\",\n    \"firstName\":
+        \"Thomas Richard\",\n    \"lastName\": \"Carper\",\n    \"office\": \"Thomas
+        R Carper\",\n    \"district\": \"DE\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/ada707c8-e4a8-4cd8-a5f9-99dc5b6c3174/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2021-09-15\",\n    \"transactionDate\": \"2021-08-25\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6d5a5182-2b97-4772-b982-ff501f343822/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2021-09-15\",\n    \"transactionDate\": \"2021-08-17\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6d5a5182-2b97-4772-b982-ff501f343822/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000278\",\n    \"disclosureDate\":
+        \"2021-07-16\",\n    \"transactionDate\": \"2021-06-23\",\n    \"firstName\":
+        \"Thomas Hawley\",\n    \"lastName\": \"Tuberville\",\n    \"office\": \"Thomas
+        H Tuberville\",\n    \"district\": \"AL\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock Option\",\n    \"type\": \"Sale
+        (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/1d84ad6b-1e5f-45b7-a95a-a9cdcb46c69b/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001047\",\n    \"disclosureDate\":
+        \"2021-07-16\",\n    \"transactionDate\": \"2021-06-23\",\n    \"firstName\":
+        \"Shelley\",\n    \"lastName\": \"Moore Capito\",\n    \"office\": \"Shelley
+        Moore Capito\",\n    \"district\": \"WV\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/84915b6e-846b-411b-907e-46fd4a179919/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C000174\",\n    \"disclosureDate\":
+        \"2021-05-17\",\n    \"transactionDate\": \"2020-11-20\",\n    \"firstName\":
+        \"Thomas Richard\",\n    \"lastName\": \"Carper\",\n    \"office\": \"Thomas
+        R. Carper\",\n    \"district\": \"DE\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6697156a-918e-4db5-86f3-bf7abe42c239/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C000174\",\n    \"disclosureDate\":
+        \"2021-05-17\",\n    \"transactionDate\": \"2020-07-09\",\n    \"firstName\":
+        \"Thomas Richard\",\n    \"lastName\": \"Carper\",\n    \"office\": \"Thomas
+        R. Carper\",\n    \"district\": \"DE\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/66e04e1d-0b8e-4619-bfa4-6ff7b2ee8160/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"P000612\",\n    \"disclosureDate\":
+        \"2021-05-02\",\n    \"transactionDate\": \"2020-02-11\",\n    \"firstName\":
+        \"David Alfred\",\n    \"lastName\": \"Perdue\",\n    \"office\": \"David
+        A Perdue Jr\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/3644a5ce-e1f9-4b36-9f48-65842e44f75e/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"P000612\",\n    \"disclosureDate\":
+        \"2021-05-02\",\n    \"transactionDate\": \"2020-04-16\",\n    \"firstName\":
+        \"David Alfred\",\n    \"lastName\": \"Perdue\",\n    \"office\": \"David
+        A Perdue Jr\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"Full sale from Wells Fargo Acct\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b907f852-1e91-473b-ab7b-3b33cf57b58f/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"P000612\",\n    \"disclosureDate\":
+        \"2021-05-02\",\n    \"transactionDate\": \"2020-04-14\",\n    \"firstName\":
+        \"David Alfred\",\n    \"lastName\": \"Perdue\",\n    \"office\": \"David
+        A Perdue Jr\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b907f852-1e91-473b-ab7b-3b33cf57b58f/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"P000612\",\n    \"disclosureDate\":
+        \"2021-05-02\",\n    \"transactionDate\": \"2020-04-14\",\n    \"firstName\":
+        \"David Alfred\",\n    \"lastName\": \"Perdue\",\n    \"office\": \"David
+        A Perdue Jr\",\n    \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b907f852-1e91-473b-ab7b-3b33cf57b58f/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000779\",\n    \"disclosureDate\":
+        \"2021-02-18\",\n    \"transactionDate\": \"2021-01-20\",\n    \"firstName\":
+        \"Ronald Lee\",\n    \"lastName\": \"Wyden\",\n    \"office\": \"Ron L Wyden\",\n
+        \   \"district\": \"OR\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"Underlying asset of Fidelity Brokerage - Dependent #1\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a0a26d20-b140-444b-b562-9d73de4c6bd9/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000779\",\n    \"disclosureDate\":
+        \"2021-02-18\",\n    \"transactionDate\": \"2021-01-20\",\n    \"firstName\":
+        \"Ronald Lee\",\n    \"lastName\": \"Wyden\",\n    \"office\": \"Ron L Wyden\",\n
+        \   \"district\": \"OR\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"Underlying asset of Fidelity Brokerage - Dependent #3\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a0a26d20-b140-444b-b562-9d73de4c6bd9/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000779\",\n    \"disclosureDate\":
+        \"2021-02-18\",\n    \"transactionDate\": \"2021-01-27\",\n    \"firstName\":
+        \"Ronald Lee\",\n    \"lastName\": \"Wyden\",\n    \"office\": \"Ron L Wyden\",\n
+        \   \"district\": \"OR\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"Underlying asset of Fidelity Brokerage - Dependent #3\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a0a26d20-b140-444b-b562-9d73de4c6bd9/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000779\",\n    \"disclosureDate\":
+        \"2021-02-18\",\n    \"transactionDate\": \"2021-01-20\",\n    \"firstName\":
+        \"Ronald Lee\",\n    \"lastName\": \"Wyden\",\n    \"office\": \"Ron L Wyden\",\n
+        \   \"district\": \"OR\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"Underlying asset of Fidelity Brokerage - Dependent #2\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a0a26d20-b140-444b-b562-9d73de4c6bd9/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000779\",\n    \"disclosureDate\":
+        \"2021-02-18\",\n    \"transactionDate\": \"2021-01-27\",\n    \"firstName\":
+        \"Ronald Lee\",\n    \"lastName\": \"Wyden\",\n    \"office\": \"Ron L Wyden\",\n
+        \   \"district\": \"OR\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"Underlying asset of Fidelity Brokerage - Dependent #1\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a0a26d20-b140-444b-b562-9d73de4c6bd9/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000779\",\n    \"disclosureDate\":
+        \"2021-02-18\",\n    \"transactionDate\": \"2021-01-27\",\n    \"firstName\":
+        \"Ronald Lee\",\n    \"lastName\": \"Wyden\",\n    \"office\": \"Ron L Wyden\",\n
+        \   \"district\": \"OR\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"Underlying asset of Fidelity Brokerage - Dependent #2\",\n
+        \   \"link\": \"https://efdsearch.senate.gov/search/view/ptr/a0a26d20-b140-444b-b562-9d73de4c6bd9/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"R000307\",\n    \"disclosureDate\":
+        \"2020-12-31\",\n    \"transactionDate\": \"2020-12-16\",\n    \"firstName\":
+        \"Charles Patrick\",\n    \"lastName\": \"Roberts\",\n    \"office\": \"Pat
+        Roberts\",\n    \"district\": \"KS\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$100,001 - $250,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"sep\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/70614aca-cf77-4a70-b0c8-245a097a7350/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"R000307\",\n    \"disclosureDate\":
+        \"2020-12-31\",\n    \"transactionDate\": \"2020-12-22\",\n    \"firstName\":
+        \"Charles Patrick\",\n    \"lastName\": \"Roberts\",\n    \"office\": \"Pat
+        Roberts\",\n    \"district\": \"KS\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"sep\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/70614aca-cf77-4a70-b0c8-245a097a7350/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001075\",\n    \"disclosureDate\":
+        \"2020-12-08\",\n    \"transactionDate\": \"2020-11-05\",\n    \"firstName\":
+        \"Bill\",\n    \"lastName\": \"Cassidy\",\n    \"office\": \"William Cassidy\",\n
+        \   \"district\": \"LA\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/809e5655-0208-4723-a0d6-1a47d81dd3e2/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"R000307\",\n    \"disclosureDate\":
+        \"2020-12-03\",\n    \"transactionDate\": \"2020-11-09\",\n    \"firstName\":
+        \"Charles Patrick\",\n    \"lastName\": \"Roberts\",\n    \"office\": \"Pat
+        Roberts\",\n    \"district\": \"KS\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"aapl\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"R\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/b7e581e7-f154-4dc7-890d-1c827c88ba7a/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C000174\",\n    \"disclosureDate\":
+        \"2020-12-02\",\n    \"transactionDate\": \"2020-11-20\",\n    \"firstName\":
+        \"Thomas Richard\",\n    \"lastName\": \"Carper\",\n    \"office\": \"Thomas
+        R Carper\",\n    \"district\": \"DE\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001075\",\n    \"disclosureDate\":
+        \"2020-10-13\",\n    \"transactionDate\": \"2020-09-11\",\n    \"firstName\":
+        \"Bill\",\n    \"lastName\": \"Cassidy\",\n    \"office\": \"William Cassidy\",\n
+        \   \"district\": \"LA\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Partial)\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/f0902f8a-6b89-4971-96a6-7b5e55b4f34e/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"R000307\",\n    \"disclosureDate\":
+        \"2020-09-30\",\n    \"transactionDate\": \"2020-09-09\",\n    \"firstName\":
+        \"Charles Patrick\",\n    \"lastName\": \"Roberts\",\n    \"office\": \"Pat
+        Roberts\",\n    \"district\": \"KS\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"r\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6f691f61-e375-42ab-af01-72da4328447c/\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"R000307\",\n    \"disclosureDate\":
+        \"2020-09-30\",\n    \"transactionDate\": \"2020-09-11\",\n    \"firstName\":
+        \"Charles Patrick\",\n    \"lastName\": \"Roberts\",\n    \"office\": \"Pat
+        Roberts\",\n    \"district\": \"KS\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc.\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"sep\",\n    \"link\": \"https://efdsearch.senate.gov/search/view/ptr/6f691f61-e375-42ab-af01-72da4328447c/\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:39:11 GMT
+      Etag:
+      - W/"db44-ozsvKgxBue7rksXxESeN5y4eDiY"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '56132'
+    status:
+      code: 200
+      message: OK
+version: 1

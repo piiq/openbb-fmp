@@ -770,15 +770,20 @@ def test_fmp_government_trades_fetcher(credentials=test_credentials):
 
 
 @pytest.mark.record_http
-def test_fmp_calendar_events_fetcher(credentials=test_credentials):
-    """Test FMP calendar events fetcher."""
+async def test_fmp_calendar_events_fetcher(credentials=test_credentials):
+    """Check recorded earnings events and financial fields."""
     params = {
         "start_date": date(2025, 1, 7),
         "end_date": date(2025, 1, 10),
     }
     fetcher = FMPCalendarEventsFetcher()
-    result = fetcher.test(params, credentials)
-    assert result is None
+    result = await fetcher.fetch_data(params, credentials)
+    assert isinstance(result, list)
+    assert result
+    assert all(
+        params["start_date"] <= event.date <= params["end_date"] for event in result
+    )
+    assert any(event.eps_actual is not None for event in result)
 
 
 @pytest.mark.record_http

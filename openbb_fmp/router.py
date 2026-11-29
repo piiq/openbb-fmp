@@ -1,5 +1,8 @@
 """FMP commands available without installing OpenBB's standard routers."""
 
+import json
+from pathlib import Path
+
 from openbb_core.app.model.command_context import CommandContext
 from openbb_core.app.model.obbject import OBBject
 from openbb_core.app.provider_interface import (
@@ -29,9 +32,28 @@ def _register_command(model: str) -> None:
 
     command.__name__ = to_snake_case(model)
     command.__qualname__ = command.__name__
-    command.__doc__ = STANDARD_FETCHERS[model].__doc__
-    router.command(model=f"Fmp{model}")(command)
+    label = " ".join(
+        word.upper()
+        if word in {"etf", "eps", "ebitda", "esg", "ipo", "nport"}
+        else word.title()
+        for word in command.__name__.split("_")
+    )
+    command.__doc__ = f"Get {label.lower()} from Financial Modeling Prep."
+    router.command(
+        model=f"Fmp{model}",
+        widget_config={
+            "name": label,
+            "description": command.__doc__,
+            "source": ["FMP"],
+        },
+    )(command)
 
 
 for _model in STANDARD_FETCHERS:
     _register_command(_model)
+
+
+@router.api_router.get("/apps.json", include_in_schema=False)
+async def apps() -> list:
+    """Return the Workspace dashboard definition."""
+    return json.loads((Path(__file__).parent / "assets/apps.json").read_text())

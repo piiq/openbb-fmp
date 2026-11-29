@@ -12,64 +12,163 @@ interactions:
     uri: https://financialmodelingprep.com/stable/etf/holdings?apikey=MOCK_API_KEY&symbol=DIA
   response:
     body:
-      string: !!binary |
-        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
-        D7z78z/x3XYcsiAAAA==
+      string: "[\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"GS\",\n    \"name\":
+        \"GOLDMAN SACHS GROUP INC\",\n    \"isin\": \"US38141G1040\",\n    \"securityCusip\":
+        \"38141G104\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        9.47692995,\n    \"marketValue\": 4160472866.66,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"CAT\",\n
+        \   \"name\": \"CATERPILLAR INC\",\n    \"isin\": \"US1491231015\",\n    \"securityCusip\":
+        \"149123101\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        6.43235893,\n    \"marketValue\": 2823873863.4,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"MSFT\",\n
+        \   \"name\": \"MICROSOFT CORP\",\n    \"isin\": \"US5949181045\",\n    \"securityCusip\":
+        \"594918104\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        5.79632793,\n    \"marketValue\": 2544649502.27,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"AMGN\",\n
+        \   \"name\": \"AMGEN INC\",\n    \"isin\": \"US0311621009\",\n    \"securityCusip\":
+        \"031162100\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        5.55154545,\n    \"marketValue\": 2437187393.9,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"V\",\n    \"name\":
+        \"VISA INC CLASS A SHARES\",\n    \"isin\": \"US92826C8394\",\n    \"securityCusip\":
+        \"92826C839\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        5.02092833,\n    \"marketValue\": 2204240845.38,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"TRV\",\n
+        \   \"name\": \"TRAVELERS COS INC/THE\",\n    \"isin\": \"US89417E1091\",\n
+        \   \"securityCusip\": \"89417E109\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        4.81353233,\n    \"marketValue\": 2113191798.8,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"HD\",\n
+        \   \"name\": \"HOME DEPOT INC\",\n    \"isin\": \"US4370761029\",\n    \"securityCusip\":
+        \"437076102\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        4.27404242,\n    \"marketValue\": 1876350000.64,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"SHW\",\n
+        \   \"name\": \"SHERWIN WILLIAMS CO/THE\",\n    \"isin\": \"US8243481061\",\n
+        \   \"securityCusip\": \"824348106\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        4.27120245,\n    \"marketValue\": 1875103222.34,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"AAPL\",\n
+        \   \"name\": \"APPLE INC\",\n    \"isin\": \"US0378331005\",\n    \"securityCusip\":
+        \"037833100\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        4.20684272,\n    \"marketValue\": 1846848619.21,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"UNH\",\n
+        \   \"name\": \"UNITEDHEALTH GROUP INC\",\n    \"isin\": \"US91324P1021\",\n
+        \   \"securityCusip\": \"91324P102\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        4.09574989,\n    \"marketValue\": 1798077688.84,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"JPM\",\n
+        \   \"name\": \"JPMORGAN CHASE + CO\",\n    \"isin\": \"US46625H1005\",\n
+        \   \"securityCusip\": \"46625H100\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        3.74732889,\n    \"marketValue\": 1645117168.87,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"AXP\",\n
+        \   \"name\": \"AMERICAN EXPRESS CO\",\n    \"isin\": \"US0258161092\",\n
+        \   \"securityCusip\": \"025816109\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        3.6958645,\n    \"marketValue\": 1622523755.5,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"MCD\",\n
+        \   \"name\": \"MCDONALD S CORP\",\n    \"isin\": \"US5801351017\",\n    \"securityCusip\":
+        \"580135101\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        3.3540691,\n    \"marketValue\": 1472471946.05,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"JNJ\",\n
+        \   \"name\": \"JOHNSON + JOHNSON\",\n    \"isin\": \"US4781601046\",\n    \"securityCusip\":
+        \"478160104\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        3.240965,\n    \"marketValue\": 1422818045.62,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"GOOGL\",\n
+        \   \"name\": \"ALPHABET INC CL A\",\n    \"isin\": \"US02079K3059\",\n    \"securityCusip\":
+        \"02079K305\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        3.2310276,\n    \"marketValue\": 1418455418.69,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"AMZN\",\n
+        \   \"name\": \"AMAZON.COM INC\",\n    \"isin\": \"US0231351067\",\n    \"securityCusip\":
+        \"023135106\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        2.89183425,\n    \"marketValue\": 1269545940.78,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"IBM\",\n
+        \   \"name\": \"INTL BUSINESS MACHINES CORP\",\n    \"isin\": \"US4592001014\",\n
+        \   \"securityCusip\": \"459200101\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        2.88047636,\n    \"marketValue\": 1264559705.27,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"HON\",\n
+        \   \"name\": \"HONEYWELL INTERNATIONAL INC\",\n    \"isin\": \"US4385162056\",\n
+        \   \"securityCusip\": \"438516205\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        2.66314295,\n    \"marketValue\": 1169148031.76,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"CVX\",\n
+        \   \"name\": \"CHEVRON CORP\",\n    \"isin\": \"US1667641005\",\n    \"securityCusip\":
+        \"166764100\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        2.49573449,\n    \"marketValue\": 1095653939.66,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"CRM\",\n
+        \   \"name\": \"SALESFORCE INC\",\n    \"isin\": \"US79466L3024\",\n    \"securityCusip\":
+        \"79466L302\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        2.33317828,\n    \"marketValue\": 1024290034.77,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"MMM\",\n
+        \   \"name\": \"3M CO\",\n    \"isin\": \"US88579Y1010\",\n    \"securityCusip\":
+        \"88579Y101\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        2.24586585,\n    \"marketValue\": 985958952.72,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"PG\",\n
+        \   \"name\": \"PROCTER + GAMBLE CO/THE\",\n    \"isin\": \"US7427181091\",\n
+        \   \"securityCusip\": \"742718109\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        2.04947187,\n    \"marketValue\": 899739910.36,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"BA\",\n
+        \   \"name\": \"BOEING CO/THE\",\n    \"isin\": \"US0970231058\",\n    \"securityCusip\":
+        \"097023105\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        1.94654309,\n    \"marketValue\": 854553083.62,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"NVDA\",\n
+        \   \"name\": \"NVIDIA CORP\",\n    \"isin\": \"US67066G1040\",\n    \"securityCusip\":
+        \"67066G104\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        1.76635825,\n    \"marketValue\": 775450025.14,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"MRK\",\n
+        \   \"name\": \"MERCK + CO. INC.\",\n    \"isin\": \"US58933Y1055\",\n    \"securityCusip\":
+        \"58933Y105\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        1.6597608,\n    \"marketValue\": 728652611.85,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"WMT\",\n
+        \   \"name\": \"WALMART INC\",\n    \"isin\": \"US9311421039\",\n    \"securityCusip\":
+        \"931142103\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        1.56097252,\n    \"marketValue\": 685283509.77,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"DIS\",\n
+        \   \"name\": \"WALT DISNEY CO/THE\",\n    \"isin\": \"US2546871060\",\n    \"securityCusip\":
+        \"254687106\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        1.48596465,\n    \"marketValue\": 652354255.99,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"KO\",\n
+        \   \"name\": \"COCA COLA CO/THE\",\n    \"isin\": \"US1912161007\",\n    \"securityCusip\":
+        \"191216100\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        1.15458048,\n    \"marketValue\": 506873089.28,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"CSCO\",\n
+        \   \"name\": \"CISCO SYSTEMS INC\",\n    \"isin\": \"US17275R1023\",\n    \"securityCusip\":
+        \"17275R102\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        1.11447398,\n    \"marketValue\": 489265911.42,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"NKE\",\n
+        \   \"name\": \"NIKE INC  CL B\",\n    \"isin\": \"US6541061031\",\n    \"securityCusip\":
+        \"654106103\",\n    \"sharesNumber\": 5193904,\n    \"weightPercentage\":
+        0.43372216,\n    \"marketValue\": 190408631.97,\n    \"updatedAt\": \"2026-11-28
+        17:31:47\"\n  },\n  {\n    \"symbol\": \"DIA\",\n    \"asset\": \"\",\n    \"name\":
+        \"US DOLLAR\",\n    \"isin\": \"\",\n    \"securityCusip\": \"999USDZ92\",\n
+        \   \"sharesNumber\": 47941939.09,\n    \"weightPercentage\": 0.10920451,\n
+        \   \"marketValue\": 47941939.09,\n    \"updatedAt\": \"2026-11-28 17:31:47\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:43 GMT
+      - Sun, 29 Nov 2026 09:38:28 GMT
       Etag:
-      - W/"20b2-ZpJHerbsQ43hFmlc2Gzx7cxYTk0"
+      - W/"2213-I9xyB6+0xlwQL8Pj5Weotj/Ny6Q"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '8723'
     status:
       code: 200
       message: OK

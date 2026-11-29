@@ -1,0 +1,58 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/news/general-latest?apikey=MOCK_API_KEY&from=None&limit=1&page=0&to=None
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": null,\n    \"publishedDate\": \"2026-11-28
+        20:00:00\",\n    \"publisher\": \"WSJ\",\n    \"title\": \"Automakers Poured
+        Billions Into EVs. Now They're Racing to Build Hybrids.\",\n    \"image\":
+        \"https://images.financialmodelingprep.com/news/automakers-poured-billions-into-evs-now-theyre-racing-to-20261128.jpg\",\n
+        \   \"site\": \"wsj.com\",\n    \"text\": \"The auto industry found after
+        its botched pivot to electric vehicles that rolling out hybrids in volume
+        isn't so easy.\",\n    \"url\": \"https://www.wsj.com/business/autos/automakers-poured-billions-into-evs-now-theyre-racing-to-build-hybrids-d423eb71\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:55 GMT
+      Etag:
+      - W/"25e-pmvBonvgc+sidELPXOludaL6+g0"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '606'
+    status:
+      code: 200
+      message: OK
+version: 1

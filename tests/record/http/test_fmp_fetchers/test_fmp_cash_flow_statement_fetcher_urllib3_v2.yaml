@@ -12,52 +12,62 @@ interactions:
     uri: https://financialmodelingprep.com/stable/cash-flow-statement?apikey=MOCK_API_KEY&limit=1&period=annual&symbol=AAPL
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA41U32/aMBB+31+BeB5S7Pwg6RulRULaCmo7TdW0B9e5gFViZ7ZhZdP+950DVnGS
-        SgXxwN13391957sfn0ajv/gbjcYlszC+Go1pRJNJVExoPv588phj/ax2zjebrb94q4ZGaQvlfK81
-        SH50/m8PN97NxYuzRPiJaUSK2DsqsRNyc3OZjZBJRLyfcQ4N8vYRoyi7ishVnL1RGc52T8C0B3pP
-        A1qo0lkXT94mwS4lV7VjLeJpnEXt5+wtodHABbNCyZksZzU2J/60fxFPSJKkHXwF2Hh5onxkr4jy
-        PmMVf7lmBsVRdQPSvNFkeR7Q8C2TG1jK70q/oCxz1gjLnNZxlpIAibqovbTmHjiIA3vegUHYJMXK
-        ApyQB5BWaTeQCYmSbJBlzY6eIotoFGCU3YLuF5RT0ofdKTlnZru0ULflUJqFCVF1B1hrdRAllNfH
-        Fc4G9ZCbGbfiIKxoiyAkp2m/EWNrbMYsJcZjnD2ud0xanM/tr71onM8lLZJk2ukS3UY41c0d2IvR
-        NHuNkhswq2r5xu9IkjxLw9INQ4G+MrvXbZXdiIzGHXFbRU6gbn8TEkfh5HvCDAfSIk67cTfwbJfG
-        7Jnk0L6Bogi5d0puHkHXd31sUaQh1mzxpQ+D4+Lc30XuB/e2A8IEv73OVF0r+QEsHwQOeO/Bj658
-        N+tan5fyPT6nnXByyxI3QLRMJMU5DtT0AWDj83WxwYNYCIll9B4EjoH2ZAsexDuBhJIij4NQqCrg
-        dlUtlIbXeXtSzKpdzLD5+fnanD2TadHpHO0zeyvLVbX2F5QWRRIPoK5hI6TE6i6wcTSNw01Ufttd
-        ysVO/R7edX46M7eveC1LgRsHg3tdaYBLogivaYgQ/hyDnwXNSEdoIS1oXDU/LLT++/TzP8S8BVML
-        BwAA
+      string: "[\n  {\n    \"date\": \"2026-09-26\",\n    \"symbol\": \"AAPL\",\n
+        \   \"reportedCurrency\": \"USD\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2026-11-03\",\n    \"acceptedDate\": \"2026-11-03 08:05:15\",\n    \"fiscalYear\":
+        \"2026\",\n    \"period\": \"FY\",\n    \"netIncome\": 132175000000,\n    \"depreciationAndAmortization\":
+        13423000000,\n    \"deferredIncomeTax\": 0,\n    \"stockBasedCompensation\":
+        13789000000,\n    \"changeInWorkingCapital\": -14858000000,\n    \"accountsReceivables\":
+        -3994000000,\n    \"inventory\": -8905000000,\n    \"accountsPayables\": 12171000000,\n
+        \   \"otherWorkingCapital\": -14130000000,\n    \"otherNonCashItems\": 568000000,\n
+        \   \"netCashProvidedByOperatingActivities\": 145097000000,\n    \"investmentsInPropertyPlantAndEquipment\":
+        -9041000000,\n    \"acquisitionsNet\": 0,\n    \"purchasesOfInvestments\":
+        -54945000000,\n    \"salesMaturitiesOfInvestments\": 49095000000,\n    \"otherInvestingActivities\":
+        -2389000000,\n    \"netCashProvidedByInvestingActivities\": -17280000000,\n
+        \   \"netDebtIssuance\": -18307000000,\n    \"longTermNetDebtIssuance\": -12396000000,\n
+        \   \"shortTermNetDebtIssuance\": -5911000000,\n    \"netStockIssuance\":
+        -86390000000,\n    \"netCommonStockIssuance\": -86390000000,\n    \"commonStockIssuance\":
+        0,\n    \"commonStockRepurchased\": -86390000000,\n    \"netPreferredStockIssuance\":
+        0,\n    \"netDividendsPaid\": -15721000000,\n    \"commonDividendsPaid\":
+        -15721000000,\n    \"preferredDividendsPaid\": 0,\n    \"otherFinancingActivities\":
+        -7028000000,\n    \"netCashProvidedByFinancingActivities\": -127446000000,\n
+        \   \"effectOfForexChangesOnCash\": 0,\n    \"netChangeInCash\": 371000000,\n
+        \   \"cashAtEndOfPeriod\": 36305000000,\n    \"cashAtBeginningOfPeriod\":
+        35934000000,\n    \"operatingCashFlow\": 145097000000,\n    \"capitalExpenditure\":
+        -9041000000,\n    \"freeCashFlow\": 136056000000,\n    \"incomeTaxesPaid\":
+        0,\n    \"interestPaid\": 0\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:19 GMT
+      - Sun, 29 Nov 2026 09:37:58 GMT
       Etag:
-      - W/"70b-q8gmNyNqWnHiUNzlKqBzgWK3PDY"
+      - W/"709-8GPWrGDuigspqFCboqHEQTMzyQ8"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '1801'
     status:
       code: 200
       message: OK

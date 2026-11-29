@@ -1,0 +1,65 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-chart/1hour?apikey=MOCK_API_KEY&from=2026-11-23&symbol=%5EVIX&to=2026-11-23
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-11-23 15:30:00\",\n    \"open\": 26.68,\n
+        \   \"low\": 26.43,\n    \"high\": 27.37,\n    \"close\": 27.05,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:30:00\",\n    \"open\": 26.57,\n
+        \   \"low\": 26.57,\n    \"high\": 27.61,\n    \"close\": 26.72,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:30:00\",\n    \"open\": 26.35,\n
+        \   \"low\": 26.22,\n    \"high\": 27.52,\n    \"close\": 26.58,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:30:00\",\n    \"open\": 27.5,\n
+        \   \"low\": 26.13,\n    \"high\": 28.41,\n    \"close\": 26.34,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:30:00\",\n    \"open\": 27.5,\n
+        \   \"low\": 27.2,\n    \"high\": 29.17,\n    \"close\": 27.52,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:30:00\",\n    \"open\": 26.35,\n
+        \   \"low\": 25.92,\n    \"high\": 27.77,\n    \"close\": 27.52,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 09:30:00\",\n    \"open\": 15.39,\n
+        \   \"low\": 15.39,\n    \"high\": 29.87,\n    \"close\": 26.33,\n    \"volume\":
+        0\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:54 GMT
+      Etag:
+      - W/"3b7-hrgFHKbZpfIdeqRj9K8pkrhADOA"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '951'
+    status:
+      code: 200
+      message: OK
+version: 1

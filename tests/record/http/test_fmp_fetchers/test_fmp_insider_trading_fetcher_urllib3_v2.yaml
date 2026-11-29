@@ -12,46 +12,47 @@ interactions:
     uri: https://financialmodelingprep.com/stable/insider-trading/search?apikey=MOCK_API_KEY&limit=1&page=0&statistics=False&symbol=AAPL&transactionType=P-Purchase
   response:
     body:
-      string: !!binary |
-        H4sIAAAAAAAAA21RyU7DMBC99yuinEnsbKXpLWoRQkJNRUEcEAfjuK3V2A620xAh/h07qdnKIZIz
-        b5mZN08Tz3s3n+f5qmcvovbnnl8U61v/YqxuaU35bok0sUgMoyyAl0E8c7iWiCuENRX8jJQ6kiSN
-        kNr4LOjBMiCEEczyOMkcAwvWIN5/4zAxNnnyT5v7vhnarIN1K/EeKeJIiuBWUk2JKjtOKkNKpun0
-        7wwrxAb9Y3G9urrzNg+bYvXVxniXW6uWllJRSbAW0sEIv7ZUUTtFKZdUNWL8GUJzpFFUyhs+vgzI
-        27p2eQrJ3Abp+eD3pz2H6WMTw4nRSIqtJorjMP+t6t1CC8GY4N5GC3xwzq0cLrrXulFzALquC40s
-        3IkjKEx49EgUINUOSVAhjcAYOrD5z/I8TpMoM6eaQfijFNjrDsWA8oq8hXvNfNPtY/L8CZrULrRO
-        AgAA
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"filingDate\": \"2015-07-28\",\n
+        \   \"transactionDate\": \"2015-07-24\",\n    \"reportingCik\": \"0001059235\",\n
+        \   \"companyCik\": \"0000320193\",\n    \"transactionType\": \"P-Purchase\",\n
+        \   \"securitiesOwned\": 3646,\n    \"reportingName\": \"WAGNER SUSAN\",\n
+        \   \"typeOfOwner\": \"director\",\n    \"acquisitionOrDisposition\": \"A\",\n
+        \   \"directOrIndirect\": null,\n    \"formType\": \"4\",\n    \"securitiesTransacted\":
+        2000,\n    \"price\": 122.9,\n    \"securityName\": \"Common Stock\",\n    \"url\":
+        \"https://www.sec.gov/Archives/edgar/data/320193/000089924315001800/0000899243-15-001800-index.htm\"\n
+        \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
       Access-Control-Allow-Methods:
-      - GET, POST, OPTIONS
+      - GET, POST, DELETE, OPTIONS
       Access-Control-Allow-Origin:
       - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
       Access-Control-Max-Age:
       - '3600'
       Connection:
       - keep-alive
-      Content-Encoding:
-      - gzip
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Tue, 23 Sep 2025 03:08:25 GMT
+      - Sun, 29 Nov 2026 09:38:06 GMT
       Etag:
       - W/"24e-Mor+agkJ3s63+PC2x3+NMIFde1Q"
       Server:
-      - nginx/1.18.0 (Ubuntu)
+      - nginx
       Transfer-Encoding:
       - chunked
       Vary:
       - Accept-Encoding
       X-Frame-Options:
       - SAMEORIGIN
-      X-Powered-By:
-      - Express
+      content-length:
+      - '590'
     status:
       code: 200
       message: OK
