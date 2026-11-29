@@ -1,0 +1,183 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/search-name?apikey=MOCK_API_KEY&limit=20&query=spy
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"SPYR\",\n    \"name\": \"SPYR, Inc.\",\n
+        \   \"currency\": \"USD\",\n    \"exchangeFullName\": \"Other OTC\",\n    \"exchange\":
+        \"OTC\"\n  },\n  {\n    \"symbol\": \"SGLRF\",\n    \"name\": \"Spyglass Resources
+        Corp.\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\": \"Other OTC\",\n
+        \   \"exchange\": \"OTC\"\n  },\n  {\n    \"symbol\": \"SPR.WA\",\n    \"name\":
+        \"Spyrosoft Sp\xF3lka Akcyjna\",\n    \"currency\": \"PLN\",\n    \"exchangeFullName\":
+        \"Warsaw Stock Exchange\",\n    \"exchange\": \"WSE\"\n  },\n  {\n    \"symbol\":
+        \"SYRE\",\n    \"name\": \"Spyre Therapeutics, Inc.\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"NASDAQ Capital Market\",\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"SGP\",\n    \"name\": \"SpyGlass
+        Pharma, Inc. Common Stock\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"NASDAQ Global Market\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\":
+        \"APYI\",\n    \"name\": \"Aspyra Inc.\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"Other OTC\",\n    \"exchange\": \"OTC\"\n  },\n  {\n    \"symbol\": \"DNUT\",\n
+        \   \"name\": \"Krispy Kreme, Inc.\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"NASDAQ Global Select\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\":
+        \"KKD\",\n    \"name\": \"Krispy Kreme Doughnuts Inc.\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"New York Stock Exchange\",\n    \"exchange\":
+        \"NYSE\"\n  },\n  {\n    \"symbol\": \"TSPY\",\n    \"name\": \"TappAlpha
+        SPY Growth & Daily Income ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"NASDAQ Global Select\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\":
+        \"DVSP\",\n    \"name\": \"WEBs ETF Trust -  WEBs SPY Defined Volatility ETF\",\n
+        \   \"currency\": \"USD\",\n    \"exchangeFullName\": \"NASDAQ\",\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"YSPY\",\n    \"name\": \"GraniteShares
+        YieldBOOST SPY ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"NASDAQ\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"TSYX\",\n
+        \   \"name\": \"ETF Opportunities Trust - TSPY Lift ETF\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"NASDAQ\",\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"symbol\": \"SPYQ\",\n    \"name\": \"Investment Managers
+        Series Trust II - Tradr 2X Long SPY Quarterly ETF\",\n    \"currency\": \"USD\",\n
+        \   \"exchangeFullName\": \"NASDAQ\",\n    \"exchange\": \"NASDAQ\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:14:47 GMT
+      Etag:
+      - W/"875-mYlMcrGnop/h5nX+37Z+3AsDrcc"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '2165'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/search-symbol?apikey=MOCK_API_KEY&limit=20&query=spy
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"SPY\",\n    \"name\": \"State Street SPDR
+        S&P 500 ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\": \"New
+        York Stock Exchange Arca\",\n    \"exchange\": \"AMEX\"\n  },\n  {\n    \"symbol\":
+        \"SPYB\",\n    \"name\": \"SPDR S&P 500 Buyback ETF\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"New York Stock Exchange Arca\",\n    \"exchange\":
+        \"AMEX\"\n  },\n  {\n    \"symbol\": \"SPYH\",\n    \"name\": \"NEOS S&P 500
+        Hedged Equity Income ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"Chicago Board Options Exchange\",\n    \"exchange\": \"CBOE\"\n  },\n  {\n
+        \   \"symbol\": \"SPYU\",\n    \"name\": \"MAX S&P 500 4X Leveraged ETN\",\n
+        \   \"currency\": \"USD\",\n    \"exchangeFullName\": \"New York Stock Exchange
+        Arca\",\n    \"exchange\": \"AMEX\"\n  },\n  {\n    \"symbol\": \"SPYR\",\n
+        \   \"name\": \"SPYR, Inc.\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"Other OTC\",\n    \"exchange\": \"OTC\"\n  },\n  {\n    \"symbol\": \"SPYM\",\n
+        \   \"name\": \"State Street SPDR Portfolio S&P 500 ETF\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"New York Stock Exchange Arca\",\n    \"exchange\":
+        \"AMEX\"\n  },\n  {\n    \"symbol\": \"SPYV\",\n    \"name\": \"State Street
+        SPDR Portfolio S&P 500 Value ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"New York Stock Exchange Arca\",\n    \"exchange\": \"AMEX\"\n  },\n  {\n
+        \   \"symbol\": \"SPYG\",\n    \"name\": \"State Street SPDR Portfolio S&P
+        500 Growth ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\": \"New
+        York Stock Exchange Arca\",\n    \"exchange\": \"AMEX\"\n  },\n  {\n    \"symbol\":
+        \"SPYX\",\n    \"name\": \"State Street SPDR S&P 500 Fossil Fuel Reserves
+        Free ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\": \"New York
+        Stock Exchange Arca\",\n    \"exchange\": \"AMEX\"\n  },\n  {\n    \"symbol\":
+        \"SPYQ\",\n    \"name\": \"Investment Managers Series Trust II - Tradr 2X
+        Long SPY Quarterly ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"NASDAQ\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"SPYI\",\n
+        \   \"name\": \"Neos S&P 500(R) High Income ETF\",\n    \"currency\": \"USD\",\n
+        \   \"exchangeFullName\": \"Chicago Board Options Exchange\",\n    \"exchange\":
+        \"CBOE\"\n  },\n  {\n    \"symbol\": \"SPYD\",\n    \"name\": \"State Street
+        SPDR Portfolio S&P 500 High Dividend ETF\",\n    \"currency\": \"USD\",\n
+        \   \"exchangeFullName\": \"New York Stock Exchange Arca\",\n    \"exchange\":
+        \"AMEX\"\n  },\n  {\n    \"symbol\": \"SPYT\",\n    \"name\": \"Defiance S&P
+        500 Target Income ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"New York Stock Exchange Arca\",\n    \"exchange\": \"AMEX\"\n  },\n  {\n
+        \   \"symbol\": \"SPYA\",\n    \"name\": \"Torray Equity Income Fund - Twin
+        Oak Endure ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\": \"Chicago
+        Board Options Exchange\",\n    \"exchange\": \"CBOE\"\n  },\n  {\n    \"symbol\":
+        \"SPYC\",\n    \"name\": \"Simplify US Equity PLUS Convexity ETF\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"New York Stock Exchange Arca\",\n    \"exchange\":
+        \"AMEX\"\n  },\n  {\n    \"symbol\": \"SPY.NZ\",\n    \"name\": \"Smartpay
+        Holdings Limited\",\n    \"currency\": \"NZD\",\n    \"exchangeFullName\":
+        \"New Zealand Exchange\",\n    \"exchange\": \"NZE\"\n  },\n  {\n    \"symbol\":
+        \"SPYE.L\",\n    \"name\": \"Leverage Shares - -1x PayPal\",\n    \"currency\":
+        \"EUR\",\n    \"exchangeFullName\": \"London Stock Exchange\",\n    \"exchange\":
+        \"LSE\"\n  },\n  {\n    \"symbol\": \"SPY4.L\",\n    \"name\": \"State Street
+        SPDR S&P 400 U.S. Mid Cap UCITS ETF (Acc)\",\n    \"currency\": \"USD\",\n
+        \   \"exchangeFullName\": \"London Stock Exchange\",\n    \"exchange\": \"LSE\"\n
+        \ },\n  {\n    \"symbol\": \"SPY3.L\",\n    \"name\": \"Leverage Shares -
+        3x US 500\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\": \"London
+        Stock Exchange\",\n    \"exchange\": \"LSE\"\n  },\n  {\n    \"symbol\": \"SPY5.L\",\n
+        \   \"name\": \"State Street SPDR S&P 500 UCITS ETF (Dist)\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"London Stock Exchange\",\n    \"exchange\":
+        \"LSE\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:14:47 GMT
+      Etag:
+      - W/"e5c-aem0m4wDwsOEHkWI3jS6tdYffWE"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '3676'
+    status:
+      code: 200
+      message: OK
+version: 1

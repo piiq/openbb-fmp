@@ -20,41 +20,17 @@ from openbb_fmp.utils.definitions import (
     IndustryChoices,
     Sectors,
 )
+from openbb_fmp.utils.parameters import parameter_options
 
 
 class FMPEquityScreenerQueryParams(EquityScreenerQueryParams):
     """FMP Equity Screener Query."""
 
     __json_schema_extra__ = {
-        "industry": {
-            "x-widget_config": {
-                "options": IndustryChoices,
-            },
-        },
-        "sector": {
-            "x-widget_config": {
-                "options": [
-                    {"label": sector.replace("_", " ").title(), "value": sector}
-                    for sector in Sectors.__args__
-                ],
-            },
-        },
-        "exchange": {
-            "x-widget_config": {
-                "options": [
-                    {"label": exchange.upper(), "value": exchange}
-                    for exchange in Exchanges.__args__
-                ],
-            },
-        },
-        "country": {
-            "x-widget_config": {
-                "options": [
-                    {"label": country.upper(), "value": country}
-                    for country in Countries.__args__
-                ],
-            },
-        },
+        "industry": parameter_options("screener_industries"),
+        "sector": parameter_options("screener_sectors"),
+        "exchange": parameter_options("screener_exchanges"),
+        "country": parameter_options("countries"),
     }
 
     __alias_dict__ = {

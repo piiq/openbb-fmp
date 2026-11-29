@@ -1,0 +1,861 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/index-list?apikey=MOCK_API_KEY
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"^TTIN\",\n    \"name\": \"S&P/TSX Capped
+        Industrials Index\",\n    \"exchange\": \"TSX\",\n    \"currency\": \"CAD\"\n
+        \ },\n  {\n    \"symbol\": \"^TSE50\",\n    \"name\": \"FTSE TWSE Taiwan 50
+        Index\",\n    \"exchange\": \"TAI\",\n    \"currency\": \"TWD\"\n  },\n  {\n
+        \   \"symbol\": \"DE000SLA30S3.SG\",\n    \"name\": \"Solactive Equal Weight
+        Canada Oil & Gas Index\",\n    \"exchange\": \"STU\",\n    \"currency\": \"EUR\"\n
+        \ },\n  {\n    \"symbol\": \"XIN9.FGI\",\n    \"name\": \"FTSE China A50 Index\",\n
+        \   \"exchange\": \"FGI\",\n    \"currency\": \"CNY\"\n  },\n  {\n    \"symbol\":
+        \"^NYA\",\n    \"name\": \"NYSE Composite\",\n    \"exchange\": \"NYSE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^XAX\",\n    \"name\":
+        \"NYSE American Composite Index\",\n    \"exchange\": \"NYSE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^NYITR\",\n    \"name\": \"NYSE International
+        100 Index\",\n    \"exchange\": \"NYSE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^DJU\",\n    \"name\": \"Dow Jones Utility Average\",\n
+        \   \"exchange\": \"NASDAQ\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^DJUSSC\",\n    \"name\": \"Dow Jones U.S. Semiconductors Index\",\n    \"exchange\":
+        \"NASDAQ\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^DJITR\",\n
+        \   \"name\": \"Dow Jones Industrial Average Total Return\",\n    \"exchange\":
+        \"NASDAQ\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^TTCD\",\n
+        \   \"name\": \"S&P/TSX Capped Consumer Discretionary Index\",\n    \"exchange\":
+        \"TSX\",\n    \"currency\": \"CAD\"\n  },\n  {\n    \"symbol\": \"^XCMP\",\n
+        \   \"name\": \"NASDAQ Composite Total Return\",\n    \"exchange\": \"NIM\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP500NR\",\n    \"name\":
+        \"S&P 500 (Net Total Return)\",\n    \"exchange\": \"SNP\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"SX7E.Z\",\n    \"name\": \"STOXX Banks
+        EUR Price Index\",\n    \"exchange\": \"SIX\",\n    \"currency\": \"EUR\"\n
+        \ },\n  {\n    \"symbol\": \"^IXIC\",\n    \"name\": \"NASDAQ Composite\",\n
+        \   \"exchange\": \"NASDAQ\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPXXAI\",\n    \"name\": \"S&P ex-AI Index\",\n    \"exchange\": \"SNP\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^AXSO\",\n    \"name\":
+        \"S&P/ASX SMALL ORDINARIES\",\n    \"exchange\": \"ASX\",\n    \"currency\":
+        \"AUD\"\n  },\n  {\n    \"symbol\": \"^AVFOCGRW\",\n    \"name\": \"Alpha
+        Vee Focused Growth Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SWANXT\",\n    \"name\": \"The ARGI
+        BlackSwan Core Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^BXD\",\n    \"name\": \"DJIA BUY WRITE INDEX\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPROME03\",\n    \"name\": \"Cboe S&P 500 Buffer Protect Month End Index
+        March Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPROME05\",\n    \"name\": \"Cboe S&P 500 Buffer
+        Protect Month End Index May Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPROME11\",\n    \"name\": \"Cboe S&P
+        500 Buffer Protect Month End Index November Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPROME10\",\n    \"name\":
+        \"Cboe S&P 500 Buffer Protect Month End Index October Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPROME09\",\n
+        \   \"name\": \"Cboe S&P 500 Buffer Protect Month End Index September Series\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^CLL1M\",\n    \"name\": \"Cboe S&P 500 Risk Managed Income Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^RXM\",\n
+        \   \"name\": \"CBOE S&P 500 Risk Reversal Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPOTVOL\",\n    \"name\":
+        \"CBOE S&P 500 Spot Volatility Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^BXMVM\",\n    \"name\": \"Cboe S&P
+        500 Volatility Managed BuyWrite Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^PUTVM\",\n    \"name\": \"Cboe S&P
+        500 Volatility Managed PutWrite Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^BXLFH\",\n    \"name\": \"Cboe S&P
+        Financials Select Sector Half BuyWrite Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^BXLVH\",\n    \"name\":
+        \"Cboe S&P Health Care Select Sector Half BuyWrite Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^BXLKH\",\n
+        \   \"name\": \"Cboe S&P Technology Select Sector Half BuyWrite Index\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRO04\",\n    \"name\": \"CBOE S&P 500 Buffer Protect Index April\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRO08\",\n    \"name\": \"CBOE S&P 500 Buffer Protect Index August\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRO\",\n    \"name\": \"CBOE S&P 500 Buffer Protect Index Balanc\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRO12\",\n    \"name\": \"CBOE S&P 500 Buffer Protect Index Decemb\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRO01\",\n    \"name\": \"CBOE S&P 500 Buffer Protect Index Januar\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRO07\",\n    \"name\": \"CBOE S&P 500 Buffer Protect Index July S\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRO06\",\n    \"name\": \"CBOE S&P 500 Buffer Protect Index June S\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRO03\",\n    \"name\": \"CBOE S&P 500 Buffer Protect Index March\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRO10\",\n    \"name\": \"CBOE S&P 500 Buffer Protect Index Octobe\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRO09\",\n    \"name\": \"CBOE S&P 500 Buffer Protect Index Septem\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPATI\",\n    \"name\": \"Cboe S&P 500 Dividend Aristocrats Target Income
+        Index Monthly Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^PUTY\",\n    \"name\": \"Cboe S&P 500 2% OTM
+        PutWrite Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^VIXMO\",\n    \"name\": \"The CBOE St and ard
+        Monthly Only Volatility\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^CALD\",\n    \"name\": \"Cboe Validus
+        S&P 500 Dynamic Call BuyWrite Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^AVGRNTSP\",\n    \"name\": \"Alpha
+        Vee Green Transportation\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^AVCHQYLD\",\n    \"name\": \"Alpha
+        Vee Quality Yield Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^AVT5ETTB\",\n    \"name\": \"Alpha
+        Vee Risk Managed Top 5 Se\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^AVRMENEQ\",\n    \"name\": \"Alpha
+        Vee Risk Managed Enhanced\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^BXM\",\n    \"name\": \"Buy write Monthly
+        Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^LOVOL\",\n    \"name\": \"CBOE Low Volatility Index\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^PUT\",\n    \"name\": \"CBOE S&P 500 PutWrite Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^BXESG\",\n
+        \   \"name\": \"Cboe S&P 500 ESG BuyWrite Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^VSTF\",\n    \"name\":
+        \"SPX Far Term VXST Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^LTV\",\n    \"name\": \"CBOE S&P 500
+        Left Tail Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^VSTN\",\n    \"name\": \"SPX Near Term VXST
+        Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^PUTR\",\n    \"name\": \"CBOE Russell 2000 PutWrite Index\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SP2BF10A\",\n    \"name\": \"Cboe S&P 500 10% Buffered 25 Apr Index Series\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SP0BF10U\",\n    \"name\": \"Cboe S&P 500 10% Buffered Zero Jun Index Series\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^BXMU\",\n    \"name\": \"Cboe S&P 500 BuyWrite UCITS Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^IDCTCRT\",\n
+        \   \"name\": \"ICE U.S. Treasury Core Bond Ind\",\n    \"exchange\": \"NYSE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^OMXS30\",\n    \"name\":
+        \"OMX Stockholm 30 Index\",\n    \"exchange\": \"STO\",\n    \"currency\":
+        \"SEK\"\n  },\n  {\n    \"symbol\": \"^SPCDNX\",\n    \"name\": \"S&P/TSX
+        Venture Composite Index\",\n    \"exchange\": \"TSX\",\n    \"currency\":
+        \"CAD\"\n  },\n  {\n    \"symbol\": \"TXGM.TS\",\n    \"name\": \"S&P/TSX
+        Global Mining Index\",\n    \"exchange\": \"TSX\",\n    \"currency\": \"CAD\"\n
+        \ },\n  {\n    \"symbol\": \"TXBA.TS\",\n    \"name\": \"S&P/TSX Composite
+        Index - Banks\",\n    \"exchange\": \"TSX\",\n    \"currency\": \"CAD\"\n
+        \ },\n  {\n    \"symbol\": \"^PWT\",\n    \"name\": \"CBOE S&P 500 PutWrite
+        TW Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"TX60.TS\",\n    \"name\": \"S&P/TSX 60 Index\",\n    \"exchange\":
+        \"TSX\",\n    \"currency\": \"CAD\"\n  },\n  {\n    \"symbol\": \"^W5000\",\n
+        \   \"name\": \"Wilshire 5000 Total Market Index\",\n    \"exchange\": \"NYSE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^TRCCRBTR\",\n    \"name\":
+        \"Thomson Reuters/CoreCommodity CRB Total Return Index\",\n    \"exchange\":
+        \"NYSE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^TECDAX\",\n
+        \   \"name\": \"TecDAX Total Revenue\",\n    \"exchange\": \"XETRA\",\n    \"currency\":
+        \"EUR\"\n  },\n  {\n    \"symbol\": \"^SMILE\",\n    \"name\": \"The CBOE
+        S&P 500 Smile Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^DWCF\",\n    \"name\": \"Dow Jones U.S. Total
+        Stock Market Index\",\n    \"exchange\": \"NASDAQ\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^DJT\",\n    \"name\": \"Dow Jones Transportation
+        Average\",\n    \"exchange\": \"NASDAQ\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^DJI\",\n    \"name\": \"Dow Jones Industrial Average\",\n
+        \   \"exchange\": \"NASDAQ\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^GSPTSE\",\n    \"name\": \"S&P/TSX Composite Index\",\n    \"exchange\":
+        \"TSX\",\n    \"currency\": \"CAD\"\n  },\n  {\n    \"symbol\": \"^DSPX\",\n
+        \   \"name\": \"Cboe SP500 Dispersion Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^VIXEQ\",\n    \"name\":
+        \"Cboe S&P 500 Constituent Volatility Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPAI\",\n    \"name\":
+        \"CBOE S&P 500 Dividend Aristocrat Target\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^STOXX\",\n    \"name\":
+        \"STOXX Europe 600\",\n    \"exchange\": \"SIX\",\n    \"currency\": \"EUR\"\n
+        \ },\n  {\n    \"symbol\": \"^SPDVDCC\",\n    \"name\": \"Cboe S&P 500 Dynamic
+        Volatility Daily Covered Call Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^STI\",\n    \"name\": \"STI Index\",\n
+        \   \"exchange\": \"SES\",\n    \"currency\": \"SGD\"\n  },\n  {\n    \"symbol\":
+        \"^FVX\",\n    \"name\": \"Treasury Yield 5 Years Index\",\n    \"exchange\":
+        \"ICEF\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^TYX\",\n
+        \   \"name\": \"Treasury Yield 30 Years Index\",\n    \"exchange\": \"ICEF\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^TNX\",\n    \"name\":
+        \"Treasury Yield 10 Years Index\",\n    \"exchange\": \"ICEF\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"DX-Y.NYB\",\n    \"name\": \"US Dollar
+        Index\",\n    \"exchange\": \"ICEF\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^BXVBW\",\n    \"name\": \"Cboe S&P 500 Enhanced 1% OTM
+        BuyWrite Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPEN07\",\n    \"name\": \"CBOE S&P 500 Enhanced
+        Growth Index July\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPEN06\",\n    \"name\": \"CBOE S&P 500 Enhanced
+        Growth Index June\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPEN03\",\n    \"name\": \"CBOE S&P 500 Enhanced
+        Growth Index March\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPEN05\",\n    \"name\": \"CBOE S&P 500 Enhanced
+        Growth Index May S\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPEN11\",\n    \"name\": \"CBOE S&P 500 Enhanced
+        Growth Index Novem\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPEN10\",\n    \"name\": \"CBOE S&P 500 Enhanced
+        Growth Index Octob\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPEN09\",\n    \"name\": \"CBOE S&P 500 Enhanced
+        Growth Index Septe\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPENME\",\n    \"name\": \"Cboe S&P 500 Enhanced
+        Growth Balanced Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME04\",\n    \"name\": \"Cboe S&P
+        500 Enhanced Growth Index April Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME08\",\n    \"name\": \"Cboe S&P
+        500 Enhanced Growth Index August Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME12\",\n    \"name\":
+        \"Cboe S&P 500 Enhanced Growth Index December Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME02\",\n
+        \   \"name\": \"Cboe S&P 500 Enhanced Growth Index February Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME01\",\n
+        \   \"name\": \"Cboe S&P 500 Enhanced Growth Index January Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME07\",\n
+        \   \"name\": \"Cboe S&P 500 Enhanced Growth Index July Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME06\",\n
+        \   \"name\": \"Cboe S&P 500 Enhanced Growth Index June Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME03\",\n
+        \   \"name\": \"Cboe S&P 500 Enhanced Growth Index March Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRF03\",\n
+        \   \"name\": \"Cboe S&P 500 15% Buffer Protect Index March Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRF05\",\n
+        \   \"name\": \"Cboe S&P 500 15% Buffer Protect Index May Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRF11\",\n
+        \   \"name\": \"Cboe S&P 500 15% Buffer Protect Index November Series\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRF10\",\n    \"name\": \"Cboe S&P 500 15% Buffer Protect Index October
+        Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^SPRF09\",\n    \"name\": \"Cboe S&P 500 15% Buffer
+        Protect Index September Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI09\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Sep IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBFA\",\n    \"name\": \"Cboe S&P
+        500 15% WHT Annual 15% Buffer Protect Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBSA\",\n    \"name\":
+        \"Cboe S&P 500 15% WHT Annual 30% (-5% to -35%) Buffer Protect Index\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPBFQ\",\n    \"name\": \"Cboe S&P 500 15% WHT Quarterly 5% Buffer Protect
+        Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^SPBNQ\",\n    \"name\": \"Cboe S&P 500 15% WHT Quarterly
+        9% (-3% to -12%) Buffer Protect Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^BXY\",\n    \"name\": \"CBOE S&P500
+        Buy Write 2% OTM Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRS04\",\n    \"name\": \"Cboe S&P
+        500 30% (-5% to -35%) Buffer Protect Index April Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRS01\",\n
+        \   \"name\": \"Cboe S&P 500 30% (-5% to -35%) Buffer Protect Index January
+        Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^NQDMXJP\",\n    \"name\": \"NASDAQ DM Ex Japan Index\",\n
+        \   \"exchange\": \"NIM\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"WIG.WA\",\n    \"name\": \"WIG Index\",\n    \"exchange\": \"WSE\",\n    \"currency\":
+        \"PLN\"\n  },\n  {\n    \"symbol\": \"^TWII\",\n    \"name\": \"TSEC Weighted
+        Index\",\n    \"exchange\": \"TAI\",\n    \"currency\": \"TWD\"\n  },\n  {\n
+        \   \"symbol\": \"^JN0U.JO\",\n    \"name\": \"Top 40 USD Net TRI Index\",\n
+        \   \"exchange\": \"JNB\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^TASI.SR\",\n    \"name\": \"Tadawul All Shares Index\",\n    \"exchange\":
+        \"SAU\",\n    \"currency\": \"SAR\"\n  },\n  {\n    \"symbol\": \"^TA125.TA\",\n
+        \   \"name\": \"TA 125 Index\",\n    \"exchange\": \"TLV\",\n    \"currency\":
+        \"ILS\"\n  },\n  {\n    \"symbol\": \"000001.SS\",\n    \"name\": \"SSE Composite
+        Index\",\n    \"exchange\": \"SHH\",\n    \"currency\": \"CNY\"\n  },\n  {\n
+        \   \"symbol\": \"^MID\",\n    \"name\": \"S&P Mid-Cap 400 Index\",\n    \"exchange\":
+        \"NYSE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPX\",\n
+        \   \"name\": \"S&P 500 Index\",\n    \"exchange\": \"SNP\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^VIFMO\",\n    \"name\": \"The CBOE
+        Far-Term VIXMO Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^AXJO\",\n    \"name\": \"S&P/ASX 200\",\n    \"exchange\":
+        \"ASX\",\n    \"currency\": \"AUD\"\n  },\n  {\n    \"symbol\": \"^BSESN\",\n
+        \   \"name\": \"S&P BSE Sensex\",\n    \"exchange\": \"BSE\",\n    \"currency\":
+        \"INR\"\n  },\n  {\n    \"symbol\": \"^SPEUBDP\",\n    \"name\": \"S&P Euro
+        Bund Futures Excess Return Index\",\n    \"exchange\": \"SNP\",\n    \"currency\":
+        \"EUR\"\n  },\n  {\n    \"symbol\": \"^SPSIBI\",\n    \"name\": \"S&P Biotechnology
+        Select Industry Index\",\n    \"exchange\": \"SNP\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"SX8P.Z\",\n    \"name\": \"STOXX Europe 600 Technology
+        Index\",\n    \"exchange\": \"SIX\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^NQDEMC\",\n    \"name\": \"NASDAQ Germany Mid Cap Index\",\n
+        \   \"exchange\": \"NASDAQ\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^VINMO\",\n    \"name\": \"The CBOE Near-Term VIXMO Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^VXTH\",\n
+        \   \"name\": \"CBOE VIX Tail Hedge Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBUF10N\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered Nov Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBUF10O\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered Oct Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBUF10S\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered Sep Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP0BF10L\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered Zero Jul Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^VIX9D\",\n    \"name\":
+        \"CBOE S&P 500 9-Day Volatility Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPROME04\",\n    \"name\": \"Cboe S&P
+        500 Buffer Protect Month End Index April Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^OEX\",\n    \"name\":
+        \"S&P 100 Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^RMCCTR\",\n    \"name\": \"Russell Midcap Total
+        Return\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^RUATR\",\n    \"name\": \"Russell 3000 Total Return\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SOX\",\n    \"name\": \"PHLX Semiconductor\",\n    \"exchange\": \"NIM\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"WIG20.WA\",\n    \"name\":
+        \"WIG20 Index\",\n    \"exchange\": \"WSE\",\n    \"currency\": \"PLN\"\n
+        \ },\n  {\n    \"symbol\": \"^RUA\",\n    \"name\": \"Russell 3000\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^RUTTR\",\n
+        \   \"name\": \"Russell 2000 Total Return\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^RUT\",\n    \"name\":
+        \"Russell 2000\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^RUITR\",\n    \"name\": \"Russell 1000 Total
+        Return\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^RUI\",\n    \"name\": \"Russell 1000\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPESG\",\n
+        \   \"name\": \"S&P 500 ESG Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^XEO\",\n    \"name\": \"S&P 100 Index
+        (European Style)\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^NZ50\",\n    \"name\": \"S&P/NZX 50 Index\",\n
+        \   \"exchange\": \"NZE\",\n    \"currency\": \"NZD\"\n  },\n  {\n    \"symbol\":
+        \"^SPGSCI\",\n    \"name\": \"S&P GSCI Index\",\n    \"exchange\": \"SNP\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPGNRUP\",\n    \"name\":
+        \"S&P Global Natural Resources Index\",\n    \"exchange\": \"SNP\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPXEW\",\n    \"name\": \"S&P Equal
+        Weight Index\",\n    \"exchange\": \"NYSE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^BKX\",\n    \"name\": \"KBW Nasdaq Bank Index\",\n
+        \   \"exchange\": \"NIM\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^AFLI\",\n    \"name\": \"S&P/ASX 50\",\n    \"exchange\": \"ASX\",\n    \"currency\":
+        \"AUD\"\n  },\n  {\n    \"symbol\": \"^AXUJ\",\n    \"name\": \"S&P/ASX 200
+        Utilities\",\n    \"exchange\": \"ASX\",\n    \"currency\": \"AUD\"\n  },\n
+        \ {\n    \"symbol\": \"^AXNT\",\n    \"name\": \"S&P/ASX 200 Net Total Return\",\n
+        \   \"exchange\": \"ASX\",\n    \"currency\": \"AUD\"\n  },\n  {\n    \"symbol\":
+        \"^AXMJ\",\n    \"name\": \"S&P/ASX 200 Materials\",\n    \"exchange\": \"ASX\",\n
+        \   \"currency\": \"AUD\"\n  },\n  {\n    \"symbol\": \"^AXIJ\",\n    \"name\":
+        \"S&P/ASX 200 Info Tech\",\n    \"exchange\": \"ASX\",\n    \"currency\":
+        \"AUD\"\n  },\n  {\n    \"symbol\": \"^AXNJ\",\n    \"name\": \"S&P/ASX 200
+        Industrials\",\n    \"exchange\": \"ASX\",\n    \"currency\": \"AUD\"\n  },\n
+        \ {\n    \"symbol\": \"^AXHJ\",\n    \"name\": \"S&P/ASX 200 Health Care\",\n
+        \   \"exchange\": \"ASX\",\n    \"currency\": \"AUD\"\n  },\n  {\n    \"symbol\":
+        \"^AXFJ\",\n    \"name\": \"S&P/ASX 200 Financials\",\n    \"exchange\": \"ASX\",\n
+        \   \"currency\": \"AUD\"\n  },\n  {\n    \"symbol\": \"^AXEJ\",\n    \"name\":
+        \"S&P/ASX 200 Energy\",\n    \"exchange\": \"ASX\",\n    \"currency\": \"AUD\"\n
+        \ },\n  {\n    \"symbol\": \"^AXSJ\",\n    \"name\": \"S&P/ASX 200 Consumer
+        Staples\",\n    \"exchange\": \"ASX\",\n    \"currency\": \"AUD\"\n  },\n
+        \ {\n    \"symbol\": \"^AXDJ\",\n    \"name\": \"S&P/ASX 200 Consumer Discretionary\",\n
+        \   \"exchange\": \"ASX\",\n    \"currency\": \"AUD\"\n  },\n  {\n    \"symbol\":
+        \"^AXTJ\",\n    \"name\": \"S&P/ASX 200 Communication\",\n    \"exchange\":
+        \"ASX\",\n    \"currency\": \"AUD\"\n  },\n  {\n    \"symbol\": \"^SP500-55\",\n
+        \   \"name\": \"S&P 500 Utilities (Sector)\",\n    \"exchange\": \"SNP\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP500TR\",\n    \"name\":
+        \"S&P 500 Total Return\",\n    \"exchange\": \"SNP\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SP500-60\",\n    \"name\": \"S&P 500 Real Estate
+        (Sector)\",\n    \"exchange\": \"SNP\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^RLV\",\n    \"name\": \"Russell 1000 Value\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP500-15\",\n
+        \   \"name\": \"S&P 500 Materials (Sector)\",\n    \"exchange\": \"SNP\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP500-45\",\n    \"name\":
+        \"S&P 500 Information Technology (Sector)\",\n    \"exchange\": \"SNP\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP500-20\",\n    \"name\":
+        \"S&P 500 Industrials (Sector)\",\n    \"exchange\": \"SNP\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP500-35\",\n    \"name\": \"S&P 500
+        Health Care (Sector)\",\n    \"exchange\": \"SNP\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^GSPE\",\n    \"name\": \"S&P 500 Energy (Sector)\",\n
+        \   \"exchange\": \"SNP\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^RLG\",\n    \"name\": \"Russell 1000 Growth\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP2BF10J\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered 25 Jan Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP2BF10L\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered 25 Jul Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP2BF10U\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered 25 Jun Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^CLL3M\",\n    \"name\":
+        \"Cboe S&P 500 3 Month Collar 95 110 Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP2BF10M\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered 25 Mar Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP500-40\",\n    \"name\":
+        \"S&P 500 Financials (Sector)\",\n    \"exchange\": \"SNP\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPXESUP\",\n    \"name\": \"S&P 500
+        ESG Index (USD)\",\n    \"exchange\": \"SNP\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPROME08\",\n    \"name\": \"Cboe S&P 500 Buffer
+        Protect Month End Index August Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP500-30\",\n    \"name\": \"S&P 500
+        Consumer Staples (Sector)\",\n    \"exchange\": \"SNP\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP500-25\",\n    \"name\": \"S&P 500
+        Consumer Discretionary (Sector)\",\n    \"exchange\": \"SNP\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP500-50\",\n    \"name\": \"S&P 500
+        Communication Services \",\n    \"exchange\": \"SNP\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^GSPC\",\n    \"name\": \"S&P 500\",\n
+        \   \"exchange\": \"SNP\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SP2BF10Y\",\n    \"name\": \"Cboe S&P 500 10% Buffered 25 May Index Series\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^VVIX\",\n    \"name\": \"CBOE VIX Volatility Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^OOI\",\n
+        \   \"name\": \"S&P 100 Global Index\",\n    \"exchange\": \"NYSE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SET.BK\",\n    \"name\": \"SET Index\",\n
+        \   \"exchange\": \"SET\",\n    \"currency\": \"THB\"\n  },\n  {\n    \"symbol\":
+        \"^RVX\",\n    \"name\": \"CBOE Russell 2000 Volatility Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^VXN\",\n
+        \   \"name\": \"CBOE NASDAQ 100 Volatility\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^GVZ\",\n    \"name\":
+        \"CBOE Gold Volatitity Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^OVX\",\n    \"name\": \"CBOE Crude
+        Oil Volatility Index \",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^VXSLV\",\n    \"name\": \"CBOE Silver ETF Volatility
+        Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^VIX6M\",\n    \"name\": \"CBOE S&P 500 6 Month Volatility\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^VIX3M\",\n    \"name\": \"CBOE S&P 500 3 Month Volatility\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^VWB\",\n
+        \   \"name\": \"CBOE Market Volatility SPX Bid \",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^COR3M\",\n    \"name\":
+        \"CBOE Implied Correlation Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^NOMUC.SR\",\n    \"name\": \"Parallel
+        Market Capped Index\",\n    \"exchange\": \"SAU\",\n    \"currency\": \"SAR\"\n
+        \ },\n  {\n    \"symbol\": \"^OSEAX\",\n    \"name\": \"Oslo Bors All-Share
+        Index\",\n    \"exchange\": \"OSL\",\n    \"currency\": \"NOK\"\n  },\n  {\n
+        \   \"symbol\": \"^OMXHGI\",\n    \"name\": \"OMX Helsinki_GI\",\n    \"exchange\":
+        \"STO\",\n    \"currency\": \"EUR\"\n  },\n  {\n    \"symbol\": \"^OMXH25\",\n
+        \   \"name\": \"OMX Helsinki 25\",\n    \"exchange\": \"STO\",\n    \"currency\":
+        \"EUR\"\n  },\n  {\n    \"symbol\": \"^OMXC20\",\n    \"name\": \"OMX Copenhagen
+        20\",\n    \"exchange\": \"STO\",\n    \"currency\": \"DKK\"\n  },\n  {\n
+        \   \"symbol\": \"^DJUSPM\",\n    \"name\": \"Dow Jones U.S. Gold Mining Index\",\n
+        \   \"exchange\": \"DJI\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"NMX601010.FGI\",\n    \"name\": \"FTSE 350 Oil. Gas and Coal Index\",\n
+        \   \"exchange\": \"FGI\",\n    \"currency\": \"GBP\"\n  },\n  {\n    \"symbol\":
+        \"^ICEBIO\",\n    \"name\": \"NYSE Biotechnology Index\",\n    \"exchange\":
+        \"NYSE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SDAXI\",\n
+        \   \"name\": \"SDAX Performance Index\",\n    \"exchange\": \"XETRA\",\n
+        \   \"currency\": \"EUR\"\n  },\n  {\n    \"symbol\": \"^N300\",\n    \"name\":
+        \"Nikkei 300\",\n    \"exchange\": \"OSA\",\n    \"currency\": \"JPY\"\n  },\n
+        \ {\n    \"symbol\": \"^N225\",\n    \"name\": \"Nikkei 225\",\n    \"exchange\":
+        \"OSA\",\n    \"currency\": \"JPY\"\n  },\n  {\n    \"symbol\": \"^MDAXI\",\n
+        \   \"name\": \"MDAX Performance Index\",\n    \"exchange\": \"XETRA\",\n
+        \   \"currency\": \"EUR\"\n  },\n  {\n    \"symbol\": \"MSCIWORLD\",\n    \"name\":
+        \"MSCI World Index\",\n    \"exchange\": \"MSC\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^RMZ\",\n    \"name\": \"MSCI US REIT Index\",\n
+        \   \"exchange\": \"NYSE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^105834-USD-STRD\",\n    \"name\": \"MSCI EAFE Value\",\n    \"exchange\":
+        \"MSC\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^105833-USD-STRD\",\n
+        \   \"name\": \"MSCI EAFE Growth\",\n    \"exchange\": \"MSC\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^MERV\",\n    \"name\": \"S&P Merval\",\n
+        \   \"exchange\": \"BUE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^KS11\",\n    \"name\": \"KOSPI Composite Index\",\n    \"exchange\": \"KSC\",\n
+        \   \"currency\": \"KRW\"\n  },\n  {\n    \"symbol\": \"KOSPI200.KS\",\n    \"name\":
+        \"KOSPI 200 Index\",\n    \"exchange\": \"KSC\",\n    \"currency\": \"KRW\"\n
+        \ },\n  {\n    \"symbol\": \"^JKSE\",\n    \"name\": \"Jakarta Composite Index\",\n
+        \   \"exchange\": \"JKT\",\n    \"currency\": \"IDR\"\n  },\n  {\n    \"symbol\":
+        \"^MXX\",\n    \"name\": \"IPC MEXICO\",\n    \"exchange\": \"MEX\",\n    \"currency\":
+        \"MXN\"\n  },\n  {\n    \"symbol\": \"IDX30.JK\",\n    \"name\": \"IDX30\",\n
+        \   \"exchange\": \"JKT\",\n    \"currency\": \"IDR\"\n  },\n  {\n    \"symbol\":
+        \"^MOVE\",\n    \"name\": \"ICE BofAML MOVE Index\",\n    \"exchange\": \"NYSE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^BVSP\",\n    \"name\":
+        \"IBOVESPA\",\n    \"exchange\": \"SAO\",\n    \"currency\": \"BRL\"\n  },\n
+        \ {\n    \"symbol\": \"FTSEMIB.MI\",\n    \"name\": \"FTSE MIB Index\",\n
+        \   \"exchange\": \"MIL\",\n    \"currency\": \"EUR\"\n  },\n  {\n    \"symbol\":
+        \"^J20X.JO\",\n    \"name\": \"FTSE/JSE Top 40 Expiry Index\",\n    \"exchange\":
+        \"JNB\",\n    \"currency\": \"ZAR\"\n  },\n  {\n    \"symbol\": \"ITLMS.MI\",\n
+        \   \"name\": \"FTSE Italia All-Share Index\",\n    \"exchange\": \"MIL\",\n
+        \   \"currency\": \"EUR\"\n  },\n  {\n    \"symbol\": \"^KLSE\",\n    \"name\":
+        \"FTSE Bursa Malaysia KLCI\",\n    \"exchange\": \"KLS\",\n    \"currency\":
+        \"MYR\"\n  },\n  {\n    \"symbol\": \"^NMX0530\",\n    \"name\": \"FTSE 350
+        Index - Oil & Gas Prod\",\n    \"exchange\": \"FGI\",\n    \"currency\": \"GBP\"\n
+        \ },\n  {\n    \"symbol\": \"^FTLC\",\n    \"name\": \"FTSE 350\",\n    \"exchange\":
+        \"FGI\",\n    \"currency\": \"GBP\"\n  },\n  {\n    \"symbol\": \"^FTMC\",\n
+        \   \"name\": \"FTSE 250\",\n    \"exchange\": \"FGI\",\n    \"currency\":
+        \"GBP\"\n  },\n  {\n    \"symbol\": \"^FTSE\",\n    \"name\": \"FTSE 100\",\n
+        \   \"exchange\": \"FGI\",\n    \"currency\": \"GBP\"\n  },\n  {\n    \"symbol\":
+        \"OSXJ.DE\",\n    \"name\": \"Ossiam Japan ESG Low Carbon Minimum Variance
+        UCITS ETF 1C (EUR)\",\n    \"exchange\": \"XETRA\",\n    \"currency\": \"EUR\"\n
+        \ },\n  {\n    \"symbol\": \"^NSEBANK\",\n    \"name\": \"Nifty Bank Index\",\n
+        \   \"exchange\": \"NSE\",\n    \"currency\": \"INR\"\n  },\n  {\n    \"symbol\":
+        \"^DJSH\",\n    \"name\": \"Dow Jones Shanghai Index\",\n    \"exchange\":
+        \"SZSE\",\n    \"currency\": \"CNY\"\n  },\n  {\n    \"symbol\": \"RTSI.ME\",\n
+        \   \"name\": \"RTS Index\",\n    \"exchange\": \"MCX\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^N100\",\n    \"name\": \"Euronext 100\",\n
+        \   \"exchange\": \"EURONEXT\",\n    \"currency\": \"EUR\"\n  },\n  {\n    \"symbol\":
+        \"^SSMI\",\n    \"name\": \"SMI PR\",\n    \"exchange\": \"SIX\",\n    \"currency\":
+        \"CHF\"\n  },\n  {\n    \"symbol\": \"^XLHK\",\n    \"name\": \"Dow Jones
+        Hong Kong Titans 30 Index\",\n    \"exchange\": \"DJI\",\n    \"currency\":
+        \"HKD\"\n  },\n  {\n    \"symbol\": \"^PSE\",\n    \"name\": \"NYSE Arca Tech
+        100 Index\",\n    \"exchange\": \"NYSE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^W1DOW\",\n    \"name\": \"Dow Jones Global Index\",\n
+        \   \"exchange\": \"DJI\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^W2DOW\",\n    \"name\": \"Dow Jones Global ex-U.S. Index\",\n    \"exchange\":
+        \"DJI\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^DJBTR\",\n
+        \   \"name\": \"Dow Jones Brookfield Toll Roads\",\n    \"exchange\": \"DJI\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^IBEX\",\n    \"name\":
+        \"IBEX 35\",\n    \"exchange\": \"BME\",\n    \"currency\": \"EUR\"\n  },\n
+        \ {\n    \"symbol\": \"^HSI\",\n    \"name\": \"Hang Seng Index\",\n    \"exchange\":
+        \"HKSE\",\n    \"currency\": \"HKD\"\n  },\n  {\n    \"symbol\": \"^HSCE\",\n
+        \   \"name\": \"Hang Seng China Enterprises Index\",\n    \"exchange\": \"HKSE\",\n
+        \   \"currency\": \"HKD\"\n  },\n  {\n    \"symbol\": \"^CASE30\",\n    \"name\":
+        \"EGX 30 Price Return Index\",\n    \"exchange\": \"EGX\",\n    \"currency\":
+        \"EGP\"\n  },\n  {\n    \"symbol\": \"^NSEI\",\n    \"name\": \"NIFTY 50\",\n
+        \   \"exchange\": \"NSE\",\n    \"currency\": \"INR\"\n  },\n  {\n    \"symbol\":
+        \"^STOXX50E\",\n    \"name\": \"Euro STOXX 50\",\n    \"exchange\": \"SIX\",\n
+        \   \"currency\": \"EUR\"\n  },\n  {\n    \"symbol\": \"^VIX1D\",\n    \"name\":
+        \"CBOE 1-Day Volatility Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^DJX\",\n    \"name\": \"1/100 Dow Jones
+        Industrial Average\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"IMOEX.ME\",\n    \"name\": \"MOEX Russia Index\",\n
+        \   \"exchange\": \"MCX\",\n    \"currency\": \"RUB\"\n  },\n  {\n    \"symbol\":
+        \"^TRAN\",\n    \"name\": \"NASDAQ Transportation\",\n    \"exchange\": \"NASDAQ\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^NBI\",\n    \"name\":
+        \"NASDAQ Biotechnology\",\n    \"exchange\": \"NASDAQ\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^XNDX\",\n    \"name\": \"NASDAQ 100
+        Total Return Index\",\n    \"exchange\": \"NASDAQ\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^NDX\",\n    \"name\": \"NASDAQ 100\",\n    \"exchange\":
+        \"NASDAQ\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^DJBPR\",\n
+        \   \"name\": \"Dow Jones Brookfield Ports Infrastructure\",\n    \"exchange\":
+        \"DJI\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^DJBGIE\",\n
+        \   \"name\": \"Dow Jones Brookfield Global Infrastructure\",\n    \"exchange\":
+        \"DJI\",\n    \"currency\": \"EUR\"\n  },\n  {\n    \"symbol\": \"^DJBGIPUP\",\n
+        \   \"name\": \"Dow Jones Brookfield Global Infrastructure Plus\",\n    \"exchange\":
+        \"DJI\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^DJBAR\",\n
+        \   \"name\": \"Dow Jones Brookfield Airports Infrastructure\",\n    \"exchange\":
+        \"DJI\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"399967.SZ\",\n
+        \   \"name\": \"CSI National Defense\",\n    \"exchange\": \"SHZ\",\n    \"currency\":
+        \"CNY\"\n  },\n  {\n    \"symbol\": \"^SPROME\",\n    \"name\": \"Cboe S&P
+        500 Buffer Protect Index Balanced Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^BUK100P\",\n    \"name\":
+        \"CBOE UK 100 Price Return\",\n    \"exchange\": \"STU\",\n    \"currency\":
+        \"GBP\"\n  },\n  {\n    \"symbol\": \"^VIX\",\n    \"name\": \"CBOE Volatility
+        Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^VXTLT\",\n    \"name\": \"CBOE 20+ Year Treasury Bond ETF
+        Volatility Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^DXL\",\n    \"name\": \"Cboe Jumbo DJX Index\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SP2BF10S\",\n    \"name\": \"Cboe S&P 500 10% Buffered 25 Sep Index Series\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^VIN\",\n    \"name\": \"CBOE Near-term VIX Index\",\n    \"exchange\":
+        \"CXI\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10A\",\n
+        \   \"name\": \"Cboe S&P 500 10% Buffered 75 Apr Index Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10G\",\n
+        \   \"name\": \"Cboe S&P 500 10% Buffered 75 Aug Index Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10D\",\n
+        \   \"name\": \"Cboe S&P 500 10% Buffered 75 Dec Index Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10F\",\n
+        \   \"name\": \"Cboe S&P 500 10% Buffered 75 Feb Index Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^VIF\",\n
+        \   \"name\": \"CBOE Far Term VIX Index\",\n    \"exchange\": \"CXI\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10J\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered 75 Jan Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10L\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered 75 Jul Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10U\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered 75 Jun Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"XTUMY.IS\",\n    \"name\": \"BIST TUM-100\",\n
+        \   \"exchange\": \"IST\",\n    \"currency\": \"TRY\"\n  },\n  {\n    \"symbol\":
+        \"XU050.IS\",\n    \"name\": \"BIST 50\",\n    \"exchange\": \"IST\",\n    \"currency\":
+        \"TRY\"\n  },\n  {\n    \"symbol\": \"XYUZO.IS\",\n    \"name\": \"BIST 100-30\",\n
+        \   \"exchange\": \"IST\",\n    \"currency\": \"TRY\"\n  },\n  {\n    \"symbol\":
+        \"^BFX\",\n    \"name\": \"BEL 20\",\n    \"exchange\": \"BRU\",\n    \"currency\":
+        \"EUR\"\n  },\n  {\n    \"symbol\": \"^ATX\",\n    \"name\": \"Austrian Traded
+        Index in EUR\",\n    \"exchange\": \"VIE\",\n    \"currency\": \"EUR\"\n  },\n
+        \ {\n    \"symbol\": \"^AEX\",\n    \"name\": \"AEX Index\",\n    \"exchange\":
+        \"AMS\",\n    \"currency\": \"EUR\"\n  },\n  {\n    \"symbol\": \"^SP7BF10M\",\n
+        \   \"name\": \"Cboe S&P 500 10% Buffered 75 Mar Index Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^AMZ\",\n
+        \   \"name\": \"Alerian MLP Index\",\n    \"exchange\": \"NYSE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"XU100.IS\",\n    \"name\": \"BIST 100\",\n
+        \   \"exchange\": \"IST\",\n    \"currency\": \"TRY\"\n  },\n  {\n    \"symbol\":
+        \"^AORD\",\n    \"name\": \"All Ordinaries\",\n    \"exchange\": \"ASX\",\n
+        \   \"currency\": \"AUD\"\n  },\n  {\n    \"symbol\": \"512.HK\",\n    \"name\":
+        \"CES China HK Mainland Index\",\n    \"exchange\": \"HKSE\",\n    \"currency\":
+        \"HKD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10N\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered 75 Nov Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^VWA\",\n    \"name\": \"CBOE Market
+        Volatility SPX Offer Price Index\",\n    \"exchange\": \"CXI\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10S\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered 75 Sep Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^GDAXI\",\n    \"name\": \"DAX Performance
+        Index\",\n    \"exchange\": \"XETRA\",\n    \"currency\": \"EUR\"\n  },\n
+        \ {\n    \"symbol\": \"XULAS.IS\",\n    \"name\": \"BIST Ulastirma\",\n    \"exchange\":
+        \"IST\",\n    \"currency\": \"TRY\"\n  },\n  {\n    \"symbol\": \"XTRZM.IS\",\n
+        \   \"name\": \"BIST Turizm\",\n    \"exchange\": \"IST\",\n    \"currency\":
+        \"TRY\"\n  },\n  {\n    \"symbol\": \"XTCRT.IS\",\n    \"name\": \"BIST Ticaret\",\n
+        \   \"exchange\": \"IST\",\n    \"currency\": \"TRY\"\n  },\n  {\n    \"symbol\":
+        \"XMANA.IS\",\n    \"name\": \"BIST Metal Ana\",\n    \"exchange\": \"IST\",\n
+        \   \"currency\": \"TRY\"\n  },\n  {\n    \"symbol\": \"XMADN.IS\",\n    \"name\":
+        \"BIST Madencilik\",\n    \"exchange\": \"IST\",\n    \"currency\": \"TRY\"\n
+        \ },\n  {\n    \"symbol\": \"XKMYA.IS\",\n    \"name\": \"BIST Kimya Petrol
+        Plastik\",\n    \"exchange\": \"IST\",\n    \"currency\": \"TRY\"\n  },\n
+        \ {\n    \"symbol\": \"XINSA.IS\",\n    \"name\": \"BIST Insaat\",\n    \"exchange\":
+        \"IST\",\n    \"currency\": \"TRY\"\n  },\n  {\n    \"symbol\": \"XUHIZ.IS\",\n
+        \   \"name\": \"BIST Hizmetler\",\n    \"exchange\": \"IST\",\n    \"currency\":
+        \"TRY\"\n  },\n  {\n    \"symbol\": \"XGIDA.IS\",\n    \"name\": \"BIST Gida
+        Icecek\",\n    \"exchange\": \"IST\",\n    \"currency\": \"TRY\"\n  },\n  {\n
+        \   \"symbol\": \"XFINK.IS\",\n    \"name\": \"BIST Fin Kir Faktoring\",\n
+        \   \"exchange\": \"IST\",\n    \"currency\": \"TRY\"\n  },\n  {\n    \"symbol\":
+        \"XBANK.IS\",\n    \"name\": \"BIST Banka\",\n    \"exchange\": \"IST\",\n
+        \   \"currency\": \"TRY\"\n  },\n  {\n    \"symbol\": \"^FCHI\",\n    \"name\":
+        \"CAC 40\",\n    \"exchange\": \"EURONEXT\",\n    \"currency\": \"EUR\"\n
+        \ },\n  {\n    \"symbol\": \"^SPBUF10A\",\n    \"name\": \"Cboe S&P 500 10%
+        Buffered Apr Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^EMCLOUD\",\n    \"name\": \"BVP Nasdaq
+        Emerging Cloud Index\",\n    \"exchange\": \"NASDAQ\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^IRX\",\n    \"name\": \"13 Week Treasury
+        Bill Index\",\n    \"exchange\": \"ICEF\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^SPBUF10G\",\n    \"name\": \"Cboe S&P 500 10% Buffered
+        Aug Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPBUF10D\",\n    \"name\": \"Cboe S&P 500 10%
+        Buffered Dec Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBUF10F\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Feb Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBUF10J\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Jan Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBUF10L\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Jul Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBUF10U\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Jun Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBUF10M\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Mar Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRS07\",\n    \"name\": \"Cboe S&P
+        500 30% (-5% to -35%) Buffer Protect Index July Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRS10\",\n
+        \   \"name\": \"Cboe S&P 500 30% (-5% to -35%) Buffer Protect Index October
+        Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^BXDE\",\n    \"name\": \"DJIA Cboe BuyWrite V2 Index\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^DLVIX\",\n    \"name\": \"CBOE Dyn Long VIX Fut Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^DSVIER\",\n
+        \   \"name\": \"Dynamic Short VIX Futures Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^DSVIX\",\n    \"name\":
+        \"CBOE Dyn Short VIX Fut Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^LONGVOL\",\n    \"name\": \"Long VIX
+        Futures Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^MRUT\",\n    \"name\": \"Mini Russell 2000 Index\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^NANOS\",\n    \"name\": \"Nanos S&P 500 Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPROME12\",\n    \"name\":
+        \"Cboe S&P 500 Buffer Protect Month End Index December Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPROME02\",\n
+        \   \"name\": \"Cboe S&P 500 Buffer Protect Month End Index February Series\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPROME01\",\n    \"name\": \"Cboe S&P 500 Buffer Protect Month End Index
+        January Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^PPUT3M\",\n    \"name\": \"Cboe S&P 500 Tail
+        Risk Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^SIXE\",\n    \"name\": \"Energy Select Sector Index\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SIXM\",\n    \"name\": \"Financial Select Sector Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SIXV\",\n
+        \   \"name\": \"Health Care Select Sector Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SIXI\",\n    \"name\":
+        \"Industrials Select Sector Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPJGBV\",\n    \"name\": \"S&P/JPX
+        JGB VIX\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^SIXB\",\n    \"name\": \"Materials Select Sector Index\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SIXRE\",\n    \"name\": \"Real Estate Select Sector Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SIXT\",\n
+        \   \"name\": \"Technology Select Sector Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SIXU\",\n    \"name\":
+        \"Utilities Select Sector Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SHORTVOL\",\n    \"name\": \"Short
+        VIX Futures Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^CNDR\",\n    \"name\": \"CBOE S&P 500 Iron Condor
+        Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^WPTR\",\n    \"name\": \"CBOE Russell 2000 One-Week PutWrite
+        Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^SP2BF10G\",\n    \"name\": \"Cboe S&P 500 10% Buffered
+        25 Aug Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SP2BF10D\",\n    \"name\": \"Cboe S&P 500 10%
+        Buffered 25 Dec Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP2BF10F\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered 25 Feb Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP2BF10N\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered 25 Nov Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP2BF10O\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered 25 Oct Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10Y\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered 75 May Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP7BF10O\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered 75 Oct Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPBUF10Y\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered May Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP0BF10A\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Zero Apr Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP0BF10G\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Zero Aug Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP0BF10D\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Zero Dec Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRF08\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Protect Index August Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^COR1M\",\n    \"name\":
+        \"Cboe 1-Month Implied Correlation Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^COR1Y\",\n    \"name\":
+        \"Cboe 1-Year Implied Correlation Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^COR10D\",\n    \"name\":
+        \"Cboe 3-Month 10 Delta Implied Correlation Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^COR70D\",\n    \"name\":
+        \"Cboe 3-Month 70 Delta Cboe Implied Correlation Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^COR90D\",\n
+        \   \"name\": \"Cboe 3-Month 90 Delta Cboe Implied Correlation Index\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^COR6M\",\n    \"name\": \"Cboe 6-Month Implied Correlation Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SRO\",\n
+        \   \"name\": \"S&P 500 Range Option Underlying Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^BXR\",\n
+        \   \"name\": \"CBOE RUSSELL 2000 BUYWRITE INDEX\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SIXR\",\n    \"name\":
+        \"Consumer Staples Select Sector Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPJGBVRT\",\n    \"name\": \"S&P/JPX
+        JGB VIX Real-time\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^ISWNXT\",\n    \"name\": \"S Network International
+        BlackSwan Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^VINXE\",\n    \"name\": \"CBOE SPX Nearterm
+        Expiry VIX Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^BXMD\",\n    \"name\": \"CBOE S&P 500 30-Delta
+        BuyWrite Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^BXMC\",\n    \"name\": \"The CBOE S&P 500 Conditional
+        BuyWrite Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^CMBO\",\n    \"name\": \"CBOE S&P 500 Covered
+        Combo Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^BFLY\",\n    \"name\": \"CBOE S&P 500 Iron Butterfly
+        Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^BXMW\",\n    \"name\": \"CBOE S&P 500 Multi-Week BuyWrite
+        Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^WPUT\",\n    \"name\": \"CBOE S&P 500 One-Week PutWrite
+        Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n
+        \   \"symbol\": \"^CLLZ\",\n    \"name\": \"CBOE S&P 500 Zero-Cost Put Spread
+        Collar\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^VW2VX\",\n    \"name\": \"Cboe Second-Term VIX Future
+        Contract 2 Minute VWAP\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^VW3VX\",\n    \"name\": \"Cboe Third-Term
+        VIX Future Contract 2 Minute VWAP\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRF\",\n    \"name\": \"Cboe S&P 500
+        15% Buffer Protect Index Balanced Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRF01\",\n    \"name\":
+        \"Cboe S&P 500 15% Buffer Protect Index January Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRF12\",\n
+        \   \"name\": \"Cboe S&P 500 15% Buffer Protect Index December Series\",\n
+        \   \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\":
+        \"^SPRF02\",\n    \"name\": \"Cboe S&P 500 15% Buffer Protect Index February
+        Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n  },\n
+        \ {\n    \"symbol\": \"^SPRF07\",\n    \"name\": \"Cboe S&P 500 15% Buffer
+        Protect Index July Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^VW1VX\",\n    \"name\": \"Cboe Near-Term
+        VIX Future Contract 2 Minute VWAP\",\n    \"exchange\": \"CXI\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPROME06\",\n    \"name\": \"Cboe S&P
+        500 Buffer Protect Month End Index June Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^VXD\",\n    \"name\":
+        \"DJIA VOLATILITY\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SPENME05\",\n    \"name\": \"Cboe S&P 500 Enhanced
+        Growth Index May Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME11\",\n    \"name\": \"Cboe S&P
+        500 Enhanced Growth Index November Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME10\",\n    \"name\":
+        \"Cboe S&P 500 Enhanced Growth Index October Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPENME09\",\n
+        \   \"name\": \"Cboe S&P 500 Enhanced Growth Index September Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^BXMH\",\n
+        \   \"name\": \"Cboe S&P 500 Half BuyWrite Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^VIX1Y\",\n    \"name\":
+        \"Cboe S&P 500 One-Year Volatility Index\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^CLL\",\n    \"name\":
+        \"CBOE S&P 500 95 110 COLLAR\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^XSP\",\n    \"name\": \"S&P 500 Mini
+        SPX Options Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\": \"USD\"\n
+        \ },\n  {\n    \"symbol\": \"^SP0BF10M\",\n    \"name\": \"Cboe S&P 500 10%
+        Buffered Zero Mar Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP0BF10N\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Zero Nov Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP0BF10O\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Zero Oct Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SP0BF10S\",\n    \"name\": \"Cboe S&P
+        500 10% Buffered Zero Sep Index Series\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI04\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Apr IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI08\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Aug IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI12\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Dec IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI02\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Feb IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRF06\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Protect Index June Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP0BF10F\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered Zero Feb Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP0BF10J\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered Zero Jan Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SP0BF10Y\",\n    \"name\":
+        \"Cboe S&P 500 10% Buffered Zero May Index Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI01\",\n    \"name\":
+        \"CBOE S&P 500 15% Buffer Jan IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI07\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Jul IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI06\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Jun IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI03\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Mar IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI05\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer May IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI11\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Nov IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRFI10\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Oct IC Index\",\n    \"exchange\": \"CBOE\",\n    \"currency\":
+        \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRF04\",\n    \"name\": \"Cboe S&P
+        500 15% Buffer Protect Index April Series\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPROME07\",\n    \"name\":
+        \"Cboe S&P 500 Buffer Protect Month End Index July Series\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPEN\",\n
+        \   \"name\": \"CBOE S&P 500 Enhanced Growth Balanced Se\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPEN04\",\n
+        \   \"name\": \"CBOE S&P 500 Enhanced Growth Index April\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPEN08\",\n
+        \   \"name\": \"CBOE S&P 500 Enhanced Growth Index Augus\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPEN12\",\n
+        \   \"name\": \"CBOE S&P 500 Enhanced Growth Index Decem\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPEN02\",\n
+        \   \"name\": \"CBOE S&P 500 Enhanced Growth Index Febru\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPEN01\",\n
+        \   \"name\": \"CBOE S&P 500 Enhanced Growth Index Janua\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRO02\",\n
+        \   \"name\": \"CBOE S&P 500 Buffer Protect Index Februa\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRO05\",\n
+        \   \"name\": \"CBOE S&P 500 Buffer Protect Index May Se\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SPRO11\",\n
+        \   \"name\": \"CBOE S&P 500 Buffer Protect Index Novemb\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^BXDEH\",\n
+        \   \"name\": \"DJIA Cboe BuyWrite V2 Index half\",\n    \"exchange\": \"CBOE\",\n
+        \   \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^COR30D\",\n    \"name\":
+        \"Cboe 3-Month 30 Delta Cboe Implied Correlation Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^COR9M\",\n
+        \   \"name\": \"Cboe 9-Month Implied Correlation Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SIXC\",\n
+        \   \"name\": \"Communication Services Select Sector Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^SIXY\",\n
+        \   \"name\": \"Consumer Discretionary Select Sector Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  },\n  {\n    \"symbol\": \"^PPUT\",\n
+        \   \"name\": \"CBOE S&P 500 5% Put Protection Index\",\n    \"exchange\":
+        \"CBOE\",\n    \"currency\": \"USD\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:14:49 GMT
+      Etag:
+      - W/"d6bb-e0qy66bMHTzZevlTGyBueC4CTTg"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '54971'
+    status:
+      code: 200
+      message: OK
+version: 1

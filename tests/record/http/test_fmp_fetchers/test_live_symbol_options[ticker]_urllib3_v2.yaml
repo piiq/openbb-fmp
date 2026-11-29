@@ -1,0 +1,144 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/search-name?apikey=MOCK_API_KEY&limit=20&query=aapl
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"APLY.NE\",\n    \"name\": \"Apple (AAPL)
+        Yield Shares Purpose ETF\",\n    \"currency\": \"CAD\",\n    \"exchangeFullName\":
+        \"CBOE CA\",\n    \"exchange\": \"NEO\"\n  },\n  {\n    \"symbol\": \"APLY\",\n
+        \   \"name\": \"YieldMax AAPL Option Income Strategy ETF\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"New York Stock Exchange Arca\",\n    \"exchange\":
+        \"AMEX\"\n  },\n  {\n    \"symbol\": \"AAPU.TO\",\n    \"name\": \"SavvyLong
+        (2X) AAPL ETF\",\n    \"currency\": \"CAD\",\n    \"exchangeFullName\": \"Toronto
+        Stock Exchange\",\n    \"exchange\": \"TSX\"\n  },\n  {\n    \"symbol\": \"AAPD\",\n
+        \   \"name\": \"Direxion Daily AAPL Bear 1X ETF\",\n    \"currency\": \"USD\",\n
+        \   \"exchangeFullName\": \"NASDAQ\",\n    \"exchange\": \"NASDAQ\"\n  },\n
+        \ {\n    \"symbol\": \"AAPU\",\n    \"name\": \"Direxion Daily AAPL Bull 2X
+        Shares\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\": \"NASDAQ\",\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"AAPB\",\n    \"name\":
+        \"GraniteShares 2x Long AAPL Daily ETF\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"NASDAQ Global Market\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\":
+        \"AAPW\",\n    \"name\": \"Roundhill Investments - AAPL WeeklyPay ETF\",\n
+        \   \"currency\": \"USD\",\n    \"exchangeFullName\": \"Chicago Board Options
+        Exchange\",\n    \"exchange\": \"CBOE\"\n  },\n  {\n    \"symbol\": \"IOSX\",\n
+        \   \"name\": \"Corgi ETF Trust I - Corgi AAPL 2x Daily ETF\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"Chicago Board Options Exchange\",\n
+        \   \"exchange\": \"CBOE\"\n  },\n  {\n    \"symbol\": \"AAPY\",\n    \"name\":
+        \"Kurv Yield Premium Strategy Apple (AAPL) ETF\",\n    \"currency\": \"USD\",\n
+        \   \"exchangeFullName\": \"Chicago Board Options Exchange\",\n    \"exchange\":
+        \"CBOE\"\n  },\n  {\n    \"symbol\": \"AAPE\",\n    \"name\": \"Themes ETF
+        Trust - Leverage Shares 2X Long AAPL Daily ETF\",\n    \"currency\": \"USD\",\n
+        \   \"exchangeFullName\": \"Chicago Board Options Exchange\",\n    \"exchange\":
+        \"CBOE\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:14:46 GMT
+      Etag:
+      - W/"71a-BMcfPJHnGqNPFThc2ExORyXhkHg"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '1818'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/search-symbol?apikey=MOCK_API_KEY&limit=20&query=aapl
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"name\": \"Apple Inc.\",\n
+        \   \"currency\": \"USD\",\n    \"exchangeFullName\": \"NASDAQ Global Select\",\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"AAPL.L\",\n    \"name\":
+        \"LS 1x Apple Tracker ETC\",\n    \"currency\": \"GBp\",\n    \"exchangeFullName\":
+        \"London Stock Exchange\",\n    \"exchange\": \"LSE\"\n  },\n  {\n    \"symbol\":
+        \"AAPL.DE\",\n    \"name\": \"Apple Inc.\",\n    \"currency\": \"EUR\",\n
+        \   \"exchangeFullName\": \"Deutsche B\xF6rse\",\n    \"exchange\": \"XETRA\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL.TO\",\n    \"name\": \"Apple Inc.\",\n    \"currency\":
+        \"CAD\",\n    \"exchangeFullName\": \"Toronto Stock Exchange\",\n    \"exchange\":
+        \"TSX\"\n  },\n  {\n    \"symbol\": \"AAPL.NE\",\n    \"name\": \"Apple Inc.\",\n
+        \   \"currency\": \"CAD\",\n    \"exchangeFullName\": \"CBOE CA\",\n    \"exchange\":
+        \"NEO\"\n  },\n  {\n    \"symbol\": \"AAPL.MX\",\n    \"name\": \"Apple Inc.\",\n
+        \   \"currency\": \"MXN\",\n    \"exchangeFullName\": \"Mexican Stock Exchange\",\n
+        \   \"exchange\": \"MEX\"\n  },\n  {\n    \"symbol\": \"AAPLUSTRAD.BO\",\n
+        \   \"name\": \"AA Plus Tradelink Limited\",\n    \"currency\": \"INR\",\n
+        \   \"exchangeFullName\": \"Bombay Stock Exchange\",\n    \"exchange\": \"BSE\"\n
+        \ },\n  {\n    \"symbol\": \"HARIAAPL.BO\",\n    \"name\": \"Haria Apparels
+        Limited\",\n    \"currency\": \"INR\",\n    \"exchangeFullName\": \"Bombay
+        Stock Exchange\",\n    \"exchange\": \"BSE\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:14:46 GMT
+      Etag:
+      - W/"4f2-K+BuXXdFIz+2m+hN1vBXUvwzIY0"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '1266'
+    status:
+      code: 200
+      message: OK
+version: 1

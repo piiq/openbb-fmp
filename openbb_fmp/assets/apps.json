@@ -1,27 +1,74 @@
 [
   {
     "name": "FMP Equity Research",
-    "description": "Quotes, historical prices, and financial statements from Financial Modeling Prep.",
+    "description": "Company prices, financials, ownership, earnings, and analyst research from Financial Modeling Prep.",
     "allowCustomization": true,
     "groups": [
       {
         "name": "Symbol",
         "type": "endpointParam",
         "paramName": "symbol",
-        "defaultValue": "AAPL"
+        "defaultValue": "AAPL",
+        "widgetIds": [
+          "fmp_equity_quote_fmp_obb",
+          "fmp_equity_info_fmp_obb",
+          "fmp_equity_historical_fmp_obb",
+          "fmp_price_performance_fmp_obb",
+          "fmp_key_metrics_fmp_obb",
+          "fmp_company_news_fmp_obb",
+          "fmp_income_statement_fmp_obb",
+          "fmp_balance_sheet_fmp_obb",
+          "fmp_cash_flow_statement_fmp_obb",
+          "fmp_financial_ratios_fmp_obb",
+          "fmp_revenue_business_line_fmp_obb",
+          "fmp_revenue_geographic_fmp_obb",
+          "fmp_technical_indicator_fmp_obb",
+          "fmp_equity_peers_fmp_obb",
+          "fmp_financial_scores_fmp_obb",
+          "fmp_ratings_fmp_obb",
+          "fmp_discounted_cash_flow_fmp_obb",
+          "fmp_share_statistics_fmp_obb",
+          "fmp_institutional_ownership_fmp_obb",
+          "fmp_equity_ownership_fmp_obb",
+          "fmp_insider_trading_fmp_obb",
+          "fmp_historical_eps_fmp_obb",
+          "fmp_historical_splits_fmp_obb",
+          "fmp_historical_dividends_fmp_obb",
+          "fmp_company_filings_fmp_obb",
+          "fmp_earnings_call_transcript_fmp_obb",
+          "fmp_analyst_estimates_fmp_obb",
+          "fmp_price_target_consensus_fmp_obb",
+          "fmp_analyst_grade_consensus_fmp_obb",
+          "fmp_analyst_grades_fmp_obb"
+        ]
       }
     ],
     "tabs": {
-      "equity": {
-        "id": "equity",
-        "name": "Equity",
+      "overview": {
+        "id": "overview",
+        "name": "Overview",
         "layout": [
           {
             "i": "fmp_equity_quote_fmp_obb",
             "x": 0,
             "y": 0,
-            "w": 40,
-            "h": 6,
+            "w": 20,
+            "h": 10,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_equity_info_fmp_obb",
+            "x": 20,
+            "y": 0,
+            "w": 20,
+            "h": 10,
             "state": {
               "params": {
                 "symbol": "AAPL"
@@ -34,9 +81,42 @@
           {
             "i": "fmp_equity_historical_fmp_obb",
             "x": 0,
-            "y": 6,
+            "y": 10,
             "w": 40,
             "h": 14,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "interval": "1d",
+                "adjustment": "splits_only"
+              },
+              "chartModel": {
+                "modelType": "range",
+                "chartType": "line",
+                "chartOptions": {},
+                "cellRange": {
+                  "columns": [
+                    "date",
+                    "close"
+                  ]
+                },
+                "suppressChartRanges": true
+              },
+              "chartView": {
+                "enabled": true,
+                "chartType": "line"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_price_performance_fmp_obb",
+            "x": 0,
+            "y": 24,
+            "w": 20,
+            "h": 10,
             "state": {
               "params": {
                 "symbol": "AAPL"
@@ -47,14 +127,515 @@
             ]
           },
           {
-            "i": "fmp_balance_sheet_fmp_obb",
+            "i": "fmp_key_metrics_fmp_obb",
+            "x": 20,
+            "y": 24,
+            "w": 20,
+            "h": 10,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "ttm": "only"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_company_news_fmp_obb",
             "x": 0,
-            "y": 20,
+            "y": 34,
             "w": 40,
             "h": 14,
             "state": {
               "params": {
+                "symbol": "AAPL",
+                "limit": 20
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          }
+        ]
+      },
+      "financials": {
+        "id": "financials",
+        "name": "Financials",
+        "layout": [
+          {
+            "i": "fmp_income_statement_fmp_obb",
+            "x": 0,
+            "y": 0,
+            "w": 40,
+            "h": 12,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "period": "annual",
+                "limit": 5
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_balance_sheet_fmp_obb",
+            "x": 0,
+            "y": 12,
+            "w": 40,
+            "h": 12,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "period": "annual",
+                "limit": 5
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_cash_flow_statement_fmp_obb",
+            "x": 0,
+            "y": 24,
+            "w": 40,
+            "h": 12,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "period": "annual",
+                "limit": 5
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_financial_ratios_fmp_obb",
+            "x": 0,
+            "y": 36,
+            "w": 40,
+            "h": 12,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "period": "annual",
+                "ttm": "exclude",
+                "limit": 5
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_revenue_business_line_fmp_obb",
+            "x": 0,
+            "y": 48,
+            "w": 20,
+            "h": 12,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "period": "annual"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_revenue_geographic_fmp_obb",
+            "x": 20,
+            "y": 48,
+            "w": 20,
+            "h": 12,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "period": "annual"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          }
+        ]
+      },
+      "technical": {
+        "id": "technical",
+        "name": "Technical",
+        "layout": [
+          {
+            "i": "fmp_equity_historical_fmp_obb",
+            "x": 0,
+            "y": 0,
+            "w": 40,
+            "h": 16,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "interval": "1d",
+                "adjustment": "splits_only"
+              },
+              "chartModel": {
+                "modelType": "range",
+                "chartType": "line",
+                "chartOptions": {},
+                "cellRange": {
+                  "columns": [
+                    "date",
+                    "close"
+                  ]
+                },
+                "suppressChartRanges": true
+              },
+              "chartView": {
+                "enabled": true,
+                "chartType": "line"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_technical_indicator_fmp_obb",
+            "x": 0,
+            "y": 16,
+            "w": 40,
+            "h": 14,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "indicator": "rsi",
+                "period_length": 14,
+                "interval": "1d"
+              },
+              "chartModel": {
+                "modelType": "range",
+                "chartType": "line",
+                "chartOptions": {},
+                "cellRange": {
+                  "columns": [
+                    "date",
+                    "value"
+                  ]
+                },
+                "suppressChartRanges": true
+              },
+              "chartView": {
+                "enabled": true,
+                "chartType": "line"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          }
+        ]
+      },
+      "comparison": {
+        "id": "comparison",
+        "name": "Comparison",
+        "layout": [
+          {
+            "i": "fmp_equity_peers_fmp_obb",
+            "x": 0,
+            "y": 0,
+            "w": 20,
+            "h": 10,
+            "state": {
+              "params": {
                 "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_compare_groups_fmp_obb",
+            "x": 20,
+            "y": 0,
+            "w": 20,
+            "h": 10,
+            "state": {
+              "params": {
+                "group": "sector",
+                "metric": "performance",
+                "historical": false
+              }
+            }
+          },
+          {
+            "i": "fmp_financial_scores_fmp_obb",
+            "x": 0,
+            "y": 10,
+            "w": 20,
+            "h": 10,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_ratings_fmp_obb",
+            "x": 20,
+            "y": 10,
+            "w": 20,
+            "h": 10,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "historical": false
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_discounted_cash_flow_fmp_obb",
+            "x": 0,
+            "y": 20,
+            "w": 40,
+            "h": 10,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "method": "unlevered"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          }
+        ]
+      },
+      "ownership": {
+        "id": "ownership",
+        "name": "Ownership",
+        "layout": [
+          {
+            "i": "fmp_share_statistics_fmp_obb",
+            "x": 0,
+            "y": 0,
+            "w": 40,
+            "h": 8,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_institutional_ownership_fmp_obb",
+            "x": 0,
+            "y": 8,
+            "w": 40,
+            "h": 10,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_equity_ownership_fmp_obb",
+            "x": 0,
+            "y": 18,
+            "w": 40,
+            "h": 14,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "limit": 25
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_insider_trading_fmp_obb",
+            "x": 0,
+            "y": 32,
+            "w": 40,
+            "h": 14,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "limit": 25,
+                "statistics": false
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "id": "calendar",
+        "name": "Calendar",
+        "layout": [
+          {
+            "i": "fmp_historical_eps_fmp_obb",
+            "x": 0,
+            "y": 0,
+            "w": 25,
+            "h": 12,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "limit": 8
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_historical_splits_fmp_obb",
+            "x": 25,
+            "y": 0,
+            "w": 15,
+            "h": 12,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_historical_dividends_fmp_obb",
+            "x": 0,
+            "y": 12,
+            "w": 20,
+            "h": 12,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "limit": 20
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_company_filings_fmp_obb",
+            "x": 20,
+            "y": 12,
+            "w": 20,
+            "h": 12,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "limit": 25
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_earnings_call_transcript_fmp_obb",
+            "x": 0,
+            "y": 24,
+            "w": 40,
+            "h": 20,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          }
+        ]
+      },
+      "estimates": {
+        "id": "estimates",
+        "name": "Estimates",
+        "layout": [
+          {
+            "i": "fmp_analyst_estimates_fmp_obb",
+            "x": 0,
+            "y": 0,
+            "w": 40,
+            "h": 14,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "period": "annual",
+                "limit": 5
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_price_target_consensus_fmp_obb",
+            "x": 0,
+            "y": 14,
+            "w": 20,
+            "h": 10,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_analyst_grade_consensus_fmp_obb",
+            "x": 20,
+            "y": 14,
+            "w": 20,
+            "h": 10,
+            "state": {
+              "params": {
+                "symbol": "AAPL"
+              }
+            },
+            "groups": [
+              "Symbol"
+            ]
+          },
+          {
+            "i": "fmp_analyst_grades_fmp_obb",
+            "x": 0,
+            "y": 24,
+            "w": 40,
+            "h": 14,
+            "state": {
+              "params": {
+                "symbol": "AAPL",
+                "limit": 20
               }
             },
             "groups": [

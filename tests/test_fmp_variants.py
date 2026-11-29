@@ -5,11 +5,11 @@ from typing import Any, cast
 
 import pytest
 
-from openbb_fmp import STANDARD_FETCHERS
+from openbb_fmp import fmp_provider
 from tests.test_fmp_fetchers import test_credentials
 from tests.test_fmp_fetchers import vcr_config as vcr_config
 
-FETCHERS = cast(dict[str, Any], STANDARD_FETCHERS)
+FETCHERS = cast(dict[str, Any], fmp_provider.fetcher_dict)
 
 
 @pytest.mark.record_http
