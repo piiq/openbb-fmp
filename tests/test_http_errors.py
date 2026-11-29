@@ -1,4 +1,4 @@
-"""Replay live FMP error responses without triggering account limits."""
+"""Recordings for FMP HTTP errors."""
 
 import pytest
 from openbb_core.app.model.abstract.error import OpenBBError

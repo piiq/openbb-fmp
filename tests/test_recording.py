@@ -1,4 +1,4 @@
-"""Ensure echoed credentials are removed from recorded responses."""
+"""Tests for cassette credential redaction."""
 
 import gzip
 

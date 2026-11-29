@@ -1,4 +1,4 @@
-"""Record historical intervals, adjustments, and news topics against FMP."""
+"""Recordings for price intervals, adjustments, and news topics."""
 
 from datetime import date
 

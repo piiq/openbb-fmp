@@ -9,7 +9,7 @@ from openbb_core.provider.utils.helpers import get_querystring
 
 
 async def response_callback(response, _):
-    """Validate the status and payload before returning FMP data."""
+    """Parse an asynchronous FMP response."""
     from openbb_fmp.utils.errors import validate_response
 
     return validate_response(
@@ -186,7 +186,7 @@ async def get_historical_ohlc(query, credentials, **kwargs: Any) -> list[dict]:
 
 
 def _get_transcript_data(url: str) -> list:
-    """Validate synchronous transcript lookups with the shared FMP handler."""
+    """Fetch and validate transcript metadata."""
     from openbb_core.app.model.abstract.error import OpenBBError
     from openbb_core.provider.utils.helpers import make_request
 

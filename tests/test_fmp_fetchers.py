@@ -771,7 +771,7 @@ def test_fmp_government_trades_fetcher(credentials=test_credentials):
 
 @pytest.mark.record_http
 async def test_fmp_calendar_events_fetcher(credentials=test_credentials):
-    """Replay stable earnings event dates and available financial fields."""
+    """Check recorded earnings events and financial fields."""
     params = {
         "start_date": date(2025, 1, 7),
         "end_date": date(2025, 1, 10),

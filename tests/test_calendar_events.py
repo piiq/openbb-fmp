@@ -1,4 +1,4 @@
-"""Validate stable calendar events requests and earnings response fields."""
+"""Tests for earnings event requests and fields."""
 
 from datetime import date, timedelta
 from unittest.mock import AsyncMock

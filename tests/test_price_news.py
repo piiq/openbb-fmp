@@ -1,4 +1,4 @@
-"""Exercise historical price selection and the two FMP news schemas."""
+"""Tests for price selectors and news field mapping."""
 
 from datetime import date
 from types import SimpleNamespace
@@ -25,7 +25,7 @@ from openbb_fmp.utils.helpers import get_historical_ohlc
     ],
 )
 async def test_historical_intervals(monkeypatch, interval, endpoint):
-    """Every advertised interval selects a valid path and preserves its query."""
+    """Check interval paths, query values, and multiple symbols."""
     urls = []
 
     async def request(url, **kwargs):
@@ -83,7 +83,7 @@ async def test_unsupported_historical_interval_fails_before_request():
     ],
 )
 async def test_news_endpoints_and_fields(monkeypatch, topic, endpoint):
-    """Article-specific fields survive normalization into the shared news model."""
+    """Check news paths and article field mapping."""
     urls = []
 
     async def get_data_many(url, **kwargs):

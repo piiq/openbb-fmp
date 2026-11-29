@@ -55,5 +55,5 @@ for _model in STANDARD_FETCHERS:
 
 @router.api_router.get("/apps.json", include_in_schema=False)
 async def apps() -> list:
-    """Return the bundled Workspace dashboard."""
+    """Return the Workspace dashboard definition."""
     return json.loads((Path(__file__).parent / "assets/apps.json").read_text())

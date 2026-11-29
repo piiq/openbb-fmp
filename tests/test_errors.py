@@ -1,4 +1,4 @@
-"""Classify FMP failures without hiding batch errors or exposing credentials."""
+"""Tests for FMP errors and error propagation."""
 
 import json
 from datetime import date
@@ -41,7 +41,7 @@ URL = "https://financialmodelingprep.com/stable/quote?apikey=test-credential"
     ],
 )
 def test_authentication_and_subscription_failures(status, body, message):
-    """Both HTTP failures and successful-status error envelopes deny access."""
+    """Check access errors from HTTP statuses and response bodies."""
     text = body if isinstance(body, str) else json.dumps(body)
     with pytest.raises(UnauthorizedError, match=message):
         validate_response(status, text, {}, URL)
@@ -70,7 +70,7 @@ def test_authentication_and_subscription_failures(status, body, message):
     ],
 )
 def test_quota_failures_are_not_authentication_failures(status, body, message):
-    """An upgrade suggestion in a quota message does not imply missing access."""
+    """Classify quota errors before subscription errors."""
     text = body if isinstance(body, str) else json.dumps(body)
     with pytest.raises(OpenBBError, match=message) as error:
         validate_response(status, text, {}, URL)
@@ -155,7 +155,7 @@ async def test_callback_accepts_plaintext_despite_json_content_type():
 
 @pytest.fixture
 def upstream_session(monkeypatch):
-    """Keep real OpenBB requests while emulating aiohttp status handling."""
+    """Mock aiohttp responses and status handling."""
     session = SimpleNamespace(close=AsyncMock())
 
     async def request(method, url, **kwargs):
@@ -187,7 +187,7 @@ def upstream_session(monkeypatch):
 
 
 async def test_batch_failure_is_not_partial_success(upstream_session):
-    """Successful pages must not hide an upstream 429 or leak credentials."""
+    """Propagate batch failures and redact keys."""
     urls = [URL, URL.replace("/quote", "/failure")]
     with pytest.raises(OpenBBError, match="request limit reached") as error:
         await get_data_urls(urls)
@@ -221,7 +221,7 @@ def test_transcript_lookups_classify_invalid_credentials(monkeypatch, lookup):
 
 @pytest.mark.parametrize("model", ["government", "economy"])
 async def test_paginated_fetchers_propagate_quota_failures(upstream_session, model):
-    """A successful chamber/window must not hide a failed chamber/window."""
+    """Propagate failures across chambers and date ranges."""
     from openbb_fmp.models.economic_calendar import FMPEconomicCalendarFetcher
     from openbb_fmp.models.government_trades import FMPGovernmentTradesFetcher
 

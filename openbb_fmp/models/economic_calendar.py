@@ -117,7 +117,7 @@ class FMPEconomicCalendarFetcher(
         results: list[dict] = []
 
         async def get_one(url):
-            """Get data for one URL, propagating upstream failures."""
+            """Fetch one date range."""
             result = await amake_request(
                 url, response_callback=response_callback, **kwargs
             )

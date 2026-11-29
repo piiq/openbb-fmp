@@ -1,4 +1,4 @@
-"""Replay HTTP recordings, or explicitly refresh them with local credentials."""
+"""HTTP cassette replay and recording."""
 
 import json
 import os
@@ -16,7 +16,7 @@ _recording_key = ""
 
 
 def pytest_addoption(parser):
-    """Require an explicit option before making live FMP requests."""
+    """Add the --record-http option."""
     parser.addoption(
         "--record-http",
         action="store_true",
@@ -25,7 +25,7 @@ def pytest_addoption(parser):
 
 
 def pytest_configure(config):
-    """Read recording credentials before isolating OpenBB settings."""
+    """Load credentials and isolate OpenBB settings."""
     global _credential_patch, _recording_key
     if config.getoption("--record-http"):
         settings = Path.home() / ".openbb_platform/user_settings.json"
@@ -54,7 +54,7 @@ def pytest_unconfigure():
 
 @pytest.hookimpl(hookwrapper=True)
 def pytest_runtest_makereport(item, call):
-    """Expose test success to the recording fixture."""
+    """Track test results for cassette replacement."""
     outcome = yield
     report = outcome.get_result()
     if report.when == "call":
@@ -62,7 +62,7 @@ def pytest_runtest_makereport(item, call):
 
 
 def redact_response(value, secret):
-    """Remove a credential echoed in response headers or payloads."""
+    """Replace credentials in response headers and bodies."""
     if isinstance(value, str):
         return value.replace(secret, "MOCK_API_KEY")
     if isinstance(value, bytes):
@@ -75,7 +75,7 @@ def redact_response(value, secret):
 
 
 def recording_vcr(config, secret):
-    """Decode compressed responses before filtering echoed credentials."""
+    """Create a recorder with decompression and key redaction."""
     config = config.copy()
     original_filter = config.pop("before_record_response", lambda response: response)
 
@@ -101,7 +101,7 @@ def recording_vcr(config, secret):
 
 @pytest.fixture(autouse=True)
 def replay_http(request, monkeypatch):
-    """Refresh successful recordings; replay by default."""
+    """Replay cassettes or record successful HTTP tests."""
     if request.node.get_closest_marker("record_http") is None:
         yield
         return

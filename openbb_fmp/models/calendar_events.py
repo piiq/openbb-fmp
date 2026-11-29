@@ -34,7 +34,7 @@ class FmpCalendarEventsQueryParams(CalendarEventsQueryParams):
 
 
 class FmpCalendarEventsData(CalendarEventsData):
-    """Earnings event dates and reported or estimated financial results."""
+    """Earnings dates, EPS, revenue, and update dates."""
 
     __alias_dict__ = {
         "eps_actual": "epsActual",
@@ -64,7 +64,7 @@ class FmpCalendarEventsData(CalendarEventsData):
 class FMPCalendarEventsFetcher(
     Fetcher[FmpCalendarEventsQueryParams, list[FmpCalendarEventsData]]
 ):
-    """Fetch earnings events with estimated or announced reporting dates."""
+    """Fetch FMP earnings events."""
 
     @staticmethod
     def transform_query(params: dict[str, Any]) -> FmpCalendarEventsQueryParams:
@@ -83,7 +83,7 @@ class FMPCalendarEventsFetcher(
         credentials: dict[str, str] | None,
         **kwargs: Any,
     ) -> list[dict]:
-        """Use the stable earnings calendar and its date-range chunking."""
+        """Fetch earnings events in date chunks."""
         earnings_query = FMPCalendarEarningsQueryParams(
             start_date=query.start_date, end_date=query.end_date
         )
@@ -98,5 +98,5 @@ class FMPCalendarEventsFetcher(
     def transform_data(
         query: FmpCalendarEventsQueryParams, data: list[dict], **kwargs: Any
     ) -> list[FmpCalendarEventsData]:
-        """Normalize the stable earnings event fields."""
+        """Parse earnings event fields."""
         return [FmpCalendarEventsData.model_validate(item) for item in data]

@@ -1,4 +1,4 @@
-"""Replay FMP endpoint variants beyond the default fetcher queries."""
+"""Recordings for FMP endpoint variants."""
 
 from datetime import date
 from typing import Any, cast

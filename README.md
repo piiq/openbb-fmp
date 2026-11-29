@@ -16,7 +16,7 @@ Or add it to a uv project:
 uv add 'openbb-fmp @ git+https://github.com/piiq/openbb-fmp.git'
 ```
 
-To install the REST API, CLI, and standard OpenBB routers, use `openbb-fmp[api,cli,routers]` in either command. Append `@<commit-or-tag>` to the Git URL to pin a version. Git must be installed.
+Use `openbb-fmp[api,cli,routers]` to include the REST API, CLI, and standard OpenBB routers. Append `@<commit-or-tag>` to the Git URL to pin a version. Git is required.
 
 OpenBB rebuilds its Python interface on import when installed extensions change. Restart an existing Python session after installing. If `OPENBB_AUTO_BUILD=false`, run `openbb-build` in the environment after installing extensions; in a uv project, use `uv run openbb-build`.
 
@@ -37,7 +37,7 @@ export FMP_API_KEY='your-key'
 
 You can also set `obb.user.credentials.fmp_api_key` for a Python session or add `fmp_api_key` under `credentials` in `~/.openbb_platform/user_settings.json`. Endpoint access depends on your FMP subscription.
 
-Authentication and subscription failures raise OpenBB's `UnauthorizedError` with instructions to check the key or endpoint access. Request limits, invalid queries, unavailable endpoints, and FMP service failures raise `OpenBBError` with the failure reason. Limit errors include `Retry-After` when FMP provides it. A failed request in a batch fails the command. See [FMP's request and bandwidth limits](https://site.financialmodelingprep.com/insights/platform/what-happens-when-you-hit-your-fmp-api-limit).
+Invalid keys and missing subscription access raise `UnauthorizedError`. Other FMP failures raise `OpenBBError`. Limit errors include `Retry-After` when supplied. Any failed request fails the batch. See [FMP's request and bandwidth limits](https://site.financialmodelingprep.com/insights/platform/what-happens-when-you-hit-your-fmp-api-limit).
 
 ## Python
 
@@ -55,9 +55,9 @@ prices = obb.fmp.equity_historical(
 df = prices.to_dataframe()
 ```
 
-Equity and ETF historical prices support `1m`, `5m`, `15m`, `30m`, `1h`, `4h`, and `1d` intervals. Daily prices support split, dividend, or no adjustment. Crypto, currency, and index historical prices support `1m`, `5m`, `1h`, and `1d`.
+Equity and ETF price intervals: `1m`, `5m`, `15m`, `30m`, `1h`, `4h`, `1d`. Crypto, currency, and index intervals: `1m`, `5m`, `1h`, `1d`. Daily equity and ETF adjustments: `splits_only` (default), `splits_and_dividends`, `unadjusted`.
 
-`calendar_events` uses FMP's stable earnings calendar and returns earnings dates, actual and estimated EPS and revenue, and the last update date. Earnings dates may be estimates.
+`calendar_events` returns earnings dates, actual and estimated EPS and revenue, and `last_updated` from FMP's stable earnings calendar. Earnings dates may be estimates.
 
 With the standard routers installed, select `fmp` as the provider:
 
@@ -92,7 +92,7 @@ Install the `mcp` extra to expose FMP commands through OpenBB's MCP server:
 openbb-mcp
 ```
 
-The default endpoint is `http://127.0.0.1:8001/mcp`. For a client that launches a local process, use `openbb-mcp --transport stdio`.
+The default endpoint is `http://127.0.0.1:8001/mcp`. Use `openbb-mcp --transport stdio` for clients that launch a local process.
 
 ## Contributing and security
 

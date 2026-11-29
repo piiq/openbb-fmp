@@ -1,4 +1,4 @@
-"""Verify Workspace metadata and MCP tools against OpenBB's integrations."""
+"""Tests for Workspace apps, widgets, and MCP tools."""
 
 import pytest
 from fastapi.testclient import TestClient

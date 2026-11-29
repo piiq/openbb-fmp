@@ -1,4 +1,4 @@
-"""Interpret FMP authentication, subscription, quota, and request failures."""
+"""FMP response and error parsing."""
 
 import json
 import re
@@ -13,7 +13,7 @@ from openbb_core.provider.utils.errors import UnauthorizedError
 def validate_response(
     status: int, text: str, headers: Mapping[str, Any], url: str
 ) -> list | dict:
-    """Validate JSON responses and FMP error envelopes, including HTTP 200 errors."""
+    """Parse FMP data or raise an OpenBB error."""
     try:
         data = json.loads(text)
     except ValueError:
