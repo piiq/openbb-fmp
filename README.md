@@ -7,7 +7,7 @@ Financial Modeling Prep data for OpenBB 5: prices, financial statements, company
 Install into your OpenBB environment:
 
 ```bash
-python -m pip install 'openbb-fmp @ git+https://github.com/piiq/openbb-fmp.git'
+pip install 'openbb-fmp @ git+https://github.com/piiq/openbb-fmp.git'
 ```
 
 With the REST API, CLI, and standard OpenBB routers:
@@ -34,6 +34,8 @@ from openbb import obb
 quote = obb.fmp.equity_quote(symbol="AAPL")
 print(quote.to_dataframe())
 ```
+
+With standard routers installed, use `obb.equity.price.quote(symbol="AAPL", provider="fmp")`. Workspace shows one FMP widget per model and includes an Equity Research dashboard.
 
 ## Documentation
 

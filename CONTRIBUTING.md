@@ -17,6 +17,10 @@ uv build
 
 Include tests and documentation for behavior changes. Manage dependencies with `uv add` or `uv lock --upgrade-package <name>` and commit `pyproject.toml` and `uv.lock`.
 
+After editing provider query models in an editable install, rebuild the generated Python client with `uv run python -c "import openbb; openbb.build()"`. OpenBB builds the client automatically on the first import after installation; editing source files does not trigger that rebuild.
+
+Increment the package version when changing provider query models so OpenBB rebuilds existing clients after an upgrade.
+
 Tests replay cassettes with a mock key. Live requests require `--record-http`.
 
 Record live FMP responses:
