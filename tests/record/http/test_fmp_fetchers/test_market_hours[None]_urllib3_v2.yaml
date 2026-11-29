@@ -1,0 +1,297 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/all-exchange-market-hours?apikey=MOCK_API_KEY&timestamp=1735830000
+  response:
+    body:
+      string: "[\n  {\n    \"exchange\": \"ASX\",\n    \"name\": \"Australian Securities
+        Exchange\",\n    \"openingHour\": \"10:00 AM +11:00\",\n    \"closingHour\":
+        \"04:00 PM +11:00\",\n    \"timezone\": \"Australia/Sydney\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"BSE\",\n    \"name\": \"Bombay Stock
+        Exchange\",\n    \"openingHour\": \"09:15 AM +05:30\",\n    \"closingHour\":
+        \"03:30 PM +05:30\",\n    \"timezone\": \"Asia/Kolkata\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"FSX\",\n    \"name\": \"Frankfurt Stock
+        Exchange\",\n    \"openingHour\": \"08:00 AM +01:00\",\n    \"closingHour\":
+        \"10:00 PM +01:00\",\n    \"timezone\": \"Europe/Berlin\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"HKSE\",\n    \"name\": \"Hong Kong Stock
+        Exchange\",\n    \"openingHour\": \"09:30 AM +08:00\",\n    \"closingHour\":
+        \"12:00 PM +08:00\",\n    \"openingAdditional\": \"01:00 PM +08:00\",\n    \"closingAdditional\":
+        \"04:00 PM +08:00\",\n    \"timezone\": \"Asia/Hong_Kong\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"LSE\",\n    \"name\": \"London Stock
+        Exchange\",\n    \"openingHour\": \"08:00 AM +00:00\",\n    \"closingHour\":
+        \"04:30 PM +00:00\",\n    \"timezone\": \"Europe/London\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"NYSE\",\n    \"name\": \"New York Stock
+        Exchange\",\n    \"openingHour\": \"09:30 AM -05:00\",\n    \"closingHour\":
+        \"04:00 PM -05:00\",\n    \"timezone\": \"America/New_York\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"SSX\",\n    \"name\": \"Sydney Stock
+        Exchange\",\n    \"openingHour\": \"CLOSED\",\n    \"closingHour\": \"CLOSED\",\n
+        \   \"timezone\": \"Australia/Sydney\",\n    \"isMarketOpen\": false\n  },\n
+        \ {\n    \"exchange\": \"SIX\",\n    \"name\": \"Swiss Exchange\",\n    \"openingHour\":
+        \"CLOSED\",\n    \"closingHour\": \"CLOSED\",\n    \"timezone\": \"Europe/Zurich\",\n
+        \   \"isMarketOpen\": false\n  },\n  {\n    \"exchange\": \"TSX\",\n    \"name\":
+        \"Toronto Stock Exchange\",\n    \"openingHour\": \"09:30 AM -05:00\",\n    \"closingHour\":
+        \"04:00 PM -05:00\",\n    \"timezone\": \"America/Toronto\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"AMEX\",\n    \"name\": \"New York Stock
+        Exchange Arca\",\n    \"openingHour\": \"09:30 AM -05:00\",\n    \"closingHour\":
+        \"04:00 PM -05:00\",\n    \"timezone\": \"America/New_York\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"AMS\",\n    \"name\": \"Euronext Amsterdam\",\n
+        \   \"openingHour\": \"09:00 AM +01:00\",\n    \"closingHour\": \"05:30 PM
+        +01:00\",\n    \"timezone\": \"Europe/Amsterdam\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"AQS\",\n    \"name\": \"Aquis Stock Exchange\",\n
+        \   \"openingHour\": \"08:00 AM +00:00\",\n    \"closingHour\": \"04:30 PM
+        +00:00\",\n    \"timezone\": \"Europe/London\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"ASE\",\n    \"name\": \"American Stock Exchange\",\n
+        \   \"openingHour\": \"09:30 AM -05:00\",\n    \"closingHour\": \"04:00 PM
+        -05:00\",\n    \"timezone\": \"America/New_York\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"BER\",\n    \"name\": \"Berlin Stock
+        Exchange\",\n    \"openingHour\": \"08:00 AM +01:00\",\n    \"closingHour\":
+        \"10:00 PM +01:00\",\n    \"timezone\": \"Europe/Berlin\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"BRU\",\n    \"name\": \"Euronext Brussels\",\n
+        \   \"openingHour\": \"09:00 AM +01:00\",\n    \"closingHour\": \"05:30 PM
+        +01:00\",\n    \"timezone\": \"Europe/Brussels\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"BTS\",\n    \"name\": \"BitShares Exchange\",\n
+        \   \"openingHour\": \"12:00 AM +00:00\",\n    \"closingHour\": \"12:00 AM
+        +00:00\",\n    \"timezone\": \"Europe/London\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"BUD\",\n    \"name\": \"Budapest Stock Exchange\",\n
+        \   \"openingHour\": \"09:00 AM +01:00\",\n    \"closingHour\": \"05:00 PM
+        +01:00\",\n    \"timezone\": \"Europe/Budapest\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"BUE\",\n    \"name\": \"Buenos Aires Stock
+        Exchange\",\n    \"openingHour\": \"11:00 AM -03:00\",\n    \"closingHour\":
+        \"05:00 PM -03:00\",\n    \"timezone\": \"America/Argentina/Buenos_Aires\",\n
+        \   \"isMarketOpen\": true\n  },\n  {\n    \"exchange\": \"EGX\",\n    \"name\":
+        \"Egyptian Exchange\",\n    \"openingHour\": \"10:00 AM +02:00\",\n    \"closingHour\":
+        \"02:15 PM +02:00\",\n    \"timezone\": \"Africa/Cairo\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"CNQ\",\n    \"name\": \"Canadian Securities
+        Exchange\",\n    \"openingHour\": \"09:30 AM -05:00\",\n    \"closingHour\":
+        \"04:00 PM -05:00\",\n    \"timezone\": \"America/Toronto\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"CME\",\n    \"name\": \"Chicago Mercantile
+        Exchange\",\n    \"openingHour\": \"08:30 AM -06:00\",\n    \"closingHour\":
+        \"03:00 PM -06:00\",\n    \"timezone\": \"America/Chicago\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"CPH\",\n    \"name\": \"NASDAQ Copenhagen\",\n
+        \   \"openingHour\": \"09:00 AM +01:00\",\n    \"closingHour\": \"05:00 PM
+        +01:00\",\n    \"timezone\": \"Europe/Copenhagen\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"DFM\",\n    \"name\": \"Dubai Financial
+        Market\",\n    \"openingHour\": \"10:00 AM +04:00\",\n    \"closingHour\":
+        \"02:45 PM +04:00\",\n    \"timezone\": \"Asia/Dubai\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"DUS\",\n    \"name\": \"Dusseldorf Stock
+        Exchange\",\n    \"openingHour\": \"08:00 AM +01:00\",\n    \"closingHour\":
+        \"10:00 PM +01:00\",\n    \"timezone\": \"Europe/Berlin\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"EBS\",\n    \"name\": \"Swiss Electronic
+        Bourse\",\n    \"openingHour\": \"CLOSED\",\n    \"closingHour\": \"CLOSED\",\n
+        \   \"timezone\": \"Europe/Zurich\",\n    \"isMarketOpen\": false\n  },\n
+        \ {\n    \"exchange\": \"PAR\",\n    \"name\": \"Euronext Paris\",\n    \"openingHour\":
+        \"09:00 AM +01:00\",\n    \"closingHour\": \"05:30 PM +01:00\",\n    \"timezone\":
+        \"Europe/Paris\",\n    \"isMarketOpen\": true\n  },\n  {\n    \"exchange\":
+        \"EURONEXT\",\n    \"name\": \"Euronext\",\n    \"openingHour\": \"09:00 AM
+        +01:00\",\n    \"closingHour\": \"05:30 PM +01:00\",\n    \"timezone\": \"Europe/Paris\",\n
+        \   \"isMarketOpen\": true\n  },\n  {\n    \"exchange\": \"DUB\",\n    \"name\":
+        \"Euronext Dublin\",\n    \"openingHour\": \"08:00 AM +00:00\",\n    \"closingHour\":
+        \"04:30 PM +00:00\",\n    \"timezone\": \"Europe/Dublin\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"HAM\",\n    \"name\": \"Hamburg Stock
+        Exchange\",\n    \"openingHour\": \"08:00 AM +01:00\",\n    \"closingHour\":
+        \"10:00 PM +01:00\",\n    \"timezone\": \"Europe/Berlin\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"HEL\",\n    \"name\": \"NASDAQ Helsinki\",\n
+        \   \"openingHour\": \"10:00 AM +02:00\",\n    \"closingHour\": \"06:30 PM
+        +02:00\",\n    \"timezone\": \"Europe/Helsinki\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"ICE\",\n    \"name\": \"NASDAQ Iceland\",\n
+        \   \"openingHour\": \"09:30 AM +00:00\",\n    \"closingHour\": \"03:30 PM
+        +00:00\",\n    \"timezone\": \"Atlantic/Reykjavik\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"IOB\",\n    \"name\": \"International
+        Order Book\",\n    \"openingHour\": \"08:00 AM +00:00\",\n    \"closingHour\":
+        \"04:35 PM +00:00\",\n    \"timezone\": \"Europe/London\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"KSC\",\n    \"name\": \"Korea Exchange\",\n
+        \   \"openingHour\": \"09:00 AM +09:00\",\n    \"closingHour\": \"03:30 PM
+        +09:00\",\n    \"timezone\": \"Asia/Seoul\",\n    \"isMarketOpen\": false\n
+        \ },\n  {\n    \"exchange\": \"LIS\",\n    \"name\": \"Euronext Lisbon\",\n
+        \   \"openingHour\": \"08:00 AM +00:00\",\n    \"closingHour\": \"04:30 PM
+        +00:00\",\n    \"timezone\": \"Europe/Lisbon\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"MCX\",\n    \"name\": \"Moscow Stock Exchange\",\n
+        \   \"openingHour\": \"CLOSED\",\n    \"closingHour\": \"CLOSED\",\n    \"timezone\":
+        \"Europe/Moscow\",\n    \"isMarketOpen\": false\n  },\n  {\n    \"exchange\":
+        \"MIL\",\n    \"name\": \"Italian Stock Exchange\",\n    \"openingHour\":
+        \"09:00 AM +01:00\",\n    \"closingHour\": \"05:30 PM +01:00\",\n    \"timezone\":
+        \"Europe/Rome\",\n    \"isMarketOpen\": true\n  },\n  {\n    \"exchange\":
+        \"NASDAQ\",\n    \"name\": \"NASDAQ\",\n    \"openingHour\": \"09:30 AM -05:00\",\n
+        \   \"closingHour\": \"04:00 PM -05:00\",\n    \"timezone\": \"America/New_York\",\n
+        \   \"isMarketOpen\": true\n  },\n  {\n    \"exchange\": \"NSE\",\n    \"name\":
+        \"National Stock Exchange of India\",\n    \"openingHour\": \"09:15 AM +05:30\",\n
+        \   \"closingHour\": \"03:30 PM +05:30\",\n    \"timezone\": \"Asia/Kolkata\",\n
+        \   \"isMarketOpen\": false\n  },\n  {\n    \"exchange\": \"NZE\",\n    \"name\":
+        \"New Zealand Exchange\",\n    \"openingHour\": \"10:00 AM +13:00\",\n    \"closingHour\":
+        \"04:45 PM +13:00\",\n    \"timezone\": \"Pacific/Auckland\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"OTC\",\n    \"name\": \"Other OTC\",\n
+        \   \"openingHour\": \"09:30 AM -05:00\",\n    \"closingHour\": \"04:00 PM
+        -05:00\",\n    \"timezone\": \"America/New_York\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"SET\",\n    \"name\": \"Stock Exchange
+        of Thailand\",\n    \"openingHour\": \"10:00 AM +07:00\",\n    \"closingHour\":
+        \"12:30 PM +07:00\",\n    \"openingAdditional\": \"02:00 PM +07:00\",\n    \"closingAdditional\":
+        \"04:40 PM +07:00\",\n    \"timezone\": \"Asia/Bangkok\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"STO\",\n    \"name\": \"Stockholm Stock
+        Exchange\",\n    \"openingHour\": \"09:00 AM +01:00\",\n    \"closingHour\":
+        \"05:30 PM +01:00\",\n    \"timezone\": \"Europe/Stockholm\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"STU\",\n    \"name\": \"Stuttgart Stock
+        Exchange\",\n    \"openingHour\": \"08:00 AM +01:00\",\n    \"closingHour\":
+        \"10:00 PM +01:00\",\n    \"timezone\": \"Europe/Berlin\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"TLV\",\n    \"name\": \"Tel Aviv Stock
+        Exchange\",\n    \"openingHour\": \"10:00 AM +02:00\",\n    \"closingHour\":
+        \"05:15 PM +02:00\",\n    \"timezone\": \"Asia/Tel_Aviv\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"TWO\",\n    \"name\": \"Taipei Exchange\",\n
+        \   \"openingHour\": \"09:00 AM +08:00\",\n    \"closingHour\": \"01:30 PM
+        +08:00\",\n    \"timezone\": \"Asia/Taipei\",\n    \"isMarketOpen\": false\n
+        \ },\n  {\n    \"exchange\": \"WSE\",\n    \"name\": \"Warsaw Stock Exchange\",\n
+        \   \"openingHour\": \"09:00 AM +01:00\",\n    \"closingHour\": \"04:50 PM
+        +01:00\",\n    \"timezone\": \"Europe/Warsaw\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"XETRA\",\n    \"name\": \"Deutsche B\xF6rse\",\n
+        \   \"openingHour\": \"09:00 AM +01:00\",\n    \"closingHour\": \"05:30 PM
+        +01:00\",\n    \"timezone\": \"Europe/Berlin\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"DOH\",\n    \"name\": \"Qatar Stock Exchange\",\n
+        \   \"openingHour\": \"09:30 AM +03:00\",\n    \"closingHour\": \"01:15 PM
+        +03:00\",\n    \"timezone\": \"Asia/Qatar\",\n    \"isMarketOpen\": false\n
+        \ },\n  {\n    \"exchange\": \"IST\",\n    \"name\": \"Istanbul Stock Exchange\",\n
+        \   \"openingHour\": \"10:00 AM +03:00\",\n    \"closingHour\": \"06:00 PM
+        +03:00\",\n    \"timezone\": \"Europe/Istanbul\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"JKT\",\n    \"name\": \"Indonesia Stock Exchange\",\n
+        \   \"openingHour\": \"09:30 AM +07:00\",\n    \"closingHour\": \"11:30 AM
+        +07:00\",\n    \"openingAdditional\": \"01:30 PM +07:00\",\n    \"closingAdditional\":
+        \"03:00 PM +07:00\",\n    \"timezone\": \"Asia/Jakarta\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"JNB\",\n    \"name\": \"Johannesburg
+        Stock Exchange\",\n    \"openingHour\": \"09:00 AM +02:00\",\n    \"closingHour\":
+        \"05:00 PM +02:00\",\n    \"timezone\": \"Africa/Johannesburg\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"JPX\",\n    \"name\": \"Tokyo Stock Exchange\",\n
+        \   \"openingHour\": \"CLOSED\",\n    \"closingHour\": \"CLOSED\",\n    \"timezone\":
+        \"Asia/Tokyo\",\n    \"isMarketOpen\": false\n  },\n  {\n    \"exchange\":
+        \"KLS\",\n    \"name\": \"Malaysian Stock Exchange\",\n    \"openingHour\":
+        \"09:30 AM +08:00\",\n    \"closingHour\": \"12:30 PM +08:00\",\n    \"openingAdditional\":
+        \"02:30 PM +08:00\",\n    \"closingAdditional\": \"05:00 PM +08:00\",\n    \"timezone\":
+        \"Asia/Kuala_Lumpur\",\n    \"isMarketOpen\": false\n  },\n  {\n    \"exchange\":
+        \"KOE\",\n    \"name\": \"KOSDAQ\",\n    \"openingHour\": \"09:30 AM +09:00\",\n
+        \   \"closingHour\": \"03:30 PM +09:00\",\n    \"timezone\": \"Asia/Seoul\",\n
+        \   \"isMarketOpen\": false\n  },\n  {\n    \"exchange\": \"KUW\",\n    \"name\":
+        \"Kuwait Stock Exchange\",\n    \"openingHour\": \"09:00 AM +03:00\",\n    \"closingHour\":
+        \"12:30 PM +03:00\",\n    \"timezone\": \"Asia/Kuwait\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"MEX\",\n    \"name\": \"Mexican Stock
+        Exchange\",\n    \"openingHour\": \"07:30 AM -06:00\",\n    \"closingHour\":
+        \"02:00 PM -06:00\",\n    \"timezone\": \"America/Mexico_City\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"NEO\",\n    \"name\": \"CBOE CA\",\n
+        \   \"openingHour\": \"09:30 AM -05:00\",\n    \"closingHour\": \"04:00 PM
+        -05:00\",\n    \"timezone\": \"America/Toronto\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"PRA\",\n    \"name\": \"Prague Stock Exchange\",\n
+        \   \"openingHour\": \"09:00 AM +01:00\",\n    \"closingHour\": \"04:10 PM
+        +01:00\",\n    \"timezone\": \"Europe/Prague\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"SAU\",\n    \"name\": \"Saudi Exchange\",\n
+        \   \"openingHour\": \"10:00 AM +03:00\",\n    \"closingHour\": \"03:20 PM
+        +03:00\",\n    \"timezone\": \"Asia/Riyadh\",\n    \"isMarketOpen\": false\n
+        \ },\n  {\n    \"exchange\": \"SGO\",\n    \"name\": \"Santiago Stock Exchange\",\n
+        \   \"openingHour\": \"09:30 AM -03:00\",\n    \"closingHour\": \"04:00 PM
+        -03:00\",\n    \"timezone\": \"America/Santiago\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"SHH\",\n    \"name\": \"Shanghai Stock
+        Exchange\",\n    \"openingHour\": \"09:30 AM +08:00\",\n    \"closingHour\":
+        \"11:30 AM +08:00\",\n    \"openingAdditional\": \"01:00 PM +08:00\",\n    \"closingAdditional\":
+        \"03:00 PM +08:00\",\n    \"timezone\": \"Asia/Shanghai\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"SHZ\",\n    \"name\": \"Shenzhen Stock
+        Exchange\",\n    \"openingHour\": \"09:30 AM +08:00\",\n    \"closingHour\":
+        \"11:30 AM +08:00\",\n    \"openingAdditional\": \"01:00 PM +08:00\",\n    \"closingAdditional\":
+        \"03:00 PM +08:00\",\n    \"timezone\": \"Asia/Shanghai\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"TAI\",\n    \"name\": \"Taiwan Stock
+        Exchange\",\n    \"openingHour\": \"09:00 AM +08:00\",\n    \"closingHour\":
+        \"01:30 PM +08:00\",\n    \"timezone\": \"Asia/Taipei\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"TAL\",\n    \"name\": \"NASDAQ Tallinn\",\n
+        \   \"openingHour\": \"10:00 AM +02:00\",\n    \"closingHour\": \"03:55 PM
+        +02:00\",\n    \"timezone\": \"Europe/Tallinn\",\n    \"isMarketOpen\": false\n
+        \ },\n  {\n    \"exchange\": \"VIE\",\n    \"name\": \"Vienna Stock Exchange\",\n
+        \   \"openingHour\": \"08:55 AM +01:00\",\n    \"closingHour\": \"05:35 PM
+        +01:00\",\n    \"timezone\": \"Europe/Vienna\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"ATH\",\n    \"name\": \"Athens Stock Exchange\",\n
+        \   \"openingHour\": \"10:15 AM +02:00\",\n    \"closingHour\": \"05:20 PM
+        +02:00\",\n    \"timezone\": \"Europe/Athens\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"PNK\",\n    \"name\": \"OTC Markets US Pink
+        Slips\",\n    \"openingHour\": \"09:30 AM -05:00\",\n    \"closingHour\":
+        \"04:00 PM -05:00\",\n    \"timezone\": \"America/New_York\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"SAO\",\n    \"name\": \"B3 S.A.\",\n
+        \   \"openingHour\": \"10:00 AM -03:00\",\n    \"closingHour\": \"04:55 PM
+        -03:00\",\n    \"timezone\": \"America/Sao_Paulo\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"MUN\",\n    \"name\": \"Munich Stock
+        Exchange\",\n    \"openingHour\": \"08:00 AM +01:00\",\n    \"closingHour\":
+        \"10:00 PM +01:00\",\n    \"timezone\": \"Europe/Berlin\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"FGI\",\n    \"name\": \"Financial Times
+        Stock Exchange\",\n    \"openingHour\": \"08:00 AM +00:00\",\n    \"closingHour\":
+        \"04:30 PM +00:00\",\n    \"timezone\": \"Europe/London\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"CBOE\",\n    \"name\": \"Chicago Board
+        Options Exchange\",\n    \"openingHour\": \"09:30 AM -05:00\",\n    \"closingHour\":
+        \"04:00 PM -05:00\",\n    \"timezone\": \"America/New_York\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"ICEF\",\n    \"name\": \"ICE Futures\",\n
+        \   \"openingHour\": \"08:00 PM -06:00\",\n    \"closingHour\": \"05:00 PM
+        -06:00\",\n    \"timezone\": \"America/Chicago\",\n    \"isMarketOpen\": true\n
+        \ },\n  {\n    \"exchange\": \"NIM\",\n    \"name\": \"Nasdaq GIDS\",\n    \"openingHour\":
+        \"09:30 AM -05:00\",\n    \"closingHour\": \"04:00 PM -05:00\",\n    \"timezone\":
+        \"America/New_York\",\n    \"isMarketOpen\": true\n  },\n  {\n    \"exchange\":
+        \"TSXV\",\n    \"name\": \"Toronto Stock Exchange Ventures\",\n    \"openingHour\":
+        \"09:30 AM -05:00\",\n    \"closingHour\": \"04:00 PM -05:00\",\n    \"timezone\":
+        \"America/Toronto\",\n    \"isMarketOpen\": true\n  },\n  {\n    \"exchange\":
+        \"BME\",\n    \"name\": \"Madrid Stock Exchange\",\n    \"openingHour\": \"09:00
+        AM +01:00\",\n    \"closingHour\": \"05:30 PM +01:00\",\n    \"timezone\":
+        \"Europe/Madrid\",\n    \"isMarketOpen\": true\n  },\n  {\n    \"exchange\":
+        \"DXE\",\n    \"name\": \"CBOE Europe\",\n    \"openingHour\": \"09:00 AM
+        +01:00\",\n    \"closingHour\": \"05:30 PM +01:00\",\n    \"timezone\": \"Europe/Berlin\",\n
+        \   \"isMarketOpen\": true\n  },\n  {\n    \"exchange\": \"OSL\",\n    \"name\":
+        \"Oslo Stock Exchange\",\n    \"openingHour\": \"09:00 AM +01:00\",\n    \"closingHour\":
+        \"04:20 PM +01:00\",\n    \"timezone\": \"Europe/Oslo\",\n    \"isMarketOpen\":
+        true\n  },\n  {\n    \"exchange\": \"RIS\",\n    \"name\": \"NASDAQ Riga\",\n
+        \   \"openingHour\": \"10:00 AM +02:00\",\n    \"closingHour\": \"04:00 PM
+        +02:00\",\n    \"timezone\": \"Europe/Riga\",\n    \"isMarketOpen\": false\n
+        \ },\n  {\n    \"exchange\": \"SES\",\n    \"name\": \"Stock Exchange of Singapore\",\n
+        \   \"openingHour\": \"09:00 AM +08:00\",\n    \"closingHour\": \"12:00 PM
+        +08:00\",\n    \"openingAdditional\": \"01:00 PM +08:00\",\n    \"closingAdditional\":
+        \"05:00 PM +08:00\",\n    \"timezone\": \"Asia/Singapore\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"HOSE\",\n    \"name\": \"Ho Chi Minh
+        Stock Exchange\",\n    \"openingHour\": \"09:15 AM +07:00\",\n    \"closingHour\":
+        \"11:30 AM +07:00\",\n    \"openingAdditional\": \"01:00 PM +07:00\",\n    \"closingAdditional\":
+        \"02:30 PM +07:00\",\n    \"timezone\": \"Asia/Ho_Chi_Minh\",\n    \"isMarketOpen\":
+        false\n  },\n  {\n    \"exchange\": \"BVC\",\n    \"name\": \"Colombia Stock
+        Exchange\",\n    \"openingHour\": \"09:30 AM -05:00\",\n    \"closingHour\":
+        \"03:55 PM -05:00\",\n    \"timezone\": \"America/Bogota\",\n    \"isMarketOpen\":
+        true\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:58 GMT
+      Etag:
+      - W/"42da-0WpyUtdFoDw2A01Tk99nXnSQyN4"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '17114'
+    status:
+      code: 200
+      message: OK
+version: 1

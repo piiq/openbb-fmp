@@ -1,0 +1,84 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/holidays-by-exchange?apikey=MOCK_API_KEY&exchange=NASDAQ&from=2025-01-01&to=2025-12-31
+  response:
+    body:
+      string: "[\n  {\n    \"exchange\": \"NASDAQ\",\n    \"date\": \"2025-12-25\",\n
+        \   \"name\": \"Christmas Day\",\n    \"isClosed\": true,\n    \"adjOpenTime\":
+        null,\n    \"adjCloseTime\": null\n  },\n  {\n    \"exchange\": \"NASDAQ\",\n
+        \   \"date\": \"2025-12-24\",\n    \"name\": \"Christmas Early Close\",\n
+        \   \"isClosed\": null,\n    \"adjOpenTime\": null,\n    \"adjCloseTime\":
+        \"13:00\",\n    \"isFullyClosed\": false\n  },\n  {\n    \"exchange\": \"NASDAQ\",\n
+        \   \"date\": \"2025-11-28\",\n    \"name\": \"Thanksgiving Early Close\",\n
+        \   \"isClosed\": null,\n    \"adjOpenTime\": null,\n    \"adjCloseTime\":
+        \"13:00\",\n    \"isFullyClosed\": false\n  },\n  {\n    \"exchange\": \"NASDAQ\",\n
+        \   \"date\": \"2025-11-27\",\n    \"name\": \"Thanksgiving Day\",\n    \"isClosed\":
+        true,\n    \"adjOpenTime\": null,\n    \"adjCloseTime\": null\n  },\n  {\n
+        \   \"exchange\": \"NASDAQ\",\n    \"date\": \"2025-09-01\",\n    \"name\":
+        \"Labor Day\",\n    \"isClosed\": true,\n    \"adjOpenTime\": null,\n    \"adjCloseTime\":
+        null\n  },\n  {\n    \"exchange\": \"NASDAQ\",\n    \"date\": \"2025-07-04\",\n
+        \   \"name\": \"Independence Day\",\n    \"isClosed\": true,\n    \"adjOpenTime\":
+        null,\n    \"adjCloseTime\": null\n  },\n  {\n    \"exchange\": \"NASDAQ\",\n
+        \   \"date\": \"2025-07-03\",\n    \"name\": \"Independence Day Early Close\",\n
+        \   \"isClosed\": null,\n    \"adjOpenTime\": null,\n    \"adjCloseTime\":
+        \"13:00\",\n    \"isFullyClosed\": false\n  },\n  {\n    \"exchange\": \"NASDAQ\",\n
+        \   \"date\": \"2025-06-19\",\n    \"name\": \"Juneteenth Holiday\",\n    \"isClosed\":
+        true,\n    \"adjOpenTime\": null,\n    \"adjCloseTime\": null\n  },\n  {\n
+        \   \"exchange\": \"NASDAQ\",\n    \"date\": \"2025-05-26\",\n    \"name\":
+        \"Memorial Day\",\n    \"isClosed\": true,\n    \"adjOpenTime\": null,\n    \"adjCloseTime\":
+        null\n  },\n  {\n    \"exchange\": \"NASDAQ\",\n    \"date\": \"2025-04-18\",\n
+        \   \"name\": \"Good Friday\",\n    \"isClosed\": true,\n    \"adjOpenTime\":
+        null,\n    \"adjCloseTime\": null\n  },\n  {\n    \"exchange\": \"NASDAQ\",\n
+        \   \"date\": \"2025-02-17\",\n    \"name\": \"Presidents' Day\",\n    \"isClosed\":
+        true,\n    \"adjOpenTime\": null,\n    \"adjCloseTime\": null\n  },\n  {\n
+        \   \"exchange\": \"NASDAQ\",\n    \"date\": \"2025-01-20\",\n    \"name\":
+        \"Martin Luther King, Jr. Day\",\n    \"isClosed\": true,\n    \"adjOpenTime\":
+        null,\n    \"adjCloseTime\": null\n  },\n  {\n    \"exchange\": \"NASDAQ\",\n
+        \   \"date\": \"2025-01-09\",\n    \"name\": \"National Day of Mourning (NDoM)
+        - Jimmy Carter\",\n    \"isClosed\": true,\n    \"adjOpenTime\": null,\n    \"adjCloseTime\":
+        null\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:59 GMT
+      Etag:
+      - W/"8f0-U6eebPNOQoWct4fMs6cmx8TfAI4"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '2288'
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -1,0 +1,55 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/search-name?apikey=MOCK_API_KEY&exchange=NASDAQ&limit=2&query=Apple
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"name\": \"Apple Inc.\",\n
+        \   \"currency\": \"USD\",\n    \"exchangeFullName\": \"NASDAQ Global Select\",\n
+        \   \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"APPLX\",\n    \"name\":
+        \"Appleseed Fund\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"NASDAQ\",\n    \"exchange\": \"NASDAQ\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:29 GMT
+      Etag:
+      - W/"12b-fVb1VxOhupf1KfBxQQrE2XU4xk0"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '299'
+    status:
+      code: 200
+      message: OK
+version: 1

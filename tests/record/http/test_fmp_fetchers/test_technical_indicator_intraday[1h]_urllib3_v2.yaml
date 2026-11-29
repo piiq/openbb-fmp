@@ -1,0 +1,68 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/technical-indicators/rsi?apikey=MOCK_API_KEY&from=2025-01-02&periodLength=14&symbol=AAPL&timeframe=1hour&to=2025-01-02
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2025-01-02 15:30:00\",\n    \"open\": 243.25,\n
+        \   \"high\": 243.95,\n    \"low\": 243.01,\n    \"close\": 243.82,\n    \"volume\":
+        5018697,\n    \"rsi\": 27.613033420280075\n  },\n  {\n    \"date\": \"2025-01-02
+        14:30:00\",\n    \"open\": 242.48,\n    \"high\": 243.44,\n    \"low\": 241.87,\n
+        \   \"close\": 243.23,\n    \"volume\": 5106409,\n    \"rsi\": 24.069400115772638\n
+        \ },\n  {\n    \"date\": \"2025-01-02 13:30:00\",\n    \"open\": 242.67,\n
+        \   \"high\": 242.84,\n    \"low\": 241.82,\n    \"close\": 242.49,\n    \"volume\":
+        5548005,\n    \"rsi\": 19.478528759969493\n  },\n  {\n    \"date\": \"2025-01-02
+        12:30:00\",\n    \"open\": 243.42,\n    \"high\": 243.42,\n    \"low\": 242.31,\n
+        \   \"close\": 242.69,\n    \"volume\": 5814431,\n    \"rsi\": 19.778644244655098\n
+        \ },\n  {\n    \"date\": \"2025-01-02 11:30:00\",\n    \"open\": 244.91,\n
+        \   \"high\": 245.25,\n    \"low\": 243.31,\n    \"close\": 243.43,\n    \"volume\":
+        4384563,\n    \"rsi\": 20.884163679648452\n  },\n  {\n    \"date\": \"2025-01-02
+        10:30:00\",\n    \"open\": 245.66,\n    \"high\": 245.88,\n    \"low\": 244.16,\n
+        \   \"close\": 244.9,\n    \"volume\": 6830862,\n    \"rsi\": 23.28490436868013\n
+        \ },\n  {\n    \"date\": \"2025-01-02 09:30:00\",\n    \"open\": 248.93,\n
+        \   \"high\": 249.1,\n    \"low\": 244.8,\n    \"close\": 245.68,\n    \"volume\":
+        12562657,\n    \"rsi\": 24.682937941164894\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:56 GMT
+      Etag:
+      - W/"4d6-Aikbh82WsIP4kimS6D+l7euR8BM"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '1238'
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -1,0 +1,58 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/ratings-historical?apikey=MOCK_API_KEY&limit=2&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-11-27\",\n
+        \   \"rating\": \"B+\",\n    \"overallScore\": 3,\n    \"discountedCashFlowScore\":
+        3,\n    \"returnOnEquityScore\": 5,\n    \"returnOnAssetsScore\": 5,\n    \"debtToEquityScore\":
+        2,\n    \"priceToEarningsScore\": 2,\n    \"priceToBookScore\": 1\n  },\n
+        \ {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-11-25\",\n    \"rating\":
+        \"B+\",\n    \"overallScore\": 3,\n    \"discountedCashFlowScore\": 3,\n    \"returnOnEquityScore\":
+        5,\n    \"returnOnAssetsScore\": 5,\n    \"debtToEquityScore\": 2,\n    \"priceToEarningsScore\":
+        2,\n    \"priceToBookScore\": 1\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:36 GMT
+      Etag:
+      - W/"230-E4cPMabEsaEGkpE/zmbELrsi1ck"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '560'
+    status:
+      code: 200
+      message: OK
+version: 1

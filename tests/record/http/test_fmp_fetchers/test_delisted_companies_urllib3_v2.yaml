@@ -1,0 +1,55 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/delisted-companies?apikey=MOCK_API_KEY&limit=2&page=0
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"NB2.F\",\n    \"companyName\": \"Northern
+        Data AG\",\n    \"exchange\": \"FSX\",\n    \"ipoDate\": \"2018-10-02\",\n
+        \   \"delistedDate\": \"2026-12-30\"\n  },\n  {\n    \"symbol\": \"PASG\",\n
+        \   \"companyName\": \"Passage Bio, Inc.\",\n    \"exchange\": \"NASDAQ\",\n
+        \   \"ipoDate\": \"2020-02-28\",\n    \"delistedDate\": \"2026-11-25\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:33 GMT
+      Etag:
+      - W/"13d-fbfyndKIwc+Cp2jpLxTCd/+IN+4"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '317'
+    status:
+      code: 200
+      message: OK
+version: 1

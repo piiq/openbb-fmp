@@ -1,0 +1,59 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/search-isin?apikey=MOCK_API_KEY&isin=US0378331005
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"name\": \"Apple Inc.\",\n
+        \   \"isin\": \"US0378331005\",\n    \"marketCap\": 5210374988000\n  },\n
+        \ {\n    \"symbol\": \"AAPL.DE\",\n    \"name\": \"Apple Inc.\",\n    \"isin\":
+        \"US0378331005\",\n    \"marketCap\": 0\n  },\n  {\n    \"symbol\": \"AAPL.MX\",\n
+        \   \"name\": \"Apple Inc.\",\n    \"isin\": \"US0378331005\",\n    \"marketCap\":
+        102887685356000.02\n  },\n  {\n    \"symbol\": \"APC.DE\",\n    \"name\":
+        \"Apple Inc.\",\n    \"isin\": \"US0378331005\",\n    \"marketCap\": 4751302790000\n
+        \ },\n  {\n    \"symbol\": \"APC.F\",\n    \"name\": \"Apple Inc.\",\n    \"isin\":
+        \"US0378331005\",\n    \"marketCap\": 4754935840000\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:28 GMT
+      Etag:
+      - W/"248-AtMhzZioBCqK69M9h/nmWQQHPCo"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '584'
+    status:
+      code: 200
+      message: OK
+version: 1

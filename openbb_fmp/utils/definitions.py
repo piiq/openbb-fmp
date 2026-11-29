@@ -16,9 +16,6 @@ Sectors = Literal[
     "healthcare",
     "real_estate",
     "utilities",
-    "industrial_goods",
-    "financial",
-    "services",
 ]
 
 SECTORS = [
@@ -33,9 +30,6 @@ SECTORS = [
     "healthcare",
     "real_estate",
     "utilities",
-    "industrial_goods",
-    "financial",
-    "services",
 ]
 
 EXCHANGES = [

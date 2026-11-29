@@ -1,0 +1,103 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/available-countries?apikey=MOCK_API_KEY
+  response:
+    body:
+      string: "[\n  {\n    \"country\": \"FK\"\n  },\n  {\n    \"country\": \"RU\"\n
+        \ },\n  {\n    \"country\": \"DK\"\n  },\n  {\n    \"country\": \"SN\"\n  },\n
+        \ {\n    \"country\": \"SI\"\n  },\n  {\n    \"country\": \"CZ\"\n  },\n  {\n
+        \   \"country\": \"KR\"\n  },\n  {\n    \"country\": \"JP\"\n  },\n  {\n    \"country\":
+        \"BS\"\n  },\n  {\n    \"country\": \"AU\"\n  },\n  {\n    \"country\": \"CL\"\n
+        \ },\n  {\n    \"country\": \"QA\"\n  },\n  {\n    \"country\": \"MZ\"\n  },\n
+        \ {\n    \"country\": \"GE\"\n  },\n  {\n    \"country\": \"EE\"\n  },\n  {\n
+        \   \"country\": \"BM\"\n  },\n  {\n    \"country\": \"AT\"\n  },\n  {\n    \"country\":
+        \"CI\"\n  },\n  {\n    \"country\": \"LI\"\n  },\n  {\n    \"country\": \"VN\"\n
+        \ },\n  {\n    \"country\": \"AR\"\n  },\n  {\n    \"country\": \"KW\"\n  },\n
+        \ {\n    \"country\": \"BR\"\n  },\n  {\n    \"country\": \"NA\"\n  },\n  {\n
+        \   \"country\": \"PL\"\n  },\n  {\n    \"country\": \"LR\"\n  },\n  {\n    \"country\":
+        \"BZ\"\n  },\n  {\n    \"country\": \"MT\"\n  },\n  {\n    \"country\": \"MC\"\n
+        \ },\n  {\n    \"country\": \"GI\"\n  },\n  {\n    \"country\": \"EG\"\n  },\n
+        \ {\n    \"country\": \"LK\"\n  },\n  {\n    \"country\": \"SA\"\n  },\n  {\n
+        \   \"country\": \"DE\"\n  },\n  {\n    \"country\": \"SK\"\n  },\n  {\n    \"country\":
+        \"LT\"\n  },\n  {\n    \"country\": \"SR\"\n  },\n  {\n    \"country\": \"MU\"\n
+        \ },\n  {\n    \"country\": \"CY\"\n  },\n  {\n    \"country\": \"BB\"\n  },\n
+        \ {\n    \"country\": \"HU\"\n  },\n  {\n    \"country\": \"FI\"\n  },\n  {\n
+        \   \"country\": \"KG\"\n  },\n  {\n    \"country\": \"IE\"\n  },\n  {\n    \"country\":
+        \"JE\"\n  },\n  {\n    \"country\": \"BD\"\n  },\n  {\n    \"country\": \"UA\"\n
+        \ },\n  {\n    \"country\": \"DO\"\n  },\n  {\n    \"country\": \"ES\"\n  },\n
+        \ {\n    \"country\": \"NO\"\n  },\n  {\n    \"country\": \"TH\"\n  },\n  {\n
+        \   \"country\": \"BH\"\n  },\n  {\n    \"country\": \"TR\"\n  },\n  {\n    \"country\":
+        \"MA\"\n  },\n  {\n    \"country\": \"CO\"\n  },\n  {\n    \"country\": \"BE\"\n
+        \ },\n  {\n    \"country\": \"AZ\"\n  },\n  {\n    \"country\": \"GF\"\n  },\n
+        \ {\n    \"country\": \"GL\"\n  },\n  {\n    \"country\": \"MM\"\n  },\n  {\n
+        \   \"country\": \"PE\"\n  },\n  {\n    \"country\": \"SG\"\n  },\n  {\n    \"country\":
+        \"US\"\n  },\n  {\n    \"country\": \"KZ\"\n  },\n  {\n    \"country\": \"NZ\"\n
+        \ },\n  {\n    \"country\": \"GU\"\n  },\n  {\n    \"country\": \"UY\"\n  },\n
+        \ {\n    \"country\": \"AE\"\n  },\n  {\n    \"country\": \"NL\"\n  },\n  {\n
+        \   \"country\": \"CN\"\n  },\n  {\n    \"country\": \"IN\"\n  },\n  {\n    \"country\":
+        \"ME\"\n  },\n  {\n    \"country\": \"ZM\"\n  },\n  {\n    \"country\": \"SD\"\n
+        \ },\n  {\n    \"country\": \"TC\"\n  },\n  {\n    \"country\": \"MY\"\n  },\n
+        \ {\n    \"country\": \"HK\"\n  },\n  {\n    \"country\": \"BW\"\n  },\n  {\n
+        \   \"country\": \"VG\"\n  },\n  {\n    \"country\": \"AI\"\n  },\n  {\n    \"country\":
+        \"SE\"\n  },\n  {\n    \"country\": \"GH\"\n  },\n  {\n    \"country\": \"CH\"\n
+        \ },\n  {\n    \"country\": \"TW\"\n  },\n  {\n    \"country\": \"LU\"\n  },\n
+        \ {\n    \"country\": \"CA\"\n  },\n  {\n    \"country\": \"PR\"\n  },\n  {\n
+        \   \"country\": \"FR\"\n  },\n  {\n    \"country\": \"KY\"\n  },\n  {\n    \"country\":
+        \"LV\"\n  },\n  {\n    \"country\": \"PG\"\n  },\n  {\n    \"country\": \"MX\"\n
+        \ },\n  {\n    \"country\": \"GG\"\n  },\n  {\n    \"country\": \"RO\"\n  },\n
+        \ {\n    \"country\": \"CW\"\n  },\n  {\n    \"country\": \"TZ\"\n  },\n  {\n
+        \   \"country\": \"MO\"\n  },\n  {\n    \"country\": \"PH\"\n  },\n  {\n    \"country\":
+        \"ZW\"\n  },\n  {\n    \"country\": \"FO\"\n  },\n  {\n    \"country\": \"GA\"\n
+        \ },\n  {\n    \"country\": \"IM\"\n  },\n  {\n    \"country\": \"ID\"\n  },\n
+        \ {\n    \"country\": \"MN\"\n  },\n  {\n    \"country\": \"PA\"\n  },\n  {\n
+        \   \"country\": \"ZA\"\n  },\n  {\n    \"country\": \"PT\"\n  },\n  {\n    \"country\":
+        \"NG\"\n  },\n  {\n    \"country\": \"IL\"\n  },\n  {\n    \"country\": \"JO\"\n
+        \ },\n  {\n    \"country\": \"BG\"\n  },\n  {\n    \"country\": \"IT\"\n  },\n
+        \ {\n    \"country\": \"GB\"\n  },\n  {\n    \"country\": \"IS\"\n  },\n  {\n
+        \   \"country\": \"CR\"\n  },\n  {\n    \"country\": \"MK\"\n  },\n  {\n    \"country\":
+        \"KH\"\n  },\n  {\n    \"country\": \"GR\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:32 GMT
+      Etag:
+      - W/"d60-9mEBXDAPGpoOFh/WP9mWO7yECoA"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '3424'
+    status:
+      code: 200
+      message: OK
+version: 1

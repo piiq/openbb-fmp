@@ -1,0 +1,162 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/available-industries?apikey=MOCK_API_KEY
+  response:
+    body:
+      string: "[\n  {\n    \"industry\": \"Steel\"\n  },\n  {\n    \"industry\": \"Silver\"\n
+        \ },\n  {\n    \"industry\": \"Other Precious Metals\"\n  },\n  {\n    \"industry\":
+        \"Gold\"\n  },\n  {\n    \"industry\": \"Copper\"\n  },\n  {\n    \"industry\":
+        \"Aluminum\"\n  },\n  {\n    \"industry\": \"Paper, Lumber & Forest Products\"\n
+        \ },\n  {\n    \"industry\": \"Industrial Materials\"\n  },\n  {\n    \"industry\":
+        \"Construction Materials\"\n  },\n  {\n    \"industry\": \"Chemicals - Specialty\"\n
+        \ },\n  {\n    \"industry\": \"Chemicals\"\n  },\n  {\n    \"industry\": \"Agricultural
+        Inputs\"\n  },\n  {\n    \"industry\": \"Telecommunications Services\"\n  },\n
+        \ {\n    \"industry\": \"Internet Content & Information\"\n  },\n  {\n    \"industry\":
+        \"Publishing\"\n  },\n  {\n    \"industry\": \"Broadcasting\"\n  },\n  {\n
+        \   \"industry\": \"Advertising Agencies\"\n  },\n  {\n    \"industry\": \"Entertainment\"\n
+        \ },\n  {\n    \"industry\": \"Travel Lodging\"\n  },\n  {\n    \"industry\":
+        \"Travel Services\"\n  },\n  {\n    \"industry\": \"Specialty Retail\"\n  },\n
+        \ {\n    \"industry\": \"Luxury Goods\"\n  },\n  {\n    \"industry\": \"Home
+        Improvement\"\n  },\n  {\n    \"industry\": \"Residential Construction\"\n
+        \ },\n  {\n    \"industry\": \"Department Stores\"\n  },\n  {\n    \"industry\":
+        \"Personal Products & Services\"\n  },\n  {\n    \"industry\": \"Leisure\"\n
+        \ },\n  {\n    \"industry\": \"Gambling, Resorts & Casinos\"\n  },\n  {\n
+        \   \"industry\": \"Furnishings, Fixtures & Appliances\"\n  },\n  {\n    \"industry\":
+        \"Restaurants\"\n  },\n  {\n    \"industry\": \"Auto - Parts\"\n  },\n  {\n
+        \   \"industry\": \"Auto - Manufacturers\"\n  },\n  {\n    \"industry\": \"Auto
+        - Recreational Vehicles\"\n  },\n  {\n    \"industry\": \"Auto - Dealerships\"\n
+        \ },\n  {\n    \"industry\": \"Apparel - Retail\"\n  },\n  {\n    \"industry\":
+        \"Apparel - Manufacturers\"\n  },\n  {\n    \"industry\": \"Apparel - Footwear
+        & Accessories\"\n  },\n  {\n    \"industry\": \"Packaging & Containers\"\n
+        \ },\n  {\n    \"industry\": \"Tobacco\"\n  },\n  {\n    \"industry\": \"Grocery
+        Stores\"\n  },\n  {\n    \"industry\": \"Discount Stores\"\n  },\n  {\n    \"industry\":
+        \"Household & Personal Products\"\n  },\n  {\n    \"industry\": \"Packaged
+        Foods\"\n  },\n  {\n    \"industry\": \"Food Distribution\"\n  },\n  {\n    \"industry\":
+        \"Food Confectioners\"\n  },\n  {\n    \"industry\": \"Agricultural Farm Products\"\n
+        \ },\n  {\n    \"industry\": \"Education & Training Services\"\n  },\n  {\n
+        \   \"industry\": \"Beverages - Wineries & Distilleries\"\n  },\n  {\n    \"industry\":
+        \"Beverages - Non-Alcoholic\"\n  },\n  {\n    \"industry\": \"Beverages -
+        Alcoholic\"\n  },\n  {\n    \"industry\": \"Uranium\"\n  },\n  {\n    \"industry\":
+        \"Solar\"\n  },\n  {\n    \"industry\": \"Oil & Gas Refining & Marketing\"\n
+        \ },\n  {\n    \"industry\": \"Oil & Gas Midstream\"\n  },\n  {\n    \"industry\":
+        \"Oil & Gas Integrated\"\n  },\n  {\n    \"industry\": \"Oil & Gas Exploration
+        & Production\"\n  },\n  {\n    \"industry\": \"Oil & Gas Equipment & Services\"\n
+        \ },\n  {\n    \"industry\": \"Oil & Gas Energy\"\n  },\n  {\n    \"industry\":
+        \"Oil & Gas Drilling\"\n  },\n  {\n    \"industry\": \"Coal\"\n  },\n  {\n
+        \   \"industry\": \"Shell Companies\"\n  },\n  {\n    \"industry\": \"Investment
+        - Banking & Investment Services\"\n  },\n  {\n    \"industry\": \"Insurance
+        - Specialty\"\n  },\n  {\n    \"industry\": \"Insurance - Reinsurance\"\n
+        \ },\n  {\n    \"industry\": \"Insurance - Property & Casualty\"\n  },\n  {\n
+        \   \"industry\": \"Insurance - Life\"\n  },\n  {\n    \"industry\": \"Insurance
+        - Diversified\"\n  },\n  {\n    \"industry\": \"Insurance - Brokers\"\n  },\n
+        \ {\n    \"industry\": \"Financial - Mortgages\"\n  },\n  {\n    \"industry\":
+        \"Financial - Diversified\"\n  },\n  {\n    \"industry\": \"Financial - Data
+        & Stock Exchanges\"\n  },\n  {\n    \"industry\": \"Financial - Credit Services\"\n
+        \ },\n  {\n    \"industry\": \"Financial - Conglomerates\"\n  },\n  {\n    \"industry\":
+        \"Financial - Capital Markets\"\n  },\n  {\n    \"industry\": \"Banks - Regional\"\n
+        \ },\n  {\n    \"industry\": \"Banks - Diversified\"\n  },\n  {\n    \"industry\":
+        \"Banks\"\n  },\n  {\n    \"industry\": \"Asset Management\"\n  },\n  {\n
+        \   \"industry\": \"Asset Management - Bonds\"\n  },\n  {\n    \"industry\":
+        \"Asset Management - Income\"\n  },\n  {\n    \"industry\": \"Asset Management
+        - Leveraged\"\n  },\n  {\n    \"industry\": \"Asset Management - Cryptocurrency\"\n
+        \ },\n  {\n    \"industry\": \"Asset Management - Global\"\n  },\n  {\n    \"industry\":
+        \"Medical - Specialties\"\n  },\n  {\n    \"industry\": \"Medical - Pharmaceuticals\"\n
+        \ },\n  {\n    \"industry\": \"Medical - Instruments & Supplies\"\n  },\n
+        \ {\n    \"industry\": \"Medical - Healthcare Plans\"\n  },\n  {\n    \"industry\":
+        \"Medical - Healthcare Information Services\"\n  },\n  {\n    \"industry\":
+        \"Medical - Equipment & Services\"\n  },\n  {\n    \"industry\": \"Medical
+        - Distribution\"\n  },\n  {\n    \"industry\": \"Medical - Diagnostics & Research\"\n
+        \ },\n  {\n    \"industry\": \"Medical - Devices\"\n  },\n  {\n    \"industry\":
+        \"Medical - Care Facilities\"\n  },\n  {\n    \"industry\": \"Drug Manufacturers
+        - Specialty & Generic\"\n  },\n  {\n    \"industry\": \"Drug Manufacturers
+        - General\"\n  },\n  {\n    \"industry\": \"Biotechnology\"\n  },\n  {\n    \"industry\":
+        \"Waste Management\"\n  },\n  {\n    \"industry\": \"Trucking\"\n  },\n  {\n
+        \   \"industry\": \"Railroads\"\n  },\n  {\n    \"industry\": \"Aerospace
+        & Defense\"\n  },\n  {\n    \"industry\": \"Marine Shipping\"\n  },\n  {\n
+        \   \"industry\": \"Integrated Freight & Logistics\"\n  },\n  {\n    \"industry\":
+        \"Airlines, Airports & Air Services\"\n  },\n  {\n    \"industry\": \"General
+        Transportation\"\n  },\n  {\n    \"industry\": \"Manufacturing - Tools & Accessories\"\n
+        \ },\n  {\n    \"industry\": \"Manufacturing - Textiles\"\n  },\n  {\n    \"industry\":
+        \"Manufacturing - Miscellaneous\"\n  },\n  {\n    \"industry\": \"Manufacturing
+        - Metal Fabrication\"\n  },\n  {\n    \"industry\": \"Industrial - Distribution\"\n
+        \ },\n  {\n    \"industry\": \"Industrial - Specialties\"\n  },\n  {\n    \"industry\":
+        \"Industrial - Pollution & Treatment Controls\"\n  },\n  {\n    \"industry\":
+        \"Environmental Services\"\n  },\n  {\n    \"industry\": \"Industrial - Machinery\"\n
+        \ },\n  {\n    \"industry\": \"Industrial - Infrastructure Operations\"\n
+        \ },\n  {\n    \"industry\": \"Industrial - Capital Goods\"\n  },\n  {\n    \"industry\":
+        \"Consulting Services\"\n  },\n  {\n    \"industry\": \"Business Equipment
+        & Supplies\"\n  },\n  {\n    \"industry\": \"Staffing & Employment Services\"\n
+        \ },\n  {\n    \"industry\": \"Rental & Leasing Services\"\n  },\n  {\n    \"industry\":
+        \"Engineering & Construction\"\n  },\n  {\n    \"industry\": \"Security &
+        Protection Services\"\n  },\n  {\n    \"industry\": \"Specialty Business Services\"\n
+        \ },\n  {\n    \"industry\": \"Construction\"\n  },\n  {\n    \"industry\":
+        \"Conglomerates\"\n  },\n  {\n    \"industry\": \"Electrical Equipment & Parts\"\n
+        \ },\n  {\n    \"industry\": \"Agricultural - Machinery\"\n  },\n  {\n    \"industry\":
+        \"Agricultural - Commodities/Milling\"\n  },\n  {\n    \"industry\": \"REIT
+        - Specialty\"\n  },\n  {\n    \"industry\": \"REIT - Retail\"\n  },\n  {\n
+        \   \"industry\": \"REIT - Residential\"\n  },\n  {\n    \"industry\": \"REIT
+        - Office\"\n  },\n  {\n    \"industry\": \"REIT - Mortgage\"\n  },\n  {\n
+        \   \"industry\": \"REIT - Industrial\"\n  },\n  {\n    \"industry\": \"REIT
+        - Hotel & Motel\"\n  },\n  {\n    \"industry\": \"REIT - Healthcare Facilities\"\n
+        \ },\n  {\n    \"industry\": \"REIT - Diversified\"\n  },\n  {\n    \"industry\":
+        \"Real Estate - Services\"\n  },\n  {\n    \"industry\": \"Real Estate - Diversified\"\n
+        \ },\n  {\n    \"industry\": \"Real Estate - Development\"\n  },\n  {\n    \"industry\":
+        \"Real Estate - General\"\n  },\n  {\n    \"industry\": \"Information Technology
+        Services\"\n  },\n  {\n    \"industry\": \"Hardware, Equipment & Parts\"\n
+        \ },\n  {\n    \"industry\": \"Computer Hardware\"\n  },\n  {\n    \"industry\":
+        \"Electronic Gaming & Multimedia\"\n  },\n  {\n    \"industry\": \"Software
+        - Services\"\n  },\n  {\n    \"industry\": \"Software - Infrastructure\"\n
+        \ },\n  {\n    \"industry\": \"Software - Application\"\n  },\n  {\n    \"industry\":
+        \"Semiconductors\"\n  },\n  {\n    \"industry\": \"Media & Entertainment\"\n
+        \ },\n  {\n    \"industry\": \"Communication Equipment\"\n  },\n  {\n    \"industry\":
+        \"Technology Distributors\"\n  },\n  {\n    \"industry\": \"Consumer Electronics\"\n
+        \ },\n  {\n    \"industry\": \"Renewable Utilities\"\n  },\n  {\n    \"industry\":
+        \"Regulated Water\"\n  },\n  {\n    \"industry\": \"Regulated Gas\"\n  },\n
+        \ {\n    \"industry\": \"Regulated Electric\"\n  },\n  {\n    \"industry\":
+        \"Independent Power Producers\"\n  },\n  {\n    \"industry\": \"Diversified
+        Utilities\"\n  },\n  {\n    \"industry\": \"General Utilities\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:31 GMT
+      Etag:
+      - W/"1ec4-p/DauKMDmdXwkMUOseikGkfx9cA"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '7876'
+    status:
+      code: 200
+      message: OK
+version: 1

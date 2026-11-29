@@ -1,0 +1,215 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/available-exchanges?apikey=MOCK_API_KEY
+  response:
+    body:
+      string: "[\n  {\n    \"exchange\": \"AMEX\",\n    \"name\": \"New York Stock
+        Exchange Arca\",\n    \"countryName\": \"United States of America\",\n    \"countryCode\":
+        \"US\",\n    \"symbolSuffix\": \"N/A\",\n    \"delay\": \"Real-time\"\n  },\n
+        \ {\n    \"exchange\": \"AMS\",\n    \"name\": \"Euronext Amsterdam\",\n    \"countryName\":
+        \"Netherlands\",\n    \"countryCode\": \"NL\",\n    \"symbolSuffix\": \".AS\",\n
+        \   \"delay\": \"Real-time\"\n  },\n  {\n    \"exchange\": \"ASX\",\n    \"name\":
+        \"Australian Securities Exchange\",\n    \"countryName\": \"Australia\",\n
+        \   \"countryCode\": \"AU\",\n    \"symbolSuffix\": \".AX\",\n    \"delay\":
+        \"20 min\"\n  },\n  {\n    \"exchange\": \"ATH\",\n    \"name\": \"Athens
+        Stock Exchange\",\n    \"countryName\": \"Greece\",\n    \"countryCode\":
+        \"GR\",\n    \"symbolSuffix\": \".AT\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"BER\",\n    \"name\": \"Berlin Stock Exchange\",\n
+        \   \"countryName\": \"Germany\",\n    \"countryCode\": \"DE\",\n    \"symbolSuffix\":
+        \".BE\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"BME\",\n
+        \   \"name\": \"Madrid Stock Exchange\",\n    \"countryName\": \"Spain\",\n
+        \   \"countryCode\": \"ES\",\n    \"symbolSuffix\": \".MC\",\n    \"delay\":
+        \"15 min\"\n  },\n  {\n    \"exchange\": \"BRU\",\n    \"name\": \"Euronext
+        Brussels\",\n    \"countryName\": \"Belgium\",\n    \"countryCode\": \"BE\",\n
+        \   \"symbolSuffix\": \".BR\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\":
+        \"BSE\",\n    \"name\": \"Bombay Stock Exchange\",\n    \"countryName\": \"India\",\n
+        \   \"countryCode\": \"IN\",\n    \"symbolSuffix\": \".BO\",\n    \"delay\":
+        \"15 min\"\n  },\n  {\n    \"exchange\": \"BUE\",\n    \"name\": \"Buenos
+        Aires Stock Exchange\",\n    \"countryName\": \"Argentina\",\n    \"countryCode\":
+        \"AR\",\n    \"symbolSuffix\": \".BA\",\n    \"delay\": \"20 min\"\n  },\n
+        \ {\n    \"exchange\": \"CBOE\",\n    \"name\": \"Chicago Board Options Exchange\",\n
+        \   \"countryName\": \"United States of America\",\n    \"countryCode\": \"US\",\n
+        \   \"symbolSuffix\": \"N/A\",\n    \"delay\": \"Real-time\"\n  },\n  {\n
+        \   \"exchange\": \"CNQ\",\n    \"name\": \"Canadian Securities Exchange\",\n
+        \   \"countryName\": \"Canada\",\n    \"countryCode\": \"CA\",\n    \"symbolSuffix\":
+        \".CN\",\n    \"delay\": \"Real-time\"\n  },\n  {\n    \"exchange\": \"CPH\",\n
+        \   \"name\": \"NASDAQ Copenhagen\",\n    \"countryName\": \"Denmark\",\n
+        \   \"countryCode\": \"DK\",\n    \"symbolSuffix\": \".CO\",\n    \"delay\":
+        \"Real-time\"\n  },\n  {\n    \"exchange\": \"DFM\",\n    \"name\": \"Dubai
+        Financial Market\",\n    \"countryName\": \"United Arab Emirates\",\n    \"countryCode\":
+        \"AE\",\n    \"symbolSuffix\": \".AE\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"DOH\",\n    \"name\": \"Qatar Stock Exchange\",\n
+        \   \"countryName\": \"Qatar\",\n    \"countryCode\": \"QA\",\n    \"symbolSuffix\":
+        \".QA\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"DUB\",\n
+        \   \"name\": \"Euronext Dublin\",\n    \"countryName\": \"Ireland\",\n    \"countryCode\":
+        \"IE\",\n    \"symbolSuffix\": \".IR\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"DUS\",\n    \"name\": \"Dusseldorf Stock Exchange\",\n
+        \   \"countryName\": \"Germany\",\n    \"countryCode\": \"DE\",\n    \"symbolSuffix\":
+        \".DU\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"DXE\",\n
+        \   \"name\": \"CBOE Europe\",\n    \"countryName\": \"\",\n    \"countryCode\":
+        \"\",\n    \"symbolSuffix\": \".XD\",\n    \"delay\": \"Real-time\"\n  },\n
+        \ {\n    \"exchange\": \"FSX\",\n    \"name\": \"Frankfurt Stock Exchange\",\n
+        \   \"countryName\": \"Germany\",\n    \"countryCode\": \"DE\",\n    \"symbolSuffix\":
+        \".F\",\n    \"delay\": null\n  },\n  {\n    \"exchange\": \"HAM\",\n    \"name\":
+        \"Hamburg Stock Exchange\",\n    \"countryName\": \"Germany\",\n    \"countryCode\":
+        \"DE\",\n    \"symbolSuffix\": \".HM\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"HEL\",\n    \"name\": \"NASDAQ Helsinki\",\n    \"countryName\":
+        \"Finland\",\n    \"countryCode\": \"FI\",\n    \"symbolSuffix\": \".HE\",\n
+        \   \"delay\": \"Real-time\"\n  },\n  {\n    \"exchange\": \"HKSE\",\n    \"name\":
+        \"Hong Kong Stock Exchange\",\n    \"countryName\": \"Hong Kong\",\n    \"countryCode\":
+        \"HK\",\n    \"symbolSuffix\": \".HK\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"ICE\",\n    \"name\": \"NASDAQ Iceland\",\n    \"countryName\":
+        \"Iceland \",\n    \"countryCode\": \"IS\",\n    \"symbolSuffix\": \".IC\",\n
+        \   \"delay\": \"Real-time\"\n  },\n  {\n    \"exchange\": \"IOB\",\n    \"name\":
+        \"International Order Book\",\n    \"countryName\": \"United Kingdom\",\n
+        \   \"countryCode\": \"UK\",\n    \"symbolSuffix\": \".IL\",\n    \"delay\":
+        \"15 min\"\n  },\n  {\n    \"exchange\": \"IST\",\n    \"name\": \"Istanbul
+        Stock Exchange\",\n    \"countryName\": \"Turkey\",\n    \"countryCode\":
+        \"TR\",\n    \"symbolSuffix\": \".IS\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"JKT\",\n    \"name\": \"Indonesia Stock Exchange\",\n
+        \   \"countryName\": \"Indonesia\",\n    \"countryCode\": \"ID\",\n    \"symbolSuffix\":
+        \".JK\",\n    \"delay\": \"10 min\"\n  },\n  {\n    \"exchange\": \"JNB\",\n
+        \   \"name\": \"Johannesburg Stock Exchange\",\n    \"countryName\": \"South
+        Africa\",\n    \"countryCode\": \"ZA\",\n    \"symbolSuffix\": \".JO\",\n
+        \   \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"JPX\",\n    \"name\":
+        \"Tokyo Stock Exchange\",\n    \"countryName\": \"Japan\",\n    \"countryCode\":
+        \"JP\",\n    \"symbolSuffix\": \".T\",\n    \"delay\": \"20 min\"\n  },\n
+        \ {\n    \"exchange\": \"KLS\",\n    \"name\": \"Malaysian Stock Exchange\",\n
+        \   \"countryName\": \"Malaysia\",\n    \"countryCode\": \"MY\",\n    \"symbolSuffix\":
+        \".KL\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"KOE\",\n
+        \   \"name\": \"KOSDAQ\",\n    \"countryName\": \"South Korea\",\n    \"countryCode\":
+        \"KR\",\n    \"symbolSuffix\": \".KQ\",\n    \"delay\": \"20 min\"\n  },\n
+        \ {\n    \"exchange\": \"KSC\",\n    \"name\": \"Korea Exchange\",\n    \"countryName\":
+        \"South Korea\",\n    \"countryCode\": \"KR\",\n    \"symbolSuffix\": \".KS\",\n
+        \   \"delay\": \"20 min\"\n  },\n  {\n    \"exchange\": \"LIS\",\n    \"name\":
+        \"Euronext Lisbon\",\n    \"countryName\": \"Portugal\",\n    \"countryCode\":
+        \"PT\",\n    \"symbolSuffix\": \".LS\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"LSE\",\n    \"name\": \"London Stock Exchange\",\n
+        \   \"countryName\": \"United Kingdom\",\n    \"countryCode\": \"UK\",\n    \"symbolSuffix\":
+        \".L\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"MCX\",\n
+        \   \"name\": \"Moscow Stock Exchange\",\n    \"countryName\": \"Russia\",\n
+        \   \"countryCode\": \"RU\",\n    \"symbolSuffix\": \".ME\",\n    \"delay\":
+        \"15 min\"\n  },\n  {\n    \"exchange\": \"MEX\",\n    \"name\": \"Mexican
+        Stock Exchange\",\n    \"countryName\": \"Mexico\",\n    \"countryCode\":
+        \"MX\",\n    \"symbolSuffix\": \".MX\",\n    \"delay\": \"20 min\"\n  },\n
+        \ {\n    \"exchange\": \"MIL\",\n    \"name\": \"Italian Stock Exchange\",\n
+        \   \"countryName\": \"Italy\",\n    \"countryCode\": \"IT\",\n    \"symbolSuffix\":
+        \".MI\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"MUN\",\n
+        \   \"name\": \"Munich Stock Exchange\",\n    \"countryName\": \"Germany\",\n
+        \   \"countryCode\": \"DE\",\n    \"symbolSuffix\": \".MU\",\n    \"delay\":
+        \"15 min\"\n  },\n  {\n    \"exchange\": \"NASDAQ\",\n    \"name\": \"NASDAQ\",\n
+        \   \"countryName\": \"United States of America\",\n    \"countryCode\": \"US\",\n
+        \   \"symbolSuffix\": \"N/A\",\n    \"delay\": \"Real-time\"\n  },\n  {\n
+        \   \"exchange\": \"NEO\",\n    \"name\": \"CBOE CA\",\n    \"countryName\":
+        \"Canada\",\n    \"countryCode\": \"CA\",\n    \"symbolSuffix\": \".NE\",\n
+        \   \"delay\": \"Real-time\"\n  },\n  {\n    \"exchange\": \"NSE\",\n    \"name\":
+        \"National Stock Exchange of India\",\n    \"countryName\": \"India\",\n    \"countryCode\":
+        \"IN\",\n    \"symbolSuffix\": \".NS\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"NYSE\",\n    \"name\": \"New York Stock Exchange\",\n
+        \   \"countryName\": \"United States of America\",\n    \"countryCode\": \"US\",\n
+        \   \"symbolSuffix\": \"N/A\",\n    \"delay\": \"Real-time\"\n  },\n  {\n
+        \   \"exchange\": \"NZE\",\n    \"name\": \"New Zealand Exchange\",\n    \"countryName\":
+        \"New Zealand\",\n    \"countryCode\": \"NZ\",\n    \"symbolSuffix\": \".NZ\",\n
+        \   \"delay\": \"20 min\"\n  },\n  {\n    \"exchange\": \"OSL\",\n    \"name\":
+        \"Oslo Stock Exchange\",\n    \"countryName\": \"Norway\",\n    \"countryCode\":
+        \"NO\",\n    \"symbolSuffix\": \".OL\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"OTC\",\n    \"name\": \"Other OTC\",\n    \"countryName\":
+        \"United States of America\",\n    \"countryCode\": \"US\",\n    \"symbolSuffix\":
+        \"N/A\",\n    \"delay\": \"Real-time\"\n  },\n  {\n    \"exchange\": \"PAR\",\n
+        \   \"name\": \"Euronext Paris\",\n    \"countryName\": \"France\",\n    \"countryCode\":
+        \"FR\",\n    \"symbolSuffix\": \".PA\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"PRA\",\n    \"name\": \"Prague Stock Exchange\",\n
+        \   \"countryName\": \"Czech Republic\",\n    \"countryCode\": \"CZ\",\n    \"symbolSuffix\":
+        \".PR\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"SAO\",\n
+        \   \"name\": \"B3 S.A.\",\n    \"countryName\": \"Brazil\",\n    \"countryCode\":
+        \"BR\",\n    \"symbolSuffix\": \".SA\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"SAU\",\n    \"name\": \"Saudi Exchange\",\n    \"countryName\":
+        \"Saudi Arabia\",\n    \"countryCode\": \"SA\",\n    \"symbolSuffix\": \".SR\",\n
+        \   \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"SES\",\n    \"name\":
+        \"Stock Exchange of Singapore\",\n    \"countryName\": \"Singapore\",\n    \"countryCode\":
+        \"SG\",\n    \"symbolSuffix\": \".SI\",\n    \"delay\": \"10 min\"\n  },\n
+        \ {\n    \"exchange\": \"SET\",\n    \"name\": \"Stock Exchange of Thailand\",\n
+        \   \"countryName\": \"Thailand\",\n    \"countryCode\": \"TH\",\n    \"symbolSuffix\":
+        \".BK\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"SGO\",\n
+        \   \"name\": \"Santiago Stock Exchange\",\n    \"countryName\": \"Chile\",\n
+        \   \"countryCode\": \"CL\",\n    \"symbolSuffix\": \".SN\",\n    \"delay\":
+        \"20 min\"\n  },\n  {\n    \"exchange\": \"SHH\",\n    \"name\": \"Shanghai
+        Stock Exchange\",\n    \"countryName\": \"China\",\n    \"countryCode\": \"CN\",\n
+        \   \"symbolSuffix\": \".SS\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\":
+        \"SHZ\",\n    \"name\": \"Shenzhen Stock Exchange\",\n    \"countryName\":
+        \"China\",\n    \"countryCode\": \"CN\",\n    \"symbolSuffix\": \".SZ\",\n
+        \   \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"SIX\",\n    \"name\":
+        \"Swiss Exchange\",\n    \"countryName\": \"Switzerland\",\n    \"countryCode\":
+        \"CH\",\n    \"symbolSuffix\": \".SW\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"STO\",\n    \"name\": \"Stockholm Stock Exchange\",\n
+        \   \"countryName\": \"Sweden\",\n    \"countryCode\": \"SE\",\n    \"symbolSuffix\":
+        \".ST\",\n    \"delay\": \"Real-time\"\n  },\n  {\n    \"exchange\": \"STU\",\n
+        \   \"name\": \"Stuttgart Stock Exchange\",\n    \"countryName\": \"Germany\",\n
+        \   \"countryCode\": \"DE\",\n    \"symbolSuffix\": \".SG\",\n    \"delay\":
+        \"15 min\"\n  },\n  {\n    \"exchange\": \"TAI\",\n    \"name\": \"Taiwan
+        Stock Exchange\",\n    \"countryName\": \"Taiwan\",\n    \"countryCode\":
+        \"TW\",\n    \"symbolSuffix\": \".TW\",\n    \"delay\": \"20 min\"\n  },\n
+        \ {\n    \"exchange\": \"TLV\",\n    \"name\": \"Tel Aviv Stock Exchange\",\n
+        \   \"countryName\": \"Israel\",\n    \"countryCode\": \"IL\",\n    \"symbolSuffix\":
+        \".TA\",\n    \"delay\": \"15 min\"\n  },\n  {\n    \"exchange\": \"TSX\",\n
+        \   \"name\": \"Toronto Stock Exchange\",\n    \"countryName\": \"Canada\",\n
+        \   \"countryCode\": \"CA\",\n    \"symbolSuffix\": \".TO\",\n    \"delay\":
+        \"Real-time\"\n  },\n  {\n    \"exchange\": \"TSXV\",\n    \"name\": \"Toronto
+        Stock Exchange Ventures\",\n    \"countryName\": \"Canada\",\n    \"countryCode\":
+        \"CA\",\n    \"symbolSuffix\": \".V\",\n    \"delay\": \"Real-time\"\n  },\n
+        \ {\n    \"exchange\": \"TWO\",\n    \"name\": \"Taipei Exchange\",\n    \"countryName\":
+        \"Taiwan\",\n    \"countryCode\": \"TW\",\n    \"symbolSuffix\": \".TWO\",\n
+        \   \"delay\": \"20 min\"\n  },\n  {\n    \"exchange\": \"VIE\",\n    \"name\":
+        \"Vienna Stock Exchange\",\n    \"countryName\": \"Austria\",\n    \"countryCode\":
+        \"AT\",\n    \"symbolSuffix\": \".VI\",\n    \"delay\": \"15 min\"\n  },\n
+        \ {\n    \"exchange\": \"WSE\",\n    \"name\": \"Warsaw Stock Exchange\",\n
+        \   \"countryName\": \"Poland\",\n    \"countryCode\": \"PL\",\n    \"symbolSuffix\":
+        \".WA\",\n    \"delay\": \"Real-time\"\n  },\n  {\n    \"exchange\": \"XETRA\",\n
+        \   \"name\": \"Deutsche B\xF6rse\",\n    \"countryName\": \"Germany\",\n
+        \   \"countryCode\": \"DE\",\n    \"symbolSuffix\": \".DE\",\n    \"delay\":
+        \"15 min\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:30 GMT
+      Etag:
+      - W/"2b15-M+YZQtMPPt0u8tO7hv55i+kNB6o"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '11029'
+    status:
+      code: 200
+      message: OK
+version: 1

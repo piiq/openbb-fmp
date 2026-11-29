@@ -1,0 +1,55 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/financial-scores?apikey=MOCK_API_KEY&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"reportedCurrency\": \"USD\",\n
+        \   \"altmanZScore\": 13.231260736771953,\n    \"piotroskiScore\": 9,\n    \"workingCapital\":
+        3942000000,\n    \"totalAssets\": 404548000000,\n    \"retainedEarnings\":
+        13700000000,\n    \"ebit\": 159237000000,\n    \"marketCap\": 5210374988000,\n
+        \   \"totalLiabilities\": 292455000000,\n    \"revenue\": 478834000000\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:39 GMT
+      Etag:
+      - W/"165-VAyqce+xmz7qm9FENIYYcmIi1nc"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '357'
+    status:
+      code: 200
+      message: OK
+version: 1

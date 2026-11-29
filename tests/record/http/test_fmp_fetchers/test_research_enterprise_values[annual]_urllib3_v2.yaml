@@ -1,0 +1,58 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/enterprise-values?apikey=MOCK_API_KEY&limit=2&period=annual&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-09-26\",\n
+        \   \"stockPrice\": 341.07,\n    \"numberOfShares\": 14661935000,\n    \"marketCapitalization\":
+        5000746170450,\n    \"minusCashAndCashEquivalents\": 36305000000,\n    \"addTotalDebt\":
+        80111000000,\n    \"enterpriseValue\": 5044552170450\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"2025-09-27\",\n    \"stockPrice\": 255.46,\n    \"numberOfShares\":
+        14948500000,\n    \"marketCapitalization\": 3818743810000,\n    \"minusCashAndCashEquivalents\":
+        35934000000,\n    \"addTotalDebt\": 112377000000,\n    \"enterpriseValue\":
+        3895186810000\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:39 GMT
+      Etag:
+      - W/"231-J656EhV60YTRqTdzg6lNL1Bdfkw"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '561'
+    status:
+      code: 200
+      message: OK
+version: 1
