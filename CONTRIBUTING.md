@@ -22,10 +22,12 @@ Tests replay recorded responses with a mock key and do not make live HTTP reques
 To refresh the HTTP recordings with live FMP requests:
 
 ```bash
-uv run pytest tests/test_fmp_fetchers.py --record-http
+uv run pytest -m record_http --record-http
 ```
 
 Recording uses `FMP_API_KEY` or `credentials.fmp_api_key` in `~/.openbb_platform/user_settings.json`. Successful tests replace their cassettes; failed tests retain the previous recordings. The recorder decompresses response bodies before replacing the API key in request URLs and echoed response content with `MOCK_API_KEY`. Run `uv run pytest` afterwards to verify replay without live requests.
+
+Error recordings cover invalid credentials, invalid queries, missing endpoints, and subscription access. The subscription case uses a TipRanks endpoint and requires a key without that add-on. Rate and bandwidth limits use synthetic responses based on FMP's documented failure modes; recording must not exhaust an account's allowance.
 
 ## Pull requests
 

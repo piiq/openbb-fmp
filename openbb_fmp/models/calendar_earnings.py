@@ -103,9 +103,7 @@ class FMPCalendarEarningsFetcher(
     ) -> list[dict]:
         """Return the raw data from the FMP endpoint."""
         # pylint: disable=import-outside-toplevel
-        from openbb_core.provider.utils.helpers import amake_requests
-
-        from openbb_fmp.utils.helpers import response_callback
+        from openbb_fmp.utils.helpers import get_data_urls
 
         api_key = credentials.get("fmp_api_key") if credentials else ""
 
@@ -124,9 +122,7 @@ class FMPCalendarEarningsFetcher(
             current_start = chunk_end + timedelta(days=1)
 
         # Get data from all URLs
-        all_data: list = await amake_requests(
-            urls, response_callback=response_callback, **kwargs
-        )
+        all_data: list = await get_data_urls(urls, **kwargs)
 
         return all_data
 

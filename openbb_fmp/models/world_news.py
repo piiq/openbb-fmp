@@ -61,7 +61,9 @@ class FMPWorldNewsFetcher(
     @staticmethod
     def transform_query(params: dict[str, Any]) -> FMPWorldNewsQueryParams:
         """Transform the query params."""
-        if params.get("start_date") or params.get("end_date"):
+        if params.get("topic") == "fmp_articles" and (
+            params.get("start_date") or params.get("end_date")
+        ):
             warnings.warn(
                 "start_date and end_date are not supported for this endpoint.",
                 stacklevel=2,
@@ -82,13 +84,17 @@ class FMPWorldNewsFetcher(
         base_url = "https://financialmodelingprep.com/stable/"
 
         if query.topic == "fmp_articles":
-            base_url = f"{base_url}news/fmp-articles?"
+            base_url = f"{base_url}fmp-articles?"
             url = (
                 base_url
-                + f"page={query.page}&limit={query.limit if query.limit else 20}&apikey={api_key}"
+                + f"page={query.page if query.page is not None else 0}"
+                + f"&limit={query.limit if query.limit else 20}&apikey={api_key}"
             )
         else:
-            base_url = f"{base_url}news/{query.topic.replace('_', '-')}-latest?"
+            topic = (
+                "stock" if query.topic == "stocks" else query.topic.replace("_", "-")
+            )
+            base_url = f"{base_url}news/{topic}-latest?"
             url = (
                 base_url
                 + f"from={query.start_date}&to={query.end_date}"
@@ -96,6 +102,19 @@ class FMPWorldNewsFetcher(
             )
 
         results: list = await get_data_many(url, **kwargs)
+
+        if query.topic == "fmp_articles":
+            aliases = {
+                "date": "publishedDate",
+                "content": "body",
+                "tickers": "symbol",
+                "link": "url",
+                "author": "publisher",
+            }
+            results = [
+                {aliases.get(key, key): value for key, value in article.items()}
+                for article in results
+            ]
 
         return sorted(results, key=lambda x: x["publishedDate"], reverse=True)
 

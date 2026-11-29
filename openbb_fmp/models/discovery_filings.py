@@ -31,18 +31,17 @@ class FMPDiscoveryFilingsQueryParams(DiscoveryFilingsQueryParams):
         description="The maximum number of results to return. Default is 10000.",
     )
 
-    @model_validator(mode="before")
-    @classmethod
-    def _check_date_range(cls, values):
+    @model_validator(mode="after")
+    def _check_date_range(self):
         """Validate date range."""
-        start_date = values.get("start_date")
-        end_date = values.get("end_date")
+        start_date = self.start_date
+        end_date = self.end_date
 
         # Validate date range
         if start_date and end_date and end_date - start_date > timedelta(days=90):
             raise ValueError("Date range cannot exceed 90 days.")
 
-        return values
+        return self
 
 
 class FMPDiscoveryFilingsData(DiscoveryFilingsData):
@@ -75,7 +74,8 @@ class FMPDiscoveryFilingsFetcher(
         """Return the raw data from the FMP endpoint."""
         # pylint: disable=import-outside-toplevel
         import math  # noqa
-        from openbb_core.provider.utils.helpers import amake_requests, get_querystring
+        from openbb_core.provider.utils.helpers import get_querystring
+        from openbb_fmp.utils.helpers import get_data_urls
 
         api_key = credentials.get("fmp_api_key") if credentials else ""
         data: list[dict] = []
@@ -99,13 +99,13 @@ class FMPDiscoveryFilingsFetcher(
         pages = math.ceil(limit / 1000)
 
         urls = [
-            f"{base_url}?{query_str}&page={page}&limit=1000&apikey={api_key}"
+            f"{base_url}?{query_str}&page={page}&limit={min(limit, 1000)}&apikey={api_key}"
             for page in range(pages)
         ]
 
-        data = await amake_requests(urls, **kwargs)
+        data = await get_data_urls(urls, **kwargs)
 
-        return sorted(data, key=lambda x: x["acceptedDate"], reverse=True)
+        return sorted(data, key=lambda x: x["acceptedDate"], reverse=True)[:limit]
 
     @staticmethod
     def transform_data(

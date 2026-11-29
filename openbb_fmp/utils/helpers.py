@@ -4,42 +4,17 @@ from datetime import date
 from functools import lru_cache
 from typing import Any
 
-from openbb_core.app.model.abstract.error import OpenBBError
-from openbb_core.provider.utils.errors import EmptyDataError, UnauthorizedError
+from openbb_core.provider.utils.errors import EmptyDataError
 from openbb_core.provider.utils.helpers import get_querystring
 
 
 async def response_callback(response, _):
-    """Use callback for make_request."""
-    if response.status != 200:
-        msg = await response.text()
-        code = response.status
-        raise UnauthorizedError(f"Unauthorized FMP request -> {code} -> {msg}")
+    """Validate the status and payload before returning FMP data."""
+    from openbb_fmp.utils.errors import validate_response
 
-    data = await response.json()
-
-    if isinstance(data, dict):
-        error_message = data.get("Error Message", data.get("error"))
-
-        if error_message is not None:
-            conditions = (
-                "upgrade" in error_message.lower()
-                or "exclusive endpoint" in error_message.lower()
-                or "special endpoint" in error_message.lower()
-                or "premium query parameter" in error_message.lower()
-                or "subscription" in error_message.lower()
-                or "unauthorized" in error_message.lower()
-                or "premium" in error_message.lower()
-            )
-
-            if conditions:
-                raise UnauthorizedError(f"Unauthorized FMP request -> {error_message}")
-
-            raise OpenBBError(
-                f"FMP Error Message -> Status code: {response.status} -> {error_message}"
-            )
-
-    return data
+    return validate_response(
+        response.status, await response.text(), response.headers, str(response.url)
+    )
 
 
 async def get_data(url: str, **kwargs: Any) -> list | dict:
@@ -52,48 +27,14 @@ async def get_data(url: str, **kwargs: Any) -> list | dict:
 
 async def get_data_urls(urls: list[str], **kwargs: Any) -> list[dict]:
     """Get data from FMP for several urls."""
-    # pylint: disable=import-outside-toplevel
-    from openbb_core.provider.utils.helpers import amake_requests
+    import asyncio
 
-    return await amake_requests(urls, response_callback=response_callback, **kwargs)
-
-
-def create_url(
-    version: int,
-    endpoint: str,
-    api_key: str | None,
-    query: Any | None = None,
-    exclude: list[str] | None = None,
-) -> str:
-    """Return a URL for the FMP API.
-
-    Parameters
-    ----------
-    version: int
-        The version of the API to use.
-    endpoint: str
-        The endpoint to use.
-    api_key: str
-        The API key to use.
-    query: Optional[BaseModel]
-        The dictionary to be turned into a querystring.
-    exclude: list[str]
-        The keys to be excluded from the querystring.
-
-    Returns
-    -------
-    str
-        The querystring.
-    """
-    # pylint: disable=import-outside-toplevel
-    from pydantic import BaseModel
-
-    the_dict = {}
-    if query:
-        the_dict = query.model_dump() if isinstance(query, BaseModel) else query
-    query_string = get_querystring(the_dict, exclude or [])
-    base_url = f"https://financialmodelingprep.com/api/v{version}/"
-    return f"{base_url}{endpoint}?{query_string}&apikey={api_key}"
+    responses = await asyncio.gather(*[get_data(url, **kwargs) for url in urls])
+    return [
+        item
+        for data in responses
+        for item in (data if isinstance(data, list) else [data])
+    ]
 
 
 async def get_data_many(
@@ -188,13 +129,12 @@ async def get_historical_ohlc(query, credentials, **kwargs: Any) -> list[dict]:
         base_url += "historical-price-eod/dividend-adjusted?"
     elif query.interval == "1d":
         base_url += "historical-price-eod/full?"
-    elif query.interval == "1m":
-        base_url += "historical-chart/1min?"
-    elif query.interval == "5m":
-        base_url += "historical-chart/5min?"
-    elif query.interval in ["60m", "1h"]:
-        query.interval = "60m"
-        base_url += "historical-chart/1hour?"
+    elif query.interval in {"1m", "5m", "15m", "30m", "1h", "4h"}:
+        base_url += f"historical-chart/{get_interval(query.interval)}?"
+    else:
+        raise ValueError(
+            f"Unsupported FMP historical price interval: {query.interval}."
+        )
 
     query_str = get_querystring(
         query.model_dump(), ["symbol", "adjustment", "interval"]
@@ -245,31 +185,31 @@ async def get_historical_ohlc(query, credentials, **kwargs: Any) -> list[dict]:
     return results
 
 
+def _get_transcript_data(url: str) -> list:
+    """Validate synchronous transcript lookups with the shared FMP handler."""
+    from openbb_core.app.model.abstract.error import OpenBBError
+    from openbb_core.provider.utils.helpers import make_request
+
+    from openbb_fmp.utils.errors import validate_response
+
+    response = make_request(url)
+    result = validate_response(
+        response.status_code, response.text, response.headers, url
+    )
+    if not isinstance(result, list):
+        raise OpenBBError("FMP transcript lookup returned an invalid response.")
+    return result
+
+
 @lru_cache(maxsize=1)
 def get_available_transcript_symbols(api_key) -> list:
     """Return the available symbols for earnings call transcripts."""
-    # pylint: disable=import-outside-toplevel
-    from openbb_core.provider.utils.helpers import make_request
-
     url = f"https://financialmodelingprep.com/stable/earnings-transcript-list?apikey={api_key}"
-
-    data = make_request(url)
-
-    data.raise_for_status()
-
-    return data.json()
+    return _get_transcript_data(url)
 
 
 @lru_cache(maxsize=64)
 def get_transcript_dates_for_symbol(symbol: str, api_key: str) -> list:
     """Return the available dates for a given symbol's earnings call transcripts."""
-    # pylint: disable=import-outside-toplevel
-    from openbb_core.provider.utils.helpers import make_request
-
     url = f"https://financialmodelingprep.com/stable/earning-call-transcript-dates?symbol={symbol}&apikey={api_key}"
-
-    data = make_request(url)
-
-    data.raise_for_status()
-
-    return data.json()
+    return _get_transcript_data(url)

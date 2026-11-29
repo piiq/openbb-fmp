@@ -191,21 +191,15 @@ class FMPGovernmentTradesFetcher(
 
                     async def fetch_page(url_info):
                         url, chamber_name = url_info
-                        try:
-                            result = await amake_request(
-                                url, response_callback=response_callback, **kwargs
-                            )
-                            if result:
-                                for d in result:
-                                    d["chamber"] = chamber_name
-                                return result
-                        except Exception:
-                            return []
-                        return []
+                        result = await amake_request(
+                            url, response_callback=response_callback, **kwargs
+                        )
+                        for d in result:
+                            d["chamber"] = chamber_name
+                        return result
 
                     page_results = await asyncio.gather(
                         *[fetch_page(url_info) for url_info in all_urls],
-                        return_exceptions=True,
                     )
 
                     new_data_found = False

@@ -5,13 +5,12 @@
 from datetime import datetime, timedelta
 from typing import Any
 
-from openbb_core.app.model.abstract.error import OpenBBError
 from openbb_core.provider.abstract.fetcher import Fetcher
 from openbb_core.provider.standard_models.economic_calendar import (
     EconomicCalendarData,
     EconomicCalendarQueryParams,
 )
-from openbb_core.provider.utils.errors import EmptyDataError, UnauthorizedError
+from openbb_core.provider.utils.errors import EmptyDataError
 from pydantic import Field, field_validator, model_validator
 
 
@@ -92,7 +91,6 @@ class FMPEconomicCalendarFetcher(
         """Return the data from the FMP endpoint."""
         # pylint: disable=import-outside-toplevel
         import asyncio  # noqa
-        import warnings
         from openbb_core.provider.utils.helpers import amake_request
         from openbb_fmp.utils.helpers import response_callback
 
@@ -118,23 +116,13 @@ class FMPEconomicCalendarFetcher(
         ]
         results: list[dict] = []
 
-        # We need to do this because Pytest does not seem to be able to handle `amake_requests`.
         async def get_one(url):
-            """Get data for one URL."""
-            n_urls = 1
-            try:
-                result = await amake_request(url, response_callback=response_callback)
-                if result:
-                    results.extend(result)
-            except UnauthorizedError as e:
-                raise e from e
-            except OpenBBError as e:
-                if len(urls) == 1 or (len(urls) > 1 and n_urls == len(urls)):
-                    raise e from e
-                warnings.warn(
-                    f"Error in fetching part of the data from FMP -> {e}", stacklevel=2
-                )
-            n_urls += 1
+            """Get data for one URL, propagating upstream failures."""
+            result = await amake_request(
+                url, response_callback=response_callback, **kwargs
+            )
+            if result:
+                results.extend(result)
 
         await asyncio.gather(*[get_one(url) for url in urls])
 
