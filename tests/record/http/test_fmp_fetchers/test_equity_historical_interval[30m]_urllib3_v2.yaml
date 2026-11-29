@@ -1,0 +1,77 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-chart/30min?apikey=MOCK_API_KEY&from=2026-11-23&symbol=AAPL&to=2026-11-23
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-11-23 15:30:00\",\n    \"open\": 351.38,\n
+        \   \"low\": 348.79,\n    \"high\": 351.71,\n    \"close\": 349.69,\n    \"volume\":
+        6269190\n  },\n  {\n    \"date\": \"2026-11-23 15:00:00\",\n    \"open\":
+        350.26,\n    \"low\": 349.71,\n    \"high\": 351.45,\n    \"close\": 351.4,\n
+        \   \"volume\": 2423494\n  },\n  {\n    \"date\": \"2026-11-23 14:30:00\",\n
+        \   \"open\": 350.18,\n    \"low\": 349.27,\n    \"high\": 350.55,\n    \"close\":
+        350.27,\n    \"volume\": 1487436\n  },\n  {\n    \"date\": \"2026-11-23 14:00:00\",\n
+        \   \"open\": 348.61,\n    \"low\": 348.54,\n    \"high\": 350.38,\n    \"close\":
+        350.16,\n    \"volume\": 2190353\n  },\n  {\n    \"date\": \"2026-11-23 13:30:00\",\n
+        \   \"open\": 349.28,\n    \"low\": 348.17,\n    \"high\": 349.63,\n    \"close\":
+        348.6,\n    \"volume\": 1365564\n  },\n  {\n    \"date\": \"2026-11-23 13:00:00\",\n
+        \   \"open\": 348.74,\n    \"low\": 348.56,\n    \"high\": 350.33,\n    \"close\":
+        349.25,\n    \"volume\": 1640325\n  },\n  {\n    \"date\": \"2026-11-23 12:30:00\",\n
+        \   \"open\": 348.6,\n    \"low\": 348,\n    \"high\": 348.94,\n    \"close\":
+        348.71,\n    \"volume\": 1837150\n  },\n  {\n    \"date\": \"2026-11-23 12:00:00\",\n
+        \   \"open\": 348.07,\n    \"low\": 347.5,\n    \"high\": 348.95,\n    \"close\":
+        348.58,\n    \"volume\": 1670417\n  },\n  {\n    \"date\": \"2026-11-23 11:30:00\",\n
+        \   \"open\": 348.4,\n    \"low\": 347.22,\n    \"high\": 348.67,\n    \"close\":
+        348.08,\n    \"volume\": 1822383\n  },\n  {\n    \"date\": \"2026-11-23 11:00:00\",\n
+        \   \"open\": 349.38,\n    \"low\": 347.92,\n    \"high\": 349.47,\n    \"close\":
+        348.38,\n    \"volume\": 2014626.17258\n  },\n  {\n    \"date\": \"2026-11-23
+        10:30:00\",\n    \"open\": 351.23,\n    \"low\": 349.22,\n    \"high\": 352.6,\n
+        \   \"close\": 349.37,\n    \"volume\": 2671762\n  },\n  {\n    \"date\":
+        \"2026-11-23 10:00:00\",\n    \"open\": 348.11,\n    \"low\": 347.77,\n    \"high\":
+        351.63,\n    \"close\": 351.22,\n    \"volume\": 3888229\n  },\n  {\n    \"date\":
+        \"2026-11-23 09:30:00\",\n    \"open\": 347.78,\n    \"low\": 345.49,\n    \"high\":
+        349.76,\n    \"close\": 348.03,\n    \"volume\": 8998929\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:44 GMT
+      Etag:
+      - W/"769-+JaNRwzdlgUjHjY/PxFHKOm3fsw"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '1897'
+    status:
+      code: 200
+      message: OK
+version: 1

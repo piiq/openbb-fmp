@@ -1,0 +1,63 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/news/press-releases?apikey=MOCK_API_KEY&limit=1&page=0&symbols=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"publishedDate\": \"2026-11-19
+        09:00:00\",\n    \"publisher\": \"Business Wire\",\n    \"title\": \"Jamf
+        Brings Apple Device Management and Security Apps to CrowdStrike Falcon Foundry\",\n
+        \   \"image\": \"https://images.financialmodelingprep.com/news/jamf-brings-apple-device-management-and-security-apps-to-20261119.jpg\",\n
+        \   \"site\": \"businesswire.com\",\n    \"text\": \"MINNEAPOLIS--(BUSINESS
+        WIRE)--Jamf, the standard in managing and securing Apple at work, today announced
+        that its Apple device management and security apps are now available on CrowdStrike
+        Falcon\xAE Foundry, cybersecurity's first agentic development platform. Falcon
+        customers can now access Jamf device management data and automate remediation
+        actions through their existing Falcon security workflows. Apple fleets keep
+        growing, but the device data and threat data that protect them often live
+        in sep.\",\n    \"url\": \"https://www.businesswire.com/news/home/20261119570401/en/Jamf-Brings-Apple-Device-Management-and-Security-Apps-to-CrowdStrike-Falcon-Foundry/\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:39:12 GMT
+      Etag:
+      - W/"417-+Hj5W0/CdLkJbAjsvvkFiQu6Jfo"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '1047'
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -1,0 +1,55 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/sec-filings-search/cik?apikey=MOCK_API_KEY&cik=0000320193&from=2025-01-01&limit=1&page=0&to=2025-12-31
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2025-12-05 00:00:00\",\n    \"acceptedDate\": \"2025-12-05 16:31:42\",\n
+        \   \"formType\": \"8-K\",\n    \"link\": \"https://www.sec.gov/Archives/edgar/data/320193/000114036125044561/0001140361-25-044561-index.htm\",\n
+        \   \"finalLink\": \"https://www.sec.gov/Archives/edgar/data/320193/000114036125044561/ef20060722_8k.htm\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:39:20 GMT
+      Etag:
+      - W/"17c-zvWLyqyXFDvjawZxQpMp3zHc5kE"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '380'
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -1,0 +1,523 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/insider-trading/statistics?apikey=MOCK_API_KEY&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\":
+        2026,\n    \"quarter\": 4,\n    \"acquiredTransactions\": 7,\n    \"disposedTransactions\":
+        47,\n    \"acquiredDisposedRatio\": 0.1489,\n    \"totalAcquired\": 786693,\n
+        \   \"totalDisposed\": 1399357,\n    \"averageAcquired\": 112384.7143,\n    \"averageDisposed\":
+        29773.5532,\n    \"totalPurchases\": 0,\n    \"totalSales\": 30\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2026,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 9,\n    \"disposedTransactions\":
+        10,\n    \"acquiredDisposedRatio\": 0.9,\n    \"totalAcquired\": 455601,\n
+        \   \"totalDisposed\": 59762,\n    \"averageAcquired\": 50622.3333,\n    \"averageDisposed\":
+        5976.2,\n    \"totalPurchases\": 0,\n    \"totalSales\": 8\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2026,\n    \"quarter\":
+        2,\n    \"acquiredTransactions\": 7,\n    \"disposedTransactions\": 40,\n
+        \   \"acquiredDisposedRatio\": 0.175,\n    \"totalAcquired\": 303199,\n    \"totalDisposed\":
+        927380,\n    \"averageAcquired\": 43314.1429,\n    \"averageDisposed\": 23184.5,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 14\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2026,\n    \"quarter\":
+        1,\n    \"acquiredTransactions\": 15,\n    \"disposedTransactions\": 10,\n
+        \   \"acquiredDisposedRatio\": 1.5,\n    \"totalAcquired\": 76696,\n    \"totalDisposed\":
+        102492,\n    \"averageAcquired\": 5113.0667,\n    \"averageDisposed\": 10249.2,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 0\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2025,\n    \"quarter\":
+        4,\n    \"acquiredTransactions\": 6,\n    \"disposedTransactions\": 33,\n
+        \   \"acquiredDisposedRatio\": 0.1818,\n    \"totalAcquired\": 578243,\n    \"totalDisposed\":
+        1113027,\n    \"averageAcquired\": 96373.8333,\n    \"averageDisposed\": 33728.0909,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 15\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2025,\n    \"quarter\":
+        3,\n    \"acquiredTransactions\": 6,\n    \"disposedTransactions\": 3,\n    \"acquiredDisposedRatio\":
+        2,\n    \"totalAcquired\": 391455,\n    \"totalDisposed\": 125256,\n    \"averageAcquired\":
+        65242.5,\n    \"averageDisposed\": 41752,\n    \"totalPurchases\": 0,\n    \"totalSales\":
+        2\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\":
+        2025,\n    \"quarter\": 2,\n    \"acquiredTransactions\": 6,\n    \"disposedTransactions\":
+        38,\n    \"acquiredDisposedRatio\": 0.1579,\n    \"totalAcquired\": 466004,\n
+        \   \"totalDisposed\": 892618,\n    \"averageAcquired\": 77667.3333,\n    \"averageDisposed\":
+        23489.9474,\n    \"totalPurchases\": 0,\n    \"totalSales\": 13\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2025,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 14,\n    \"disposedTransactions\":
+        8,\n    \"acquiredDisposedRatio\": 1.75,\n    \"totalAcquired\": 19255,\n
+        \   \"totalDisposed\": 12128,\n    \"averageAcquired\": 1375.3571,\n    \"averageDisposed\":
+        1516,\n    \"totalPurchases\": 0,\n    \"totalSales\": 1\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2024,\n    \"quarter\":
+        4,\n    \"acquiredTransactions\": 6,\n    \"disposedTransactions\": 38,\n
+        \   \"acquiredDisposedRatio\": 0.1579,\n    \"totalAcquired\": 994544,\n    \"totalDisposed\":
+        2297088,\n    \"averageAcquired\": 165757.3333,\n    \"averageDisposed\":
+        60449.6842,\n    \"totalPurchases\": 0,\n    \"totalSales\": 22\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2024,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 8,\n    \"disposedTransactions\":
+        5,\n    \"acquiredDisposedRatio\": 1.6,\n    \"totalAcquired\": 406961,\n
+        \   \"totalDisposed\": 118384,\n    \"averageAcquired\": 50870.125,\n    \"averageDisposed\":
+        23676.8,\n    \"totalPurchases\": 0,\n    \"totalSales\": 4\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2024,\n    \"quarter\":
+        2,\n    \"acquiredTransactions\": 7,\n    \"disposedTransactions\": 35,\n
+        \   \"acquiredDisposedRatio\": 0.2,\n    \"totalAcquired\": 657807,\n    \"totalDisposed\":
+        1392380,\n    \"averageAcquired\": 93972.4286,\n    \"averageDisposed\": 39782.2857,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 11\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2024,\n    \"quarter\":
+        1,\n    \"acquiredTransactions\": 15,\n    \"disposedTransactions\": 9,\n
+        \   \"acquiredDisposedRatio\": 1.6667,\n    \"totalAcquired\": 25428,\n    \"totalDisposed\":
+        114816,\n    \"averageAcquired\": 1695.2,\n    \"averageDisposed\": 12757.3333,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 1\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2023,\n    \"quarter\":
+        4,\n    \"acquiredTransactions\": 14,\n    \"disposedTransactions\": 31,\n
+        \   \"acquiredDisposedRatio\": 0.4516,\n    \"totalAcquired\": 1731164,\n
+        \   \"totalDisposed\": 2385416,\n    \"averageAcquired\": 123654.5714,\n    \"averageDisposed\":
+        76948.9032,\n    \"totalPurchases\": 0,\n    \"totalSales\": 15\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2023,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 1,\n    \"disposedTransactions\":
+        4,\n    \"acquiredDisposedRatio\": 0.25,\n    \"totalAcquired\": 31896,\n
+        \   \"totalDisposed\": 69392,\n    \"averageAcquired\": 31896,\n    \"averageDisposed\":
+        17348,\n    \"totalPurchases\": 0,\n    \"totalSales\": 1\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2023,\n    \"quarter\":
+        2,\n    \"acquiredTransactions\": 6,\n    \"disposedTransactions\": 36,\n
+        \   \"acquiredDisposedRatio\": 0.1667,\n    \"totalAcquired\": 661793,\n    \"totalDisposed\":
+        1395276,\n    \"averageAcquired\": 110298.8333,\n    \"averageDisposed\":
+        38757.6667,\n    \"totalPurchases\": 0,\n    \"totalSales\": 11\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2023,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 16,\n    \"disposedTransactions\":
+        10,\n    \"acquiredDisposedRatio\": 1.6,\n    \"totalAcquired\": 28296,\n
+        \   \"totalDisposed\": 202895,\n    \"averageAcquired\": 1768.5,\n    \"averageDisposed\":
+        20289.5,\n    \"totalPurchases\": 0,\n    \"totalSales\": 1\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2022,\n    \"quarter\":
+        4,\n    \"acquiredTransactions\": 6,\n    \"disposedTransactions\": 32,\n
+        \   \"acquiredDisposedRatio\": 0.1875,\n    \"totalAcquired\": 1492148,\n
+        \   \"totalDisposed\": 2813007,\n    \"averageAcquired\": 248691.3333,\n    \"averageDisposed\":
+        87906.4688,\n    \"totalPurchases\": 0,\n    \"totalSales\": 15\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2022,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 12,\n    \"disposedTransactions\":
+        13,\n    \"acquiredDisposedRatio\": 0.9231,\n    \"totalAcquired\": 979190,\n
+        \   \"totalDisposed\": 282262,\n    \"averageAcquired\": 81599.1667,\n    \"averageDisposed\":
+        21712.4615,\n    \"totalPurchases\": 0,\n    \"totalSales\": 11\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2022,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 8,\n    \"disposedTransactions\":
+        44,\n    \"acquiredDisposedRatio\": 0.1818,\n    \"totalAcquired\": 1030422,\n
+        \   \"totalDisposed\": 1828422,\n    \"averageAcquired\": 128802.75,\n    \"averageDisposed\":
+        41555.0455,\n    \"totalPurchases\": 0,\n    \"totalSales\": 15\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2022,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 23,\n    \"disposedTransactions\":
+        19,\n    \"acquiredDisposedRatio\": 1.2105,\n    \"totalAcquired\": 40867,\n
+        \   \"totalDisposed\": 52754,\n    \"averageAcquired\": 1776.8261,\n    \"averageDisposed\":
+        2776.5263,\n    \"totalPurchases\": 0,\n    \"totalSales\": 6\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2021,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 7,\n    \"disposedTransactions\":
+        25,\n    \"acquiredDisposedRatio\": 0.28,\n    \"totalAcquired\": 1311533,\n
+        \   \"totalDisposed\": 2483265,\n    \"averageAcquired\": 187361.8571,\n    \"averageDisposed\":
+        99330.6,\n    \"totalPurchases\": 0,\n    \"totalSales\": 8\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2021,\n    \"quarter\":
+        3,\n    \"acquiredTransactions\": 8,\n    \"disposedTransactions\": 12,\n
+        \   \"acquiredDisposedRatio\": 0.6667,\n    \"totalAcquired\": 5614712,\n
+        \   \"totalDisposed\": 10234802,\n    \"averageAcquired\": 701839,\n    \"averageDisposed\":
+        852900.1667,\n    \"totalPurchases\": 0,\n    \"totalSales\": 6\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2021,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 5,\n    \"disposedTransactions\":
+        26,\n    \"acquiredDisposedRatio\": 0.1923,\n    \"totalAcquired\": 630275,\n
+        \   \"totalDisposed\": 1238853,\n    \"averageAcquired\": 126055,\n    \"averageDisposed\":
+        47648.1923,\n    \"totalPurchases\": 0,\n    \"totalSales\": 8\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2021,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 15,\n    \"disposedTransactions\":
+        13,\n    \"acquiredDisposedRatio\": 1.1538,\n    \"totalAcquired\": 34960,\n
+        \   \"totalDisposed\": 41601,\n    \"averageAcquired\": 2330.6667,\n    \"averageDisposed\":
+        3200.0769,\n    \"totalPurchases\": 0,\n    \"totalSales\": 5\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2020,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 6,\n    \"disposedTransactions\":
+        26,\n    \"acquiredDisposedRatio\": 0.2308,\n    \"totalAcquired\": 1645680,\n
+        \   \"totalDisposed\": 3051760,\n    \"averageAcquired\": 274280,\n    \"averageDisposed\":
+        117375.3846,\n    \"totalPurchases\": 0,\n    \"totalSales\": 9\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2020,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 7,\n    \"disposedTransactions\":
+        11,\n    \"acquiredDisposedRatio\": 0.6364,\n    \"totalAcquired\": 1268056,\n
+        \   \"totalDisposed\": 1130715,\n    \"averageAcquired\": 181150.8571,\n    \"averageDisposed\":
+        102792.2727,\n    \"totalPurchases\": 0,\n    \"totalSales\": 8\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2020,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 5,\n    \"disposedTransactions\":
+        42,\n    \"acquiredDisposedRatio\": 0.119,\n    \"totalAcquired\": 203496,\n
+        \   \"totalDisposed\": 407912,\n    \"averageAcquired\": 40699.2,\n    \"averageDisposed\":
+        9712.1905,\n    \"totalPurchases\": 0,\n    \"totalSales\": 23\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2020,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 13,\n    \"disposedTransactions\":
+        9,\n    \"acquiredDisposedRatio\": 1.4444,\n    \"totalAcquired\": 46587,\n
+        \   \"totalDisposed\": 75781,\n    \"averageAcquired\": 3583.6154,\n    \"averageDisposed\":
+        8420.1111,\n    \"totalPurchases\": 0,\n    \"totalSales\": 1\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2019,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 6,\n    \"disposedTransactions\":
+        28,\n    \"acquiredDisposedRatio\": 0.2143,\n    \"totalAcquired\": 341262,\n
+        \   \"totalDisposed\": 720136,\n    \"averageAcquired\": 56877,\n    \"averageDisposed\":
+        25719.1429,\n    \"totalPurchases\": 0,\n    \"totalSales\": 9\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2019,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 8,\n    \"disposedTransactions\":
+        14,\n    \"acquiredDisposedRatio\": 0.5714,\n    \"totalAcquired\": 786940,\n
+        \   \"totalDisposed\": 1254253,\n    \"averageAcquired\": 98367.5,\n    \"averageDisposed\":
+        89589.5,\n    \"totalPurchases\": 0,\n    \"totalSales\": 6\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2019,\n    \"quarter\":
+        2,\n    \"acquiredTransactions\": 5,\n    \"disposedTransactions\": 28,\n
+        \   \"acquiredDisposedRatio\": 0.1786,\n    \"totalAcquired\": 276687,\n    \"totalDisposed\":
+        571326,\n    \"averageAcquired\": 55337.4,\n    \"averageDisposed\": 20404.5,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 7\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2019,\n    \"quarter\":
+        1,\n    \"acquiredTransactions\": 16,\n    \"disposedTransactions\": 9,\n
+        \   \"acquiredDisposedRatio\": 1.7778,\n    \"totalAcquired\": 79572,\n    \"totalDisposed\":
+        47168,\n    \"averageAcquired\": 4973.25,\n    \"averageDisposed\": 5240.8889,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 1\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2018,\n    \"quarter\":
+        4,\n    \"acquiredTransactions\": 5,\n    \"disposedTransactions\": 24,\n
+        \   \"acquiredDisposedRatio\": 0.2083,\n    \"totalAcquired\": 412755,\n    \"totalDisposed\":
+        854098,\n    \"averageAcquired\": 82551,\n    \"averageDisposed\": 35587.4167,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 11\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2018,\n    \"quarter\":
+        3,\n    \"acquiredTransactions\": 9,\n    \"disposedTransactions\": 24,\n
+        \   \"acquiredDisposedRatio\": 0.375,\n    \"totalAcquired\": 781731,\n    \"totalDisposed\":
+        1342450,\n    \"averageAcquired\": 86859,\n    \"averageDisposed\": 55935.4167,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 15\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2018,\n    \"quarter\":
+        2,\n    \"acquiredTransactions\": 16,\n    \"disposedTransactions\": 74,\n
+        \   \"acquiredDisposedRatio\": 0.2162,\n    \"totalAcquired\": 984422,\n    \"totalDisposed\":
+        1710825,\n    \"averageAcquired\": 61526.375,\n    \"averageDisposed\": 23119.2568,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 29\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2018,\n    \"quarter\":
+        1,\n    \"acquiredTransactions\": 16,\n    \"disposedTransactions\": 13,\n
+        \   \"acquiredDisposedRatio\": 1.2308,\n    \"totalAcquired\": 59097,\n    \"totalDisposed\":
+        66145,\n    \"averageAcquired\": 3693.5625,\n    \"averageDisposed\": 5088.0769,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 2\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2017,\n    \"quarter\":
+        4,\n    \"acquiredTransactions\": 31,\n    \"disposedTransactions\": 43,\n
+        \   \"acquiredDisposedRatio\": 0.7209,\n    \"totalAcquired\": 2274965,\n
+        \   \"totalDisposed\": 1972394,\n    \"averageAcquired\": 73385.9677,\n    \"averageDisposed\":
+        45869.6279,\n    \"totalPurchases\": 0,\n    \"totalSales\": 14\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2017,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 3,\n    \"disposedTransactions\":
+        18,\n    \"acquiredDisposedRatio\": 0.1667,\n    \"totalAcquired\": 595675,\n
+        \   \"totalDisposed\": 1355322,\n    \"averageAcquired\": 198558.3333,\n    \"averageDisposed\":
+        75295.6667,\n    \"totalPurchases\": 0,\n    \"totalSales\": 12\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2017,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 17,\n    \"disposedTransactions\":
+        73,\n    \"acquiredDisposedRatio\": 0.2329,\n    \"totalAcquired\": 1010811,\n
+        \   \"totalDisposed\": 1865450,\n    \"averageAcquired\": 59459.4706,\n    \"averageDisposed\":
+        25554.1096,\n    \"totalPurchases\": 0,\n    \"totalSales\": 29\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2017,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 18,\n    \"disposedTransactions\":
+        46,\n    \"acquiredDisposedRatio\": 0.3913,\n    \"totalAcquired\": 234838,\n
+        \   \"totalDisposed\": 1145211,\n    \"averageAcquired\": 13046.5556,\n    \"averageDisposed\":
+        24895.8913,\n    \"totalPurchases\": 0,\n    \"totalSales\": 31\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2016,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 32,\n    \"disposedTransactions\":
+        45,\n    \"acquiredDisposedRatio\": 0.7111,\n    \"totalAcquired\": 2047846,\n
+        \   \"totalDisposed\": 1516062,\n    \"averageAcquired\": 63995.1875,\n    \"averageDisposed\":
+        33690.2667,\n    \"totalPurchases\": 0,\n    \"totalSales\": 16\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2016,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 11,\n    \"disposedTransactions\":
+        36,\n    \"acquiredDisposedRatio\": 0.3056,\n    \"totalAcquired\": 2647790,\n
+        \   \"totalDisposed\": 4488070,\n    \"averageAcquired\": 240708.1818,\n    \"averageDisposed\":
+        124668.6111,\n    \"totalPurchases\": 0,\n    \"totalSales\": 21\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2016,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 14,\n    \"disposedTransactions\":
+        42,\n    \"acquiredDisposedRatio\": 0.3333,\n    \"totalAcquired\": 660798,\n
+        \   \"totalDisposed\": 1288370,\n    \"averageAcquired\": 47199.8571,\n    \"averageDisposed\":
+        30675.4762,\n    \"totalPurchases\": 0,\n    \"totalSales\": 9\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2016,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 20,\n    \"disposedTransactions\":
+        22,\n    \"acquiredDisposedRatio\": 0.9091,\n    \"totalAcquired\": 1908763,\n
+        \   \"totalDisposed\": 3232672,\n    \"averageAcquired\": 95438.15,\n    \"averageDisposed\":
+        146939.6364,\n    \"totalPurchases\": 0,\n    \"totalSales\": 4\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2015,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 30,\n    \"disposedTransactions\":
+        43,\n    \"acquiredDisposedRatio\": 0.6977,\n    \"totalAcquired\": 2105715,\n
+        \   \"totalDisposed\": 1408092,\n    \"averageAcquired\": 70190.5,\n    \"averageDisposed\":
+        32746.3256,\n    \"totalPurchases\": 0,\n    \"totalSales\": 18\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2015,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 10,\n    \"disposedTransactions\":
+        24,\n    \"acquiredDisposedRatio\": 0.4167,\n    \"totalAcquired\": 1261461,\n
+        \   \"totalDisposed\": 1891957,\n    \"averageAcquired\": 126146.1,\n    \"averageDisposed\":
+        78831.5417,\n    \"totalPurchases\": 3,\n    \"totalSales\": 11\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2015,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 8,\n    \"disposedTransactions\":
+        51,\n    \"acquiredDisposedRatio\": 0.1569,\n    \"totalAcquired\": 789175,\n
+        \   \"totalDisposed\": 1555503,\n    \"averageAcquired\": 98646.875,\n    \"averageDisposed\":
+        30500.0588,\n    \"totalPurchases\": 0,\n    \"totalSales\": 28\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2015,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 17,\n    \"disposedTransactions\":
+        21,\n    \"acquiredDisposedRatio\": 0.8095,\n    \"totalAcquired\": 151399,\n
+        \   \"totalDisposed\": 277093,\n    \"averageAcquired\": 8905.8235,\n    \"averageDisposed\":
+        13194.9048,\n    \"totalPurchases\": 0,\n    \"totalSales\": 6\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2014,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 17,\n    \"disposedTransactions\":
+        21,\n    \"acquiredDisposedRatio\": 0.8095,\n    \"totalAcquired\": 1392006,\n
+        \   \"totalDisposed\": 639559,\n    \"averageAcquired\": 81882.7059,\n    \"averageDisposed\":
+        30455.1905,\n    \"totalPurchases\": 0,\n    \"totalSales\": 11\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2014,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 12,\n    \"disposedTransactions\":
+        38,\n    \"acquiredDisposedRatio\": 0.3158,\n    \"totalAcquired\": 4472459,\n
+        \   \"totalDisposed\": 8129376,\n    \"averageAcquired\": 372704.9167,\n    \"averageDisposed\":
+        213930.9474,\n    \"totalPurchases\": 0,\n    \"totalSales\": 17\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2014,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 15,\n    \"disposedTransactions\":
+        33,\n    \"acquiredDisposedRatio\": 0.4545,\n    \"totalAcquired\": 154523,\n
+        \   \"totalDisposed\": 77344,\n    \"averageAcquired\": 10301.5333,\n    \"averageDisposed\":
+        2343.7576,\n    \"totalPurchases\": 0,\n    \"totalSales\": 17\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2014,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 75,\n    \"disposedTransactions\":
+        49,\n    \"acquiredDisposedRatio\": 1.5306,\n    \"totalAcquired\": 429743,\n
+        \   \"totalDisposed\": 53890,\n    \"averageAcquired\": 5729.9067,\n    \"averageDisposed\":
+        1099.7959,\n    \"totalPurchases\": 0,\n    \"totalSales\": 26\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2013,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 17,\n    \"disposedTransactions\":
+        47,\n    \"acquiredDisposedRatio\": 0.3617,\n    \"totalAcquired\": 128037,\n
+        \   \"totalDisposed\": 167734,\n    \"averageAcquired\": 7531.5882,\n    \"averageDisposed\":
+        3568.8085,\n    \"totalPurchases\": 0,\n    \"totalSales\": 17\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2013,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 19,\n    \"disposedTransactions\":
+        74,\n    \"acquiredDisposedRatio\": 0.2568,\n    \"totalAcquired\": 352902,\n
+        \   \"totalDisposed\": 852961,\n    \"averageAcquired\": 18573.7895,\n    \"averageDisposed\":
+        11526.5,\n    \"totalPurchases\": 0,\n    \"totalSales\": 47\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2013,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 24,\n    \"disposedTransactions\":
+        92,\n    \"acquiredDisposedRatio\": 0.2609,\n    \"totalAcquired\": 818419,\n
+        \   \"totalDisposed\": 1468622,\n    \"averageAcquired\": 34100.7917,\n    \"averageDisposed\":
+        15963.2826,\n    \"totalPurchases\": 0,\n    \"totalSales\": 38\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2013,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 44,\n    \"disposedTransactions\":
+        23,\n    \"acquiredDisposedRatio\": 1.913,\n    \"totalAcquired\": 189956,\n
+        \   \"totalDisposed\": 211538,\n    \"averageAcquired\": 4317.1818,\n    \"averageDisposed\":
+        9197.3043,\n    \"totalPurchases\": 0,\n    \"totalSales\": 0\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2012,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 35,\n    \"disposedTransactions\":
+        103,\n    \"acquiredDisposedRatio\": 0.3398,\n    \"totalAcquired\": 97845,\n
+        \   \"totalDisposed\": 255405,\n    \"averageAcquired\": 2795.5714,\n    \"averageDisposed\":
+        2479.6602,\n    \"totalPurchases\": 4,\n    \"totalSales\": 44\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2012,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 16,\n    \"disposedTransactions\":
+        43,\n    \"acquiredDisposedRatio\": 0.3721,\n    \"totalAcquired\": 152502,\n
+        \   \"totalDisposed\": 272320,\n    \"averageAcquired\": 9531.375,\n    \"averageDisposed\":
+        6333.0233,\n    \"totalPurchases\": 0,\n    \"totalSales\": 24\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2012,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 23,\n    \"disposedTransactions\":
+        85,\n    \"acquiredDisposedRatio\": 0.2706,\n    \"totalAcquired\": 321244,\n
+        \   \"totalDisposed\": 359502,\n    \"averageAcquired\": 13967.1304,\n    \"averageDisposed\":
+        4229.4353,\n    \"totalPurchases\": 0,\n    \"totalSales\": 54\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2012,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 42,\n    \"disposedTransactions\":
+        84,\n    \"acquiredDisposedRatio\": 0.5,\n    \"totalAcquired\": 1415743,\n
+        \   \"totalDisposed\": 2635673,\n    \"averageAcquired\": 33708.1667,\n    \"averageDisposed\":
+        31377.0595,\n    \"totalPurchases\": 0,\n    \"totalSales\": 49\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2011,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 29,\n    \"disposedTransactions\":
+        62,\n    \"acquiredDisposedRatio\": 0.4677,\n    \"totalAcquired\": 1066477,\n
+        \   \"totalDisposed\": 122856,\n    \"averageAcquired\": 36775.069,\n    \"averageDisposed\":
+        1981.5484,\n    \"totalPurchases\": 2,\n    \"totalSales\": 38\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2011,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 15,\n    \"disposedTransactions\":
+        39,\n    \"acquiredDisposedRatio\": 0.3846,\n    \"totalAcquired\": 1160622,\n
+        \   \"totalDisposed\": 114052,\n    \"averageAcquired\": 77374.8,\n    \"averageDisposed\":
+        2924.4103,\n    \"totalPurchases\": 0,\n    \"totalSales\": 25\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2011,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 8,\n    \"disposedTransactions\":
+        34,\n    \"acquiredDisposedRatio\": 0.2353,\n    \"totalAcquired\": 19250,\n
+        \   \"totalDisposed\": 104321,\n    \"averageAcquired\": 2406.25,\n    \"averageDisposed\":
+        3068.2647,\n    \"totalPurchases\": 0,\n    \"totalSales\": 22\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2011,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 25,\n    \"disposedTransactions\":
+        31,\n    \"acquiredDisposedRatio\": 0.8065,\n    \"totalAcquired\": 52271,\n
+        \   \"totalDisposed\": 166841,\n    \"averageAcquired\": 2090.84,\n    \"averageDisposed\":
+        5381.9677,\n    \"totalPurchases\": 0,\n    \"totalSales\": 19\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2010,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 10,\n    \"disposedTransactions\":
+        25,\n    \"acquiredDisposedRatio\": 0.4,\n    \"totalAcquired\": 228060,\n
+        \   \"totalDisposed\": 490384,\n    \"averageAcquired\": 22806,\n    \"averageDisposed\":
+        19615.36,\n    \"totalPurchases\": 0,\n    \"totalSales\": 8\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2010,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 19,\n    \"disposedTransactions\":
+        9,\n    \"acquiredDisposedRatio\": 2.1111,\n    \"totalAcquired\": 861069,\n
+        \   \"totalDisposed\": 84788,\n    \"averageAcquired\": 45319.4211,\n    \"averageDisposed\":
+        9420.8889,\n    \"totalPurchases\": 0,\n    \"totalSales\": 5\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2010,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 6,\n    \"disposedTransactions\":
+        21,\n    \"acquiredDisposedRatio\": 0.2857,\n    \"totalAcquired\": 86812,\n
+        \   \"totalDisposed\": 253733,\n    \"averageAcquired\": 14468.6667,\n    \"averageDisposed\":
+        12082.5238,\n    \"totalPurchases\": 0,\n    \"totalSales\": 10\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2010,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 20,\n    \"disposedTransactions\":
+        26,\n    \"acquiredDisposedRatio\": 0.7692,\n    \"totalAcquired\": 1263429,\n
+        \   \"totalDisposed\": 2070635,\n    \"averageAcquired\": 63171.45,\n    \"averageDisposed\":
+        79639.8077,\n    \"totalPurchases\": 0,\n    \"totalSales\": 10\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2009,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 9,\n    \"disposedTransactions\":
+        15,\n    \"acquiredDisposedRatio\": 0.6,\n    \"totalAcquired\": 272073,\n
+        \   \"totalDisposed\": 584360,\n    \"averageAcquired\": 30230.3333,\n    \"averageDisposed\":
+        38957.3333,\n    \"totalPurchases\": 0,\n    \"totalSales\": 6\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2009,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 15,\n    \"disposedTransactions\":
+        33,\n    \"acquiredDisposedRatio\": 0.4545,\n    \"totalAcquired\": 621563,\n
+        \   \"totalDisposed\": 1050394,\n    \"averageAcquired\": 41437.5333,\n    \"averageDisposed\":
+        31830.1212,\n    \"totalPurchases\": 0,\n    \"totalSales\": 10\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2009,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 15,\n    \"disposedTransactions\":
+        8,\n    \"acquiredDisposedRatio\": 1.875,\n    \"totalAcquired\": 199504,\n
+        \   \"totalDisposed\": 152031,\n    \"averageAcquired\": 13300.2667,\n    \"averageDisposed\":
+        19003.875,\n    \"totalPurchases\": 0,\n    \"totalSales\": 3\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2009,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 2,\n    \"disposedTransactions\":
+        1,\n    \"acquiredDisposedRatio\": 2,\n    \"totalAcquired\": 43296,\n    \"totalDisposed\":
+        33296,\n    \"averageAcquired\": 21648,\n    \"averageDisposed\": 33296,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 0\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2008,\n    \"quarter\":
+        4,\n    \"acquiredTransactions\": 7,\n    \"disposedTransactions\": 10,\n
+        \   \"acquiredDisposedRatio\": 0.7,\n    \"totalAcquired\": 84840,\n    \"totalDisposed\":
+        117923,\n    \"averageAcquired\": 12120,\n    \"averageDisposed\": 11792.3,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 2\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2008,\n    \"quarter\":
+        3,\n    \"acquiredTransactions\": 27,\n    \"disposedTransactions\": 33,\n
+        \   \"acquiredDisposedRatio\": 0.8182,\n    \"totalAcquired\": 1619737,\n
+        \   \"totalDisposed\": 826445,\n    \"averageAcquired\": 59990.2593,\n    \"averageDisposed\":
+        25043.7879,\n    \"totalPurchases\": 0,\n    \"totalSales\": 11\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2008,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 3,\n    \"disposedTransactions\":
+        44,\n    \"acquiredDisposedRatio\": 0.0682,\n    \"totalAcquired\": 60000,\n
+        \   \"totalDisposed\": 146341,\n    \"averageAcquired\": 20000,\n    \"averageDisposed\":
+        3325.9318,\n    \"totalPurchases\": 0,\n    \"totalSales\": 44\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2008,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 14,\n    \"disposedTransactions\":
+        388,\n    \"acquiredDisposedRatio\": 0.0361,\n    \"totalAcquired\": 1922250,\n
+        \   \"totalDisposed\": 3169278,\n    \"averageAcquired\": 137303.5714,\n    \"averageDisposed\":
+        8168.2423,\n    \"totalPurchases\": 0,\n    \"totalSales\": 367\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2007,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 5,\n    \"disposedTransactions\":
+        29,\n    \"acquiredDisposedRatio\": 0.1724,\n    \"totalAcquired\": 918000,\n
+        \   \"totalDisposed\": 1490075,\n    \"averageAcquired\": 183600,\n    \"averageDisposed\":
+        51381.8966,\n    \"totalPurchases\": 0,\n    \"totalSales\": 24\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2007,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 17,\n    \"disposedTransactions\":
+        185,\n    \"acquiredDisposedRatio\": 0.0919,\n    \"totalAcquired\": 294200,\n
+        \   \"totalDisposed\": 554662,\n    \"averageAcquired\": 17305.8824,\n    \"averageDisposed\":
+        2998.173,\n    \"totalPurchases\": 0,\n    \"totalSales\": 167\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2007,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 2,\n    \"disposedTransactions\":
+        3,\n    \"acquiredDisposedRatio\": 0.6667,\n    \"totalAcquired\": 20000,\n
+        \   \"totalDisposed\": 30625,\n    \"averageAcquired\": 10000,\n    \"averageDisposed\":
+        10208.3333,\n    \"totalPurchases\": 0,\n    \"totalSales\": 2\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2007,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 16,\n    \"disposedTransactions\":
+        137,\n    \"acquiredDisposedRatio\": 0.1168,\n    \"totalAcquired\": 875275,\n
+        \   \"totalDisposed\": 1554918,\n    \"averageAcquired\": 54704.6875,\n    \"averageDisposed\":
+        11349.7664,\n    \"totalPurchases\": 1,\n    \"totalSales\": 122\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2006,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 3,\n    \"disposedTransactions\":
+        10,\n    \"acquiredDisposedRatio\": 0.3,\n    \"totalAcquired\": 260000,\n
+        \   \"totalDisposed\": 61091,\n    \"averageAcquired\": 86666.6667,\n    \"averageDisposed\":
+        6109.1,\n    \"totalPurchases\": 0,\n    \"totalSales\": 9\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2006,\n    \"quarter\":
+        3,\n    \"acquiredTransactions\": 16,\n    \"disposedTransactions\": 17,\n
+        \   \"acquiredDisposedRatio\": 0.9412,\n    \"totalAcquired\": 147615,\n    \"totalDisposed\":
+        331524,\n    \"averageAcquired\": 9225.9375,\n    \"averageDisposed\": 19501.4118,\n
+        \   \"totalPurchases\": 7,\n    \"totalSales\": 10\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2006,\n    \"quarter\":
+        2,\n    \"acquiredTransactions\": 18,\n    \"disposedTransactions\": 119,\n
+        \   \"acquiredDisposedRatio\": 0.1513,\n    \"totalAcquired\": 123585,\n    \"totalDisposed\":
+        1732359,\n    \"averageAcquired\": 6865.8333,\n    \"averageDisposed\": 14557.6387,\n
+        \   \"totalPurchases\": 2,\n    \"totalSales\": 105\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2006,\n    \"quarter\":
+        1,\n    \"acquiredTransactions\": 29,\n    \"disposedTransactions\": 390,\n
+        \   \"acquiredDisposedRatio\": 0.0744,\n    \"totalAcquired\": 2195634,\n
+        \   \"totalDisposed\": 9997450,\n    \"averageAcquired\": 75711.5172,\n    \"averageDisposed\":
+        25634.4872,\n    \"totalPurchases\": 1,\n    \"totalSales\": 352\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2005,\n
+        \   \"quarter\": 4,\n    \"acquiredTransactions\": 26,\n    \"disposedTransactions\":
+        553,\n    \"acquiredDisposedRatio\": 0.047,\n    \"totalAcquired\": 1300169,\n
+        \   \"totalDisposed\": 3087248,\n    \"averageAcquired\": 50006.5,\n    \"averageDisposed\":
+        5582.7269,\n    \"totalPurchases\": 0,\n    \"totalSales\": 528\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2005,\n
+        \   \"quarter\": 3,\n    \"acquiredTransactions\": 13,\n    \"disposedTransactions\":
+        41,\n    \"acquiredDisposedRatio\": 0.3171,\n    \"totalAcquired\": 1071000,\n
+        \   \"totalDisposed\": 2635008,\n    \"averageAcquired\": 82384.6154,\n    \"averageDisposed\":
+        64268.4878,\n    \"totalPurchases\": 0,\n    \"totalSales\": 31\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2005,\n
+        \   \"quarter\": 2,\n    \"acquiredTransactions\": 2,\n    \"disposedTransactions\":
+        4,\n    \"acquiredDisposedRatio\": 0.5,\n    \"totalAcquired\": 30000,\n    \"totalDisposed\":
+        44704,\n    \"averageAcquired\": 15000,\n    \"averageDisposed\": 11176,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 2\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2005,\n    \"quarter\":
+        1,\n    \"acquiredTransactions\": 12,\n    \"disposedTransactions\": 263,\n
+        \   \"acquiredDisposedRatio\": 0.0456,\n    \"totalAcquired\": 467815,\n    \"totalDisposed\":
+        2593319,\n    \"averageAcquired\": 38984.5833,\n    \"averageDisposed\": 9860.5285,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 251\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2004,\n    \"quarter\":
+        4,\n    \"acquiredTransactions\": 19,\n    \"disposedTransactions\": 107,\n
+        \   \"acquiredDisposedRatio\": 0.1776,\n    \"totalAcquired\": 763867,\n    \"totalDisposed\":
+        2348661,\n    \"averageAcquired\": 40203.5263,\n    \"averageDisposed\": 21950.1028,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 86\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2004,\n    \"quarter\":
+        3,\n    \"acquiredTransactions\": 8,\n    \"disposedTransactions\": 58,\n
+        \   \"acquiredDisposedRatio\": 0.1379,\n    \"totalAcquired\": 202900,\n    \"totalDisposed\":
+        1916850,\n    \"averageAcquired\": 25362.5,\n    \"averageDisposed\": 33049.1379,\n
+        \   \"totalPurchases\": 0,\n    \"totalSales\": 49\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2004,\n    \"quarter\":
+        2,\n    \"acquiredTransactions\": 32,\n    \"disposedTransactions\": 388,\n
+        \   \"acquiredDisposedRatio\": 0.0825,\n    \"totalAcquired\": 1469400,\n
+        \   \"totalDisposed\": 5240366,\n    \"averageAcquired\": 45918.75,\n    \"averageDisposed\":
+        13506.0979,\n    \"totalPurchases\": 0,\n    \"totalSales\": 357\n  },\n  {\n
+        \   \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\": 2004,\n
+        \   \"quarter\": 1,\n    \"acquiredTransactions\": 9,\n    \"disposedTransactions\":
+        0,\n    \"acquiredDisposedRatio\": 0,\n    \"totalAcquired\": 2200000,\n    \"totalDisposed\":
+        0,\n    \"averageAcquired\": 244444.4444,\n    \"averageDisposed\": 0,\n    \"totalPurchases\":
+        0,\n    \"totalSales\": 0\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\":
+        \"0000320193\",\n    \"year\": 2003,\n    \"quarter\": 4,\n    \"acquiredTransactions\":
+        1,\n    \"disposedTransactions\": 0,\n    \"acquiredDisposedRatio\": 0,\n
+        \   \"totalAcquired\": 13000,\n    \"totalDisposed\": 0,\n    \"averageAcquired\":
+        13000,\n    \"averageDisposed\": 0,\n    \"totalPurchases\": 0,\n    \"totalSales\":
+        0\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"year\":
+        2003,\n    \"quarter\": 3,\n    \"acquiredTransactions\": 2,\n    \"disposedTransactions\":
+        1,\n    \"acquiredDisposedRatio\": 2,\n    \"totalAcquired\": 20000,\n    \"totalDisposed\":
+        1000,\n    \"averageAcquired\": 10000,\n    \"averageDisposed\": 1000,\n    \"totalPurchases\":
+        0,\n    \"totalSales\": 0\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\":
+        \"0000320193\",\n    \"year\": 2003,\n    \"quarter\": 2,\n    \"acquiredTransactions\":
+        1,\n    \"disposedTransactions\": 0,\n    \"acquiredDisposedRatio\": 0,\n
+        \   \"totalAcquired\": 10000,\n    \"totalDisposed\": 0,\n    \"averageAcquired\":
+        10000,\n    \"averageDisposed\": 0,\n    \"totalPurchases\": 0,\n    \"totalSales\":
+        0\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:39:21 GMT
+      Etag:
+      - W/"86af-chnPiDLhAQ2znYeZOLryMUBHdGc"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '34479'
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -13,7 +13,7 @@ interactions:
   response:
     body:
       string: "[\n  {\n    \"symbol\": \"002241.SZ\",\n    \"companyName\": \"Goertek
-        Inc.\",\n    \"price\": 23.18,\n    \"mktCap\": 77387014414\n  },\n  {\n    \"symbol\":
+        Inc.\",\n    \"price\": 23.18,\n    \"mktCap\": 76518997868\n  },\n  {\n    \"symbol\":
         \"066570.KS\",\n    \"companyName\": \"LG Electronics Inc.\",\n    \"price\":
         144800,\n    \"mktCap\": 23500520312800\n  },\n  {\n    \"symbol\": \"300857.SZ\",\n
         \   \"companyName\": \"Sharetronic Data Technology Co., Ltd.\",\n    \"price\":
@@ -26,11 +26,11 @@ interactions:
         \ },\n  {\n    \"symbol\": \"PCRFF\",\n    \"companyName\": \"Panasonic Holdings
         Corporation\",\n    \"price\": 17.8375,\n    \"mktCap\": 41652366121\n  },\n
         \ {\n    \"symbol\": \"SONY\",\n    \"companyName\": \"Sony Group Corporation\",\n
-        \   \"price\": 27.97,\n    \"mktCap\": 163016260800\n  },\n  {\n    \"symbol\":
+        \   \"price\": 27.97,\n    \"mktCap\": 164139659376\n  },\n  {\n    \"symbol\":
         \"SSNLF\",\n    \"companyName\": \"Samsung Electronics Co., Ltd.\",\n    \"price\":
         65.21,\n    \"mktCap\": 843089655748\n  },\n  {\n    \"symbol\": \"XIACF\",\n
         \   \"companyName\": \"Xiaomi Corporation\",\n    \"price\": 3.52,\n    \"mktCap\":
-        90538572439\n  }\n]"
+        90538573822\n  }\n]"
     headers:
       Access-Control-Allow-Credentials:
       - 'true'
@@ -50,9 +50,9 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sat, 28 Nov 2026 21:26:21 GMT
+      - Sun, 29 Nov 2026 09:38:18 GMT
       Etag:
-      - W/"508-fr4x+QBsOtXo88mZNtcfe2jbJzM"
+      - W/"508-1y87S/qKCvhnfMankYqMSlZSUUo"
       Server:
       - nginx
       Transfer-Encoding:

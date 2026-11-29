@@ -1,0 +1,403 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-dowjones-constituent/?apikey=MOCK_API_KEY
+  response:
+    body:
+      string: "[\n  {\n    \"dateAdded\": \"June 29, 2026\",\n    \"addedSecurity\":
+        \"Alphabet Inc.\",\n    \"removedTicker\": \"VZ\",\n    \"removedSecurity\":
+        \"Verizon Communications Inc.\",\n    \"date\": \"2026-06-29\",\n    \"symbol\":
+        \"GOOGL\",\n    \"reason\": \"To better reflect today's U.S. economy, where
+        AI, cloud computing, and digital services play a much larger role than traditional
+        telecommunications.\",\n    \"changeType\": \"replacement\",\n    \"addedTicker\":
+        \"GOOGL\"\n  },\n  {\n    \"dateAdded\": \"November 8, 2024\",\n    \"addedSecurity\":
+        \"Sherwin-Williams\",\n    \"removedTicker\": \"DOW\",\n    \"removedSecurity\":
+        \"Dow Inc.\",\n    \"date\": \"2024-11-08\",\n    \"symbol\": \"SHW\",\n    \"reason\":
+        \"Market capitalization change\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"SHW\"\n  },\n  {\n    \"dateAdded\": \"November 8,
+        2024\",\n    \"addedSecurity\": \"Nvidia\",\n    \"removedTicker\": \"INTC\",\n
+        \   \"removedSecurity\": \"Intel Corporation\",\n    \"date\": \"2024-11-08\",\n
+        \   \"symbol\": \"NVDA\",\n    \"reason\": \"Market capitalization change\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"NVDA\"\n  },\n
+        \ {\n    \"dateAdded\": \"February 26, 2024\",\n    \"addedSecurity\": \"Amazon\",\n
+        \   \"removedTicker\": \"WBA\",\n    \"removedSecurity\": \" Walgreens Boots
+        Alliance\",\n    \"date\": \"2024-02-26\",\n    \"symbol\": \"AMZN\",\n    \"reason\":
+        \"Market capitalization change\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"AMZN\"\n  },\n  {\n    \"dateAdded\": \"August 31,
+        2020\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"PFE\",\n    \"removedSecurity\":
+        \"Pfizer Inc\",\n    \"date\": \"2020-08-31\",\n    \"symbol\": \"PFE\",\n
+        \   \"reason\": \"Market capitalization change\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"August 31, 2020\",\n
+        \   \"addedSecurity\": \"Amgen Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2020-08-31\",\n    \"symbol\": \"AMGN\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"AMGN\"\n  },\n  {\n    \"dateAdded\": \"August 31, 2020\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"XOM\",\n    \"removedSecurity\": \"Exxon Mobil
+        Corp\",\n    \"date\": \"2020-08-31\",\n    \"symbol\": \"XOM\",\n    \"reason\":
+        \"Market capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"August 31, 2020\",\n    \"addedSecurity\":
+        \"Honeywell International Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2020-08-31\",\n    \"symbol\": \"HON\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"HON\"\n  },\n  {\n    \"dateAdded\": \"August 31, 2020\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"RTX\",\n    \"removedSecurity\": \"Raytheon
+        Technologies Corp\",\n    \"date\": \"2020-08-31\",\n    \"symbol\": \"RTX\",\n
+        \   \"reason\": \"Market capitalization change\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"August 31, 2020\",\n
+        \   \"addedSecurity\": \"Salesforce.Com Inc\",\n    \"removedTicker\": \"\",\n
+        \   \"removedSecurity\": \"\",\n    \"date\": \"2020-08-31\",\n    \"symbol\":
+        \"CRM\",\n    \"reason\": \"Market capitalization change.\",\n    \"changeType\":
+        \"addition\",\n    \"addedTicker\": \"CRM\"\n  },\n  {\n    \"dateAdded\":
+        \"April 2, 2019\",\n    \"addedSecurity\": \"Dow Inc.\",\n    \"removedTicker\":
+        \"DWDP\",\n    \"removedSecurity\": \"DowDuPont Inc.\",\n    \"date\": \"2019-04-02\",\n
+        \   \"symbol\": \"DOW\",\n    \"reason\": \"Market capitalization change.\",\n
+        \   \"changeType\": \"replacement\",\n    \"addedTicker\": \"DOW\"\n  },\n
+        \ {\n    \"dateAdded\": \"June 26, 2018\",\n    \"addedSecurity\": \"Walgreens
+        Boots Alliance Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2018-06-26\",\n    \"symbol\": \"WBA\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"WBA\"\n  },\n  {\n    \"dateAdded\": \"June 26, 2018\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"GE\",\n    \"removedSecurity\": \"General
+        Electric Co\",\n    \"date\": \"2018-06-26\",\n    \"symbol\": \"GE\",\n    \"reason\":
+        \"Market capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"September 1, 2017\",\n    \"addedSecurity\":
+        \"DowDuPont\",\n    \"removedTicker\": \"DD\",\n    \"removedSecurity\": \"Dupont
+        De Nemours Inc\",\n    \"date\": \"2017-09-01\",\n    \"symbol\": \"DWDP\",\n
+        \   \"reason\": \"Market capitalization change\",\n    \"changeType\": \"replacement\",\n
+        \   \"addedTicker\": \"DWDP\"\n  },\n  {\n    \"dateAdded\": \"March 19, 2015\",\n
+        \   \"addedSecurity\": \"Apple Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2015-03-19\",\n    \"symbol\": \"AAPL\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"AAPL\"\n  },\n  {\n    \"dateAdded\": \"March 19, 2015\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"T\",\n    \"removedSecurity\": \"AT&T Inc\",\n
+        \   \"date\": \"2015-03-19\",\n    \"symbol\": \"T\",\n    \"reason\": \"Market
+        capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"September 23, 2013\",\n    \"addedSecurity\":
+        \"Goldman Sachs Group Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2013-09-23\",\n    \"symbol\": \"GS\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"GS\"\n  },\n  {\n    \"dateAdded\": \"September 23, 2013\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"HWM\",\n    \"removedSecurity\": \"Howmet
+        Aerospace Inc\",\n    \"date\": \"2013-09-23\",\n    \"symbol\": \"HWM\",\n
+        \   \"reason\": \"Market capitalization change\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"September 23, 2013\",\n
+        \   \"addedSecurity\": \"\",\n    \"removedTicker\": \"BAC\",\n    \"removedSecurity\":
+        \"Bank of America Corp\",\n    \"date\": \"2013-09-23\",\n    \"symbol\":
+        \"BAC\",\n    \"reason\": \"Market capitalization change\",\n    \"changeType\":
+        \"removal\",\n    \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"September
+        23, 2013\",\n    \"addedSecurity\": \"Visa Inc\",\n    \"removedTicker\":
+        \"\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2013-09-23\",\n    \"symbol\":
+        \"V\",\n    \"reason\": \"Market capitalization change.\",\n    \"changeType\":
+        \"addition\",\n    \"addedTicker\": \"V\"\n  },\n  {\n    \"dateAdded\": \"September
+        23, 2013\",\n    \"addedSecurity\": \"Nike Inc\",\n    \"removedTicker\":
+        \"\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2013-09-23\",\n    \"symbol\":
+        \"NKE\",\n    \"reason\": \"Market capitalization change.\",\n    \"changeType\":
+        \"addition\",\n    \"addedTicker\": \"NKE\"\n  },\n  {\n    \"dateAdded\":
+        \"September 23, 2013\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\":
+        \"HPQ\",\n    \"removedSecurity\": \"HP Inc\",\n    \"date\": \"2013-09-23\",\n
+        \   \"symbol\": \"HPQ\",\n    \"reason\": \"Market capitalization change\",\n
+        \   \"changeType\": \"removal\",\n    \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\":
+        \"September 24, 2012\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\":
+        \"MDLZ\",\n    \"removedSecurity\": \"Mondelez International Inc\",\n    \"date\":
+        \"2012-09-24\",\n    \"symbol\": \"MDLZ\",\n    \"reason\": \"Market capitalization
+        change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\": \"\"\n  },\n
+        \ {\n    \"dateAdded\": \"September 24, 2012\",\n    \"addedSecurity\": \"UnitedHealth
+        Group Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"2012-09-24\",\n    \"symbol\": \"UNH\",\n    \"reason\": \"Market
+        capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"UNH\"\n  },\n  {\n    \"dateAdded\": \"June 8, 2009\",\n    \"addedSecurity\":
+        \"Cisco Systems Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2009-06-08\",\n    \"symbol\": \"CSCO\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"CSCO\"\n  },\n  {\n    \"dateAdded\": \"June 8, 2009\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"GM\",\n    \"removedSecurity\": \"General
+        Motors Corporation\",\n    \"date\": \"2009-06-08\",\n    \"symbol\": \"GM\",\n
+        \   \"reason\": \"Market capitalization change.\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"June 8, 2009\",\n
+        \   \"addedSecurity\": \"Travelers Companies Inc\",\n    \"removedTicker\":
+        \"\",\n    \"removedSecurity\": \"\",\n    \"date\": \"2009-06-08\",\n    \"symbol\":
+        \"TRV\",\n    \"reason\": \"Market capitalization change.\",\n    \"changeType\":
+        \"addition\",\n    \"addedTicker\": \"TRV\"\n  },\n  {\n    \"dateAdded\":
+        \"June 8, 2009\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"C\",\n
+        \   \"removedSecurity\": \"Citigroup Inc\",\n    \"date\": \"2009-06-08\",\n
+        \   \"symbol\": \"C\",\n    \"reason\": \"Market capitalization change\",\n
+        \   \"changeType\": \"removal\",\n    \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\":
+        \"September 22, 2008\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\":
+        \"AIG\",\n    \"removedSecurity\": \"American International Group Inc\",\n
+        \   \"date\": \"2008-09-22\",\n    \"symbol\": \"AIG\",\n    \"reason\": \"Market
+        capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"September 22, 2008\",\n    \"addedSecurity\":
+        \"Mondelez International Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2008-09-22\",\n    \"symbol\": \"MDLZ\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"MDLZ\"\n  },\n  {\n    \"dateAdded\": \"February 19, 2008\",\n    \"addedSecurity\":
+        \"Chevron Corp\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2008-02-19\",\n    \"symbol\": \"CVX\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"CVX\"\n  },\n  {\n    \"dateAdded\": \"February 19, 2008\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"MO\",\n    \"removedSecurity\": \"Altria Group
+        Inc\",\n    \"date\": \"2008-02-19\",\n    \"symbol\": \"MO\",\n    \"reason\":
+        \"Market capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"February 19, 2008\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"HON\",\n    \"removedSecurity\": \"Honeywell
+        International Inc\",\n    \"date\": \"2008-02-19\",\n    \"symbol\": \"HON\",\n
+        \   \"reason\": \"Market capitalization change\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"February 19, 2008\",\n
+        \   \"addedSecurity\": \"Bank of America Corp\",\n    \"removedTicker\": \"\",\n
+        \   \"removedSecurity\": \"\",\n    \"date\": \"2008-02-19\",\n    \"symbol\":
+        \"BAC\",\n    \"reason\": \"Market capitalization change.\",\n    \"changeType\":
+        \"addition\",\n    \"addedTicker\": \"BAC\"\n  },\n  {\n    \"dateAdded\":
+        \"April 8, 2004\",\n    \"addedSecurity\": \"\",\n    \"removedTicker\": \"EK\",\n
+        \   \"removedSecurity\": \"EK\",\n    \"date\": \"2004-04-08\",\n    \"symbol\":
+        \"EK\",\n    \"reason\": \"Market capitalization change\",\n    \"changeType\":
+        \"removal\",\n    \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"April
+        8, 2004\",\n    \"addedSecurity\": \"American International Group Inc\",\n
+        \   \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n    \"date\":
+        \"2004-04-08\",\n    \"symbol\": \"AIG\",\n    \"reason\": \"Market capitalization
+        change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\": \"AIG\"\n
+        \ },\n  {\n    \"dateAdded\": \"April 8, 2004\",\n    \"addedSecurity\": \"Verizon
+        Communications Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"2004-04-08\",\n    \"symbol\": \"VZ\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"VZ\"\n  },\n  {\n    \"dateAdded\": \"April 8, 2004\",\n    \"addedSecurity\":
+        \"Pfizer Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"2004-04-08\",\n    \"symbol\": \"PFE\",\n    \"reason\": \"Market
+        capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"PFE\"\n  },\n  {\n    \"dateAdded\": \"April 8, 2004\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"IP\",\n    \"removedSecurity\": \"International
+        Paper Co\",\n    \"date\": \"2004-04-08\",\n    \"symbol\": \"IP\",\n    \"reason\":
+        \"Market capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"April 8, 2004\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"T\",\n    \"removedSecurity\": \"AT&T Inc\",\n
+        \   \"date\": \"2004-04-08\",\n    \"symbol\": \"T\",\n    \"reason\": \"Market
+        capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"November 1, 1999\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"S\",\n    \"removedSecurity\": \"Sprint Corporation\",\n
+        \   \"date\": \"1999-11-01\",\n    \"symbol\": \"S\",\n    \"reason\": \"Market
+        capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"November 1, 1999\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"UK\",\n    \"removedSecurity\": \"UK\",\n
+        \   \"date\": \"1999-11-01\",\n    \"symbol\": \"UK\",\n    \"reason\": \"Market
+        capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"November 1, 1999\",\n    \"addedSecurity\":
+        \"Microsoft Corp\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1999-11-01\",\n    \"symbol\": \"MSFT\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"MSFT\"\n  },\n  {\n    \"dateAdded\": \"November 1, 1999\",\n    \"addedSecurity\":
+        \"Intel Corp\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1999-11-01\",\n    \"symbol\": \"INTC\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"INTC\"\n  },\n  {\n    \"dateAdded\": \"November 1, 1999\",\n    \"addedSecurity\":
+        \"Home Depot Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1999-11-01\",\n    \"symbol\": \"HD\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"HD\"\n  },\n  {\n    \"dateAdded\": \"November 1, 1999\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"GT\",\n    \"removedSecurity\": \"Goodyear
+        Tire & Rubber Co\",\n    \"date\": \"1999-11-01\",\n    \"symbol\": \"GT\",\n
+        \   \"reason\": \"Market capitalization change\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"November 1, 1999\",\n
+        \   \"addedSecurity\": \"\",\n    \"removedTicker\": \"CVX\",\n    \"removedSecurity\":
+        \"Chevron Corp\",\n    \"date\": \"1999-11-01\",\n    \"symbol\": \"CVX\",\n
+        \   \"reason\": \"Market capitalization change\",\n    \"changeType\": \"removal\",\n
+        \   \"addedTicker\": \"\"\n  },\n  {\n    \"dateAdded\": \"November 1, 1999\",\n
+        \   \"addedSecurity\": \"AT&T Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1999-11-01\",\n    \"symbol\": \"T\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"T\"\n  },\n  {\n    \"dateAdded\": \"March 17, 1997\",\n    \"addedSecurity\":
+        \"Johnson & Johnson\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1997-03-17\",\n    \"symbol\": \"JNJ\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"JNJ\"\n  },\n  {\n    \"dateAdded\": \"March 17, 1997\",\n    \"addedSecurity\":
+        \"HP Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1997-03-17\",\n    \"symbol\": \"HPQ\",\n    \"reason\": \"Market
+        capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"HPQ\"\n  },\n  {\n    \"dateAdded\": \"March 17, 1997\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"FL\",\n    \"removedSecurity\": \"Foot Locker
+        Inc\",\n    \"date\": \"1997-03-17\",\n    \"symbol\": \"FL\",\n    \"reason\":
+        \"Market capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"March 17, 1997\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"TX\",\n    \"removedSecurity\": \"Texaco Inc.\",\n
+        \   \"date\": \"1997-03-17\",\n    \"symbol\": \"TX\",\n    \"reason\": \"Market
+        capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"March 17, 1997\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"CBS\",\n    \"removedSecurity\": \"CBS Corporation
+        Class B\",\n    \"date\": \"1997-03-17\",\n    \"symbol\": \"CBS\",\n    \"reason\":
+        \"Market capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"March 17, 1997\",\n    \"addedSecurity\":
+        \"Travelers Group Inc.\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1997-03-17\",\n    \"symbol\": \"C\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"C\"\n  },\n  {\n    \"dateAdded\": \"March 17, 1997\",\n    \"addedSecurity\":
+        \"\",\n    \"removedTicker\": \"BHMSQ\",\n    \"removedSecurity\": \"BHMSQ\",\n
+        \   \"date\": \"1997-03-17\",\n    \"symbol\": \"BHMSQ\",\n    \"reason\":
+        \"Market capitalization change\",\n    \"changeType\": \"removal\",\n    \"addedTicker\":
+        \"\"\n  },\n  {\n    \"dateAdded\": \"March 17, 1997\",\n    \"addedSecurity\":
+        \"Walmart Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1997-03-17\",\n    \"symbol\": \"WMT\",\n    \"reason\": \"Market
+        capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"WMT\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Mcdonald's Corp\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"MCD\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"MCD\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"JPMorgan Chase & Co\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"JPM\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"JPM\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"International Paper Co\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"IP\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"IP\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"International Business Machines Corp\",\n    \"removedTicker\": \"\",\n
+        \   \"removedSecurity\": \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\":
+        \"IBM\",\n    \"reason\": \"Market capitalization change.\",\n    \"changeType\":
+        \"addition\",\n    \"addedTicker\": \"IBM\"\n  },\n  {\n    \"dateAdded\":
+        \"January 1, 1994\",\n    \"addedSecurity\": \"Howmet Aerospace Inc\",\n    \"removedTicker\":
+        \"\",\n    \"removedSecurity\": \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\":
+        \"HWM\",\n    \"reason\": \"Market capitalization change.\",\n    \"changeType\":
+        \"addition\",\n    \"addedTicker\": \"HWM\"\n  },\n  {\n    \"dateAdded\":
+        \"January 1, 1994\",\n    \"addedSecurity\": \"Honeywell International Inc\",\n
+        \   \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n    \"date\":
+        \"1994-01-01\",\n    \"symbol\": \"HON\",\n    \"reason\": \"Market capitalization
+        change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\": \"HON\"\n
+        \ },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Goodyear Tire & Rubber Co\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"GT\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"GT\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"General Electric Co\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"GE\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"GE\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Foot Locker Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"FL\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"FL\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Exxon Mobil Corp\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"XOM\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"XOM\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"EK\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n    \"date\":
+        \"1994-01-01\",\n    \"symbol\": \"EK\",\n    \"reason\": \"Market capitalization
+        change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\": \"EK\"\n
+        \ },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Dupont De Nemours Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"DD\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"DD\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Coca-Cola Co\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"KO\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"KO\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Chevron Corp\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"CVX\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"CVX\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"CBS Corporation Class B\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"CBS\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"CBS\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Caterpillar Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"CAT\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"CAT\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"General Motors Corporation\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"GM\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"GM\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Boeing Co\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1994-01-01\",\n    \"symbol\": \"BA\",\n    \"reason\": \"Market
+        capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"BA\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"BHMSQ\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1994-01-01\",\n    \"symbol\": \"BHMSQ\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"BHMSQ\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"AT&T Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1994-01-01\",\n    \"symbol\": \"T\",\n    \"reason\": \"Market
+        capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"T\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"American Express Co\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"AXP\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"AXP\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"3M Co\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1994-01-01\",\n    \"symbol\": \"MMM\",\n    \"reason\": \"Market
+        capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"MMM\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Altria Group Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"MO\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"MO\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Texaco Inc.\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n
+        \   \"date\": \"1994-01-01\",\n    \"symbol\": \"TX\",\n    \"reason\": \"Market
+        capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"TX\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Walt Disney Co\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"DIS\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"DIS\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"UK\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\": \"\",\n    \"date\":
+        \"1994-01-01\",\n    \"symbol\": \"UK\",\n    \"reason\": \"Market capitalization
+        change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\": \"UK\"\n
+        \ },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Sprint Corporation\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"S\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"S\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Raytheon Technologies Corp\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"RTX\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"RTX\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Procter & Gamble Co\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"PG\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"PG\"\n  },\n  {\n    \"dateAdded\": \"January 1, 1994\",\n    \"addedSecurity\":
+        \"Merck & Co Inc\",\n    \"removedTicker\": \"\",\n    \"removedSecurity\":
+        \"\",\n    \"date\": \"1994-01-01\",\n    \"symbol\": \"MRK\",\n    \"reason\":
+        \"Market capitalization change.\",\n    \"changeType\": \"addition\",\n    \"addedTicker\":
+        \"MRK\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:39:09 GMT
+      Etag:
+      - W/"6115-vlC0ZtbrNVMEJCjMVQZiJQBlmaE"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '24853'
+    status:
+      code: 200
+      message: OK
+version: 1

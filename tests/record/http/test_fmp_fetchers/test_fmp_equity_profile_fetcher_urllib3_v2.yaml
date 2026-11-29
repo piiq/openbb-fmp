@@ -15,7 +15,7 @@ interactions:
       string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"price\": 358.54,\n    \"marketCap\":
         5210374988000,\n    \"beta\": 1.089,\n    \"lastDividend\": 1.07,\n    \"range\":
         \"243.42-360.83\",\n    \"change\": 2.96,\n    \"changePercentage\": 0.83244,\n
-        \   \"volume\": 22683910,\n    \"averageVolume\": 45465734,\n    \"companyName\":
+        \   \"volume\": 22683910,\n    \"averageVolume\": 45287156,\n    \"companyName\":
         \"Apple Inc.\",\n    \"currency\": \"USD\",\n    \"cik\": \"0000320193\",\n
         \   \"isin\": \"US0378331005\",\n    \"cusip\": \"037833100\",\n    \"exchangeFullName\":
         \"NASDAQ Global Select\",\n    \"exchange\": \"NASDAQ\",\n    \"industry\":
@@ -73,9 +73,9 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sat, 28 Nov 2026 21:26:36 GMT
+      - Sun, 29 Nov 2026 09:38:33 GMT
       Etag:
-      - W/"c4d-1GpLFtFTKP9sDkdoZBwoChXU4cM"
+      - W/"c4d-QSin9LgKG64iKIBOx7HXH7m5dEc"
       Server:
       - nginx
       Transfer-Encoding:

@@ -119,7 +119,7 @@ interactions:
         \   \"name\": \"Berkshire Hathaway (BRK) Yield Shares Purpose ETF\",\n    \"price\":
         29.3,\n    \"changePercentage\": 0.23948,\n    \"change\": 0.07,\n    \"volume\":
         3888,\n    \"dayLow\": 29.16,\n    \"dayHigh\": 29.38,\n    \"yearHigh\":
-        30.13,\n    \"yearLow\": 24.42,\n    \"marketCap\": 59625588,\n    \"priceAvg50\":
+        30.13,\n    \"yearLow\": 24.42,\n    \"marketCap\": 59121042,\n    \"priceAvg50\":
         27.6462,\n    \"priceAvg200\": 26.24945,\n    \"exchange\": \"NEO\",\n    \"open\":
         29.29,\n    \"previousClose\": 29.23,\n    \"timestamp\": 1795807496\n  },\n
         \ {\n    \"symbol\": \"BTQ.NE\",\n    \"name\": \"BTQ Technologies Corp.\",\n
@@ -142,7 +142,7 @@ interactions:
         \"NEO\",\n    \"open\": 1.76,\n    \"previousClose\": 1.73,\n    \"timestamp\":
         1695239841\n  },\n  {\n    \"symbol\": \"CDAY.NE\",\n    \"name\": \"Hamilton
         Enhanced Canadian Equity DayMAX ETF\",\n    \"price\": 26.72,\n    \"changePercentage\":
-        0.6403,\n    \"change\": 0.17,\n    \"volume\": 117560,\n    \"dayLow\": 26.52,\n
+        0.6403,\n    \"change\": 0.17,\n    \"volume\": 117560,\n    \"dayLow\": 26.53,\n
         \   \"dayHigh\": 26.73,\n    \"yearHigh\": 28.24,\n    \"yearLow\": 23.46,\n
         \   \"marketCap\": 190664621,\n    \"priceAvg50\": 25.2258,\n    \"priceAvg200\":
         24.9431,\n    \"exchange\": \"NEO\",\n    \"open\": 26.73,\n    \"previousClose\":
@@ -801,9 +801,9 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sat, 28 Nov 2026 21:26:28 GMT
+      - Sun, 29 Nov 2026 09:38:25 GMT
       Etag:
-      - W/"d4dd-DNATR8VAzWjTj6HD8Oa35iUOCjU"
+      - W/"d4dd-C/bJx7GQ6wy0Notv1dXfuPdV37k"
       Server:
       - nginx
       Transfer-Encoding:

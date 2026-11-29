@@ -13,12 +13,12 @@ interactions:
   response:
     body:
       string: "[\n  {\n    \"symbol\": null,\n    \"publishedDate\": \"2026-11-28
-        13:02:31\",\n    \"publisher\": \"Fox Business\",\n    \"title\": \"Feds shut
-        down $6B bank in largest financial shuttering in 3 years\",\n    \"image\":
-        \"https://images.financialmodelingprep.com/news/feds-shut-down-6b-bank-in-largest-financial-shuttering-20261128.jpg\",\n
-        \   \"site\": \"foxbusiness.com\",\n    \"text\": \"United Fidelity Bank's
-        collapse is the priciest failure since First Republic Bank in 2023, with an
-        estimated $1.83 billion cost to the FDIC.\",\n    \"url\": \"https://www.foxbusiness.com/economy/feds-shut-down-6b-bank-largest-financial-shuttering-3-years\"\n
+        20:00:00\",\n    \"publisher\": \"WSJ\",\n    \"title\": \"Automakers Poured
+        Billions Into EVs. Now They're Racing to Build Hybrids.\",\n    \"image\":
+        \"https://images.financialmodelingprep.com/news/automakers-poured-billions-into-evs-now-theyre-racing-to-20261128.jpg\",\n
+        \   \"site\": \"wsj.com\",\n    \"text\": \"The auto industry found after
+        its botched pivot to electric vehicles that rolling out hybrids in volume
+        isn't so easy.\",\n    \"url\": \"https://www.wsj.com/business/autos/automakers-poured-billions-into-evs-now-theyre-racing-to-build-hybrids-d423eb71\"\n
         \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
@@ -39,9 +39,9 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sat, 28 Nov 2026 21:26:04 GMT
+      - Sun, 29 Nov 2026 09:38:01 GMT
       Etag:
-      - W/"269-rXUiLIdlc0J18D/tToXqHZVUB+4"
+      - W/"25e-pmvBonvgc+sidELPXOludaL6+g0"
       Server:
       - nginx
       Transfer-Encoding:
@@ -51,7 +51,7 @@ interactions:
       X-Frame-Options:
       - SAMEORIGIN
       content-length:
-      - '617'
+      - '606'
     status:
       code: 200
       message: OK

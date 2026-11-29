@@ -1,0 +1,207 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-chart/5min?apikey=MOCK_API_KEY&from=2026-11-23&symbol=%5EVIX&to=2026-11-23
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-11-23 15:55:00\",\n    \"open\": 27.22,\n
+        \   \"low\": 26.92,\n    \"high\": 27.37,\n    \"close\": 27.05,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:50:00\",\n    \"open\": 26.58,\n
+        \   \"low\": 26.58,\n    \"high\": 27.27,\n    \"close\": 27.14,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:45:00\",\n    \"open\": 26.53,\n
+        \   \"low\": 26.53,\n    \"high\": 26.76,\n    \"close\": 26.6,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:40:00\",\n    \"open\": 26.78,\n
+        \   \"low\": 26.43,\n    \"high\": 26.81,\n    \"close\": 26.57,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:35:00\",\n    \"open\": 26.94,\n
+        \   \"low\": 26.75,\n    \"high\": 26.94,\n    \"close\": 26.83,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:30:00\",\n    \"open\": 26.68,\n
+        \   \"low\": 26.68,\n    \"high\": 26.99,\n    \"close\": 26.98,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:25:00\",\n    \"open\": 26.76,\n
+        \   \"low\": 26.65,\n    \"high\": 26.78,\n    \"close\": 26.72,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:20:00\",\n    \"open\": 26.94,\n
+        \   \"low\": 26.73,\n    \"high\": 26.99,\n    \"close\": 26.73,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:15:00\",\n    \"open\": 26.9,\n
+        \   \"low\": 26.79,\n    \"high\": 26.99,\n    \"close\": 26.98,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:10:00\",\n    \"open\": 27.41,\n
+        \   \"low\": 26.91,\n    \"high\": 27.49,\n    \"close\": 26.91,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:05:00\",\n    \"open\": 27.11,\n
+        \   \"low\": 27.1,\n    \"high\": 27.44,\n    \"close\": 27.36,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 15:00:00\",\n    \"open\": 27.18,\n
+        \   \"low\": 26.83,\n    \"high\": 27.18,\n    \"close\": 27.08,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:55:00\",\n    \"open\": 27.35,\n
+        \   \"low\": 27.1,\n    \"high\": 27.41,\n    \"close\": 27.2,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:50:00\",\n    \"open\": 27.5,\n
+        \   \"low\": 27.39,\n    \"high\": 27.61,\n    \"close\": 27.39,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:45:00\",\n    \"open\": 27.48,\n
+        \   \"low\": 27.3,\n    \"high\": 27.61,\n    \"close\": 27.61,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:40:00\",\n    \"open\": 27.14,\n
+        \   \"low\": 27.14,\n    \"high\": 27.49,\n    \"close\": 27.47,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:35:00\",\n    \"open\": 26.62,\n
+        \   \"low\": 26.59,\n    \"high\": 27.14,\n    \"close\": 27.11,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:30:00\",\n    \"open\": 26.57,\n
+        \   \"low\": 26.57,\n    \"high\": 26.67,\n    \"close\": 26.63,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:25:00\",\n    \"open\": 26.66,\n
+        \   \"low\": 26.58,\n    \"high\": 26.71,\n    \"close\": 26.58,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:20:00\",\n    \"open\": 26.53,\n
+        \   \"low\": 26.5,\n    \"high\": 26.77,\n    \"close\": 26.71,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:15:00\",\n    \"open\": 26.67,\n
+        \   \"low\": 26.54,\n    \"high\": 26.68,\n    \"close\": 26.55,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:10:00\",\n    \"open\": 26.76,\n
+        \   \"low\": 26.6,\n    \"high\": 26.96,\n    \"close\": 26.64,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:05:00\",\n    \"open\": 26.53,\n
+        \   \"low\": 26.45,\n    \"high\": 26.77,\n    \"close\": 26.75,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 14:00:00\",\n    \"open\": 27.47,\n
+        \   \"low\": 26.65,\n    \"high\": 27.52,\n    \"close\": 26.67,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:55:00\",\n    \"open\": 27.27,\n
+        \   \"low\": 27.27,\n    \"high\": 27.44,\n    \"close\": 27.44,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:50:00\",\n    \"open\": 27.07,\n
+        \   \"low\": 27.07,\n    \"high\": 27.43,\n    \"close\": 27.35,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:45:00\",\n    \"open\": 27.12,\n
+        \   \"low\": 27.02,\n    \"high\": 27.16,\n    \"close\": 27.03,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:40:00\",\n    \"open\": 26.98,\n
+        \   \"low\": 26.83,\n    \"high\": 27.1,\n    \"close\": 27.1,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:35:00\",\n    \"open\": 26.23,\n
+        \   \"low\": 26.23,\n    \"high\": 26.79,\n    \"close\": 26.78,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:30:00\",\n    \"open\": 26.35,\n
+        \   \"low\": 26.22,\n    \"high\": 26.35,\n    \"close\": 26.27,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:25:00\",\n    \"open\": 26.18,\n
+        \   \"low\": 26.13,\n    \"high\": 26.34,\n    \"close\": 26.34,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:20:00\",\n    \"open\": 26.35,\n
+        \   \"low\": 26.14,\n    \"high\": 26.42,\n    \"close\": 26.22,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:15:00\",\n    \"open\": 26.74,\n
+        \   \"low\": 26.35,\n    \"high\": 26.79,\n    \"close\": 26.38,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:10:00\",\n    \"open\": 27.09,\n
+        \   \"low\": 26.73,\n    \"high\": 27.14,\n    \"close\": 26.73,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:05:00\",\n    \"open\": 27.31,\n
+        \   \"low\": 27.1,\n    \"high\": 27.31,\n    \"close\": 27.1,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 13:00:00\",\n    \"open\": 27.37,\n
+        \   \"low\": 27.13,\n    \"high\": 27.43,\n    \"close\": 27.21,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:55:00\",\n    \"open\": 27.54,\n
+        \   \"low\": 27.49,\n    \"high\": 27.67,\n    \"close\": 27.53,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:50:00\",\n    \"open\": 28.31,\n
+        \   \"low\": 27.56,\n    \"high\": 28.31,\n    \"close\": 27.56,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:45:00\",\n    \"open\": 27.96,\n
+        \   \"low\": 27.94,\n    \"high\": 28.41,\n    \"close\": 28.34,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:40:00\",\n    \"open\": 27.31,\n
+        \   \"low\": 27.31,\n    \"high\": 27.9,\n    \"close\": 27.89,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:35:00\",\n    \"open\": 27.17,\n
+        \   \"low\": 27.12,\n    \"high\": 27.36,\n    \"close\": 27.33,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:30:00\",\n    \"open\": 27.5,\n
+        \   \"low\": 27.07,\n    \"high\": 27.5,\n    \"close\": 27.19,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:25:00\",\n    \"open\": 27.42,\n
+        \   \"low\": 27.38,\n    \"high\": 27.57,\n    \"close\": 27.52,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:20:00\",\n    \"open\": 27.42,\n
+        \   \"low\": 27.38,\n    \"high\": 27.67,\n    \"close\": 27.38,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:15:00\",\n    \"open\": 27.31,\n
+        \   \"low\": 27.2,\n    \"high\": 27.48,\n    \"close\": 27.44,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:10:00\",\n    \"open\": 27.76,\n
+        \   \"low\": 27.34,\n    \"high\": 27.76,\n    \"close\": 27.34,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:05:00\",\n    \"open\": 27.76,\n
+        \   \"low\": 27.6,\n    \"high\": 27.78,\n    \"close\": 27.74,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 12:00:00\",\n    \"open\": 27.57,\n
+        \   \"low\": 27.57,\n    \"high\": 27.93,\n    \"close\": 27.77,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:55:00\",\n    \"open\": 28.14,\n
+        \   \"low\": 27.59,\n    \"high\": 28.14,\n    \"close\": 27.59,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:50:00\",\n    \"open\": 28.28,\n
+        \   \"low\": 28.13,\n    \"high\": 28.36,\n    \"close\": 28.2,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:45:00\",\n    \"open\": 28.83,\n
+        \   \"low\": 28.29,\n    \"high\": 29.14,\n    \"close\": 28.29,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:40:00\",\n    \"open\": 28.43,\n
+        \   \"low\": 28.43,\n    \"high\": 29.17,\n    \"close\": 28.85,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:35:00\",\n    \"open\": 27.63,\n
+        \   \"low\": 27.63,\n    \"high\": 28.38,\n    \"close\": 28.31,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:30:00\",\n    \"open\": 27.5,\n
+        \   \"low\": 27.5,\n    \"high\": 27.79,\n    \"close\": 27.61,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:25:00\",\n    \"open\": 27.25,\n
+        \   \"low\": 27.25,\n    \"high\": 27.66,\n    \"close\": 27.52,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:20:00\",\n    \"open\": 27.32,\n
+        \   \"low\": 27.18,\n    \"high\": 27.48,\n    \"close\": 27.22,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:15:00\",\n    \"open\": 27.38,\n
+        \   \"low\": 27.3,\n    \"high\": 27.77,\n    \"close\": 27.3,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:10:00\",\n    \"open\": 27.37,\n
+        \   \"low\": 27.12,\n    \"high\": 27.61,\n    \"close\": 27.34,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:05:00\",\n    \"open\": 27.7,\n
+        \   \"low\": 27.22,\n    \"high\": 27.7,\n    \"close\": 27.38,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 11:00:00\",\n    \"open\": 27.26,\n
+        \   \"low\": 27.16,\n    \"high\": 27.76,\n    \"close\": 27.69,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:55:00\",\n    \"open\": 27.51,\n
+        \   \"low\": 27.28,\n    \"high\": 27.66,\n    \"close\": 27.38,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:50:00\",\n    \"open\": 27.51,\n
+        \   \"low\": 27.06,\n    \"high\": 27.53,\n    \"close\": 27.43,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:45:00\",\n    \"open\": 27.12,\n
+        \   \"low\": 27.12,\n    \"high\": 27.61,\n    \"close\": 27.44,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:40:00\",\n    \"open\": 26.32,\n
+        \   \"low\": 26.29,\n    \"high\": 27.11,\n    \"close\": 27.11,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:35:00\",\n    \"open\": 26.46,\n
+        \   \"low\": 26.18,\n    \"high\": 26.47,\n    \"close\": 26.34,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:30:00\",\n    \"open\": 26.35,\n
+        \   \"low\": 25.92,\n    \"high\": 26.36,\n    \"close\": 26.36,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:25:00\",\n    \"open\": 26.26,\n
+        \   \"low\": 26.1,\n    \"high\": 26.53,\n    \"close\": 26.33,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:20:00\",\n    \"open\": 26.8,\n
+        \   \"low\": 26.28,\n    \"high\": 26.8,\n    \"close\": 26.33,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:15:00\",\n    \"open\": 27.27,\n
+        \   \"low\": 26.77,\n    \"high\": 27.29,\n    \"close\": 26.82,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:10:00\",\n    \"open\": 27.95,\n
+        \   \"low\": 27.25,\n    \"high\": 27.95,\n    \"close\": 27.25,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:05:00\",\n    \"open\": 27.57,\n
+        \   \"low\": 27.28,\n    \"high\": 27.9,\n    \"close\": 27.9,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 10:00:00\",\n    \"open\": 27.9,\n
+        \   \"low\": 27.59,\n    \"high\": 27.9,\n    \"close\": 27.63,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 09:55:00\",\n    \"open\": 28.48,\n
+        \   \"low\": 27.88,\n    \"high\": 28.5,\n    \"close\": 28.07,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 09:50:00\",\n    \"open\": 28.55,\n
+        \   \"low\": 28.13,\n    \"high\": 29.04,\n    \"close\": 28.52,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 09:45:00\",\n    \"open\": 28.64,\n
+        \   \"low\": 28.38,\n    \"high\": 28.99,\n    \"close\": 28.53,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 09:40:00\",\n    \"open\": 29.34,\n
+        \   \"low\": 28.69,\n    \"high\": 29.87,\n    \"close\": 28.69,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 09:35:00\",\n    \"open\": 27.13,\n
+        \   \"low\": 27.13,\n    \"high\": 29.25,\n    \"close\": 29.25,\n    \"volume\":
+        0\n  },\n  {\n    \"date\": \"2026-11-23 09:30:00\",\n    \"open\": 15.39,\n
+        \   \"low\": 15.39,\n    \"high\": 26.85,\n    \"close\": 26.83,\n    \"volume\":
+        0\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:52 GMT
+      Etag:
+      - W/"2951-ONKc8q2C2PVDRiQHksbR05VnE8Y"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '10577'
+    status:
+      code: 200
+      message: OK
+version: 1

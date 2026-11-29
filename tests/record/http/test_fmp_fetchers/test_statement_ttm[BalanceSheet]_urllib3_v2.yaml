@@ -1,0 +1,79 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/balance-sheet-statement-ttm?apikey=MOCK_API_KEY&limit=1&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-09-26\",\n    \"symbol\": \"AAPL\",\n
+        \   \"reportedCurrency\": \"USD\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2026-11-03\",\n    \"acceptedDate\": \"2026-11-03 08:05:15\",\n    \"fiscalYear\":
+        \"2026\",\n    \"period\": \"Q4\",\n    \"cashAndCashEquivalents\": 36305000000,\n
+        \   \"shortTermInvestments\": 20417000000,\n    \"cashAndShortTermInvestments\":
+        56722000000,\n    \"netReceivables\": 83713000000,\n    \"accountsReceivables\":
+        43817000000,\n    \"otherReceivables\": 39896000000,\n    \"inventory\": 14541000000,\n
+        \   \"prepaids\": 0,\n    \"otherCurrentAssets\": 18881000000,\n    \"totalCurrentAssets\":
+        173857000000,\n    \"propertyPlantEquipmentNet\": 52084000000,\n    \"goodwill\":
+        0,\n    \"intangibleAssets\": 20278000000,\n    \"goodwillAndIntangibleAssets\":
+        20278000000,\n    \"longTermInvestments\": 80213000000,\n    \"taxAssets\":
+        20379000000,\n    \"otherNonCurrentAssets\": 57737000000,\n    \"totalNonCurrentAssets\":
+        230691000000,\n    \"otherAssets\": 0,\n    \"totalAssets\": 404548000000,\n
+        \   \"totalPayables\": 87539000000,\n    \"accountPayables\": 82252000000,\n
+        \   \"otherPayables\": 5287000000,\n    \"accruedExpenses\": 6994000000,\n
+        \   \"shortTermDebt\": 11903000000,\n    \"capitalLeaseObligationsCurrent\":
+        0,\n    \"taxPayables\": 0,\n    \"deferredRevenue\": 9636000000,\n    \"otherCurrentLiabilities\":
+        53843000000,\n    \"totalCurrentLiabilities\": 169915000000,\n    \"longTermDebt\":
+        68208000000,\n    \"capitalLeaseObligationsNonCurrent\": 0,\n    \"deferredRevenueNonCurrent\":
+        0,\n    \"deferredTaxLiabilitiesNonCurrent\": 0,\n    \"otherNonCurrentLiabilities\":
+        54332000000,\n    \"totalNonCurrentLiabilities\": 122540000000,\n    \"otherLiabilities\":
+        0,\n    \"capitalLeaseObligations\": 0,\n    \"totalLiabilities\": 292455000000,\n
+        \   \"treasuryStock\": 0,\n    \"preferredStock\": 0,\n    \"commonStock\":
+        104815000000,\n    \"retainedEarnings\": 13700000000,\n    \"additionalPaidInCapital\":
+        0,\n    \"accumulatedOtherComprehensiveIncomeLoss\": -6422000000,\n    \"otherTotalStockholdersEquity\":
+        0,\n    \"totalStockholdersEquity\": 112093000000,\n    \"totalEquity\": 112093000000,\n
+        \   \"minorityInterest\": 0,\n    \"totalLiabilitiesAndTotalEquity\": 404548000000,\n
+        \   \"totalInvestments\": 100630000000,\n    \"totalDebt\": 80111000000,\n
+        \   \"netDebt\": 43806000000\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:59 GMT
+      Etag:
+      - W/"885-XrW4/cfDrm0xOwalqKxVLlgpYG0"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '2181'
+    status:
+      code: 200
+      message: OK
+version: 1

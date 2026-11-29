@@ -1,0 +1,74 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/cash-flow-statement-ttm?apikey=MOCK_API_KEY&limit=1&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-09-26\",\n    \"symbol\": \"AAPL\",\n
+        \   \"reportedCurrency\": \"USD\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2026-11-03\",\n    \"acceptedDate\": \"2026-11-03 08:05:15\",\n    \"fiscalYear\":
+        \"2026\",\n    \"period\": \"Q4\",\n    \"netIncome\": 132175000000,\n    \"depreciationAndAmortization\":
+        13423000000,\n    \"deferredIncomeTax\": 0,\n    \"stockBasedCompensation\":
+        13789000000,\n    \"changeInWorkingCapital\": -14858000000,\n    \"accountsReceivables\":
+        -3994000000,\n    \"inventory\": -8905000000,\n    \"accountsPayables\": 12171000000,\n
+        \   \"otherWorkingCapital\": -14130000000,\n    \"otherNonCashItems\": 568000000,\n
+        \   \"netCashProvidedByOperatingActivities\": 145097000000,\n    \"investmentsInPropertyPlantAndEquipment\":
+        -9041000000,\n    \"acquisitionsNet\": 0,\n    \"purchasesOfInvestments\":
+        -54945000000,\n    \"salesMaturitiesOfInvestments\": 49095000000,\n    \"otherInvestingActivities\":
+        -2389000000,\n    \"netCashProvidedByInvestingActivities\": -17280000000,\n
+        \   \"netDebtIssuance\": -18307000000,\n    \"longTermNetDebtIssuance\": -12396000000,\n
+        \   \"shortTermNetDebtIssuance\": -5911000000,\n    \"netStockIssuance\":
+        -86390000000,\n    \"netCommonStockIssuance\": -86390000000,\n    \"commonStockIssuance\":
+        0,\n    \"commonStockRepurchased\": -86390000000,\n    \"netPreferredStockIssuance\":
+        0,\n    \"netDividendsPaid\": -15721000000,\n    \"commonDividendsPaid\":
+        -15721000000,\n    \"preferredDividendsPaid\": 0,\n    \"otherFinancingActivities\":
+        -7028000000,\n    \"netCashProvidedByFinancingActivities\": -127446000000,\n
+        \   \"effectOfForexChangesOnCash\": 0,\n    \"netChangeInCash\": 371000000,\n
+        \   \"cashAtEndOfPeriod\": 36305000000,\n    \"cashAtBeginningOfPeriod\":
+        35934000000,\n    \"operatingCashFlow\": 145097000000,\n    \"capitalExpenditure\":
+        -9041000000,\n    \"freeCashFlow\": 136056000000,\n    \"incomeTaxesPaid\":
+        0,\n    \"interestPaid\": 0\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:59 GMT
+      Etag:
+      - W/"709-RAjsZZydV/eqjMmGg685TQpIs9c"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '1801'
+    status:
+      code: 200
+      message: OK
+version: 1

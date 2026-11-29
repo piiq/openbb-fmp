@@ -1,0 +1,70 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/fmp-articles?apikey=MOCK_API_KEY&limit=1&page=0
+  response:
+    body:
+      string: "[\n  {\n    \"title\": \"Tesla (NASDAQ: TSLA) Shares Climb on EMAG
+        Acquisition Plans and EU Driving System Review\",\n    \"date\": \"2026-11-27
+        17:00:37\",\n    \"content\": \"<ul>\\n    <li>Tesla sought to acquire EMAG,
+        a German manufacturing systems supplier.</li>\\n    <li>EMAG produces equipment
+        used to manufacture gears and drives for humanoid robots.</li>\\n    <li>EU
+        countries will examine the Netherlands\u2019 request to authorize Tesla Assisted
+        Driving on December 15.</li>\\n</ul>\\n<p><a href=\\\"https://site.financialmodelingprep.com/financial-summary/TSLA\\\">Tesla
+        (NASDAQ: TSLA)</a> shares rose Friday after a filing with Germany\u2019s antitrust
+        authority showed that the company was seeking to acquire EMAG, a German manufacturing
+        systems supplier, according to Benzinga.</p>\\n<p>StockAnalysis reported that
+        EMAG makes equipment used to produce gears and drives for humanoid robots.
+        Tesla had filed plans with the German authority to buy the company.</p>\\n<p>The
+        shares traded at $398.87, up $18.73, or 4.93%, following the filing.</p>\\n<p>Separately,
+        Benzinga reported that EU countries will examine the Netherlands\u2019 request
+        to authorize Tesla Assisted Driving on Dec. 15, with a possible vote. The
+        meeting had been postponed from Dec. 1.</p>\",\n    \"tickers\": \"NASDAQ:TSLA\",\n
+        \   \"image\": \"https://images.financialmodelingprep.com/news/tesla-nasdaq-tsla-shares-climb-on-emag-acquisition-plans-photo-1795801316488-20261127.jpg\",\n
+        \   \"link\": \"https://financialmodelingprep.com/market-news/tesla-shares-climb-emag-acquisition-eu-driving-system-review\",\n
+        \   \"author\": \"Rayan Ahmad\",\n    \"site\": \"Financial Modeling Prep\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:56 GMT
+      Etag:
+      - W/"651-C8Q32tj9quZzOsA8iyWi+E2mG28"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '1617'
+    status:
+      code: 200
+      message: OK
+version: 1

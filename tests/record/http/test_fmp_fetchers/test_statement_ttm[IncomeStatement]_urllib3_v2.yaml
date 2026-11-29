@@ -1,0 +1,68 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/income-statement-ttm?apikey=MOCK_API_KEY&limit=1&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-09-26\",\n    \"symbol\": \"AAPL\",\n
+        \   \"reportedCurrency\": \"USD\",\n    \"cik\": \"0000320193\",\n    \"filingDate\":
+        \"2026-11-03\",\n    \"acceptedDate\": \"2026-11-03 08:05:15\",\n    \"fiscalYear\":
+        \"2026\",\n    \"period\": \"Q4\",\n    \"revenue\": 478834000000,\n    \"costOfRevenue\":
+        245232000000,\n    \"grossProfit\": 233602000000,\n    \"researchAndDevelopmentExpenses\":
+        45765000000,\n    \"generalAndAdministrativeExpenses\": 8640000000,\n    \"sellingAndMarketingExpenses\":
+        21134000000,\n    \"sellingGeneralAndAdministrativeExpenses\": 29774000000,\n
+        \   \"otherExpenses\": 0,\n    \"operatingExpenses\": 75539000000,\n    \"costAndExpenses\":
+        320771000000,\n    \"netInterestIncome\": 0,\n    \"interestIncome\": 0,\n
+        \   \"interestExpense\": 0,\n    \"depreciationAndAmortization\": 13423000000,\n
+        \   \"ebitda\": 172660000000,\n    \"ebit\": 159237000000,\n    \"nonOperatingIncomeExcludingInterest\":
+        -1174000000,\n    \"operatingIncome\": 158063000000,\n    \"totalOtherIncomeExpensesNet\":
+        1174000000,\n    \"incomeBeforeTax\": 159237000000,\n    \"incomeTaxExpense\":
+        27062000000,\n    \"netIncomeFromContinuingOperations\": 132175000000,\n    \"netIncomeFromDiscontinuedOperations\":
+        0,\n    \"otherAdjustmentsToNetIncome\": 0,\n    \"netIncome\": 132175000000,\n
+        \   \"netIncomeDeductions\": 0,\n    \"bottomLineNetIncome\": 132175000000,\n
+        \   \"eps\": 9.01,\n    \"epsDiluted\": 8.97,\n    \"weightedAverageShsOut\":
+        14570195000,\n    \"weightedAverageShsOutDil\": 14630318000\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:58 GMT
+      Etag:
+      - W/"57e-laPQfPIQYrck5TaV14pyEHEn020"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '1406'
+    status:
+      code: 200
+      message: OK
+version: 1

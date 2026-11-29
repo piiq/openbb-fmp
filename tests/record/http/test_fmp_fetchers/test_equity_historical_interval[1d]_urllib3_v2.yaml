@@ -1,0 +1,50 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-price-eod/full?apikey=MOCK_API_KEY&from=2026-11-23&symbol=AAPL&to=2026-11-23
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-11-23\",\n
+        \   \"open\": 347.87,\n    \"high\": 352.6,\n    \"low\": 345.44,\n    \"close\":
+        349.08,\n    \"volume\": 58588703,\n    \"change\": 1.21,\n    \"changePercent\":
+        0.34783,\n    \"vwap\": 348.7475\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '233'
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:46 GMT
+      Etag:
+      - W/"e9-GBKeOlACOqNueXHwbGBzUorilDs"
+      Server:
+      - nginx
+      X-Frame-Options:
+      - SAMEORIGIN
+    status:
+      code: 200
+      message: OK
+version: 1

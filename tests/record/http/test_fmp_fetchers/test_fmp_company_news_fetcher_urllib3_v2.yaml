@@ -13,12 +13,13 @@ interactions:
   response:
     body:
       string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"publishedDate\": \"2026-11-28
-        14:57:14\",\n    \"publisher\": \"New York Post\",\n    \"title\": \"Trump
-        to break ground on massive Arizona chip plant expansion projected to generate
-        21,000 jobs\",\n    \"image\": \"https://images.financialmodelingprep.com/news/trump-to-break-ground-on-massive-arizona-chip-plant-20261128.jpg\",\n
-        \   \"site\": \"nypost.com\",\n    \"text\": \"The expansion marks the fifth
-        phase of TSMC's Phoenix site, where the firm builds logic chips for Nvidia,
-        Apple, AMD, Broadcom, Qualcomm and others.\",\n    \"url\": \"https://nypost.com/2026/11/28/business/trump-to-break-ground-on-massive-arizona-chip-plant-expansion-projected-to-generate-21000-jobs/\"\n
+        23:23:00\",\n    \"publisher\": \"24/7 Wall Street\",\n    \"title\": \"Apple
+        Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years
+        Ago Are Now Worth $1 Million and Pay Him $252 a Month.\",\n    \"image\":
+        \"https://images.financialmodelingprep.com/news/apple-just-closed-at-a-record-high-the-700-20261128.jpg\",\n
+        \   \"site\": \"247wallst.com\",\n    \"text\": \"Apple closed at a record
+        $358.54 on Friday. For a 66-year-old who bought 700 shares in 2016, that is
+        $1 million in one stock that pays $252 a month.\",\n    \"url\": \"https://247wallst.com/investing/2026/11/28/apple-just-closed-at-a-record-high-the-700-shares-a-66-year-old-bought-10-years-ago-are-now-worth-1-million-and-pay-him-252-a-month-selling-it-all-at-once-would-cost-183000-in-federal-tax/\"\n
         \ }\n]"
     headers:
       Access-Control-Allow-Credentials:
@@ -39,9 +40,9 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sat, 28 Nov 2026 21:26:00 GMT
+      - Sun, 29 Nov 2026 09:37:57 GMT
       Etag:
-      - W/"2b0-+a80CwxR9D6NP5cO8gk0XFpulGE"
+      - W/"336-vR66tqDyJYi51K2KC5wesWXvADo"
       Server:
       - nginx
       Transfer-Encoding:
@@ -51,7 +52,7 @@ interactions:
       X-Frame-Options:
       - SAMEORIGIN
       content-length:
-      - '688'
+      - '822'
     status:
       code: 200
       message: OK

@@ -50,7 +50,7 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sat, 28 Nov 2026 21:26:12 GMT
+      - Sun, 29 Nov 2026 09:38:09 GMT
       Etag:
       - W/"4ec-OMbezjGIdM80FrImI82iBqflsIA"
       Server:
@@ -84,7 +84,7 @@ interactions:
         null,\n    \"revenueEstimated\": 96684840000,\n    \"lastUpdated\": \"2026-11-21\"\n
         \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2026-10-28\",\n    \"epsActual\":
         4.89,\n    \"epsEstimated\": 4.72,\n    \"revenueActual\": 92279000000,\n
-        \   \"revenueEstimated\": 90616650000,\n    \"lastUpdated\": \"2026-11-28\"\n
+        \   \"revenueEstimated\": 90616650000,\n    \"lastUpdated\": \"2026-11-29\"\n
         \ },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2026-07-29\",\n    \"epsActual\":
         4.74,\n    \"epsEstimated\": 4.24,\n    \"revenueActual\": 90007000000,\n
         \   \"revenueEstimated\": 87619550000,\n    \"lastUpdated\": \"2026-10-29\"\n
@@ -116,9 +116,9 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sat, 28 Nov 2026 21:26:13 GMT
+      - Sun, 29 Nov 2026 09:38:10 GMT
       Etag:
-      - W/"4e0-ijLlWNRXLfE7b/HCdti4JM4H5i0"
+      - W/"4e0-2uGhQVOD0Mu0NuZt9MXobkTA864"
       Server:
       - nginx
       Transfer-Encoding:

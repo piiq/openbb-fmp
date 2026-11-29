@@ -1,0 +1,755 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/house-trades?apikey=MOCK_API_KEY&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H001096\",\n
+        \   \"disclosureDate\": \"2026-11-24\",\n    \"transactionDate\": \"2026-10-14\",\n
+        \   \"firstName\": \"Harriet\",\n    \"lastName\": \"Hageman\",\n    \"office\":
+        \"Harriet Hageman\",\n    \"district\": \"\",\n    \"owner\": \"Spouse\",\n
+        \   \"assetDescription\": \"Apple Inc\",\n    \"assetType\": \"Stock\",\n
+        \   \"type\": \"Sale\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-11-23\",\n    \"transactionDate\": \"2026-11-16\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc\",\n
+        \   \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2026-11-09\",\n    \"transactionDate\": \"2026-10-02\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"S000250\",\n    \"disclosureDate\":
+        \"2026-10-28\",\n    \"transactionDate\": \"2026-10-02\",\n    \"firstName\":
+        \"Pete\",\n    \"lastName\": \"Sessions\",\n    \"office\": \"Pete Sessions\",\n
+        \   \"district\": \"TX17\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$250,001 - $500,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2026-10-09\",\n    \"transactionDate\": \"2026-09-04\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc\",\n
+        \   \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\": \"$1,001
+        - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116376.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2026-10-02\",\n    \"transactionDate\": \"2026-09-08\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035464.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-08\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-08\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-08\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc (1)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-08\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc (2)\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H001082\",\n    \"disclosureDate\":
+        \"2026-09-28\",\n    \"transactionDate\": \"2026-09-08\",\n    \"firstName\":
+        \"Kevin\",\n    \"lastName\": \"Hern\",\n    \"office\": \"Kevin Hern\",\n
+        \   \"district\": \"OK01\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"S000250\",\n    \"disclosureDate\":
+        \"2026-09-23\",\n    \"transactionDate\": \"2026-09-22\",\n    \"firstName\":
+        \"Pete\",\n    \"lastName\": \"Sessions\",\n    \"office\": \"Pete Sessions\",\n
+        \   \"district\": \"TX17\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$100,001 - $250,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035499.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000472\",\n    \"disclosureDate\":
+        \"2026-09-18\",\n    \"transactionDate\": \"2026-08-20\",\n    \"firstName\":
+        \"Scott\",\n    \"lastName\": \"Franklin\",\n    \"office\": \"Scott Franklin\",\n
+        \   \"district\": \"FL18\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035450.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000472\",\n    \"disclosureDate\":
+        \"2026-09-18\",\n    \"transactionDate\": \"2026-08-20\",\n    \"firstName\":
+        \"Scott\",\n    \"lastName\": \"Franklin\",\n    \"office\": \"Scott Franklin\",\n
+        \   \"district\": \"FL18\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035450.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001239\",\n    \"disclosureDate\":
+        \"2026-09-03\",\n    \"transactionDate\": \"2026-08-18\",\n    \"firstName\":
+        \"John J.\",\n    \"lastName\": \"McGuire\",\n    \"office\": \"John McGuire\",\n
+        \   \"district\": \"VA05\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035367.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2026-09-03\",\n    \"transactionDate\": \"2026-08-13\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035345.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-08-19\",\n    \"transactionDate\": \"2026-08-13\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc.
+        - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035275.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001218\",\n    \"disclosureDate\":
+        \"2026-08-17\",\n    \"transactionDate\": \"2026-07-30\",\n    \"firstName\":
+        \"Rich\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Rich McCormick\",\n
+        \   \"district\": \"GA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035204.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000488\",\n    \"disclosureDate\":
+        \"2026-08-14\",\n    \"transactionDate\": \"2026-01-09\",\n    \"firstName\":
+        \"Shri\",\n    \"lastName\": \"Thanedar\",\n    \"office\": \"Shri Thanedar\",\n
+        \   \"district\": \"MI13\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033910.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M000871\",\n    \"disclosureDate\":
+        \"2026-08-14\",\n    \"transactionDate\": \"2024-08-20\",\n    \"firstName\":
+        \"Tracey\",\n    \"lastName\": \"Mann\",\n    \"office\": \"Tracey Robert
+        Mann\",\n    \"district\": \"KS01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116292.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M000871\",\n    \"disclosureDate\":
+        \"2026-08-14\",\n    \"transactionDate\": \"2024-09-09\",\n    \"firstName\":
+        \"Tracey\",\n    \"lastName\": \"Mann\",\n    \"office\": \"Tracey Robert
+        Mann\",\n    \"district\": \"KS01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116292.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"R000619\",\n    \"disclosureDate\":
+        \"2026-08-10\",\n    \"transactionDate\": \"2025-08-01\",\n    \"firstName\":
+        \"Michael\",\n    \"lastName\": \"Rulli\",\n    \"office\": \"Michael Rulli\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"R000619\",\n    \"disclosureDate\":
+        \"2026-08-10\",\n    \"transactionDate\": \"2026-06-25\",\n    \"firstName\":
+        \"Michael\",\n    \"lastName\": \"Rulli\",\n    \"office\": \"Michael Rulli\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"R000619\",\n    \"disclosureDate\":
+        \"2026-08-10\",\n    \"transactionDate\": \"2025-10-27\",\n    \"firstName\":
+        \"Michael\",\n    \"lastName\": \"Rulli\",\n    \"office\": \"Michael Rulli\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001120\",\n    \"disclosureDate\":
+        \"2026-07-17\",\n    \"transactionDate\": \"2026-06-01\",\n    \"firstName\":
+        \"Daniel\",\n    \"lastName\": \"Crenshaw\",\n    \"office\": \"Dan Crenshaw\",\n
+        \   \"district\": \"TX02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035024.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2026-07-08\",\n    \"transactionDate\": \"2026-06-05\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock Option\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116206.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2026-07-08\",\n    \"transactionDate\": \"2026-06-05\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116206.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001123\",\n    \"disclosureDate\":
+        \"2026-07-03\",\n    \"transactionDate\": \"2026-06-05\",\n    \"firstName\":
+        \"Gilbert\",\n    \"lastName\": \"Cisneros\",\n    \"office\": \"Gilbert Cisneros\",\n
+        \   \"district\": \"CA31\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034906.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"V000139\",\n    \"disclosureDate\":
+        \"2026-06-17\",\n    \"transactionDate\": \"2026-06-16\",\n    \"firstName\":
+        \"Matt\",\n    \"lastName\": \"Van Epps\",\n    \"office\": \"Matt Van Epps\",\n
+        \   \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"W000798\",\n    \"disclosureDate\":
+        \"2026-06-04\",\n    \"transactionDate\": \"2025-02-07\",\n    \"firstName\":
+        \"Tim\",\n    \"lastName\": \"Walberg\",\n    \"office\": \"Tim Walberg\",\n
+        \   \"district\": \"\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034660.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2026-06-04\",\n    \"transactionDate\": \"2026-05-14\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034591.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-06-01\",\n    \"transactionDate\": \"2026-05-14\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc.
+        - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034668.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-05-29\",\n    \"transactionDate\": \"2026-05-15\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034650.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001239\",\n    \"disclosureDate\":
+        \"2026-05-14\",\n    \"transactionDate\": \"2026-04-15\",\n    \"firstName\":
+        \"John J.\",\n    \"lastName\": \"McGuire\",\n    \"office\": \"John McGuire\",\n
+        \   \"district\": \"VA05\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034521.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000468\",\n    \"disclosureDate\":
+        \"2026-05-01\",\n    \"transactionDate\": \"2026-04-08\",\n    \"firstName\":
+        \"Elizabeth Pannill\",\n    \"lastName\": \"Fletcher\",\n    \"office\": \"Lizzie
+        Fletcher\",\n    \"district\": \"\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034413.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2026-04-09\",\n    \"transactionDate\": \"2026-03-06\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115726.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-04-08\",\n    \"transactionDate\": \"2024-08-15\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc.
+        - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034221.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-04-08\",\n    \"transactionDate\": \"2024-05-16\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc.
+        - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034221.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-04-08\",\n    \"transactionDate\": \"2025-02-13\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc.
+        - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034221.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-04-08\",\n    \"transactionDate\": \"2024-11-14\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc.
+        - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034221.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-04-08\",\n    \"transactionDate\": \"2025-11-13\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc.
+        - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034221.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-04-08\",\n    \"transactionDate\": \"2025-08-14\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc.
+        - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034221.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-04-08\",\n    \"transactionDate\": \"2025-05-15\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc.
+        - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034221.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"A000379\",\n    \"disclosureDate\":
+        \"2026-03-31\",\n    \"transactionDate\": \"2026-03-16\",\n    \"firstName\":
+        \"Mark\",\n    \"lastName\": \"Alford\",\n    \"office\": \"Mark Alford\",\n
+        \   \"district\": \"MO04\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034201.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"S001201\",\n    \"disclosureDate\":
+        \"2026-03-18\",\n    \"transactionDate\": \"2026-02-18\",\n    \"firstName\":
+        \"Thomas\",\n    \"lastName\": \"Suozzi\",\n    \"office\": \"Thomas Suozzi\",\n
+        \   \"district\": \"NY03\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034188.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001055\",\n    \"disclosureDate\":
+        \"2026-03-16\",\n    \"transactionDate\": \"2026-02-12\",\n    \"firstName\":
+        \"Ed\",\n    \"lastName\": \"Case\",\n    \"office\": \"Ed Case\",\n    \"district\":
+        \"HI01\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc.
+        - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034176.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"L000595\",\n    \"disclosureDate\":
+        \"2026-03-13\",\n    \"transactionDate\": \"2026-02-02\",\n    \"firstName\":
+        \"Julia\",\n    \"lastName\": \"Letlow\",\n    \"office\": \"Julia Letlow\",\n
+        \   \"district\": \"LA05\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034106.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-03-09\",\n    \"transactionDate\": \"2026-02-26\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034138.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2026-02-25\",\n    \"transactionDate\": \"2026-02-12\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034018.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2026-02-10\",\n    \"transactionDate\": \"2026-01-29\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\": \"Apple Inc\",\n
+        \   \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\": \"$15,001
+        - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/8221322.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-02-03\",\n    \"transactionDate\": \"2026-01-16\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033916.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2026-02-02\",\n    \"transactionDate\": \"2026-01-16\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033918.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"P000197\",\n    \"disclosureDate\":
+        \"2026-01-23\",\n    \"transactionDate\": \"2025-12-30\",\n    \"firstName\":
+        \"Nancy\",\n    \"lastName\": \"Pelosi\",\n    \"office\": \"Nancy Pelosi\",\n
+        \   \"district\": \"CA11\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock Option\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"P000197\",\n    \"disclosureDate\":
+        \"2026-01-23\",\n    \"transactionDate\": \"2025-12-30\",\n    \"firstName\":
+        \"Nancy\",\n    \"lastName\": \"Pelosi\",\n    \"office\": \"Nancy Pelosi\",\n
+        \   \"district\": \"CA11\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$5,000,001 - $25,000,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"P000197\",\n    \"disclosureDate\":
+        \"2026-01-23\",\n    \"transactionDate\": \"2025-12-24\",\n    \"firstName\":
+        \"Nancy\",\n    \"lastName\": \"Pelosi\",\n    \"office\": \"Nancy Pelosi\",\n
+        \   \"district\": \"CA11\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$5,000,001 - $25,000,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"L000595\",\n    \"disclosureDate\":
+        \"2026-01-13\",\n    \"transactionDate\": \"2024-12-18\",\n    \"firstName\":
+        \"Julia\",\n    \"lastName\": \"Letlow\",\n    \"office\": \"Julia Letlow\",\n
+        \   \"district\": \"LA05\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20030977.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"L000595\",\n    \"disclosureDate\":
+        \"2026-01-13\",\n    \"transactionDate\": \"2024-10-23\",\n    \"firstName\":
+        \"Julia\",\n    \"lastName\": \"Letlow\",\n    \"office\": \"Julia Letlow\",\n
+        \   \"district\": \"LA05\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20030977.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"L000595\",\n    \"disclosureDate\":
+        \"2026-01-13\",\n    \"transactionDate\": \"2025-05-01\",\n    \"firstName\":
+        \"Julia\",\n    \"lastName\": \"Letlow\",\n    \"office\": \"Julia Letlow\",\n
+        \   \"district\": \"LA05\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20030977.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"L000595\",\n    \"disclosureDate\":
+        \"2026-01-13\",\n    \"transactionDate\": \"2025-01-31\",\n    \"firstName\":
+        \"Julia\",\n    \"lastName\": \"Letlow\",\n    \"office\": \"Julia Letlow\",\n
+        \   \"district\": \"LA05\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20030977.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001123\",\n    \"disclosureDate\":
+        \"2025-12-15\",\n    \"transactionDate\": \"2025-11-18\",\n    \"firstName\":
+        \"Gilbert\",\n    \"lastName\": \"Cisneros\",\n    \"office\": \"Gilbert Cisneros\",\n
+        \   \"district\": \"CA31\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001218\",\n    \"disclosureDate\":
+        \"2025-12-10\",\n    \"transactionDate\": \"2025-11-05\",\n    \"firstName\":
+        \"Rich\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Rich McCormick\",\n
+        \   \"district\": \"GA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033610.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"D000624\",\n    \"disclosureDate\":
+        \"2025-12-06\",\n    \"transactionDate\": \"2025-11-24\",\n    \"firstName\":
+        \"Debbie\",\n    \"lastName\": \"Dingell\",\n    \"office\": \"Debbie Dingell\",\n
+        \   \"district\": \"MI06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029105.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001136\",\n    \"disclosureDate\":
+        \"2025-11-24\",\n    \"transactionDate\": \"2025-10-31\",\n    \"firstName\":
+        \"Lisa C.\",\n    \"lastName\": \"McClain\",\n    \"office\": \"Lisa McClain\",\n
+        \   \"district\": \"MI09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001136\",\n    \"disclosureDate\":
+        \"2025-11-24\",\n    \"transactionDate\": \"2025-10-30\",\n    \"firstName\":
+        \"Lisa C.\",\n    \"lastName\": \"McClain\",\n    \"office\": \"Lisa McClain\",\n
+        \   \"district\": \"MI09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001136\",\n    \"disclosureDate\":
+        \"2025-11-24\",\n    \"transactionDate\": \"2025-10-30\",\n    \"firstName\":
+        \"Lisa C.\",\n    \"lastName\": \"McClain\",\n    \"office\": \"Lisa McClain\",\n
+        \   \"district\": \"MI09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001136\",\n    \"disclosureDate\":
+        \"2025-11-24\",\n    \"transactionDate\": \"2025-10-14\",\n    \"firstName\":
+        \"Lisa C.\",\n    \"lastName\": \"McClain\",\n    \"office\": \"Lisa McClain\",\n
+        \   \"district\": \"MI09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2025-11-20\",\n    \"transactionDate\": \"2025-11-13\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033493.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"C001123\",\n    \"disclosureDate\":
+        \"2025-11-18\",\n    \"transactionDate\": \"2025-10-17\",\n    \"firstName\":
+        \"Gilbert\",\n    \"lastName\": \"Cisneros\",\n    \"office\": \"Gilbert Cisneros\",\n
+        \   \"district\": \"CA31\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033455.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2025-11-14\",\n    \"transactionDate\": \"2025-10-03\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock Option\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221231.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2025-11-14\",\n    \"transactionDate\": \"2025-10-17\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221231.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2025-11-13\",\n    \"transactionDate\": \"2025-10-23\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033424.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2025-11-13\",\n    \"transactionDate\": \"2025-10-30\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$250,001 - $500,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033424.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000490\",\n    \"disclosureDate\":
+        \"2025-11-04\",\n    \"transactionDate\": \"2025-10-30\",\n    \"firstName\":
+        \"David\",\n    \"lastName\": \"Taylor\",\n    \"office\": \"David Taylor\",\n
+        \   \"district\": \"OH02\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033395.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"P000197\",\n    \"disclosureDate\":
+        \"2025-10-27\",\n    \"transactionDate\": \"2025-10-22\",\n    \"firstName\":
+        \"Nancy\",\n    \"lastName\": \"Pelosi\",\n    \"office\": \"Nancy Pelosi\",\n
+        \   \"district\": \"CA11\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033337.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001136\",\n    \"disclosureDate\":
+        \"2025-10-22\",\n    \"transactionDate\": \"2025-09-11\",\n    \"firstName\":
+        \"Lisa C.\",\n    \"lastName\": \"McClain\",\n    \"office\": \"Lisa McClain\",\n
+        \   \"district\": \"MI09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032129.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H001094\",\n    \"disclosureDate\":
+        \"2025-10-10\",\n    \"transactionDate\": \"2025-09-23\",\n    \"firstName\":
+        \"Val\",\n    \"lastName\": \"Hoyle\",\n    \"office\": \"Valerie Hoyle\",\n
+        \   \"district\": \"OR04\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"B001325\",\n    \"disclosureDate\":
+        \"2025-10-06\",\n    \"transactionDate\": \"2025-03-18\",\n    \"firstName\":
+        \"Sheri\",\n    \"lastName\": \"Biggs\",\n    \"office\": \"Sheri Biggs\",\n
+        \   \"district\": \"SC03\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032149.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2025-10-03\",\n    \"transactionDate\": \"2025-09-05\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"\",\n    \"assetDescription\": \"CALL/AAPL FLEX
+        EURO PM 220 EXP 09/05/2025\",\n    \"assetType\": \"Stock Option\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115679.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2025-10-03\",\n    \"transactionDate\": \"2025-09-19\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"\",\n    \"assetDescription\": \"APPLE INC. CMN\",\n
+        \   \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\": \"$1,001
+        - $15,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115679.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2025-09-30\",\n    \"transactionDate\": \"2025-09-03\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032106.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2025-09-30\",\n    \"transactionDate\": \"2025-09-10\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032106.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001218\",\n    \"disclosureDate\":
+        \"2025-09-17\",\n    \"transactionDate\": \"2023-03-15\",\n    \"firstName\":
+        \"Rich\",\n    \"lastName\": \"McCormick\",\n    \"office\": \"Richard Dean
+        Dr McCormick\",\n    \"district\": \"GA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030699.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H001094\",\n    \"disclosureDate\":
+        \"2025-09-12\",\n    \"transactionDate\": \"2024-10-29\",\n    \"firstName\":
+        \"Val\",\n    \"lastName\": \"Hoyle\",\n    \"office\": \"Valerie Hoyle\",\n
+        \   \"district\": \"OR04\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"H001094\",\n    \"disclosureDate\":
+        \"2025-09-12\",\n    \"transactionDate\": \"2025-06-06\",\n    \"firstName\":
+        \"Val\",\n    \"lastName\": \"Hoyle\",\n    \"office\": \"Valerie Hoyle\",\n
+        \   \"district\": \"OR04\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2025-09-04\",\n    \"transactionDate\": \"2025-08-14\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031017.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2025-09-04\",\n    \"transactionDate\": \"2025-08-01\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031017.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001204\",\n    \"disclosureDate\":
+        \"2025-08-21\",\n    \"transactionDate\": \"2025-02-11\",\n    \"firstName\":
+        \"Dan\",\n    \"lastName\": \"Meuser\",\n    \"office\": \"Daniel Meuser\",\n
+        \   \"district\": \"PA09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030922.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"T000486\",\n    \"disclosureDate\":
+        \"2025-08-20\",\n    \"transactionDate\": \"2025-07-11\",\n    \"firstName\":
+        \"Ritchie\",\n    \"lastName\": \"Torres\",\n    \"office\": \"Ritchie John
+        Torres\",\n    \"district\": \"NY15\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030930.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001136\",\n    \"disclosureDate\":
+        \"2025-08-13\",\n    \"transactionDate\": \"2024-12-11\",\n    \"firstName\":
+        \"Lisa C.\",\n    \"lastName\": \"McClain\",\n    \"office\": \"Lisa McClain\",\n
+        \   \"district\": \"MI09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001136\",\n    \"disclosureDate\":
+        \"2025-08-13\",\n    \"transactionDate\": \"2025-07-22\",\n    \"firstName\":
+        \"Lisa C.\",\n    \"lastName\": \"McClain\",\n    \"office\": \"Lisa McClain\",\n
+        \   \"district\": \"MI09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Partial)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001136\",\n    \"disclosureDate\":
+        \"2025-08-13\",\n    \"transactionDate\": \"2025-06-09\",\n    \"firstName\":
+        \"Lisa C.\",\n    \"lastName\": \"McClain\",\n    \"office\": \"Lisa McClain\",\n
+        \   \"district\": \"MI09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001136\",\n    \"disclosureDate\":
+        \"2025-08-13\",\n    \"transactionDate\": \"2025-06-17\",\n    \"firstName\":
+        \"Lisa C.\",\n    \"lastName\": \"McClain\",\n    \"office\": \"Lisa McClain\",\n
+        \   \"district\": \"MI09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2025-08-08\",\n    \"transactionDate\": \"2025-07-02\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115575.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"K000389\",\n    \"disclosureDate\":
+        \"2025-08-08\",\n    \"transactionDate\": \"2025-07-25\",\n    \"firstName\":
+        \"Ro\",\n    \"lastName\": \"Khanna\",\n    \"office\": \"Ro Khanna\",\n    \"district\":
+        \"CA17\",\n    \"owner\": \"Dependent\",\n    \"assetDescription\": \"Apple
+        Inc\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n    \"amount\":
+        \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\": \"False\",\n    \"comment\":
+        \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115575.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"S000510\",\n    \"disclosureDate\":
+        \"2025-08-08\",\n    \"transactionDate\": \"2025-08-08\",\n    \"firstName\":
+        \"Adam\",\n    \"lastName\": \"Smith\",\n    \"office\": \"Adam Smith\",\n
+        \   \"district\": \"WA09\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"This stock was part of the Inherited Beneficiary
+        IRA spouse received upon the death of her father in 2021. Spouse has chosen
+        to divest of all the stocks contained within this IRA. As this is an Inherited
+        Beneficiary IRA, there are no capital gains on this sale.\",\n    \"link\":
+        \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030868.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000110\",\n    \"disclosureDate\":
+        \"2025-08-07\",\n    \"transactionDate\": \"2025-07-29\",\n    \"firstName\":
+        \"Cleo\",\n    \"lastName\": \"Fields\",\n    \"office\": \"Cleo Fields\",\n
+        \   \"district\": \"LA06\",\n    \"owner\": \"\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$100,001 - $250,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030803.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000472\",\n    \"disclosureDate\":
+        \"2025-07-15\",\n    \"transactionDate\": \"2025-06-16\",\n    \"firstName\":
+        \"Scott\",\n    \"lastName\": \"Franklin\",\n    \"office\": \"Scott Franklin\",\n
+        \   \"district\": \"FL18\",\n    \"owner\": \"Joint\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Sale (Full)\",\n    \"amount\": \"$15,001 - $50,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030670.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001236\",\n    \"disclosureDate\":
+        \"2025-07-09\",\n    \"transactionDate\": \"2025-06-02\",\n    \"firstName\":
+        \"Tim\",\n    \"lastName\": \"Moore\",\n    \"office\": \"Tim Moore\",\n    \"district\":
+        \"NC14\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Apple Inc. -
+        Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Sale (Full)\",\n
+        \   \"amount\": \"$100,001 - $250,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030637.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"M001236\",\n    \"disclosureDate\":
+        \"2025-07-09\",\n    \"transactionDate\": \"2025-06-02\",\n    \"firstName\":
+        \"Tim\",\n    \"lastName\": \"Moore\",\n    \"office\": \"Tim Moore\",\n    \"district\":
+        \"NC14\",\n    \"owner\": \"\",\n    \"assetDescription\": \"Apple Inc. -
+        Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\": \"Purchase\",\n
+        \   \"amount\": \"$50,001 - $100,000\",\n    \"capitalGainsOver200USD\": \"False\",\n
+        \   \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030637.pdf\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"senateID\": \"F000472\",\n    \"disclosureDate\":
+        \"2025-07-04\",\n    \"transactionDate\": \"2024-08-07\",\n    \"firstName\":
+        \"Scott\",\n    \"lastName\": \"Franklin\",\n    \"office\": \"Scott Franklin\",\n
+        \   \"district\": \"FL18\",\n    \"owner\": \"Spouse\",\n    \"assetDescription\":
+        \"Apple Inc. - Common Stock\",\n    \"assetType\": \"Stock\",\n    \"type\":
+        \"Purchase\",\n    \"amount\": \"$1,001 - $15,000\",\n    \"capitalGainsOver200USD\":
+        \"False\",\n    \"comment\": \"\",\n    \"link\": \"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030494.pdf\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:39:10 GMT
+      Etag:
+      - W/"d274-8iPDTHrqjKt+P0v18LQ10Cl74PE"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '53876'
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -9,70 +9,6 @@ interactions:
       Connection:
       - keep-alive
     method: GET
-    uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=AAPL&year=2025
-  response:
-    body:
-      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"date\":
-        \"2025-06-30\",\n    \"investorsHolding\": 5902,\n    \"lastInvestorsHolding\":
-        5889,\n    \"investorsHoldingChange\": 13,\n    \"numberOf13Fshares\": 9417455867,\n
-        \   \"lastNumberOf13Fshares\": 9390492333,\n    \"numberOf13FsharesChange\":
-        26963534,\n    \"totalInvested\": 1929518846633,\n    \"lastTotalInvested\":
-        2080664049750,\n    \"totalInvestedChange\": -151145203117,\n    \"ownershipPercent\":
-        63.1922,\n    \"lastOwnershipPercent\": 62.628,\n    \"ownershipPercentChange\":
-        0.5642,\n    \"newPositions\": 206,\n    \"lastNewPositions\": 166,\n    \"newPositionsChange\":
-        40,\n    \"increasedPositions\": 2415,\n    \"lastIncreasedPositions\": 2234,\n
-        \   \"increasedPositionsChange\": 181,\n    \"closedPositions\": 212,\n    \"lastClosedPositions\":
-        239,\n    \"closedPositionsChange\": -27,\n    \"reducedPositions\": 2912,\n
-        \   \"lastReducedPositions\": 3113,\n    \"reducedPositionsChange\": -201,\n
-        \   \"totalCalls\": 161031729,\n    \"lastTotalCalls\": 163386137,\n    \"totalCallsChange\":
-        -2354408,\n    \"totalPuts\": 159993091,\n    \"lastTotalPuts\": 153775682,\n
-        \   \"totalPutsChange\": 6217409,\n    \"putCallRatio\": 0.9936,\n    \"lastPutCallRatio\":
-        0.9412,\n    \"putCallRatioChange\": 5.2371\n  }\n]"
-    headers:
-      Access-Control-Allow-Credentials:
-      - 'true'
-      Access-Control-Allow-Headers:
-      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
-        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
-      Access-Control-Allow-Methods:
-      - GET, POST, DELETE, OPTIONS
-      Access-Control-Allow-Origin:
-      - '*'
-      Access-Control-Expose-Headers:
-      - Mcp-Session-Id
-      Access-Control-Max-Age:
-      - '3600'
-      Connection:
-      - keep-alive
-      Content-Type:
-      - application/json; charset=utf-8
-      Date:
-      - Sat, 28 Nov 2026 21:26:08 GMT
-      Etag:
-      - W/"4a6-WZSRfOEq3OnTXy6hv/XhNIPrz7E"
-      Server:
-      - nginx
-      Transfer-Encoding:
-      - chunked
-      Vary:
-      - Accept-Encoding
-      X-Frame-Options:
-      - SAMEORIGIN
-      content-length:
-      - '1190'
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-    method: GET
     uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=MSFT&year=2025
   response:
     body:
@@ -111,7 +47,7 @@ interactions:
       Content-Type:
       - application/json; charset=utf-8
       Date:
-      - Sat, 28 Nov 2026 21:26:08 GMT
+      - Sun, 29 Nov 2026 09:38:05 GMT
       Etag:
       - W/"4a2-TrubSM1JmIJZkd8cdpkaV3RhUaw"
       Server:
@@ -124,6 +60,70 @@ interactions:
       - SAMEORIGIN
       content-length:
       - '1186'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/institutional-ownership/symbol-positions-summary?apikey=MOCK_API_KEY&quarter=2&symbol=AAPL&year=2025
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"cik\": \"0000320193\",\n    \"date\":
+        \"2025-06-30\",\n    \"investorsHolding\": 5902,\n    \"lastInvestorsHolding\":
+        5889,\n    \"investorsHoldingChange\": 13,\n    \"numberOf13Fshares\": 9417455867,\n
+        \   \"lastNumberOf13Fshares\": 9390492333,\n    \"numberOf13FsharesChange\":
+        26963534,\n    \"totalInvested\": 1929518846633,\n    \"lastTotalInvested\":
+        2080664049750,\n    \"totalInvestedChange\": -151145203117,\n    \"ownershipPercent\":
+        63.1922,\n    \"lastOwnershipPercent\": 62.628,\n    \"ownershipPercentChange\":
+        0.5642,\n    \"newPositions\": 206,\n    \"lastNewPositions\": 166,\n    \"newPositionsChange\":
+        40,\n    \"increasedPositions\": 2415,\n    \"lastIncreasedPositions\": 2234,\n
+        \   \"increasedPositionsChange\": 181,\n    \"closedPositions\": 212,\n    \"lastClosedPositions\":
+        239,\n    \"closedPositionsChange\": -27,\n    \"reducedPositions\": 2912,\n
+        \   \"lastReducedPositions\": 3113,\n    \"reducedPositionsChange\": -201,\n
+        \   \"totalCalls\": 161031729,\n    \"lastTotalCalls\": 163386137,\n    \"totalCallsChange\":
+        -2354408,\n    \"totalPuts\": 159993091,\n    \"lastTotalPuts\": 153775682,\n
+        \   \"totalPutsChange\": 6217409,\n    \"putCallRatio\": 0.9936,\n    \"lastPutCallRatio\":
+        0.9412,\n    \"putCallRatioChange\": 5.2371\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:05 GMT
+      Etag:
+      - W/"4a6-WZSRfOEq3OnTXy6hv/XhNIPrz7E"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '1190'
     status:
       code: 200
       message: OK

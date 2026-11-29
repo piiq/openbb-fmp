@@ -1,0 +1,60 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/news/crypto-latest?apikey=MOCK_API_KEY&from=None&limit=1&page=0&to=None
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"ETHUSD\",\n    \"publishedDate\": \"2026-11-29
+        04:27:37\",\n    \"publisher\": \"NewsBTC\",\n    \"title\": \"Ethereum Whale
+        Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions\",\n    \"image\":
+        \"https://images.financialmodelingprep.com/news/ethereum-whale-exits-11106-eth-stake-but-25-million-20261129.jpg\",\n
+        \   \"site\": \"newsbtc.com\",\n    \"text\": \"Key takeaways An Ethereum
+        whale reportedly withdrew 11,106 ETH from staking after originally staking
+        10,117 ETH, a gain of 989 ETH (about 9.8%). Valued at the reported entry price
+        of $4,277 and exit price of $1,645, the position fell from about $43.27 million
+        to $18.27 million.\",\n    \"url\": \"https://www.newsbtc.com/ethereum-news/ethereum-whale-staking-loss/\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:57 GMT
+      Etag:
+      - W/"2d8-Q7LE0zvVyNMKAjAJedE/azF+74Q"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '728'
+    status:
+      code: 200
+      message: OK
+version: 1

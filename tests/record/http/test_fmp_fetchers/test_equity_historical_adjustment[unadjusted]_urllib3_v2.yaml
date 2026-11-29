@@ -1,0 +1,66 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-price-eod/non-split-adjusted?apikey=MOCK_API_KEY&from=2025-01-02&symbol=AAPL&to=2025-01-10
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2025-01-10\",\n
+        \   \"adjOpen\": 240.01,\n    \"adjHigh\": 240.16,\n    \"adjLow\": 233,\n
+        \   \"adjClose\": 236.85,\n    \"volume\": 61710900\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"2025-01-08\",\n    \"adjOpen\": 241.92,\n    \"adjHigh\":
+        243.71,\n    \"adjLow\": 240.05,\n    \"adjClose\": 242.7,\n    \"volume\":
+        37628940\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2025-01-07\",\n
+        \   \"adjOpen\": 242.98,\n    \"adjHigh\": 245.55,\n    \"adjLow\": 241.35,\n
+        \   \"adjClose\": 242.21,\n    \"volume\": 40856000\n  },\n  {\n    \"symbol\":
+        \"AAPL\",\n    \"date\": \"2025-01-06\",\n    \"adjOpen\": 244.31,\n    \"adjHigh\":
+        247.33,\n    \"adjLow\": 243.2,\n    \"adjClose\": 245,\n    \"volume\": 45045600\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2025-01-03\",\n    \"adjOpen\":
+        243.36,\n    \"adjHigh\": 244.18,\n    \"adjLow\": 241.89,\n    \"adjClose\":
+        243.36,\n    \"volume\": 40244114\n  },\n  {\n    \"symbol\": \"AAPL\",\n
+        \   \"date\": \"2025-01-02\",\n    \"adjOpen\": 248.93,\n    \"adjHigh\":
+        249.1,\n    \"adjLow\": 241.82,\n    \"adjClose\": 243.85,\n    \"volume\":
+        55740731\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:46 GMT
+      Etag:
+      - W/"401-Yf596vr6KTIrpa9OxJUkDuiOzbc"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '1025'
+    status:
+      code: 200
+      message: OK
+version: 1

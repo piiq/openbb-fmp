@@ -1,0 +1,99 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-chart/1hour?apikey=MOCK_API_KEY&from=2026-11-23&symbol=EURUSD&to=2026-11-23
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-11-23 23:00:00\",\n    \"open\": 1.09112,\n
+        \   \"low\": 1.09078,\n    \"high\": 1.09116,\n    \"close\": 1.09106,\n    \"volume\":
+        1598\n  },\n  {\n    \"date\": \"2026-11-23 22:00:00\",\n    \"open\": 1.0912,\n
+        \   \"low\": 1.09093,\n    \"high\": 1.09133,\n    \"close\": 1.09112,\n    \"volume\":
+        2742\n  },\n  {\n    \"date\": \"2026-11-23 21:00:00\",\n    \"open\": 1.09148,\n
+        \   \"low\": 1.09112,\n    \"high\": 1.09174,\n    \"close\": 1.0912,\n    \"volume\":
+        3959\n  },\n  {\n    \"date\": \"2026-11-23 20:00:00\",\n    \"open\": 1.09108,\n
+        \   \"low\": 1.09088,\n    \"high\": 1.09208,\n    \"close\": 1.09148,\n    \"volume\":
+        5425\n  },\n  {\n    \"date\": \"2026-11-23 19:00:00\",\n    \"open\": 1.09078,\n
+        \   \"low\": 1.09039,\n    \"high\": 1.09122,\n    \"close\": 1.09107,\n    \"volume\":
+        4877\n  },\n  {\n    \"date\": \"2026-11-23 18:00:00\",\n    \"open\": 1.0905,\n
+        \   \"low\": 1.09037,\n    \"high\": 1.09099,\n    \"close\": 1.0908,\n    \"volume\":
+        3788\n  },\n  {\n    \"date\": \"2026-11-23 17:00:00\",\n    \"open\": 1.09001,\n
+        \   \"low\": 1.08998,\n    \"high\": 1.09052,\n    \"close\": 1.0905,\n    \"volume\":
+        989\n  },\n  {\n    \"date\": \"2026-11-23 16:00:00\",\n    \"open\": 1.09006,\n
+        \   \"low\": 1.09006,\n    \"high\": 1.09049,\n    \"close\": 1.0903,\n    \"volume\":
+        2575\n  },\n  {\n    \"date\": \"2026-11-23 15:00:00\",\n    \"open\": 1.09039,\n
+        \   \"low\": 1.08986,\n    \"high\": 1.09046,\n    \"close\": 1.09006,\n    \"volume\":
+        4445\n  },\n  {\n    \"date\": \"2026-11-23 14:00:00\",\n    \"open\": 1.08902,\n
+        \   \"low\": 1.08902,\n    \"high\": 1.09049,\n    \"close\": 1.09038,\n    \"volume\":
+        4778\n  },\n  {\n    \"date\": \"2026-11-23 13:00:00\",\n    \"open\": 1.08846,\n
+        \   \"low\": 1.08818,\n    \"high\": 1.08935,\n    \"close\": 1.08902,\n    \"volume\":
+        6082\n  },\n  {\n    \"date\": \"2026-11-23 12:00:00\",\n    \"open\": 1.08931,\n
+        \   \"low\": 1.08812,\n    \"high\": 1.08938,\n    \"close\": 1.08847,\n    \"volume\":
+        8223\n  },\n  {\n    \"date\": \"2026-11-23 11:00:00\",\n    \"open\": 1.08974,\n
+        \   \"low\": 1.08812,\n    \"high\": 1.0902,\n    \"close\": 1.08932,\n    \"volume\":
+        12695\n  },\n  {\n    \"date\": \"2026-11-23 10:00:00\",\n    \"open\": 1.09278,\n
+        \   \"low\": 1.08927,\n    \"high\": 1.09278,\n    \"close\": 1.08972,\n    \"volume\":
+        16503\n  },\n  {\n    \"date\": \"2026-11-23 09:00:00\",\n    \"open\": 1.0932,\n
+        \   \"low\": 1.09257,\n    \"high\": 1.09472,\n    \"close\": 1.09276,\n    \"volume\":
+        24168\n  },\n  {\n    \"date\": \"2026-11-23 08:00:00\",\n    \"open\": 1.09451,\n
+        \   \"low\": 1.09066,\n    \"high\": 1.09496,\n    \"close\": 1.0932,\n    \"volume\":
+        16496\n  },\n  {\n    \"date\": \"2026-11-23 07:00:00\",\n    \"open\": 1.09606,\n
+        \   \"low\": 1.0929,\n    \"high\": 1.09646,\n    \"close\": 1.09452,\n    \"volume\":
+        10281\n  },\n  {\n    \"date\": \"2026-11-23 06:00:00\",\n    \"open\": 1.09647,\n
+        \   \"low\": 1.09575,\n    \"high\": 1.09659,\n    \"close\": 1.09606,\n    \"volume\":
+        4466\n  },\n  {\n    \"date\": \"2026-11-23 05:00:00\",\n    \"open\": 1.09734,\n
+        \   \"low\": 1.09635,\n    \"high\": 1.09759,\n    \"close\": 1.09646,\n    \"volume\":
+        5103\n  },\n  {\n    \"date\": \"2026-11-23 04:00:00\",\n    \"open\": 1.09906,\n
+        \   \"low\": 1.09734,\n    \"high\": 1.09906,\n    \"close\": 1.09734,\n    \"volume\":
+        5558\n  },\n  {\n    \"date\": \"2026-11-23 03:00:00\",\n    \"open\": 1.09974,\n
+        \   \"low\": 1.09876,\n    \"high\": 1.1001,\n    \"close\": 1.09906,\n    \"volume\":
+        9001\n  },\n  {\n    \"date\": \"2026-11-23 02:00:00\",\n    \"open\": 1.09981,\n
+        \   \"low\": 1.09958,\n    \"high\": 1.10058,\n    \"close\": 1.09974,\n    \"volume\":
+        7379\n  },\n  {\n    \"date\": \"2026-11-23 01:00:00\",\n    \"open\": 1.09932,\n
+        \   \"low\": 1.0993,\n    \"high\": 1.10026,\n    \"close\": 1.09978,\n    \"volume\":
+        4468\n  },\n  {\n    \"date\": \"2026-11-23 00:00:00\",\n    \"open\": 1.0981,\n
+        \   \"low\": 1.09807,\n    \"high\": 1.09946,\n    \"close\": 1.09934,\n    \"volume\":
+        3556\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 09:38:53 GMT
+      Etag:
+      - W/"dc1-e7hfavo6EGw8z1nDZgYPulhLax8"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '3521'
+    status:
+      code: 200
+      message: OK
+version: 1
