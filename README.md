@@ -16,7 +16,19 @@ Or add it to a uv project:
 uv add 'openbb-fmp @ git+https://github.com/piiq/openbb-fmp.git'
 ```
 
-Use `openbb-fmp[api,cli,routers]` to include the REST API, CLI, and standard OpenBB routers. Append `@<commit-or-tag>` to the Git URL to pin a version. Git is required.
+To include the REST API, CLI, and standard OpenBB routers:
+
+```bash
+pip install 'openbb-fmp[api,cli,routers] @ git+https://github.com/piiq/openbb-fmp.git'
+```
+
+Or with uv:
+
+```bash
+uv add 'openbb-fmp[api,cli,routers] @ git+https://github.com/piiq/openbb-fmp.git'
+```
+
+Choose extras from the table below. Append `@<commit-or-tag>` to the Git URL to pin a version. Git is required.
 
 OpenBB rebuilds its Python interface on import when installed extensions change. Restart an existing Python session after installing. If `OPENBB_AUTO_BUILD=false`, run `openbb-build` in the environment after installing extensions; in a uv project, use `uv run openbb-build`.
 
