@@ -1,0 +1,56 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/technical-indicators/rsi?apikey=MOCK_API_KEY&from=2025-01-02&periodLength=14&symbol=AAPL&timeframe=4hour&to=2025-01-02
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2025-01-02 13:30:00\",\n    \"open\": 242.67,\n
+        \   \"high\": 243.95,\n    \"low\": 241.82,\n    \"close\": 243.82,\n    \"volume\":
+        15673111,\n    \"rsi\": 37.94382331251577\n  },\n  {\n    \"date\": \"2025-01-02
+        09:30:00\",\n    \"open\": 248.93,\n    \"high\": 249.1,\n    \"low\": 242.31,\n
+        \   \"close\": 242.69,\n    \"volume\": 29592513,\n    \"rsi\": 35.31523875430781\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:57 GMT
+      Etag:
+      - W/"163-lO2GJbFsuTIajjWvgHKsTYA9m+s"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '355'
+    status:
+      code: 200
+      message: OK
+version: 1

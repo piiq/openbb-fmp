@@ -11,12 +11,21 @@ from openbb_core.provider.standard_models.earnings_call_transcript import (
 )
 from pydantic import ConfigDict
 
+from openbb_fmp.utils.parameters import parameter_options
+
 
 class FMPEarningsCallTranscriptQueryParams(EarningsCallTranscriptQueryParams):
     """FMP Earnings Call Transcript Query.
 
     Source: https://site.financialmodelingprep.com/developer/docs/earning-call-transcript-api/
     """
+
+    __json_schema_extra__ = {
+        "year": parameter_options("transcript_years", symbol="$symbol"),
+        "quarter": parameter_options(
+            "transcript_quarters", symbol="$symbol", year="$year"
+        ),
+    }
 
 
 class FMPEarningsCallTranscriptData(EarningsCallTranscriptData):
@@ -35,21 +44,6 @@ class FMPEarningsCallTranscriptData(EarningsCallTranscriptData):
                 "$.data": {
                     "dataKey": "results.content",
                 },
-                "$.params": [
-                    {
-                        "paramName": "year",
-                        "label": "Fiscal Year",
-                        "type": "number",
-                        "description": "Fiscal year of the earnings call transcript."
-                        + " When not provided, or not available, the most recent will be used.",
-                    },
-                    {
-                        "paramName": "quarter",
-                        "label": "Fiscal Quarter",
-                        "description": "Fiscal quarter of the earnings call transcript."
-                        + " When not provided, the latest quarter available will be used.",
-                    },
-                ],
                 "$.refetchInterval": False,
             }
         }

@@ -1,0 +1,59 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/owner-earnings?apikey=MOCK_API_KEY&limit=2&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"reportedCurrency\": \"USD\",\n
+        \   \"fiscalYear\": \"2026\",\n    \"period\": \"Q4\",\n    \"date\": \"2026-09-26\",\n
+        \   \"averagePPE\": 0.13714,\n    \"maintenanceCapex\": -594811460,\n    \"ownersEarnings\":
+        27506188540,\n    \"growthCapex\": -1647188540,\n    \"ownersEarningsPerShare\":
+        1.88\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"reportedCurrency\": \"USD\",\n
+        \   \"fiscalYear\": \"2026\",\n    \"period\": \"Q3\",\n    \"date\": \"2026-06-27\",\n
+        \   \"averagePPE\": 0.13714,\n    \"maintenanceCapex\": -345649660,\n    \"ownersEarnings\":
+        34023350340,\n    \"growthCapex\": -2109350340,\n    \"ownersEarningsPerShare\":
+        2.31\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:42 GMT
+      Etag:
+      - W/"258-pwgYyhNRhkdwrJ8Uc1261C5tuU0"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '600'
+    status:
+      code: 200
+      message: OK
+version: 1

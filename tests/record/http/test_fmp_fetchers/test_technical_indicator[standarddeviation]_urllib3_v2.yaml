@@ -1,0 +1,56 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/technical-indicators/standarddeviation?apikey=MOCK_API_KEY&from=2025-01-02&periodLength=14&symbol=AAPL&timeframe=1day&to=2025-01-03
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2025-01-03 00:00:00\",\n    \"open\": 243.36,\n
+        \   \"high\": 244.18,\n    \"low\": 241.89,\n    \"close\": 243.36,\n    \"volume\":
+        40244114,\n    \"standardDeviation\": 4.61225347773267\n  },\n  {\n    \"date\":
+        \"2025-01-02 00:00:00\",\n    \"open\": 248.93,\n    \"high\": 249.1,\n    \"low\":
+        241.82,\n    \"close\": 243.85,\n    \"volume\": 55740731,\n    \"standardDeviation\":
+        4.151926587471782\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:52 GMT
+      Etag:
+      - W/"17e-HaCmPSxCKAGqyWirkhR4VTpRUow"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '382'
+    status:
+      code: 200
+      message: OK
+version: 1

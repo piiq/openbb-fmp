@@ -1,6 +1,6 @@
 [project]
 name = "openbb-fmp"
-version = "2.0.0"
+version = "2.1.0"
 description = "Financial Modeling Prep provider extension for OpenBB 5."
 readme = "README.md"
 requires-python = ">=3.12,<4"

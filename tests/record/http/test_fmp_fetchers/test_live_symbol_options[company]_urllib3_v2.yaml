@@ -1,0 +1,141 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/search-name?apikey=MOCK_API_KEY&limit=20&query=apple
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"APC.DE\",\n    \"name\": \"Apple Inc.\",\n
+        \   \"currency\": \"EUR\",\n    \"exchangeFullName\": \"Deutsche B\xF6rse\",\n
+        \   \"exchange\": \"XETRA\"\n  },\n  {\n    \"symbol\": \"APC.F\",\n    \"name\":
+        \"Apple Inc.\",\n    \"currency\": \"EUR\",\n    \"exchangeFullName\": \"Frankfurt
+        Stock Exchange\",\n    \"exchange\": \"FSX\"\n  },\n  {\n    \"symbol\": \"AAPL.DE\",\n
+        \   \"name\": \"Apple Inc.\",\n    \"currency\": \"EUR\",\n    \"exchangeFullName\":
+        \"Deutsche B\xF6rse\",\n    \"exchange\": \"XETRA\"\n  },\n  {\n    \"symbol\":
+        \"AAPL.TO\",\n    \"name\": \"Apple Inc.\",\n    \"currency\": \"CAD\",\n
+        \   \"exchangeFullName\": \"Toronto Stock Exchange\",\n    \"exchange\": \"TSX\"\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"name\": \"Apple Inc.\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"NASDAQ Global Select\",\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"AAPL.NE\",\n    \"name\": \"Apple
+        Inc.\",\n    \"currency\": \"CAD\",\n    \"exchangeFullName\": \"CBOE CA\",\n
+        \   \"exchange\": \"NEO\"\n  },\n  {\n    \"symbol\": \"AAPL.MX\",\n    \"name\":
+        \"Apple Inc.\",\n    \"currency\": \"MXN\",\n    \"exchangeFullName\": \"Mexican
+        Stock Exchange\",\n    \"exchange\": \"MEX\"\n  },\n  {\n    \"symbol\": \"APPLX\",\n
+        \   \"name\": \"Appleseed Fund\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"NASDAQ\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\": \"APUSD\",\n
+        \   \"name\": \"AppleSwap AI USD\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"CCC\",\n    \"exchange\": \"CRYPTO\"\n  },\n  {\n    \"symbol\": \"164A.T\",\n
+        \   \"name\": \"Applepark.CO. Ltd.\",\n    \"currency\": \"JPY\",\n    \"exchangeFullName\":
+        \"Tokyo Stock Exchange\",\n    \"exchange\": \"JPX\"\n  },\n  {\n    \"symbol\":
+        \"AAPI\",\n    \"name\": \"Apple iSports Group Inc\",\n    \"currency\": \"USD\",\n
+        \   \"exchangeFullName\": \"Other OTC\",\n    \"exchange\": \"OTC\"\n  },\n
+        \ {\n    \"symbol\": \"APRU\",\n    \"name\": \"Apple Rush Company, Inc.\",\n
+        \   \"currency\": \"USD\",\n    \"exchangeFullName\": \"Other OTC\",\n    \"exchange\":
+        \"OTC\"\n  },\n  {\n    \"symbol\": \"APLE\",\n    \"name\": \"Apple Hospitality
+        REIT, Inc.\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\": \"New
+        York Stock Exchange\",\n    \"exchange\": \"NYSE\"\n  },\n  {\n    \"symbol\":
+        \"2788.T\",\n    \"name\": \"Apple International Co., Ltd.\",\n    \"currency\":
+        \"JPY\",\n    \"exchangeFullName\": \"Tokyo Stock Exchange\",\n    \"exchange\":
+        \"JPX\"\n  },\n  {\n    \"symbol\": \"APLY.NE\",\n    \"name\": \"Apple (AAPL)
+        Yield Shares Purpose ETF\",\n    \"currency\": \"CAD\",\n    \"exchangeFullName\":
+        \"CBOE CA\",\n    \"exchange\": \"NEO\"\n  },\n  {\n    \"symbol\": \"603020.SS\",\n
+        \   \"name\": \"Apple Flavor & Fragrance Group Co.,Ltd.\",\n    \"currency\":
+        \"CNY\",\n    \"exchangeFullName\": \"Shanghai Stock Exchange\",\n    \"exchange\":
+        \"SHH\"\n  },\n  {\n    \"symbol\": \"PNPL\",\n    \"name\": \"Pineapple,
+        Inc.\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\": \"Other OTC\",\n
+        \   \"exchange\": \"OTC\"\n  },\n  {\n    \"symbol\": \"PEGY\",\n    \"name\":
+        \"Pineapple Energy Inc.\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"NASDAQ Capital Market\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"symbol\":
+        \"PAPL\",\n    \"name\": \"Pineapple Financial Inc.\",\n    \"currency\":
+        \"USD\",\n    \"exchangeFullName\": \"New York Stock Exchange Arca\",\n    \"exchange\":
+        \"AMEX\"\n  },\n  {\n    \"symbol\": \"PTIV\",\n    \"name\": \"Pineapple
+        Financial, Inc.\",\n    \"currency\": \"USD\",\n    \"exchangeFullName\":
+        \"New York Stock Exchange Arca\",\n    \"exchange\": \"AMEX\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:14:46 GMT
+      Etag:
+      - W/"c5c-AeZn3pPxS3LK/dT6cGODzcRb9WQ"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '3164'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/search-symbol?apikey=MOCK_API_KEY&limit=20&query=apple
+  response:
+    body:
+      string: '[]'
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '2'
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:14:46 GMT
+      Etag:
+      - W/"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w"
+      Server:
+      - nginx
+      X-Frame-Options:
+      - SAMEORIGIN
+    status:
+      code: 200
+      message: OK
+version: 1

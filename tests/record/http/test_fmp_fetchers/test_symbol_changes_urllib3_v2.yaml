@@ -1,0 +1,55 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/symbol-change?apikey=MOCK_API_KEY&limit=2
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2026-11-25\",\n    \"companyName\": \"Remix
+        Therapeutics, Inc. Common Stock\",\n    \"oldSymbol\": \"PASG\",\n    \"newSymbol\":
+        \"RMTX\"\n  },\n  {\n    \"date\": \"2026-11-25\",\n    \"companyName\": \"BlueFlare,
+        Inc. Common Stock\",\n    \"oldSymbol\": \"FNGR\",\n    \"newSymbol\": \"BFLR\"\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:33 GMT
+      Etag:
+      - W/"119-mUTYufWRv1jo0tw3F64p5g0b65s"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '281'
+    status:
+      code: 200
+      message: OK
+version: 1

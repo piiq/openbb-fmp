@@ -1,0 +1,112 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/quote?apikey=MOCK_API_KEY&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"name\": \"Apple Inc.\",\n
+        \   \"price\": 358.54,\n    \"changePercentage\": 0.83244,\n    \"change\":
+        2.96,\n    \"volume\": 22683910,\n    \"dayLow\": 355.64,\n    \"dayHigh\":
+        359.5,\n    \"yearHigh\": 360.83,\n    \"yearLow\": 243.42,\n    \"marketCap\":
+        5210374988000,\n    \"priceAvg50\": 343.476,\n    \"priceAvg200\": 304.81735,\n
+        \   \"exchange\": \"NASDAQ\",\n    \"open\": 358.44,\n    \"previousClose\":
+        355.58,\n    \"timestamp\": 1795802401\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:15:55 GMT
+      Etag:
+      - W/"1b8-V+lJwX3wElxS7iEro/skrucqgpI"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '440'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/quote?apikey=MOCK_API_KEY&symbol=MSFT
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"MSFT\",\n    \"name\": \"Microsoft Corporation\",\n
+        \   \"price\": 492.85,\n    \"changePercentage\": 0.596,\n    \"change\":
+        2.92,\n    \"volume\": 12489428,\n    \"dayLow\": 488.83,\n    \"dayHigh\":
+        500.465,\n    \"yearHigh\": 559.15,\n    \"yearLow\": 349.2,\n    \"marketCap\":
+        3659997741500,\n    \"priceAvg50\": 519.4532,\n    \"priceAvg200\": 445.3276,\n
+        \   \"exchange\": \"NASDAQ\",\n    \"open\": 499.485,\n    \"previousClose\":
+        489.93,\n    \"timestamp\": 1795802401\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:15:56 GMT
+      Etag:
+      - W/"1c3-dQ5WNTFbB2KRQUI2jcL2ROKToDc"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '451'
+    status:
+      code: 200
+      message: OK
+version: 1

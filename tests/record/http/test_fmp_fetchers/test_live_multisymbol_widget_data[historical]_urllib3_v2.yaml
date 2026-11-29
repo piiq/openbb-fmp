@@ -1,0 +1,112 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-price-eod/full?apikey=MOCK_API_KEY&from=2025-01-02&symbol=MSFT&to=2025-01-03
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"MSFT\",\n    \"date\": \"2025-01-03\",\n
+        \   \"open\": 421.08,\n    \"high\": 424.03,\n    \"low\": 419.54,\n    \"close\":
+        423.35,\n    \"volume\": 16662943,\n    \"change\": 2.27,\n    \"changePercent\":
+        0.53909,\n    \"vwap\": 422\n  },\n  {\n    \"symbol\": \"MSFT\",\n    \"date\":
+        \"2025-01-02\",\n    \"open\": 425.53,\n    \"high\": 426.07,\n    \"low\":
+        414.85,\n    \"close\": 418.58,\n    \"volume\": 16896500,\n    \"change\":
+        -6.95,\n    \"changePercent\": -1.63,\n    \"vwap\": 421.2575\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:15:56 GMT
+      Etag:
+      - W/"1cc-M7epFkKXA4nL+6sohzimz9fxI7I"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '460'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/historical-price-eod/full?apikey=MOCK_API_KEY&from=2025-01-02&symbol=AAPL&to=2025-01-03
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2025-01-03\",\n
+        \   \"open\": 243.36,\n    \"high\": 244.18,\n    \"low\": 241.89,\n    \"close\":
+        243.36,\n    \"volume\": 40244114,\n    \"change\": 0,\n    \"changePercent\":
+        0,\n    \"vwap\": 243.1975\n  },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\":
+        \"2025-01-02\",\n    \"open\": 248.93,\n    \"high\": 249.1,\n    \"low\":
+        241.82,\n    \"close\": 243.85,\n    \"volume\": 55740731,\n    \"change\":
+        -5.08,\n    \"changePercent\": -2.04,\n    \"vwap\": 245.925\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 18:15:56 GMT
+      Etag:
+      - W/"1c6-fQUjrySbDzvJ1At6CZ7YQU3BuSw"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '454'
+    status:
+      code: 200
+      message: OK
+version: 1

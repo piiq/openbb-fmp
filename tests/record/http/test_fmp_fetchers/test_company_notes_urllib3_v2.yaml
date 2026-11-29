@@ -1,0 +1,61 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/company-notes?apikey=MOCK_API_KEY&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"cik\": \"0000320193\",\n    \"symbol\": \"AAPL\",\n    \"title\":
+        \"3.050% Notes due 2029\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"cik\":
+        \"0000320193\",\n    \"symbol\": \"AAPL\",\n    \"title\": \"1.625% Notes
+        due 2026\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"cik\": \"0000320193\",\n
+        \   \"symbol\": \"AAPL\",\n    \"title\": \"2.000% Notes due 2027\",\n    \"exchange\":
+        \"NASDAQ\"\n  },\n  {\n    \"cik\": \"0000320193\",\n    \"symbol\": \"AAPL\",\n
+        \   \"title\": \"1.375% Notes due 2029\",\n    \"exchange\": \"NASDAQ\"\n
+        \ },\n  {\n    \"cik\": \"0000320193\",\n    \"symbol\": \"AAPL\",\n    \"title\":
+        \"3.600% Notes due 2042\",\n    \"exchange\": \"NASDAQ\"\n  },\n  {\n    \"cik\":
+        \"0000320193\",\n    \"symbol\": \"AAPL\",\n    \"title\": \"0.500% Notes
+        due 2031\",\n    \"exchange\": \"NASDAQ\"\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:34 GMT
+      Etag:
+      - W/"2cc-ZgD8heTNOxKWZUifqV9pTul2sS0"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '716'
+    status:
+      code: 200
+      message: OK
+version: 1

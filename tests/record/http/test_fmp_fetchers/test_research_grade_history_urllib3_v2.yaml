@@ -1,0 +1,56 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/grades-historical?apikey=MOCK_API_KEY&limit=2&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-11-01\",\n
+        \   \"analystRatingsStrongBuy\": 6,\n    \"analystRatingsBuy\": 20,\n    \"analystRatingsHold\":
+        14,\n    \"analystRatingsSell\": 3,\n    \"analystRatingsStrongSell\": 3\n
+        \ },\n  {\n    \"symbol\": \"AAPL\",\n    \"date\": \"2026-10-01\",\n    \"analystRatingsStrongBuy\":
+        6,\n    \"analystRatingsBuy\": 19,\n    \"analystRatingsHold\": 14,\n    \"analystRatingsSell\":
+        3,\n    \"analystRatingsStrongSell\": 3\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:38 GMT
+      Etag:
+      - W/"1ac-NpCqNnGvTFYto5LvOqchmm76FvM"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '428'
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -1,0 +1,339 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/search-exchange-variants?apikey=MOCK_API_KEY&symbol=AAPL
+  response:
+    body:
+      string: "[\n  {\n    \"symbol\": \"AAPL\",\n    \"price\": 358.54,\n    \"beta\":
+        1.089,\n    \"volAvg\": 43833079,\n    \"mktCap\": 5210374988000,\n    \"lastDiv\":
+        1.07,\n    \"range\": \"243.42-360.83\",\n    \"changes\": 2.96,\n    \"companyName\":
+        \"Apple Inc.\",\n    \"currency\": \"USD\",\n    \"cik\": \"0000320193\",\n
+        \   \"isin\": \"US0378331005\",\n    \"cusip\": \"037833100\",\n    \"exchange\":
+        \"NASDAQ Global Select\",\n    \"exchangeShortName\": \"NASDAQ\",\n    \"industry\":
+        \"Consumer Electronics\",\n    \"website\": \"https://www.apple.com\",\n    \"description\":
+        \"Apple Inc. is a global technology corporation that specializes in the conceptualization,
+        production, and sale of a diverse suite of electronic devices. Its comprehensive
+        hardware lineup features the well-known iPhone smartphones, Mac personal computers,
+        and versatile iPad tablets. The company also supplies a range of wearables,
+        smart home products, and accessories, including AirPods, Apple TV, Apple Watch,
+        items from the Beats brand, and HomePod speakers. Beyond its device offerings,
+        Apple delivers essential support services like AppleCare and robust cloud
+        solutions. It oversees key digital platforms, prominently the App Store, which
+        acts as a central hub for customers to discover and download countless applications
+        and digital content, from e-books and music to videos, games, and podcasts.
+        The company also generates revenue via advertising, leveraging both its proprietary
+        ad platforms and third-party licensing deals. Apple's ecosystem is further
+        bolstered by a wide array of subscription-based services: Apple Arcade for
+        gaming, Apple Fitness+ for personalized wellness, Apple Music for curated
+        audio experiences and on-demand radio, Apple News+ for access to news and
+        magazines, and Apple TV+ for exclusive original video programming. Its financial
+        services portfolio includes the co-branded Apple Card and the mobile payment
+        system, Apple Pay. Additionally, Apple strategically licenses its intellectual
+        property. The company serves a broad clientele that spans individual consumers,
+        small and medium-sized enterprises, as well as institutional clients in the
+        education, corporate, and governmental sectors. Products are distributed through
+        a multi-channel strategy, utilizing Apple's own physical retail locations
+        and online storefronts, a dedicated direct sales team, and collaborations
+        with external partners such as mobile network providers, wholesalers, general
+        retailers, and authorized resellers. The App Store additionally functions
+        as the primary conduit for third-party applications designed for its devices.
+        Founded in 1976, Apple Inc. is headquartered in Cupertino, California.\",\n
+        \   \"ceo\": \"John Ternus\",\n    \"sector\": \"Technology\",\n    \"country\":
+        \"US\",\n    \"fullTimeEmployees\": \"167000\",\n    \"phone\": \"(408) 996-1010\",\n
+        \   \"address\": \"One Apple Park Way\",\n    \"city\": \"Cupertino\",\n    \"state\":
+        \"CA\",\n    \"zip\": \"95014\",\n    \"dcfDiff\": 196.5416,\n    \"dcf\":
+        161.99840459440728,\n    \"image\": \"https://images.financialmodelingprep.com/symbol/AAPL.png\",\n
+        \   \"ipoDate\": \"1980-12-12\",\n    \"defaultImage\": false,\n    \"isEtf\":
+        false,\n    \"isActivelyTrading\": true,\n    \"isAdr\": false,\n    \"isFund\":
+        false\n  },\n  {\n    \"symbol\": \"AAPL.MX\",\n    \"price\": 7079.98,\n
+        \   \"beta\": 1.097,\n    \"volAvg\": 7992,\n    \"mktCap\": 102887685356000.02,\n
+        \   \"lastDiv\": 18.76786,\n    \"range\": \"4280-7079.98\",\n    \"changes\":
+        233.89,\n    \"companyName\": \"Apple Inc.\",\n    \"currency\": \"MXN\",\n
+        \   \"cik\": null,\n    \"isin\": \"US0378331005\",\n    \"cusip\": \"037833100\",\n
+        \   \"exchange\": \"Mexican Stock Exchange\",\n    \"exchangeShortName\":
+        \"MEX\",\n    \"industry\": \"Consumer Electronics\",\n    \"website\": \"https://www.apple.com\",\n
+        \   \"description\": \"Apple Inc. is a global technology corporation that
+        specializes in the conceptualization, production, and sale of a diverse suite
+        of electronic devices. Its comprehensive hardware lineup features the well-known
+        iPhone smartphones, Mac personal computers, and versatile iPad tablets. The
+        company also supplies a range of wearables, smart home products, and accessories,
+        including AirPods, Apple TV, Apple Watch, items from the Beats brand, and
+        HomePod speakers. Beyond its device offerings, Apple delivers essential support
+        services like AppleCare and robust cloud solutions. It oversees key digital
+        platforms, prominently the App Store, which acts as a central hub for customers
+        to discover and download countless applications and digital content, from
+        e-books and music to videos, games, and podcasts. The company also generates
+        revenue via advertising, leveraging both its proprietary ad platforms and
+        third-party licensing deals. Apple's ecosystem is further bolstered by a wide
+        array of subscription-based services: Apple Arcade for gaming, Apple Fitness+
+        for personalized wellness, Apple Music for curated audio experiences and on-demand
+        radio, Apple News+ for access to news and magazines, and Apple TV+ for exclusive
+        original video programming. Its financial services portfolio includes the
+        co-branded Apple Card and the mobile payment system, Apple Pay. Additionally,
+        Apple strategically licenses its intellectual property. The company serves
+        a broad clientele that spans individual consumers, small and medium-sized
+        enterprises, as well as institutional clients in the education, corporate,
+        and governmental sectors. Products are distributed through a multi-channel
+        strategy, utilizing Apple's own physical retail locations and online storefronts,
+        a dedicated direct sales team, and collaborations with external partners such
+        as mobile network providers, wholesalers, general retailers, and authorized
+        resellers. The App Store additionally functions as the primary conduit for
+        third-party applications designed for its devices. Founded in 1976, Apple
+        Inc. is headquartered in Cupertino, California.\",\n    \"ceo\": \"John Ternus\",\n
+        \   \"sector\": \"Technology\",\n    \"country\": \"US\",\n    \"fullTimeEmployees\":
+        \"167000\",\n    \"phone\": \"408 996 1010\",\n    \"address\": \"One Apple
+        Park Way\",\n    \"city\": \"Cupertino\",\n    \"state\": \"CA\",\n    \"zip\":
+        \"95014\",\n    \"dcfDiff\": 4516.40948,\n    \"dcf\": 2563.5705249463626,\n
+        \   \"image\": \"https://images.financialmodelingprep.com/symbol/AAPL.MX.png\",\n
+        \   \"ipoDate\": \"2004-11-30\",\n    \"defaultImage\": false,\n    \"isEtf\":
+        false,\n    \"isActivelyTrading\": true,\n    \"isAdr\": false,\n    \"isFund\":
+        false\n  },\n  {\n    \"symbol\": \"AAPL.DE\",\n    \"price\": null,\n    \"beta\":
+        1.24,\n    \"volAvg\": 0,\n    \"mktCap\": 0,\n    \"lastDiv\": 0,\n    \"range\":
+        null,\n    \"changes\": null,\n    \"companyName\": \"Apple Inc.\",\n    \"currency\":
+        \"EUR\",\n    \"cik\": null,\n    \"isin\": \"US0378331005\",\n    \"cusip\":
+        \"\",\n    \"exchange\": \"Deutsche B\xF6rse\",\n    \"exchangeShortName\":
+        \"XETRA\",\n    \"industry\": \"Consumer Electronics\",\n    \"website\":
+        \"https://www.apple.com\",\n    \"description\": \"Apple Inc. is a global
+        technology corporation that specializes in the conceptualization, production,
+        and sale of a diverse suite of electronic devices. Its comprehensive hardware
+        lineup features the well-known iPhone smartphones, Mac personal computers,
+        and versatile iPad tablets. The company also supplies a range of wearables,
+        smart home products, and accessories, including AirPods, Apple TV, Apple Watch,
+        items from the Beats brand, and HomePod speakers. Beyond its device offerings,
+        Apple delivers essential support services like AppleCare and robust cloud
+        solutions. It oversees key digital platforms, prominently the App Store, which
+        acts as a central hub for customers to discover and download countless applications
+        and digital content, from e-books and music to videos, games, and podcasts.
+        The company also generates revenue via advertising, leveraging both its proprietary
+        ad platforms and third-party licensing deals. Apple's ecosystem is further
+        bolstered by a wide array of subscription-based services: Apple Arcade for
+        gaming, Apple Fitness+ for personalized wellness, Apple Music for curated
+        audio experiences and on-demand radio, Apple News+ for access to news and
+        magazines, and Apple TV+ for exclusive original video programming. Its financial
+        services portfolio includes the co-branded Apple Card and the mobile payment
+        system, Apple Pay. Additionally, Apple strategically licenses its intellectual
+        property. The company serves a broad clientele that spans individual consumers,
+        small and medium-sized enterprises, as well as institutional clients in the
+        education, corporate, and governmental sectors. Products are distributed through
+        a multi-channel strategy, utilizing Apple's own physical retail locations
+        and online storefronts, a dedicated direct sales team, and collaborations
+        with external partners such as mobile network providers, wholesalers, general
+        retailers, and authorized resellers. The App Store additionally functions
+        as the primary conduit for third-party applications designed for its devices.
+        Founded in 1976, Apple Inc. is headquartered in Cupertino, California.\",\n
+        \   \"ceo\": \"Timothy D. Cook\",\n    \"sector\": \"Technology\",\n    \"country\":
+        \"US\",\n    \"fullTimeEmployees\": \"164000\",\n    \"phone\": \"408 996
+        1010\",\n    \"address\": \"One Apple Park Way\",\n    \"city\": \"Cupertino\",\n
+        \   \"state\": \"CA\",\n    \"zip\": \"95014\",\n    \"dcfDiff\": null,\n
+        \   \"dcf\": 0,\n    \"image\": \"https://images.financialmodelingprep.com/symbol/AAPL.DE.png\",\n
+        \   \"ipoDate\": \"1980-12-12\",\n    \"defaultImage\": true,\n    \"isEtf\":
+        false,\n    \"isActivelyTrading\": false,\n    \"isAdr\": false,\n    \"isFund\":
+        false\n  },\n  {\n    \"symbol\": \"AAPL.NE\",\n    \"price\": 50.27,\n    \"beta\":
+        1.103,\n    \"volAvg\": 83849,\n    \"mktCap\": 7042274026783,\n    \"lastDiv\":
+        0.1504,\n    \"range\": \"24.28-50.35\",\n    \"changes\": 0.32,\n    \"companyName\":
+        \"Apple Inc.\",\n    \"currency\": \"CAD\",\n    \"cik\": null,\n    \"isin\":
+        \"CA03785Y1007\",\n    \"cusip\": \"03785Y100\",\n    \"exchange\": \"CBOE
+        CA\",\n    \"exchangeShortName\": \"NEO\",\n    \"industry\": \"Consumer Electronics\",\n
+        \   \"website\": \"https://www.apple.com\",\n    \"description\": \"Apple
+        Inc. is a global technology corporation that specializes in the conceptualization,
+        production, and sale of a diverse suite of electronic devices. Its comprehensive
+        hardware lineup features the well-known iPhone smartphones, Mac personal computers,
+        and versatile iPad tablets. The company also supplies a range of wearables,
+        smart home products, and accessories, including AirPods, Apple TV, Apple Watch,
+        items from the Beats brand, and HomePod speakers. Beyond its device offerings,
+        Apple delivers essential support services like AppleCare and robust cloud
+        solutions. It oversees key digital platforms, prominently the App Store, which
+        acts as a central hub for customers to discover and download countless applications
+        and digital content, from e-books and music to videos, games, and podcasts.
+        The company also generates revenue via advertising, leveraging both its proprietary
+        ad platforms and third-party licensing deals. Apple's ecosystem is further
+        bolstered by a wide array of subscription-based services: Apple Arcade for
+        gaming, Apple Fitness+ for personalized wellness, Apple Music for curated
+        audio experiences and on-demand radio, Apple News+ for access to news and
+        magazines, and Apple TV+ for exclusive original video programming. Its financial
+        services portfolio includes the co-branded Apple Card and the mobile payment
+        system, Apple Pay. Additionally, Apple strategically licenses its intellectual
+        property. The company serves a broad clientele that spans individual consumers,
+        small and medium-sized enterprises, as well as institutional clients in the
+        education, corporate, and governmental sectors. Products are distributed through
+        a multi-channel strategy, utilizing Apple's own physical retail locations
+        and online storefronts, a dedicated direct sales team, and collaborations
+        with external partners such as mobile network providers, wholesalers, general
+        retailers, and authorized resellers. The App Store additionally functions
+        as the primary conduit for third-party applications designed for its devices.
+        Founded in 1976, Apple Inc. is headquartered in Cupertino, California.\",\n
+        \   \"ceo\": \"John Ternus\",\n    \"sector\": \"Technology\",\n    \"country\":
+        \"US\",\n    \"fullTimeEmployees\": \"167000\",\n    \"phone\": \"408 996
+        1010\",\n    \"address\": \"One Apple Park Way\",\n    \"city\": \"Cupertino\",\n
+        \   \"state\": \"CA\",\n    \"zip\": \"95014\",\n    \"dcfDiff\": 30.90443,\n
+        \   \"dcf\": 19.365567946392837,\n    \"image\": \"https://images.financialmodelingprep.com/symbol/AAPL.NE.png\",\n
+        \   \"ipoDate\": \"2021-08-25\",\n    \"defaultImage\": false,\n    \"isEtf\":
+        false,\n    \"isActivelyTrading\": true,\n    \"isAdr\": false,\n    \"isFund\":
+        false\n  },\n  {\n    \"symbol\": \"AAPL.TO\",\n    \"price\": 50.27,\n    \"beta\":
+        1.1033089,\n    \"volAvg\": 229563,\n    \"mktCap\": 733650434000,\n    \"lastDiv\":
+        0.1504,\n    \"range\": \"34.76-50.56\",\n    \"changes\": 0.09,\n    \"companyName\":
+        \"Apple Inc.\",\n    \"currency\": \"CAD\",\n    \"cik\": \"0000320193\",\n
+        \   \"isin\": \"CA03785Y1007\",\n    \"cusip\": \"03785Y100\",\n    \"exchange\":
+        \"Toronto Stock Exchange\",\n    \"exchangeShortName\": \"TSX\",\n    \"industry\":
+        \"Consumer Electronics\",\n    \"website\": \"https://www.apple.com\",\n    \"description\":
+        \"Apple Inc. is a global technology corporation that specializes in the conceptualization,
+        production, and sale of a diverse suite of electronic devices. Its comprehensive
+        hardware lineup features the well-known iPhone smartphones, Mac personal computers,
+        and versatile iPad tablets. The company also supplies a range of wearables,
+        smart home products, and accessories, including AirPods, Apple TV, Apple Watch,
+        items from the Beats brand, and HomePod speakers. Beyond its device offerings,
+        Apple delivers essential support services like AppleCare and robust cloud
+        solutions. It oversees key digital platforms, prominently the App Store, which
+        acts as a central hub for customers to discover and download countless applications
+        and digital content, from e-books and music to videos, games, and podcasts.
+        The company also generates revenue via advertising, leveraging both its proprietary
+        ad platforms and third-party licensing deals. Apple's ecosystem is further
+        bolstered by a wide array of subscription-based services: Apple Arcade for
+        gaming, Apple Fitness+ for personalized wellness, Apple Music for curated
+        audio experiences and on-demand radio, Apple News+ for access to news and
+        magazines, and Apple TV+ for exclusive original video programming. Its financial
+        services portfolio includes the co-branded Apple Card and the mobile payment
+        system, Apple Pay. Additionally, Apple strategically licenses its intellectual
+        property. The company serves a broad clientele that spans individual consumers,
+        small and medium-sized enterprises, as well as institutional clients in the
+        education, corporate, and governmental sectors. Products are distributed through
+        a multi-channel strategy, utilizing Apple's own physical retail locations
+        and online storefronts, a dedicated direct sales team, and collaborations
+        with external partners such as mobile network providers, wholesalers, general
+        retailers, and authorized resellers. The App Store additionally functions
+        as the primary conduit for third-party applications designed for its devices.
+        Founded in 1976, Apple Inc. is headquartered in Cupertino, California.\",\n
+        \   \"ceo\": \"John Ternus\",\n    \"sector\": \"Technology\",\n    \"country\":
+        \"US\",\n    \"fullTimeEmployees\": \"167000\",\n    \"phone\": null,\n    \"address\":
+        \"One Apple Park Way\",\n    \"city\": \"Cupertino\",\n    \"state\": \"CA\",\n
+        \   \"zip\": \"95014\",\n    \"dcfDiff\": null,\n    \"dcf\": 0,\n    \"image\":
+        \"https://images.financialmodelingprep.com/symbol/AAPL.TO.png\",\n    \"ipoDate\":
+        \"2022-07-26\",\n    \"defaultImage\": true,\n    \"isEtf\": false,\n    \"isActivelyTrading\":
+        true,\n    \"isAdr\": false,\n    \"isFund\": false\n  },\n  {\n    \"symbol\":
+        \"APC.DE\",\n    \"price\": 326.95,\n    \"beta\": 1.097,\n    \"volAvg\":
+        20589,\n    \"mktCap\": 4751302790000,\n    \"lastDiv\": 0.93026,\n    \"range\":
+        \"208.45-328.6\",\n    \"changes\": 2.65,\n    \"companyName\": \"Apple Inc.\",\n
+        \   \"currency\": \"EUR\",\n    \"cik\": null,\n    \"isin\": \"US0378331005\",\n
+        \   \"cusip\": \"037833100\",\n    \"exchange\": \"Deutsche B\xF6rse\",\n
+        \   \"exchangeShortName\": \"XETRA\",\n    \"industry\": \"Consumer Electronics\",\n
+        \   \"website\": \"https://www.apple.com\",\n    \"description\": \"Apple
+        Inc. is a global technology corporation that specializes in the conceptualization,
+        production, and sale of a diverse suite of electronic devices. Its comprehensive
+        hardware lineup features the well-known iPhone smartphones, Mac personal computers,
+        and versatile iPad tablets. The company also supplies a range of wearables,
+        smart home products, and accessories, including AirPods, Apple TV, Apple Watch,
+        items from the Beats brand, and HomePod speakers. Beyond its device offerings,
+        Apple delivers essential support services like AppleCare and robust cloud
+        solutions. It oversees key digital platforms, prominently the App Store, which
+        acts as a central hub for customers to discover and download countless applications
+        and digital content, from e-books and music to videos, games, and podcasts.
+        The company also generates revenue via advertising, leveraging both its proprietary
+        ad platforms and third-party licensing deals. Apple's ecosystem is further
+        bolstered by a wide array of subscription-based services: Apple Arcade for
+        gaming, Apple Fitness+ for personalized wellness, Apple Music for curated
+        audio experiences and on-demand radio, Apple News+ for access to news and
+        magazines, and Apple TV+ for exclusive original video programming. Its financial
+        services portfolio includes the co-branded Apple Card and the mobile payment
+        system, Apple Pay. Additionally, Apple strategically licenses its intellectual
+        property. The company serves a broad clientele that spans individual consumers,
+        small and medium-sized enterprises, as well as institutional clients in the
+        education, corporate, and governmental sectors. Products are distributed through
+        a multi-channel strategy, utilizing Apple's own physical retail locations
+        and online storefronts, a dedicated direct sales team, and collaborations
+        with external partners such as mobile network providers, wholesalers, general
+        retailers, and authorized resellers. The App Store additionally functions
+        as the primary conduit for third-party applications designed for its devices.
+        Founded in 1976, Apple Inc. is headquartered in Cupertino, California.\",\n
+        \   \"ceo\": \"John Ternus\",\n    \"sector\": \"Technology\",\n    \"country\":
+        \"US\",\n    \"fullTimeEmployees\": \"167000\",\n    \"phone\": \"408 996
+        1010\",\n    \"address\": \"One Apple Park Way\",\n    \"city\": \"Cupertino\",\n
+        \   \"state\": \"CA\",\n    \"zip\": \"95014\",\n    \"dcfDiff\": 207.00636,\n
+        \   \"dcf\": 119.94364259395333,\n    \"image\": \"https://images.financialmodelingprep.com/symbol/APC.DE.png\",\n
+        \   \"ipoDate\": \"2000-01-03\",\n    \"defaultImage\": false,\n    \"isEtf\":
+        false,\n    \"isActivelyTrading\": true,\n    \"isAdr\": false,\n    \"isFund\":
+        false\n  },\n  {\n    \"symbol\": \"APC.F\",\n    \"price\": 327.2,\n    \"beta\":
+        1.097,\n    \"volAvg\": 4142,\n    \"mktCap\": 4754935840000,\n    \"lastDiv\":
+        0.93107,\n    \"range\": \"207.95-328.5\",\n    \"changes\": 2.5,\n    \"companyName\":
+        \"Apple Inc.\",\n    \"currency\": \"EUR\",\n    \"cik\": null,\n    \"isin\":
+        \"US0378331005\",\n    \"cusip\": \"037833100\",\n    \"exchange\": \"Frankfurt
+        Stock Exchange\",\n    \"exchangeShortName\": \"FSX\",\n    \"industry\":
+        \"Consumer Electronics\",\n    \"website\": \"https://www.apple.com\",\n    \"description\":
+        \"Apple Inc. is a global technology corporation that specializes in the conceptualization,
+        production, and sale of a diverse suite of electronic devices. Its comprehensive
+        hardware lineup features the well-known iPhone smartphones, Mac personal computers,
+        and versatile iPad tablets. The company also supplies a range of wearables,
+        smart home products, and accessories, including AirPods, Apple TV, Apple Watch,
+        items from the Beats brand, and HomePod speakers. Beyond its device offerings,
+        Apple delivers essential support services like AppleCare and robust cloud
+        solutions. It oversees key digital platforms, prominently the App Store, which
+        acts as a central hub for customers to discover and download countless applications
+        and digital content, from e-books and music to videos, games, and podcasts.
+        The company also generates revenue via advertising, leveraging both its proprietary
+        ad platforms and third-party licensing deals. Apple's ecosystem is further
+        bolstered by a wide array of subscription-based services: Apple Arcade for
+        gaming, Apple Fitness+ for personalized wellness, Apple Music for curated
+        audio experiences and on-demand radio, Apple News+ for access to news and
+        magazines, and Apple TV+ for exclusive original video programming. Its financial
+        services portfolio includes the co-branded Apple Card and the mobile payment
+        system, Apple Pay. Additionally, Apple strategically licenses its intellectual
+        property. The company serves a broad clientele that spans individual consumers,
+        small and medium-sized enterprises, as well as institutional clients in the
+        education, corporate, and governmental sectors. Products are distributed through
+        a multi-channel strategy, utilizing Apple's own physical retail locations
+        and online storefronts, a dedicated direct sales team, and collaborations
+        with external partners such as mobile network providers, wholesalers, general
+        retailers, and authorized resellers. The App Store additionally functions
+        as the primary conduit for third-party applications designed for its devices.
+        Founded in 1976, Apple Inc. is headquartered in Cupertino, California.\",\n
+        \   \"ceo\": \"John Ternus\",\n    \"sector\": \"Technology\",\n    \"country\":
+        \"US\",\n    \"fullTimeEmployees\": \"167000\",\n    \"phone\": \"408 996
+        1010\",\n    \"address\": \"One Apple Park Way\",\n    \"city\": \"Cupertino\",\n
+        \   \"state\": \"CA\",\n    \"zip\": \"95014\",\n    \"dcfDiff\": 207.00422,\n
+        \   \"dcf\": 120.19578298987813,\n    \"image\": \"https://images.financialmodelingprep.com/symbol/APC.F.png\",\n
+        \   \"ipoDate\": \"2000-01-03\",\n    \"defaultImage\": false,\n    \"isEtf\":
+        false,\n    \"isActivelyTrading\": true,\n    \"isAdr\": false,\n    \"isFund\":
+        false\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:29 GMT
+      Etag:
+      - W/"551e-9YFuL4hzsEilreA+3BuxMsCshD0"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '21790'
+    status:
+      code: 200
+      message: OK
+version: 1

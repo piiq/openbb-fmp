@@ -1,0 +1,116 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/technical-indicators/rsi?apikey=MOCK_API_KEY&from=2025-01-02&periodLength=14&symbol=AAPL&timeframe=15min&to=2025-01-02
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2025-01-02 15:45:00\",\n    \"open\": 243.53,\n
+        \   \"high\": 243.95,\n    \"low\": 243.32,\n    \"close\": 243.82,\n    \"volume\":
+        3588476,\n    \"rsi\": 44.82199036684584\n  },\n  {\n    \"date\": \"2025-01-02
+        15:30:00\",\n    \"open\": 243.25,\n    \"high\": 243.64,\n    \"low\": 243.01,\n
+        \   \"close\": 243.52,\n    \"volume\": 1430221,\n    \"rsi\": 42.29498929798344\n
+        \ },\n  {\n    \"date\": \"2025-01-02 15:15:00\",\n    \"open\": 243.23,\n
+        \   \"high\": 243.43,\n    \"low\": 243.02,\n    \"close\": 243.23,\n    \"volume\":
+        1306386,\n    \"rsi\": 39.82112710068159\n  },\n  {\n    \"date\": \"2025-01-02
+        15:00:00\",\n    \"open\": 241.97,\n    \"high\": 243.44,\n    \"low\": 241.97,\n
+        \   \"close\": 243.25,\n    \"volume\": 1370386,\n    \"rsi\": 39.93075391721598\n
+        \ },\n  {\n    \"date\": \"2025-01-02 14:45:00\",\n    \"open\": 242.34,\n
+        \   \"high\": 242.64,\n    \"low\": 241.87,\n    \"close\": 241.96,\n    \"volume\":
+        1506911,\n    \"rsi\": 28.070783179235505\n  },\n  {\n    \"date\": \"2025-01-02
+        14:30:00\",\n    \"open\": 242.48,\n    \"high\": 242.53,\n    \"low\": 242.15,\n
+        \   \"close\": 242.34,\n    \"volume\": 922726,\n    \"rsi\": 29.673315172562823\n
+        \ },\n  {\n    \"date\": \"2025-01-02 14:15:00\",\n    \"open\": 242.2,\n
+        \   \"high\": 242.84,\n    \"low\": 242.13,\n    \"close\": 242.49,\n    \"volume\":
+        1150916,\n    \"rsi\": 30.307514056280738\n  },\n  {\n    \"date\": \"2025-01-02
+        14:00:00\",\n    \"open\": 242.24,\n    \"high\": 242.74,\n    \"low\": 242.03,\n
+        \   \"close\": 242.19,\n    \"volume\": 1201898,\n    \"rsi\": 27.42693235784344\n
+        \ },\n  {\n    \"date\": \"2025-01-02 13:45:00\",\n    \"open\": 242.61,\n
+        \   \"high\": 242.62,\n    \"low\": 241.82,\n    \"close\": 242.23,\n    \"volume\":
+        1623545,\n    \"rsi\": 27.568008536952163\n  },\n  {\n    \"date\": \"2025-01-02
+        13:30:00\",\n    \"open\": 242.67,\n    \"high\": 242.7,\n    \"low\": 242.18,\n
+        \   \"close\": 242.63,\n    \"volume\": 1571646,\n    \"rsi\": 28.950785453037895\n
+        \ },\n  {\n    \"date\": \"2025-01-02 13:15:00\",\n    \"open\": 242.57,\n
+        \   \"high\": 242.92,\n    \"low\": 242.31,\n    \"close\": 242.69,\n    \"volume\":
+        1340289,\n    \"rsi\": 29.15447017537805\n  },\n  {\n    \"date\": \"2025-01-02
+        13:00:00\",\n    \"open\": 242.98,\n    \"high\": 243.03,\n    \"low\": 242.39,\n
+        \   \"close\": 242.55,\n    \"volume\": 1262095,\n    \"rsi\": 28.057805415456315\n
+        \ },\n  {\n    \"date\": \"2025-01-02 12:45:00\",\n    \"open\": 242.65,\n
+        \   \"high\": 243.08,\n    \"low\": 242.31,\n    \"close\": 242.99,\n    \"volume\":
+        1494515,\n    \"rsi\": 29.385296042604963\n  },\n  {\n    \"date\": \"2025-01-02
+        12:30:00\",\n    \"open\": 243.42,\n    \"high\": 243.42,\n    \"low\": 242.4,\n
+        \   \"close\": 242.61,\n    \"volume\": 1717532,\n    \"rsi\": 26.600341968827024\n
+        \ },\n  {\n    \"date\": \"2025-01-02 12:15:00\",\n    \"open\": 245.11,\n
+        \   \"high\": 245.11,\n    \"low\": 243.31,\n    \"close\": 243.43,\n    \"volume\":
+        1643159,\n    \"rsi\": 28.882828302520878\n  },\n  {\n    \"date\": \"2025-01-02
+        12:00:00\",\n    \"open\": 244.68,\n    \"high\": 245.25,\n    \"low\": 244.54,\n
+        \   \"close\": 245.11,\n    \"volume\": 875148,\n    \"rsi\": 34.51753765409809\n
+        \ },\n  {\n    \"date\": \"2025-01-02 11:45:00\",\n    \"open\": 244.82,\n
+        \   \"high\": 245.25,\n    \"low\": 244.52,\n    \"close\": 244.64,\n    \"volume\":
+        957635,\n    \"rsi\": 31.021726077949907\n  },\n  {\n    \"date\": \"2025-01-02
+        11:30:00\",\n    \"open\": 244.91,\n    \"high\": 245.16,\n    \"low\": 244.68,\n
+        \   \"close\": 244.81,\n    \"volume\": 908621,\n    \"rsi\": 31.58811281464655\n
+        \ },\n  {\n    \"date\": \"2025-01-02 11:15:00\",\n    \"open\": 244.36,\n
+        \   \"high\": 245.08,\n    \"low\": 244.19,\n    \"close\": 244.9,\n    \"volume\":
+        1235252,\n    \"rsi\": 31.874197945488703\n  },\n  {\n    \"date\": \"2025-01-02
+        11:00:00\",\n    \"open\": 245.42,\n    \"high\": 245.49,\n    \"low\": 244.16,\n
+        \   \"close\": 244.34,\n    \"volume\": 1778426,\n    \"rsi\": 28.112482628511728\n
+        \ },\n  {\n    \"date\": \"2025-01-02 10:45:00\",\n    \"open\": 245.15,\n
+        \   \"high\": 245.88,\n    \"low\": 244.82,\n    \"close\": 245.42,\n    \"volume\":
+        1890330,\n    \"rsi\": 31.197401635414565\n  },\n  {\n    \"date\": \"2025-01-02
+        10:30:00\",\n    \"open\": 245.66,\n    \"high\": 245.74,\n    \"low\": 244.93,\n
+        \   \"close\": 245.15,\n    \"volume\": 1926854,\n    \"rsi\": 29.39889778135624\n
+        \ },\n  {\n    \"date\": \"2025-01-02 10:15:00\",\n    \"open\": 247.41,\n
+        \   \"high\": 247.46,\n    \"low\": 245.29,\n    \"close\": 245.68,\n    \"volume\":
+        1896855,\n    \"rsi\": 30.86974298508541\n  },\n  {\n    \"date\": \"2025-01-02
+        10:00:00\",\n    \"open\": 246.89,\n    \"high\": 247.81,\n    \"low\": 246.28,\n
+        \   \"close\": 247.4,\n    \"volume\": 1853366,\n    \"rsi\": 36.350108514749095\n
+        \ },\n  {\n    \"date\": \"2025-01-02 09:45:00\",\n    \"open\": 245.21,\n
+        \   \"high\": 246.99,\n    \"low\": 244.97,\n    \"close\": 246.85,\n    \"volume\":
+        2915986,\n    \"rsi\": 32.80815688646929\n  },\n  {\n    \"date\": \"2025-01-02
+        09:30:00\",\n    \"open\": 248.93,\n    \"high\": 249.1,\n    \"low\": 244.8,\n
+        \   \"close\": 245.2,\n    \"volume\": 5896450,\n    \"rsi\": 20.481352161555094\n
+        \ }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:55 GMT
+      Etag:
+      - W/"11e5-e/47bjpvgYagQh0qoAxWDBc641U"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '4581'
+    status:
+      code: 200
+      message: OK
+version: 1

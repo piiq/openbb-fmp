@@ -13,31 +13,15 @@ from openbb_core.provider.utils.country_utils import Country
 from pydantic import ConfigDict, Field, field_validator
 
 from openbb_fmp.utils.definitions import Countries
+from openbb_fmp.utils.parameters import parameter_options
 
 
 class FMPEtfSearchQueryParams(EtfSearchQueryParams):
     """FMP ETF Search Query."""
 
     __json_schema_extra__ = {
-        "exchange": {
-            "x-widget_config": {
-                "options": [
-                    {"label": "AMEX", "value": "amex"},
-                    {"label": "NYSE", "value": "nyse"},
-                    {"label": "NASDAQ", "value": "nasdaq"},
-                    {"label": "TSX", "value": "tsx"},
-                    {"label": "Euronext", "value": "euronext"},
-                ],
-            }
-        },
-        "country": {
-            "x-widget_config": {
-                "options": [
-                    {"label": country.upper(), "value": country}
-                    for country in Countries.__args__
-                ],
-            },
-        },
+        "exchange": parameter_options("etf_exchanges"),
+        "country": parameter_options("countries"),
     }
 
     exchange: Literal["amex", "nyse", "nasdaq", "tsx", "euronext"] | None = Field(

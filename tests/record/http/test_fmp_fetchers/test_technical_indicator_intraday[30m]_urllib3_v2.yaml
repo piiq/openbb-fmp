@@ -1,0 +1,83 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+    method: GET
+    uri: https://financialmodelingprep.com/stable/technical-indicators/rsi?apikey=MOCK_API_KEY&from=2025-01-02&periodLength=14&symbol=AAPL&timeframe=30min&to=2025-01-02
+  response:
+    body:
+      string: "[\n  {\n    \"date\": \"2025-01-02 15:30:00\",\n    \"open\": 243.25,\n
+        \   \"high\": 243.95,\n    \"low\": 243.01,\n    \"close\": 243.82,\n    \"volume\":
+        5018697,\n    \"rsi\": 32.49214082812797\n  },\n  {\n    \"date\": \"2025-01-02
+        15:00:00\",\n    \"open\": 241.97,\n    \"high\": 243.44,\n    \"low\": 241.97,\n
+        \   \"close\": 243.23,\n    \"volume\": 2676772,\n    \"rsi\": 27.75207572840381\n
+        \ },\n  {\n    \"date\": \"2025-01-02 14:30:00\",\n    \"open\": 242.48,\n
+        \   \"high\": 242.64,\n    \"low\": 241.87,\n    \"close\": 241.96,\n    \"volume\":
+        2429637,\n    \"rsi\": 15.95706920351401\n  },\n  {\n    \"date\": \"2025-01-02
+        14:00:00\",\n    \"open\": 242.24,\n    \"high\": 242.84,\n    \"low\": 242.03,\n
+        \   \"close\": 242.49,\n    \"volume\": 2352814,\n    \"rsi\": 17.034765621192534\n
+        \ },\n  {\n    \"date\": \"2025-01-02 13:30:00\",\n    \"open\": 242.67,\n
+        \   \"high\": 242.7,\n    \"low\": 241.82,\n    \"close\": 242.23,\n    \"volume\":
+        3195191,\n    \"rsi\": 14.401327392480582\n  },\n  {\n    \"date\": \"2025-01-02
+        13:00:00\",\n    \"open\": 242.98,\n    \"high\": 243.03,\n    \"low\": 242.31,\n
+        \   \"close\": 242.69,\n    \"volume\": 2602384,\n    \"rsi\": 15.193624712064178\n
+        \ },\n  {\n    \"date\": \"2025-01-02 12:30:00\",\n    \"open\": 243.42,\n
+        \   \"high\": 243.42,\n    \"low\": 242.31,\n    \"close\": 242.99,\n    \"volume\":
+        3212047,\n    \"rsi\": 15.717275384265477\n  },\n  {\n    \"date\": \"2025-01-02
+        12:00:00\",\n    \"open\": 244.68,\n    \"high\": 245.25,\n    \"low\": 243.31,\n
+        \   \"close\": 243.43,\n    \"volume\": 2518307,\n    \"rsi\": 16.491350732840544\n
+        \ },\n  {\n    \"date\": \"2025-01-02 11:30:00\",\n    \"open\": 244.91,\n
+        \   \"high\": 245.25,\n    \"low\": 244.52,\n    \"close\": 244.64,\n    \"volume\":
+        1866256,\n    \"rsi\": 18.863713982850555\n  },\n  {\n    \"date\": \"2025-01-02
+        11:00:00\",\n    \"open\": 245.42,\n    \"high\": 245.49,\n    \"low\": 244.16,\n
+        \   \"close\": 244.9,\n    \"volume\": 3013678,\n    \"rsi\": 19.421160797124955\n
+        \ },\n  {\n    \"date\": \"2025-01-02 10:30:00\",\n    \"open\": 245.66,\n
+        \   \"high\": 245.88,\n    \"low\": 244.82,\n    \"close\": 245.42,\n    \"volume\":
+        3817184,\n    \"rsi\": 20.548903978807644\n  },\n  {\n    \"date\": \"2025-01-02
+        10:00:00\",\n    \"open\": 246.89,\n    \"high\": 247.81,\n    \"low\": 245.29,\n
+        \   \"close\": 245.68,\n    \"volume\": 3750221,\n    \"rsi\": 21.11825267278492\n
+        \ },\n  {\n    \"date\": \"2025-01-02 09:30:00\",\n    \"open\": 248.93,\n
+        \   \"high\": 249.1,\n    \"low\": 244.8,\n    \"close\": 246.85,\n    \"volume\":
+        8812436,\n    \"rsi\": 23.88336668407119\n  }\n]"
+    headers:
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Allow-Headers:
+      - X-Requested-With, content-type, apikey, auth-token, Authorization, stripe-signature,
+        APPS, publicauthkey, privateauthkey, Mcp-Session-Id
+      Access-Control-Allow-Methods:
+      - GET, POST, DELETE, OPTIONS
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - Mcp-Session-Id
+      Access-Control-Max-Age:
+      - '3600'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Sun, 29 Nov 2026 17:26:55 GMT
+      Etag:
+      - W/"8f6-zbgOArvm52LWe4nVVQ33kUbiodY"
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
+      Vary:
+      - Accept-Encoding
+      X-Frame-Options:
+      - SAMEORIGIN
+      content-length:
+      - '2294'
+    status:
+      code: 200
+      message: OK
+version: 1
