@@ -44,13 +44,13 @@ def fmp_schema(openapi):
     for operations in schema["paths"].values():
         operation = operations.get("get", {})
         if str(operation.get("model", "")).startswith("Fmp"):
-            operation.setdefault("widget_config", {})["exclude"] = False
+            operation.setdefault("widget_config", {}).pop("exclude", None)
     return schema
 
 
 def show_fmp_quote(schema):
     operation = schema["paths"][model_path(schema, "FmpEquityQuote")]["get"]
-    operation.setdefault("widget_config", {})["exclude"] = False
+    operation.setdefault("widget_config", {}).pop("exclude", None)
 
 
 def widget_for_path(widgets, path):
@@ -85,6 +85,16 @@ def test_standard_router_widget_is_preferred(openapi, build_catalog):
         openapi["paths"][widget["endpoint"]]["get"]["model"].startswith("Fmp")
         for widget in catalog.widgets.values()
     )
+
+
+def test_published_widgets_omit_exclusion_metadata(openapi):
+    from openbb_platform_api.utils.widgets import build_json
+
+    widgets = build_json(deepcopy(openapi), [])
+    fallback_path = model_path(openapi, "FmpAvailableExchanges")
+
+    assert widget_for_path(widgets, fallback_path) in widgets
+    assert all("exclude" not in widget for widget in widgets.values())
 
 
 def test_fmp_widgets_cover_standalone_installation(openapi, build_catalog):
