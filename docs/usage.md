@@ -56,6 +56,8 @@ Request `/api/v1/fmp/equity_quote?symbol=AAPL`. With the corresponding domain pa
 
 Workspace uses standard domain widgets where their installed routes support FMP. FMP widgets cover the remaining commands, avoiding duplicate widgets for the same data.
 
+Equity search accepts a company name or ticker in `query`. Set `is_symbol=true` to search tickers, `identifier_type` to match a CIK, CUSIP, or ISIN, or `cross_listings=true` to find listings for one ticker. Identifier and cross-listing lookups ignore `is_symbol`.
+
 The Equity Research app has Overview, Financials, Technical, Comparison, Ownership, Calendar, and Estimates tabs with a shared symbol selector. Prices and indicators use native charts. The app uses FMP responses directly, without derived metrics or TradingView.
 
 The API discovers the app at `/api/v1/fmp/apps.json` and includes it in `/apps.json`. The app endpoint resolves widget IDs against the installed routers. Use the app served by the API; the bundled JSON file contains IDs that require this resolution.

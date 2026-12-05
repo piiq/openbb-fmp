@@ -88,7 +88,7 @@ def _register_command(model: str) -> None:
             "name": label,
             "description": command.__doc__,
             "source": ["FMP"],
-            "exclude": model in _standard_models,
+            **({"exclude": True} if model in _standard_models else {}),
             "runButton": True,
             "refetchInterval": False,
         },

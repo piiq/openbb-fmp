@@ -19,17 +19,18 @@ class FMPEquitySearchQueryParams(EquitySearchQueryParams):
 
     __json_schema_extra__ = {"exchange": parameter_options("exchanges")}
 
-    query: str = Field(min_length=1, description="Company name, ticker, or identifier.")
-    is_symbol: bool = Field(
-        default=False,
-        description="Search tickers rather than company names. Ignored for identifier and cross-listing lookups.",
+    # Custom standard-field descriptions hide other providers' widget inputs in Core 2.
+    query: str = Field(
+        min_length=1,
+        description=EquitySearchQueryParams.model_fields["query"].description,
     )
     identifier_type: Literal["cik", "cusip", "isin"] | None = Field(
-        default=None, description="Match an exact identifier instead of text."
+        default=None,
+        description="Match an exact identifier instead of text. Ignores is_symbol.",
     )
     cross_listings: bool = Field(
         default=False,
-        description="Find exchange listings for the exact ticker in query. Identifier and exchange filters are unavailable for this lookup.",
+        description="Find exchange listings for the exact ticker in query. Ignores is_symbol. Identifier and exchange filters are unavailable for this lookup.",
     )
     exchange: str | None = Field(
         default=None,

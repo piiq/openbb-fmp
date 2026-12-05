@@ -49,3 +49,72 @@ def test_lookup_routes_follow_api_version(tmp_path):
         check=False,
     )
     assert result.returncode == 0, result.stdout + result.stderr
+
+
+def test_equity_search_widgets_preserve_other_provider_inputs(tmp_path):
+    script = dedent("""
+        import sys
+        from pathlib import Path
+        from unittest.mock import patch
+
+        with patch("pathlib.Path.home", return_value=Path(sys.argv[1])):
+            from openbb_core.provider.abstract.fetcher import Fetcher
+            from openbb_core.provider.abstract.provider import Provider
+            from openbb_core.provider.registry import Registry, RegistryLoader
+            from openbb_core.provider.standard_models.equity_search import (
+                EquitySearchData,
+                EquitySearchQueryParams,
+            )
+            from openbb_fmp import fmp_provider
+
+            class FinanceDatabaseSearch(
+                Fetcher[EquitySearchQueryParams, list[EquitySearchData]]
+            ):
+                @staticmethod
+                def extract_data(query, credentials, **kwargs):
+                    raise AssertionError("Widget generation must not fetch data")
+
+            registry = Registry()
+            registry.include_provider(Provider(
+                name="fd",
+                description="Standard equity search without provider overrides.",
+                fetcher_dict={"EquitySearch": FinanceDatabaseSearch},
+            ))
+            registry.include_provider(fmp_provider)
+
+            with patch.object(RegistryLoader, "from_extensions", return_value=registry):
+                from openbb_core.api.rest_api import app
+                from openbb_platform_api.utils.widgets import build_json
+
+                widgets = build_json(app.openapi(), [])
+
+            for provider in ("fd", "fmp"):
+                widget = widgets[f"equity_search_{provider}_obb"]
+                visible = {
+                    param["paramName"]: param
+                    for param in widget["params"]
+                    if param.get("show", True)
+                }
+                assert visible["query"]["type"] == "text", visible
+                assert visible["is_symbol"]["type"] == "boolean", visible
+                if provider == "fd":
+                    assert set(visible) == {"query", "is_symbol"}
+                else:
+                    assert {
+                        "identifier_type", "cross_listings", "exchange", "limit"
+                    } <= visible.keys()
+                provider_param = next(
+                    param for param in widget["params"]
+                    if param["paramName"] == "provider"
+                )
+                assert provider_param["value"] == provider
+                assert provider_param["show"] is False
+    """)
+    result = subprocess.run(
+        [sys.executable, "-c", script, str(tmp_path)],
+        capture_output=True,
+        text=True,
+        timeout=30,
+        check=False,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
