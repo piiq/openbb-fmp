@@ -93,7 +93,7 @@ def test_published_widgets_omit_exclusion_metadata(openapi):
     widgets = build_json(deepcopy(openapi), [])
     fallback_path = model_path(openapi, "FmpAvailableExchanges")
 
-    assert widget_for_path(widgets, fallback_path) in widgets
+    assert widgets["fmp_available_exchanges_fmp_obb"]["endpoint"] == fallback_path
     assert all("exclude" not in widget for widget in widgets.values())
 
 
