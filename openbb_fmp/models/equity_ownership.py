@@ -193,7 +193,7 @@ class FMPEquityOwnershipData(EquityOwnershipData):
     @classmethod
     def _normalize_percent(cls, v):
         """Normalize percent values."""
-        return v / 100 if v else None
+        return v / 100 if v is not None else None
 
 
 class FMPEquityOwnershipFetcher(
