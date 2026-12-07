@@ -1693,7 +1693,7 @@ wheels = [
 
 [[package]]
 name = "openbb-fmp"
-version = "2.1.2"
+version = "2.1.3"
 source = { editable = "." }
 dependencies = [
     { name = "numpy" },

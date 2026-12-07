@@ -69,6 +69,22 @@ class FMPInsiderTradingData(InsiderTradingData):
         "company_cik": "cik",
     }
 
+    company_cik: str | None = Field(
+        default=None,
+        description="CIK number of the company.",
+        coerce_numbers_to_str=True,
+        json_schema_extra={
+            "x-widget_config": {"cellDataType": "text", "formatterFn": "none"}
+        },
+    )
+    owner_cik: str | None = Field(  # ty: ignore[incompatible-mutable-override]
+        default=None,
+        description="Reporting individual's CIK.",
+        coerce_numbers_to_str=True,
+        json_schema_extra={
+            "x-widget_config": {"cellDataType": "text", "formatterFn": "none"}
+        },
+    )
     form_type: str | None = Field(default=None, description="The SEC form type.")
     year: int | None = Field(
         default=None, description="The calendar year for the statistics."
